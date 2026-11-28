@@ -1,0 +1,886 @@
+{
+  "generatedAt": "2026-11-28T21:56:33.724246+00:00",
+  "sourcesAttempted": 95,
+  "sourcesWithCurrentCandidates": 24,
+  "publicationAuthorized": false,
+  "sourceResults": [
+    {
+      "source": "AP",
+      "count": 0,
+      "errors": [
+        "ValueError"
+      ]
+    },
+    {
+      "source": "Reuters",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "AFP",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "EFE",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "DPA",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Bloomberg",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Xinhua",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "TASS",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "BBC",
+      "count": 29,
+      "errors": []
+    },
+    {
+      "source": "CNN",
+      "count": 0,
+      "errors": [
+        "ValueError",
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "count": 25,
+      "errors": []
+    },
+    {
+      "source": "France 24",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "DW",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "The New York Times",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "The Guardian",
+      "count": 40,
+      "errors": []
+    },
+    {
+      "source": "Financial Times",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "The Wall Street Journal",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "El País",
+      "count": 36,
+      "errors": []
+    },
+    {
+      "source": "El Tiempo",
+      "count": 73,
+      "errors": [
+        "ParseError"
+      ]
+    },
+    {
+      "source": "El Espectador",
+      "count": 10,
+      "errors": []
+    },
+    {
+      "source": "La República",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Portafolio",
+      "count": 0,
+      "errors": [
+        "ParseError"
+      ]
+    },
+    {
+      "source": "Caracol Radio",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Noticias Caracol",
+      "count": 39,
+      "errors": [
+        "ParseError"
+      ]
+    },
+    {
+      "source": "Noticias RCN",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Semana",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "El Colombiano",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "El Heraldo",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Vanguardia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "El País Cali",
+      "count": 0,
+      "errors": [
+        "ValueError"
+      ]
+    },
+    {
+      "source": "El Universal Cartagena",
+      "count": 0,
+      "errors": [
+        "ValueError"
+      ]
+    },
+    {
+      "source": "Cambio Colombia",
+      "count": 20,
+      "errors": []
+    },
+    {
+      "source": "La Silla Vacía",
+      "count": 10,
+      "errors": []
+    },
+    {
+      "source": "Colombiacheck",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Vorágine",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Forbes Colombia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Valora Analitik",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Infobae Colombia",
+      "count": 40,
+      "errors": []
+    },
+    {
+      "source": "Radio Nacional de Colombia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "RTVC Noticias",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Canal Capital",
+      "count": 10,
+      "errors": []
+    },
+    {
+      "source": "DANE",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Banco de la República",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "MinCiencias",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Ministerio de Educación",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Ministerio de Salud",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Ministerio de Ambiente",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "ProColombia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Parques Nacionales",
+      "count": 2,
+      "errors": []
+    },
+    {
+      "source": "IDEAM",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Instituto Humboldt",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "UNGRD",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "NASA",
+      "count": 10,
+      "errors": []
+    },
+    {
+      "source": "Agencia Espacial Europea",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "NOAA",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Noticias ONU",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "OMS",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "UNESCO",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "UNICEF",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "PNUD",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Nature",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Science",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Scientific American",
+      "count": 5,
+      "errors": []
+    },
+    {
+      "source": "National Geographic",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "The Conversation",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "MIT News",
+      "count": 1,
+      "errors": []
+    },
+    {
+      "source": "CSIC",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "World Resources Institute",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "FIFA",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Comité Olímpico Internacional",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Unión Ciclista Internacional",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "ESPN Deportes",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Variety",
+      "count": 20,
+      "errors": []
+    },
+    {
+      "source": "Billboard",
+      "count": 20,
+      "errors": []
+    },
+    {
+      "source": "Euronews",
+      "count": 40,
+      "errors": []
+    },
+    {
+      "source": "NPR",
+      "count": 20,
+      "errors": []
+    },
+    {
+      "source": "PBS News",
+      "count": 20,
+      "errors": []
+    },
+    {
+      "source": "The Economist",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Nikkei Asia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "ABC News Australia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Motor1",
+      "count": 16,
+      "errors": []
+    },
+    {
+      "source": "InsideEVs",
+      "count": 5,
+      "errors": []
+    },
+    {
+      "source": "Electrek",
+      "count": 22,
+      "errors": []
+    },
+    {
+      "source": "Autocar",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Car and Driver",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Carscoops",
+      "count": 35,
+      "errors": []
+    },
+    {
+      "source": "Auto Express",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "El Carro Colombiano",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Autocosmos México",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Autocosmos Colombia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Stellantis Media",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Toyota Global",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Nissan Global",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "BMW PressClub",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Hyundai News",
+      "count": 0,
+      "errors": []
+    }
+  ],
+  "mycar": [
+    {
+      "source": "Carscoops",
+      "title": "Does Pre-Filling Your Oil Filter Really Make A Difference?",
+      "url": "https://www.carscoops.com/2326741/do-you-need-to-pre-fill-oil-filter",
+      "rank": 1
+    },
+    {
+      "source": "Motor1",
+      "title": "A Car Dealer Spent 40 Years Collecting Muscle Cars. Now He's Ready To Sell",
+      "url": "https://www.motor1.com/news/816810/dealer-sells-muscle-car-collection",
+      "rank": 2
+    },
+    {
+      "source": "Carscoops",
+      "title": "How To Clean Engine Oil From Concrete Floors",
+      "url": "https://www.carscoops.com/2325367/how-to-clean-engine-oil-concrete-floors-garage-driveway",
+      "rank": 3
+    },
+    {
+      "source": "Carscoops",
+      "title": "Genesis Won't Confirm New G70, But It's Product Boss Knows Why It Matters",
+      "url": "https://www.carscoops.com/2326658/genesis-product-boss-comments-new-g70",
+      "rank": 4
+    },
+    {
+      "source": "Electrek",
+      "title": "Hurricane-hit Georgia driver reminds us: EVERY prepper should own an EV",
+      "url": "https://electrek.co/2026/11/28/hurricane-hit-georgia-driver-reminds-us-every-prepper-should-own-an-ev",
+      "rank": 5
+    },
+    {
+      "source": "Carscoops",
+      "title": "Replacing The Battery In A 10-Year Old Tesla Isn't Cheap, But It's Cheaper Than A New Car",
+      "url": "https://www.carscoops.com/2325322/cost-replace-battery-10-year-old-tesla",
+      "rank": 6
+    },
+    {
+      "source": "El Tiempo",
+      "title": "Balacera en el norte de Bogotá: escolta frustró el robo de una camioneta de la UNP; hay dos delincuentes abatidos y dos capturados",
+      "url": "https://www.eltiempo.com/bogota/balacera-en-el-norte-de-bogota-escolta-frustro-el-robo-de-una-camioneta-de-la-unp-hay-dos-delincuentes-abatidos-y-dos-capturados-3605145",
+      "rank": 7
+    },
+    {
+      "source": "Motor1",
+      "title": "Michelin's Winter Tires Were Put To The Test. The Results Reveal Some Surprising Differences",
+      "url": "https://www.motor1.com/news/816737/michelin-crossclimate-3-winter-test",
+      "rank": 8
+    },
+    {
+      "source": "InsideEVs",
+      "title": "$30,000 Ford Fathom: Inside The Structural LFP Battery That Makes It All Possible",
+      "url": "https://insideevs.com/news/816662/ford-fathom-lfp-prismatic-battery",
+      "rank": 9
+    },
+    {
+      "source": "Carscoops",
+      "title": "Why Subaru Engines Work Well In Small Airplanes",
+      "url": "https://www.carscoops.com/2325318/why-subaru-engine-boxer-works-well-small-airplane",
+      "rank": 10
+    },
+    {
+      "source": "Electrek",
+      "title": "Not sold on Tesla Powerwall? There are great battery alternatives out there [update]",
+      "url": "https://electrek.co/2026/11/28/not-sold-on-tesla-powerwall-there-are-some-great-home-battery-alternatives-out-there",
+      "rank": 11
+    },
+    {
+      "source": "InsideEVs",
+      "title": "I've Driven Dozens Of Chinese Cars. Americans Are Missing Out On These 4 Features",
+      "url": "https://insideevs.com/news/816685/chinese-ev-features-wild-four",
+      "rank": 12
+    },
+    {
+      "source": "Motor1",
+      "title": "This Massive Off-Road Camper Has A Washing Machine. And Two Kitchens",
+      "url": "https://www.motor1.com/news/816792/armadillo-man-camper-washing-machine-china",
+      "rank": 13
+    },
+    {
+      "source": "Electrek",
+      "title": "Harbinger scores $340M in latest funding rounds [update]",
+      "url": "https://electrek.co/2026/11/28/harbinger-scores-another-240m-in-latest-investment-round",
+      "rank": 14
+    },
+    {
+      "source": "Carscoops",
+      "title": "Why Some Automakers Don't Want You Reusing The Oil Drain Plug",
+      "url": "https://www.carscoops.com/2325146/single-use-oil-drain-plug-reason-explained",
+      "rank": 15
+    },
+    {
+      "source": "The Guardian",
+      "title": "George Russell takes F1 Qatar GP pole from Kimi Antonelli, with Lando Norris third",
+      "url": "https://www.theguardian.com/sport/2026/nov/28/george-russell-takes-f1-qatar-gp-pole-from-kimi-antonelli-lando-norris-third-f1",
+      "rank": 16
+    },
+    {
+      "source": "Electrek",
+      "title": "Volvo celebrates a half century of electric cars as Elbil turns 50",
+      "url": "https://electrek.co/2026/11/28/volvo-celebrates-a-half-century-of-electric-cars-as-elbil-turns-50",
+      "rank": 17
+    },
+    {
+      "source": "Carscoops",
+      "title": "What Is Top Tier Gas, And Is It Really Better For Your Car?",
+      "url": "https://www.carscoops.com/2325131/top-tier-gas-explained",
+      "rank": 18
+    },
+    {
+      "source": "Infobae Colombia",
+      "title": "Comercializadores de carros le sugieren al gobierno de Abelardo de la Espriella subir el precio de los vehículos eléctricos: esta es la propuesta",
+      "url": "https://www.infobae.com/colombia/2026/11/26/comercializadores-de-carros-le-sugieren-al-gobierno-de-abelardo-de-la-espriella-subir-el-precio-de-los-vehiculos-electricos-esta-es-la-propuesta",
+      "rank": 19
+    },
+    {
+      "source": "Carscoops",
+      "title": "5 Reliable Used Cars Cheaper Than A Family Trip To Disney",
+      "url": "https://www.carscoops.com/2325130/reliable-used-cars-cheaper-than-disney-trip",
+      "rank": 20
+    },
+    {
+      "source": "El Tiempo",
+      "title": "El SOAT de estos vehículos cambiará desde el 1 de diciembre: habrá ajustes en los trámites para las aseguradoras, no en el precio del seguro",
+      "url": "https://www.eltiempo.com/justicia/servicios/el-soat-de-estos-vehiculos-cambiara-desde-el-1-de-diciembre-habra-ajustes-en-los-tramites-de-las-aseguradoras-no-en-el-precio-del-seguro-3604809",
+      "rank": 21
+    },
+    {
+      "source": "Carscoops",
+      "title": "This Dual-Winged Mid-Engine C5 Corvette Is Real And Will Haunt Your Nightmares",
+      "url": "https://www.carscoops.com/2327663/pikes-peak-mid-engine-corvette-c5-double-wing",
+      "rank": 22
+    },
+    {
+      "source": "El Tiempo",
+      "title": "Asaltantes del director de Medicina Legal usaron placa de camioneta de alta gama: habla propietario del vehículo",
+      "url": "https://www.eltiempo.com/unidad-investigativa/asaltantes-del-director-de-medicina-legal-usaron-placa-de-camioneta-de-alta-gama-habla-propietario-del-vehiculo-3604817",
+      "rank": 23
+    },
+    {
+      "source": "Carscoops",
+      "title": "Watch In Horror As A Ferrari 499P Slams Into A Legendary F1 Car",
+      "url": "https://www.carscoops.com/2326248/ferrari-499p-crash-into-f1-car",
+      "rank": 24
+    },
+    {
+      "source": "Electrek",
+      "title": "IONNA’s got a 50% discount off EV charging over Thanksgiving weekend",
+      "url": "https://electrek.co/2026/11/27/ionnas-got-a-50-discount-off-ev-charging-over-thanksgiving-weekend",
+      "rank": 25
+    },
+    {
+      "source": "InsideEVs",
+      "title": "EVs Outsold Gas And Diesel Cars Combined In The EU In October",
+      "url": "https://insideevs.com/news/817061/eu-ev-sales-october-jump",
+      "rank": 26
+    },
+    {
+      "source": "Electrek",
+      "title": "Podcast: Tesla FSD v15, Volvo XC60/90 PHEVs, Porsche Boxster EV, and more",
+      "url": "https://electrek.co/2026/11/27/podcast-tesla-fsd-v15-volvo-xc60-90-phevs-porsche-boxster-ev-and-more",
+      "rank": 27
+    },
+    {
+      "source": "Carscoops",
+      "title": "Scout Wants To Build 90 Workshops And Retail Outlets Across The Country",
+      "url": "https://www.carscoops.com/2328666/scout-build-90-workshops",
+      "rank": 28
+    },
+    {
+      "source": "Electrek",
+      "title": "Volvo A40 Electric articulated haul trucks get to work in the UK",
+      "url": "https://electrek.co/2026/11/27/volvo-a40-electric-articulated-haul-trucks-get-to-work-in-the-uk",
+      "rank": 29
+    },
+    {
+      "source": "Electrek",
+      "title": "Volkswagen’s new ID. Buzz Beach electric camper goes on sale, starting at over $70,000",
+      "url": "https://electrek.co/2026/11/27/vw-id-buzz-beach-ev-camper-goes-on-sale-starting-over-70000",
+      "rank": 30
+    }
+  ],
+  "orbiuno": [
+    {
+      "source": "Infobae Colombia",
+      "title": "EN VIVO Quindío vs. Boca Juniors de Cali, final Primera B: minuto a minuto de la vuelta por el ganador del segundo semestre",
+      "url": "https://www.infobae.com/colombia/deportes/2026/11/28/deportes-quindio-vs-boca-juniors-de-cali-en-vivo-final-primera-b-2026-minuto-a-minuto-de-la-vuelta-por-el-ganador-del-segundo-semestre",
+      "rank": 1
+    },
+    {
+      "source": "Variety",
+      "title": "Marrakech Awards: Cameroonian Drama ‘House of the Wind’ Takes the Festival’s Top Prize, Winning the Etoile d’Or",
+      "url": "https://variety.com/2026/film/global/marrakech-awards-house-of-the-wind-top-prize-1236959988",
+      "rank": 2
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Will Spain vote in the right wing for the first time in 50 years?",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/11/28/will-spain-vote-in-the-right-wing-for-the-first-time-in-50-years?traffic_source=rss",
+      "rank": 3
+    },
+    {
+      "source": "El Tiempo",
+      "title": "Manchester United se cae a pedazos: Old Trafford fue el 'Teatro de las pesadillas' tras la humillante goleada contra Brentford en Premier League",
+      "url": "https://www.eltiempo.com/deportes/futbol-internacional/manchester-united-se-cae-a-pedazos-old-trafford-fue-el-teatro-de-las-pesadillas-tras-la-humillante-goleada-contra-brentford-en-premier-league-3605187",
+      "rank": 4
+    },
+    {
+      "source": "Euronews",
+      "title": "Huelga mundial en Amazon: los trabajadores exigen mejores salarios y condiciones laborales",
+      "url": "https://es.euronews.com/2026/11/28/amazon-huelga-mundial-black-friday-cyber-monday-salarios-derechos-laborales",
+      "rank": 5
+    },
+    {
+      "source": "El Tiempo",
+      "title": "Tener varias enfermedades crónicas no impide ganar fuerza después de los 70",
+      "url": "https://www.eltiempo.com/mas-cincuenta/tener-varias-enfermedades-cronicas-no-impide-ganar-fuerza-despues-de-los-3605062",
+      "rank": 6
+    },
+    {
+      "source": "El Tiempo",
+      "title": "Millonarios lanzó duro mensaje en contra de los 'actos de violencia' y racismo de los que fue víctima Dany Rosero, jugador del América",
+      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/millonarios-lanzo-duro-mensaje-en-contra-de-los-actos-de-violencia-y-racismo-de-los-que-fue-victima-dany-rosero-jugador-del-america-3605180",
+      "rank": 7
+    },
+    {
+      "source": "Noticias Caracol",
+      "title": "Tras su caída global, Microsoft eliminará tres apps de Windows 11 para mejorar su rendimiento",
+      "url": "https://www.noticiascaracol.com/mundo/tras-su-caida-global-microsoft-eliminara-tres-apps-de-windows-11-para-mejorar-su-rendimiento-rg10",
+      "rank": 8
+    },
+    {
+      "source": "Infobae Colombia",
+      "title": "Resultados Super Astro Sol hoy 28 de noviembre: verifique el signo ganador",
+      "url": "https://www.infobae.com/colombia/2026/11/28/resultados-super-astro-sol-hoy-28-de-noviembre-verifique-el-signo-ganador",
+      "rank": 9
+    },
+    {
+      "source": "Noticias Caracol",
+      "title": "'Hablando claro': así suena la canción que Yeison Jiménez dejó grabada y su equipo decidió lanzar",
+      "url": "https://www.noticiascaracol.com/entretenimiento/hablando-claro-asi-suena-la-cancion-que-yeison-jimenez-dejo-grabada-y-su-equipo-decidio-lanzar-rs15",
+      "rank": 10
+    },
+    {
+      "source": "Motor1",
+      "title": "Michelin's Winter Tires Were Put To The Test. The Results Reveal Some Surprising Differences",
+      "url": "https://www.motor1.com/news/816737/michelin-crossclimate-3-winter-test",
+      "rank": 11
+    },
+    {
+      "source": "Infobae Colombia",
+      "title": "A diez años de la tragedia de Chapecoense, el turismo en la vereda donde ocurrió el accidente en La Unión crece, donde 71 vidas se apagaron",
+      "url": "https://www.infobae.com/colombia/2026/11/28/a-diez-anos-de-la-tragedia-de-chapecoense-el-turismo-en-la-vereda-donde-ocurrio-el-accidente-en-la-union-crece-donde-71-vidas-se-apagaron",
+      "rank": 12
+    },
+    {
+      "source": "El Tiempo",
+      "title": "Salario mínimo 2027: Dane revela que trabajadores que ganan dicho ingreso cayeron a la mitad este año, un dato que enciende la negociación",
+      "url": "https://www.eltiempo.com/economia/finanzas-personales/salario-minimo-2027-dane-revela-que-trabajadores-que-ganan-dicho-ingreso-cayo-a-la-mitad-este-ano-un-dato-que-enciende-la-negociacion-3605131",
+      "rank": 13
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Netanyahu offers to rotate Israeli premiership with Gadi Eisenkot",
+      "url": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss",
+      "rank": 14
+    },
+    {
+      "source": "El Tiempo",
+      "title": "El abogado que logró abrir un nuevo frente de investigación del caso Palacio en la justicia internacional: 'El presidente debe escucharnos'",
+      "url": "https://www.eltiempo.com/justicia/paz-y-derechos-humanos/el-abogado-que-logro-abrir-un-nuevo-frente-de-investigacion-del-caso-palacio-en-la-justicia-internacional-el-presidente-debe-escucharnos-3605039",
+      "rank": 15
+    },
+    {
+      "source": "El Espectador",
+      "title": "Comentario en Sin lengua ni títulos por Atenas",
+      "url": "https://www.elespectador.com/opinion/columnistas/catalina-uribe-rincon/sin-lengua-ni-titulos",
+      "rank": 16
+    },
+    {
+      "source": "PBS News",
+      "title": "Rivers overflow in Peru and Ecuador as a powerful El Niño drenches the region",
+      "url": "https://www.pbs.org/newshour/world/rivers-overflow-in-peru-and-ecuador-as-a-powerful-el-nino-drenches-the-region",
+      "rank": 17
+    },
+    {
+      "source": "La Silla Vacía",
+      "title": "Universidad Sergio Arboleda entrega doctorado honoris causa a Abelardo",
+      "url": "https://www.lasillavacia.com/en-vivo/universidad-sergio-arboleda-otorga-doctorado-honoris-causa-a-abelardo",
+      "rank": 18
+    },
+    {
+      "source": "Canal Capital",
+      "title": "Willy García celebra la salsa y el lugar de Bogotá en la historia de este género musical",
+      "url": "https://www.canalcapital.gov.co/actualidad/willy-garcia-salsa-al-parque-canal-capital",
+      "rank": 19
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Two people die as hundreds of migrants reach Greek islands in 48 hours",
+      "url": "https://www.aljazeera.com/news/2026/11/28/two-people-die-as-hundreds-of-migrants-reach-greek-islands-in-48-hours?traffic_source=rss",
+      "rank": 20
+    },
+    {
+      "source": "Infobae Colombia",
+      "title": "Ministro de Comercio Mauricio Gómez Amín se despachó contra el Pacto Histórico durante congreso en Cartagena: “¿Cuánto costarían sus empresas si el bandido de Cepeda hubiera ganado?\"",
+      "url": "https://www.infobae.com/colombia/2026/11/28/ministro-de-comercio-mauricio-gomez-amin-se-despacho-contra-el-pacto-historico-durante-el-congreso-en-cartagena-cuanto-costarian-sus-empresas-si-el-bandido-de-cepeda-hubiera-ganado",
+      "rank": 21
+    },
+    {
+      "source": "BBC",
+      "title": "DWP confirms cyber attack forced it to take pension and benefits systems offline",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo?at_medium=RSS&at_campaign=rss",
+      "rank": 22
+    },
+    {
+      "source": "El Tiempo",
+      "title": "Lo que se juegan casinos, plataformas de apuestas y pymes con la tributaria que inicia su discusión en el Legislativo",
+      "url": "https://www.eltiempo.com/economia/empresas/lo-que-se-juegan-casinos-plataformas-de-apuestas-y-pymes-con-la-tributaria-que-inicia-su-discusion-en-el-legislativo-3605228",
+      "rank": 23
+    },
+    {
+      "source": "El Tiempo",
+      "title": "Presidente Abelardo De La Espriella denunció irregularidades en la entrega de ayudas a víctimas del conflicto con recursos incautados en la Dian",
+      "url": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/presidente-abelardo-de-la-espriella-denuncio-irregularidades-en-la-entrega-de-ayudas-a-victimas-del-conflicto-con-recursos-incautados-en-la-dian-3605220",
+      "rank": 24
+    },
+    {
+      "source": "Noticias Caracol",
+      "title": "Avión tuvo que abortar aterrizaje por terremoto de magnitud 5 en Los Ángeles: video del momento",
+      "url": "https://www.noticiascaracol.com/mundo/video-del-momento-avion-tuvo-que-abortar-aterrizaje-por-terremoto-de-magnitud-5-en-los-angeles-california-rg10",
+      "rank": 25
+    },
+    {
+      "source": "Noticias Caracol",
+      "title": "¿Por qué está subiendo el precio del dólar en Colombia y cuánto más puede subir?",
+      "url": "https://www.noticiascaracol.com/economia/por-que-esta-subiendo-el-precio-del-dolar-en-colombia-y-cuanto-mas-puede-subir-rg10",
+      "rank": 26
+    },
+    {
+      "source": "Infobae Colombia",
+      "title": "Sinuano Día resultados de hoy sábado 28 de noviembre: ganadores del último sorteo",
+      "url": "https://www.infobae.com/colombia/2026/11/28/sinuano-dia-resultados-de-hoy-sabado-28-de-noviembre-ganadores-del-ultimo-sorteo",
+      "rank": 27
+    },
+    {
+      "source": "Carscoops",
+      "title": "Does Pre-Filling Your Oil Filter Really Make A Difference?",
+      "url": "https://www.carscoops.com/2326741/do-you-need-to-pre-fill-oil-filter",
+      "rank": 28
+    },
+    {
+      "source": "El Tiempo",
+      "title": "Peligro en la rumba: desmantelan fábrica clandestina de cocteles en Cali que surtía a bares frecuentados por menores",
+      "url": "https://www.eltiempo.com/colombia/cali/peligro-en-la-rumba-desmantelan-fabrica-clandestina-de-cocteles-en-cali-que-surtia-a-bares-frecuentados-por-menores-3605218",
+      "rank": 29
+    },
+    {
+      "source": "Noticias Caracol",
+      "title": "Escapar de la muerte: los relatos de los sobrevivientes de la tragedia del Chapecoense",
+      "url": "https://www.noticiascaracol.com/colombia/escapar-de-la-muerte-los-relatos-de-los-sobrevivientes-de-la-tragedia-del-chapecoense-hace-10-anos-rg10",
+      "rank": 30
+    }
+  ]
+}
