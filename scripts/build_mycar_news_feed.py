@@ -52,8 +52,17 @@ def modern_editions():
             raise RuntimeError("Edición no aprobada: "+str(research))
         if ed.get("editionDate")!=date or ed.get("editionSlot")!=slot:
             raise RuntimeError("Fecha/franja incoherente: "+str(research))
-        if [n.get("url") for n in items]!=m.get("sourceUrls") or len(set(m["sourceUrls"]))!=5:
-            raise RuntimeError("Fuentes distintas a las del video")
+        urls=m.get("sourceUrls",[])
+        if len(urls)!=5 or not all(valid_source(url) for url in urls) or len(set(urls))!=5:
+            raise RuntimeError("Fuentes del video incompletas o repetidas")
+        if [n.get("url") for n in items]!=urls:
+            # El manifiesto conserva el orden final tras una sustitución editorial.
+            approved={n["url"]:n for n in [*items,*ed.get("reserveNews",[])]
+                      if isinstance(n,dict) and n.get("originalArticleReviewed") is True
+                      and n.get("originalArticleSourceUrls")==[n.get("url")] and valid_source(n.get("url"))}
+            if any(url not in approved for url in urls):
+                raise RuntimeError("El video contiene una fuente ajena a la selección aprobada")
+            items=[approved[url] for url in urls]
         video_name=m.get("video","")
         if Path(video_name).name!=video_name or not video_name.endswith(".mp4"):
             raise RuntimeError("Nombre de video inválido")
