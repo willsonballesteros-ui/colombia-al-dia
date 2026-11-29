@@ -5,6 +5,82 @@
   "updated_date": "2026-11-29",
   "editions": [
     {
+      "edition_id": "MYCAR-2026-11-29-1800",
+      "date": "2026-11-29",
+      "slot": "18:00",
+      "title": "Monjaro enchufable en Colombia: el precio hasta el lunes",
+      "video_url": "https://colombia-al-dia.pages.dev/media/2026-11-29/edicion-1800-mycar/MYCAR_2026-11-29_1800_5_NOTICIAS.mp4",
+      "edition_url": "https://colombia-al-dia.pages.dev/mycar-2026-11-29-1800.html",
+      "instagram_url": null,
+      "items": [
+        {
+          "title": "Monjaro enchufable en Colombia: el precio hasta el lunes",
+          "summary": "Geely Colombia mantiene hasta el lunes treinta de noviembre un precio sugerido de 179 millones 490 mil pesos para el Monjaro EM-i Ultra. La cifra corresponde al híbrido enchufable con tracción en las cuatro ruedas.",
+          "source": "Geely Colombia",
+          "source_url": "https://geely.com.co/vehiculo/geely-monjaro/",
+          "image_file_title": "Geely Monjaro.jpg",
+          "photo_credit": "Milhouse35",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Geely_Monjaro.jpg",
+          "photo_context": "Geely Monjaro fotografiado en otro mercado. Imagen de archivo de la familia del modelo; el equipamiento visible puede variar respecto al híbrido colombiano.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-11-29/edicion-1800-mycar/mycar-noticia-01.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-11-29/edicion-1800-mycar/foto-mycar-01.jpg"
+        },
+        {
+          "title": "Raúl Fernández gana en la despedida de Márquez",
+          "summary": "Raúl Fernández ganó el Gran Premio de Valencia con Aprilia. Marc Márquez llegó segundo en la última carrera de su trayectoria en MotoGP. Pedro Acosta completó un podio español con tres fabricantes distintos.",
+          "source": "MotoGP",
+          "source_url": "https://www.motogp.com/es/news/2026/11/29/marquez-se-despide-con-una-segunda-posicion-en-valencia-mientras-raul-fernandez-se-lleva-la-victoria/1268368",
+          "image_file_title": "Afición en la segunda curva en ricardo tormo.jpg",
+          "photo_credit": "Elmundodelmotor",
+          "photo_license": "CC BY 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Afici%C3%B3n_en_la_segunda_curva_en_ricardo_tormo.jpg",
+          "photo_context": "Circuito Ricardo Tormo de Valencia en una fotografía anterior. La imagen de archivo no muestra el sprint de este fin de semana.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-11-29/edicion-1800-mycar/mycar-noticia-02.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-11-29/edicion-1800-mycar/foto-mycar-02.jpg"
+        },
+        {
+          "title": "Ford muestra cómo la batería sostiene a la Fathom",
+          "summary": "Ford mostró el paquete de baterías que usará su camioneta eléctrica Fathom. Las celdas no solo almacenan energía: también forman parte de la estructura que soporta las cargas del vehículo.",
+          "source": "InsideEVs",
+          "source_url": "https://insideevs.com/news/816662/ford-fathom-lfp-prismatic-battery/",
+          "image_file_title": "2022 Ford F-150 Lightning.jpg",
+          "photo_credit": "Calreyn88",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:2022_Ford_F-150_Lightning.jpg",
+          "photo_context": "Ford F-150 Lightning, otra camioneta eléctrica de la marca. La fotografía de archivo no muestra el modelo Fathom ni su batería.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-11-29/edicion-1800-mycar/mycar-noticia-03.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-11-29/edicion-1800-mycar/foto-mycar-03.jpg"
+        },
+        {
+          "title": "Toyota abre pedidos de su híbrido flex en India",
+          "summary": "Toyota abrió en India las reservas del Innova HyCross flex. Su motor de dos litros admite mezclas de gasolina con entre veinte y ochenta y cinco por ciento de etanol y trabaja con un sistema híbrido.",
+          "source": "Toyota Kirloskar Motor",
+          "source_url": "https://www.toyotabharat.com/news/2026/toyota-kirloskar-motor-launches-the-all-new-innova-hycross-indias-first-flex-hybrid-electric-vehicle.html",
+          "image_file_title": "Toyota Kijang Innova Zenix (Front), Jakarta, Indonesia.jpg",
+          "photo_credit": "RichardSummersault",
+          "photo_license": "CC0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Toyota_Kijang_Innova_Zenix_(Front),_Jakarta,_Indonesia.jpg",
+          "photo_context": "Toyota Innova Zenix de archivo fotografiado en Indonesia. Ilustra la familia del vehículo, con una configuración distinta a la versión flex india.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-11-29/edicion-1800-mycar/mycar-noticia-04.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-11-29/edicion-1800-mycar/foto-mycar-04.jpg"
+        },
+        {
+          "title": "Una colección de Ohio pone en venta sus clásicos",
+          "summary": "Un comerciante de Ohio empezó a vender los deportivos que reunió durante unos cuarenta años. Entre ellos apareció un Chevrolet Camaro IROC-Z de 1985 con apenas doscientas millas en el odómetro.",
+          "source": "Motor1",
+          "source_url": "https://www.motor1.com/news/816810/dealer-sells-muscle-car-collection/",
+          "image_file_title": "85-90 Chevrolet Camaro IROC-Z.jpg",
+          "photo_credit": "IFCAR",
+          "photo_license": "Public domain",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:85-90_Chevrolet_Camaro_IROC-Z.jpg",
+          "photo_context": "Chevrolet Camaro IROC-Z de archivo. No es el ejemplar de la negociación en Ohio.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-11-29/edicion-1800-mycar/mycar-noticia-05.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-11-29/edicion-1800-mycar/foto-mycar-05.jpg"
+        }
+      ]
+    },
+    {
       "edition_id": "MYCAR-2026-11-29-0800",
       "date": "2026-11-29",
       "slot": "08:00",
