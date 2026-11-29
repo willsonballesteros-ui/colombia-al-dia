@@ -1,8 +1,10 @@
 {
   "date": "2026-11-29",
   "slot": "1800",
-  "observedAt": "2026-11-29T16:39:15.406855-05:00",
-  "attempts": {},
+  "observedAt": "2026-11-29T17:29:16.155792-05:00",
+  "attempts": {
+    "production": 1
+  },
   "brands": {
     "orbiuno": {
       "newsCount": 6,
@@ -25,7 +27,9 @@
       "reviewedCandidates": 9
     }
   },
-  "actions": [],
+  "actions": [
+    "production"
+  ],
   "sourceCount": 95,
   "sourcesWithCandidates": 22,
   "deferred": {}
