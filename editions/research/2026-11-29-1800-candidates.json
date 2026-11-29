@@ -1,0 +1,1495 @@
+{
+  "generatedAt": "2026-11-29T21:05:49.303788+00:00",
+  "method": "Recency and feed position proxy; no measured views or country quota",
+  "publicationAuthorized": false,
+  "sourcesAttempted": 95,
+  "sourcesWithCurrentCandidates": 22,
+  "sourceResults": [
+    {
+      "source": "AP",
+      "count": 0,
+      "errors": [
+        "ValueError"
+      ]
+    },
+    {
+      "source": "Reuters",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "AFP",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "EFE",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "DPA",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Bloomberg",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Xinhua",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "TASS",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "BBC",
+      "count": 25,
+      "errors": []
+    },
+    {
+      "source": "CNN",
+      "count": 0,
+      "errors": [
+        "ValueError",
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "count": 25,
+      "errors": []
+    },
+    {
+      "source": "France 24",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "DW",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "The New York Times",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "The Guardian",
+      "count": 40,
+      "errors": []
+    },
+    {
+      "source": "Financial Times",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "The Wall Street Journal",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "El País",
+      "count": 36,
+      "errors": []
+    },
+    {
+      "source": "El Tiempo",
+      "count": 86,
+      "errors": [
+        "ParseError"
+      ]
+    },
+    {
+      "source": "El Espectador",
+      "count": 10,
+      "errors": []
+    },
+    {
+      "source": "La República",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Portafolio",
+      "count": 0,
+      "errors": [
+        "ParseError"
+      ]
+    },
+    {
+      "source": "Caracol Radio",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Noticias Caracol",
+      "count": 31,
+      "errors": [
+        "ParseError"
+      ]
+    },
+    {
+      "source": "Noticias RCN",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Semana",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "El Colombiano",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "El Heraldo",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Vanguardia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "El País Cali",
+      "count": 0,
+      "errors": [
+        "ValueError"
+      ]
+    },
+    {
+      "source": "El Universal Cartagena",
+      "count": 0,
+      "errors": [
+        "ValueError"
+      ]
+    },
+    {
+      "source": "Cambio Colombia",
+      "count": 19,
+      "errors": []
+    },
+    {
+      "source": "La Silla Vacía",
+      "count": 10,
+      "errors": []
+    },
+    {
+      "source": "Colombiacheck",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Vorágine",
+      "count": 0,
+      "errors": [
+        "TimeoutError"
+      ]
+    },
+    {
+      "source": "Forbes Colombia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Valora Analitik",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Infobae Colombia",
+      "count": 40,
+      "errors": []
+    },
+    {
+      "source": "Radio Nacional de Colombia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "RTVC Noticias",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Canal Capital",
+      "count": 5,
+      "errors": []
+    },
+    {
+      "source": "DANE",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Banco de la República",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "MinCiencias",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Ministerio de Educación",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Ministerio de Salud",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Ministerio de Ambiente",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "ProColombia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Parques Nacionales",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "IDEAM",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Instituto Humboldt",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "UNGRD",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "NASA",
+      "count": 6,
+      "errors": []
+    },
+    {
+      "source": "Agencia Espacial Europea",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "NOAA",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Noticias ONU",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "OMS",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "UNESCO",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "UNICEF",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "PNUD",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Nature",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Science",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Scientific American",
+      "count": 4,
+      "errors": []
+    },
+    {
+      "source": "National Geographic",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "The Conversation",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "MIT News",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "CSIC",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "World Resources Institute",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "FIFA",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Comité Olímpico Internacional",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Unión Ciclista Internacional",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "ESPN Deportes",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Variety",
+      "count": 20,
+      "errors": []
+    },
+    {
+      "source": "Billboard",
+      "count": 20,
+      "errors": []
+    },
+    {
+      "source": "Euronews",
+      "count": 40,
+      "errors": []
+    },
+    {
+      "source": "NPR",
+      "count": 20,
+      "errors": []
+    },
+    {
+      "source": "PBS News",
+      "count": 20,
+      "errors": []
+    },
+    {
+      "source": "The Economist",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Nikkei Asia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "ABC News Australia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Motor1",
+      "count": 5,
+      "errors": []
+    },
+    {
+      "source": "InsideEVs",
+      "count": 3,
+      "errors": []
+    },
+    {
+      "source": "Electrek",
+      "count": 9,
+      "errors": []
+    },
+    {
+      "source": "Autocar",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Car and Driver",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Carscoops",
+      "count": 21,
+      "errors": []
+    },
+    {
+      "source": "Auto Express",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "El Carro Colombiano",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Autocosmos México",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Autocosmos Colombia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Stellantis Media",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Toyota Global",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Nissan Global",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "BMW PressClub",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Hyundai News",
+      "count": 0,
+      "errors": []
+    }
+  ],
+  "orbiuno": {
+    "target": 6,
+    "candidates": [
+      {
+        "title": "Comentario en \"Es un avance en la justicia\": Defensoría respalda captura de Carlos Caicedo en España por Olegario",
+        "url": "https://www.elespectador.com/judicial/es-un-avance-en-la-justicia-defensoria-respalda-captura-de-carlos-caicedo-en-espana",
+        "source": "El Espectador",
+        "publishedAt": "2026-11-29T20:59:29+00:00",
+        "ageHours": 0.11,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 99.75,
+        "rank": 1,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "El PP ganaría las elecciones en España y podría gobernar con el apoyo de Vox",
+        "url": "https://www.noticiascaracol.com/mundo/elecciones-en-espana-el-pp-ganaria-la-mayoria-y-podria-gobernar-con-el-apoyo-de-vox-cb20",
+        "source": "Noticias Caracol",
+        "publishedAt": "2026-11-29T20:37:56+00:00",
+        "ageHours": 0.46,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 98.96,
+        "rank": 2,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
+        "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25",
+        "source": "NASA",
+        "publishedAt": "2026-11-29T20:17:39+00:00",
+        "ageHours": 0.8,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 98.2,
+        "rank": 3,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "¿Quién gana? Siga la tendencia del escrutinio en tiempo real",
+        "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/quien-gana-siga-la-tendencia-del-escrutinio-en-tiempo-real.html",
+        "source": "El País",
+        "publishedAt": "2026-11-29T20:10:03+00:00",
+        "ageHours": 0.93,
+        "position": 1,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 93.74,
+        "rank": 4,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "“Un avance alentador”: Defensoría sobre la detención del exgobernador Carlos Caicedo en España",
+        "url": "https://www.noticiascaracol.com/colombia/un-avance-alentador-defensoria-sobre-la-detencion-del-exgobernador-carlos-caicedo-en-espana-rg10",
+        "source": "Noticias Caracol",
+        "publishedAt": "2026-11-29T14:04:22+00:00",
+        "ageHours": 7.02,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 86.05,
+        "rank": 5,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "El PP gana las elecciones generales según el sondeo de las televisiones públicas",
+        "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/el-pp-gana-las-elecciones-generales-segun-el-sondeo-de-las-televisiones-publicas.html",
+        "source": "El País",
+        "publishedAt": "2026-11-29T19:19:30+00:00",
+        "ageHours": 1.77,
+        "position": 5,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 83.59,
+        "rank": 6,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "How SICA Helped Turn Ivorian Literary Classic ‘Ebinto’ Into a Homegrown Film Success Story",
+        "url": "https://variety.com/2026/film/global/ebinto-ivory-coast-sica-african-film-distribution-success-1236960398",
+        "source": "Variety",
+        "publishedAt": "2026-11-29T18:18:33+00:00",
+        "ageHours": 2.79,
+        "position": 5,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 81.46,
+        "rank": 7,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Chontico Día resultados de hoy domingo 29 de noviembre, esta fue la jugada ganadora",
+        "url": "https://www.infobae.com/colombia/2026/11/29/chontico-dia-resultados-de-hoy-domingo-29-de-noviembre-esta-fue-la-jugada-ganadora",
+        "source": "Infobae Colombia",
+        "publishedAt": "2026-11-29T19:06:04+00:00",
+        "ageHours": 2,
+        "position": 7,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 81.02,
+        "rank": 8,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Resultados de las elecciones generales 29N, en directo | Con el 50% del voto el PP y Vox sumarían 185 escaños",
+        "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/directo-jornada-electoral-29-n-votaciones-participacion-sondeos-recuento-y-resultados.html",
+        "source": "El País",
+        "publishedAt": "2026-11-29T21:01:33+00:00",
+        "ageHours": 0.07,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 79.84,
+        "rank": 9,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "What Made The Buick GNX So Much More Expensive Than The Grand National?",
+        "url": "https://www.carscoops.com/2325978/grand-national-vs-gnx-hardware-differences",
+        "source": "Carscoops",
+        "publishedAt": "2026-11-29T21:00:00+00:00",
+        "ageHours": 0.1,
+        "position": 0,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 79.77,
+        "rank": 10,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "EN VIVO | Medellín vs. Once Caldas cierran la tercera fecha de los cuadrangulares semifinales de la Liga BetPlay",
+        "url": "https://www.infobae.com/colombia/deportes/2026/11/29/en-vivo-medellin-vs-once-caldas-cierran-la-tercera-fecha-de-los-cuadrangulares-semifinales-de-la-liga-betplay",
+        "source": "Infobae Colombia",
+        "publishedAt": "2026-11-29T20:56:14+00:00",
+        "ageHours": 0.16,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 79.63,
+        "rank": 11,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Récord histórico de participación en unas elecciones generales a las 18.00: el 68,2% ya ha votado",
+        "url": "https://elpais.com/espana/elecciones-generales/2026-11-29/datos-de-participacion-de-las-elecciones-generales-del-29-n-a-las-1800.html",
+        "source": "El País",
+        "publishedAt": "2026-11-29T18:24:41+00:00",
+        "ageHours": 2.69,
+        "position": 7,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 79.59,
+        "rank": 12,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Luke Wilson Says Sarah Jessica Parker ‘Helped Put’ ‘The Family Stone’ Sequel Together, Teases November 2027 Release Date: ‘It’s Been Really Fun’",
+        "url": "https://variety.com/2026/film/news/luke-wilson-family-stone-sequel-november-2027-release-1236960462",
+        "source": "Variety",
+        "publishedAt": "2026-11-29T20:54:55+00:00",
+        "ageHours": 0.18,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 79.59,
+        "rank": 13,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Alerta sanitaria del Invima por producto comercializado para tratar molestias y dolores articulares",
+        "url": "https://www.noticiascaracol.com/colombia/alerta-sanitaria-del-invima-por-producto-fraudulento-comercializado-para-tratar-molestias-y-dolores-articulares-so35",
+        "source": "Noticias Caracol",
+        "publishedAt": "2026-11-29T20:51:30+00:00",
+        "ageHours": 0.24,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 79.45,
+        "rank": 14,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Guaviare: Carreteras, inclusión y deforestación",
+        "url": "https://www.lasillavacia.com/opinion/guaviare-carreteras-inclusion-y-deforestacion",
+        "source": "La Silla Vacía",
+        "publishedAt": "2026-11-29T20:41:12+00:00",
+        "ageHours": 0.41,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 79.07,
+        "rank": 15,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "The International Criminal Court came up short in vetting judicial candidates, AP reporting finds",
+        "url": "https://www.pbs.org/newshour/world/the-international-criminal-court-came-up-short-in-vetting-judicial-candidates-ap-reporting-finds",
+        "source": "PBS News",
+        "publishedAt": "2026-11-29T20:38:13+00:00",
+        "ageHours": 0.46,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 78.96,
+        "rank": 16,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "‘Grand Theft Auto VI: The Album’ Becomes First Game Soundtrack to Hit No. 1 on Billboard 200",
+        "url": "https://www.billboard.com/music/chart-beat/gta-6-album-first-game-soundtrack-number-one-billboard-200-1236390682",
+        "source": "Billboard",
+        "publishedAt": "2026-11-29T20:35:37+00:00",
+        "ageHours": 0.5,
+        "position": 0,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 78.87,
+        "rank": 17,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Temblor de magnitud 4,6 se registró en Panamá este domingo 29 de noviembre",
+        "url": "https://www.noticiascaracol.com/mundo/temblor-de-magnitud-4-6-se-registro-en-panama-este-domingo-29-de-noviembre-so35",
+        "source": "Noticias Caracol",
+        "publishedAt": "2026-11-29T20:30:07+00:00",
+        "ageHours": 0.6,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 78.64,
+        "rank": 18,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Cuarto temblor en Chaparral, Tolima, este domingo 29 de noviembre: hace parte del enjambre sísmico",
+        "url": "https://www.noticiascaracol.com/colombia/cuarto-temblor-en-chaparral-tolima-este-domingo-29-de-noviembre-de-2026-hace-parte-del-enjambre-sismico-so35",
+        "source": "Noticias Caracol",
+        "publishedAt": "2026-11-29T20:24:38+00:00",
+        "ageHours": 0.69,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 78.44,
+        "rank": 19,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Ataques rusos en Zaporiyia y Odesa matan a 2 mujeres y hieren a al menos 10, según Ucrania",
+        "url": "https://es.euronews.com/video/2026/11/29/ataques-rusos-en-zaporizhzhia-y-odesa-matan-a-2-mujeres-y-hieren-a-al-menos-10-segun-ucran",
+        "source": "Euronews",
+        "publishedAt": "2026-11-29T20:20:04+00:00",
+        "ageHours": 0.76,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 78.29,
+        "rank": 20,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Gunmen kill 11 coal miners in southwestern Pakistan",
+        "url": "https://www.aljazeera.com/news/2026/11/29/gunmen-kill-11-coal-miners-in-southwestern-pakistan?traffic_source=rss",
+        "source": "Al Jazeera",
+        "publishedAt": "2026-11-29T20:17:47+00:00",
+        "ageHours": 0.8,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 78.2,
+        "rank": 21,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Reportan incendio este domingo en la localidad de Ciudad Bolívar, en el sur de Bogotá",
+        "url": "https://www.noticiascaracol.com/colombia/bogota/reportan-incendio-en-la-localidad-de-ciudad-bolivar-en-el-sur-de-bogota-investigan-la-causa-rg10",
+        "source": "Noticias Caracol",
+        "publishedAt": "2026-11-29T19:50:39+00:00",
+        "ageHours": 1.25,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 77.21,
+        "rank": 22,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "La doble vida de Jailer Muñetón y la plata que se alcanzaron a robar del Éxito: “Eran mapuchines”",
+        "url": "https://www.noticiascaracol.com/colombia/la-doble-vida-de-jailer-muneton-y-la-plata-que-se-alcanzaron-a-robar-del-exito-eran-mapuchines-rg10",
+        "source": "Noticias Caracol",
+        "publishedAt": "2026-11-29T19:45:15+00:00",
+        "ageHours": 1.34,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 77.01,
+        "rank": 23,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Cierran urnas en España: comienzan escrutinios y la participación supera cifras pasadas",
+        "url": "https://www.noticiascaracol.com/mundo/cierran-urnas-en-espana-comienzan-escrutinios-y-la-participacion-supera-cifras-pasadas-cb20",
+        "source": "Noticias Caracol",
+        "publishedAt": "2026-11-29T19:23:40+00:00",
+        "ageHours": 1.7,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 76.24,
+        "rank": 24,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "DWP deploys extra staff with services still offline after cyber attack",
+        "url": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "publishedAt": "2026-11-29T19:20:36+00:00",
+        "ageHours": 1.75,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 76.13,
+        "rank": 25,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "France score sensational last-gasp try to win Nations Championship",
+        "url": "https://www.bbc.co.uk/sport/rugby-union/videos/ckge35yqj8j5o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "publishedAt": "2026-11-29T19:43:40+00:00",
+        "ageHours": 1.37,
+        "position": 25,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 76.12,
+        "rank": 26,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "This Gen Z Actor From Azerbaijan Is Awards Season’s Biggest Surprise",
+        "url": "https://variety.com/2026/film/features/eldar-isgandarov-club-kid-the-debut-a24-awards-season-azerbaijan-1236960265",
+        "source": "Variety",
+        "publishedAt": "2026-11-29T17:00:00+00:00",
+        "ageHours": 4.1,
+        "position": 8,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 75.98,
+        "rank": 27,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "F1 champ Antonelli wins dramatic Qatar GP as debris dashes Russell’s hopes",
+        "url": "https://www.aljazeera.com/sports/2026/11/29/f1-champ-antonelli-wins-dramatic-qatar-gp-as-debris-dashes-russells-hopes?traffic_source=rss",
+        "source": "Al Jazeera",
+        "publishedAt": "2026-11-29T18:08:22+00:00",
+        "ageHours": 2.96,
+        "position": 12,
+        "motor": true,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 75.97,
+        "rank": 28,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Antonelli wins in Qatar despite offering victory to Russell",
+        "url": "https://www.bbc.co.uk/sport/formula1/articles/c3pw4v8z9p2yo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "publishedAt": "2026-11-29T18:40:36+00:00",
+        "ageHours": 2.42,
+        "position": 16,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 75.68,
+        "rank": 29,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Candidato español agradeció el 'espaldarazo' de Abelardo de la Espriella antes de las votaciones en ese país: \"Ojalá Colombia recupere la paz\"",
+        "url": "https://www.infobae.com/colombia/2026/11/29/candidato-espanol-agradecio-el-espaldarazo-de-abelardo-de-la-espriella-antes-de-las-votaciones-en-ese-pais-ojala-colombia-recupere-la-paz",
+        "source": "Infobae Colombia",
+        "publishedAt": "2026-11-29T18:31:51+00:00",
+        "ageHours": 2.57,
+        "position": 15,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 75.66,
+        "rank": 30,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      }
+    ]
+  },
+  "mycar": {
+    "target": 5,
+    "candidates": [
+      {
+        "title": "What Made The Buick GNX So Much More Expensive Than The Grand National?",
+        "url": "https://www.carscoops.com/2325978/grand-national-vs-gnx-hardware-differences",
+        "source": "Carscoops",
+        "publishedAt": "2026-11-29T21:00:00+00:00",
+        "ageHours": 0.1,
+        "position": 0,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 79.77,
+        "rank": 1,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "‘Grand Theft Auto VI: The Album’ Becomes First Game Soundtrack to Hit No. 1 on Billboard 200",
+        "url": "https://www.billboard.com/music/chart-beat/gta-6-album-first-game-soundtrack-number-one-billboard-200-1236390682",
+        "source": "Billboard",
+        "publishedAt": "2026-11-29T20:35:37+00:00",
+        "ageHours": 0.5,
+        "position": 0,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 78.87,
+        "rank": 2,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Survey Sunday: the long-awaited blue wave is finally here – now what?",
+        "url": "https://electrek.co/2026/11/29/survey-sunday-the-long-awaited-blue-wave-is-finally-here-now-what",
+        "source": "Electrek",
+        "publishedAt": "2026-11-29T18:25:14+00:00",
+        "ageHours": 2.68,
+        "position": 0,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 74.19,
+        "rank": 3,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Ford F-150 Coyote Vs. EcoBoost: Which Is Superior For Towing?",
+        "url": "https://www.carscoops.com/2326994/ford-f150-coyote-vs-ecoboost-which-better-towing",
+        "source": "Carscoops",
+        "publishedAt": "2026-11-29T20:00:00+00:00",
+        "ageHours": 1.1,
+        "position": 1,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 73.37,
+        "rank": 4,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "McLaren Sues Gordon Murray Over Copied Car Designs",
+        "url": "https://www.motor1.com/news/817126/mclaren-sues-gordon-murray-over-stolen-designs",
+        "source": "Motor1",
+        "publishedAt": "2026-11-29T15:31:15+00:00",
+        "ageHours": 5.58,
+        "position": 0,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 68.59,
+        "rank": 5,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Is Your Engine Safe After Mixing Synthetic And Regular Oil?",
+        "url": "https://www.carscoops.com/2325618/can-you-mix-regular-and-synthetic-oil",
+        "source": "Carscoops",
+        "publishedAt": "2026-11-29T19:00:00+00:00",
+        "ageHours": 2.1,
+        "position": 2,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 68.25,
+        "rank": 6,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Moon mission: SANY the latest equipment brand to announce lunar ambitions",
+        "url": "https://electrek.co/2026/11/29/moon-mission-sany-the-latest-equipment-brand-to-announce-lunar-ambitions",
+        "source": "Electrek",
+        "publishedAt": "2026-11-29T16:57:03+00:00",
+        "ageHours": 4.15,
+        "position": 1,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 67.1,
+        "rank": 7,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Tesla Already Ate Up 90% Of Canada's Chinese EV Import Quota",
+        "url": "https://insideevs.com/news/816536/tesla-china-ev-import-canada",
+        "source": "InsideEVs",
+        "publishedAt": "2026-11-29T13:00:00+00:00",
+        "ageHours": 8.1,
+        "position": 0,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 64.25,
+        "rank": 8,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "UNP revela cómo se frustró el robo armado de una camioneta en el norte de Bogotá: uno de los atacantes escapó arrollando a una persona",
+        "url": "https://www.eltiempo.com/bogota/unp-revela-como-se-frustro-el-robo-armado-de-una-camioneta-en-el-norte-de-bogota-uno-de-los-atacantes-escapo-arrollando-a-una-persona-3605307",
+        "source": "El Tiempo",
+        "publishedAt": "2026-11-29T12:49:34+00:00",
+        "ageHours": 8.27,
+        "position": 0,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 63.97,
+        "rank": 9,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Mazda Skyactiv Engines: How Reliable Are They Really?",
+        "url": "https://www.carscoops.com/2326843/mazda-skyactiv-why-reliability-reputation",
+        "source": "Carscoops",
+        "publishedAt": "2026-11-29T18:00:00+00:00",
+        "ageHours": 3.1,
+        "position": 3,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 63.96,
+        "rank": 10,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "He Bought an $800 Toyota, Then Drove It 2,600 Miles With an ATV on the Roof",
+        "url": "https://www.motor1.com/news/816801/toyota-yaris-engine-swap-build",
+        "source": "Motor1",
+        "publishedAt": "2026-11-29T14:00:00+00:00",
+        "ageHours": 7.1,
+        "position": 1,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 61.75,
+        "rank": 11,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "I thought these rearview mirror sunglasses were a gimmick. Now I can’t ride my e-bikes without them",
+        "url": "https://electrek.co/2026/11/29/i-thought-these-rearview-mirror-sunglasses-were-a-gimmick-now-i-cant-ride-my-e-bikes-without-them",
+        "source": "Electrek",
+        "publishedAt": "2026-11-29T15:28:49+00:00",
+        "ageHours": 5.62,
+        "position": 2,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 61.37,
+        "rank": 12,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "The Aston Martin DB12 S Is A Sexy GT That Feels Like A Sports Car",
+        "url": "https://www.carscoops.com/2328002/2026-aston-martin-db12-s-review",
+        "source": "Carscoops",
+        "publishedAt": "2026-11-29T17:00:00+00:00",
+        "ageHours": 4.1,
+        "position": 4,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 60.25,
+        "rank": 13,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "This Is What Happens When Your Car Outlives Its Software Support",
+        "url": "https://www.carscoops.com/2325311/what-happens-when-car-outlives-software-support",
+        "source": "Carscoops",
+        "publishedAt": "2026-11-29T16:00:00+00:00",
+        "ageHours": 5.1,
+        "position": 5,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 56.97,
+        "rank": 14,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "F1 champ Antonelli wins dramatic Qatar GP as debris dashes Russell’s hopes",
+        "url": "https://www.aljazeera.com/sports/2026/11/29/f1-champ-antonelli-wins-dramatic-qatar-gp-as-debris-dashes-russells-hopes?traffic_source=rss",
+        "source": "Al Jazeera",
+        "publishedAt": "2026-11-29T18:08:22+00:00",
+        "ageHours": 2.96,
+        "position": 12,
+        "motor": true,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 55.97,
+        "rank": 15,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "El fenómeno de El Niño podría elevar el riesgo de reptiles en viviendas de Cundinamarca: esto dice la CAR",
+        "url": "https://www.infobae.com/colombia/2026/11/29/el-fenomeno-de-el-nino-podria-elevar-el-riesgo-de-reptiles-en-viviendas-de-cundinamarca-esto-dice-la-car",
+        "source": "Infobae Colombia",
+        "publishedAt": "2026-11-29T18:25:22+00:00",
+        "ageHours": 2.67,
+        "position": 17,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 54.89,
+        "rank": 16,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "UNP dio detalles del frustrado robo de camioneta en Bogotá y que dejó dos personas muertas: “Acción heroica”",
+        "url": "https://www.infobae.com/colombia/2026/11/29/unp-dio-detalles-del-frustrado-robo-de-camioneta-en-bogota-y-que-dejo-dos-personas-muertas-accion-heroica",
+        "source": "Infobae Colombia",
+        "publishedAt": "2026-11-29T18:21:29+00:00",
+        "ageHours": 2.74,
+        "position": 18,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 54.5,
+        "rank": 17,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Can A Tonneau Cover Really Improve A Pickup Truck's Fuel Mileage?",
+        "url": "https://www.carscoops.com/2325138/can-tonneau-cover-improve-pickup-truck-gas-diesel-fuel-mileage",
+        "source": "Carscoops",
+        "publishedAt": "2026-11-29T15:00:00+00:00",
+        "ageHours": 6.1,
+        "position": 6,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 54.02,
+        "rank": 18,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Kimi Antonelli wins F1 Qatar GP after more bad luck dashes Russell’s hopes",
+        "url": "https://www.theguardian.com/sport/2026/nov/29/kimi-antonelli-wins-10th-race-of-season-f1-qatar-grand-prix-george-russell-rues-bad-luck",
+        "source": "The Guardian",
+        "publishedAt": "2026-11-29T17:48:11+00:00",
+        "ageHours": 3.29,
+        "position": 28,
+        "motor": true,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 51.74,
+        "rank": 19,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "How Well Do Fuel Stabilizers Work, And Will They Harm Your Engine?",
+        "url": "https://www.carscoops.com/2325135/how-well-fuel-stabilizers-work-will-they-harm-engine",
+        "source": "Carscoops",
+        "publishedAt": "2026-11-29T13:00:00+00:00",
+        "ageHours": 8.1,
+        "position": 7,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 49.66,
+        "rank": 20,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Tesla's FSD Update Looks Like Something Out Of A Video Game",
+        "url": "https://www.carscoops.com/2326624/tesla-fsd-update-v15",
+        "source": "Carscoops",
+        "publishedAt": "2026-11-28T23:00:00+00:00",
+        "ageHours": 22.1,
+        "position": 0,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 46.9,
+        "rank": 21,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Schwinn Hurricane: A fun little moto-style e-bike that won’t break the bank",
+        "url": "https://electrek.co/2026/11/28/schwinn-hurricane-a-fun-little-moto-style-e-bike-that-wont-break-the-bank",
+        "source": "Electrek",
+        "publishedAt": "2026-11-29T07:00:16+00:00",
+        "ageHours": 14.09,
+        "position": 3,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 46.2,
+        "rank": 22,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Genesis Won't Confirm New G70, But It's Product Boss Knows Why It Matters",
+        "url": "https://www.carscoops.com/2326658/genesis-product-boss-comments-new-g70",
+        "source": "Carscoops",
+        "publishedAt": "2026-11-28T17:00:00+00:00",
+        "ageHours": 28.1,
+        "position": 1,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 37.89,
+        "rank": 23,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "A Car Dealer Spent 40 Years Collecting Muscle Cars. Now He's Ready To Sell",
+        "url": "https://www.motor1.com/news/816810/dealer-sells-muscle-car-collection",
+        "source": "Motor1",
+        "publishedAt": "2026-11-28T19:00:00+00:00",
+        "ageHours": 26.1,
+        "position": 2,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 36.4,
+        "rank": 24,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "$30,000 Ford Fathom: Inside The Structural LFP Battery That Makes It All Possible",
+        "url": "https://insideevs.com/news/816662/ford-fathom-lfp-prismatic-battery",
+        "source": "InsideEVs",
+        "publishedAt": "2026-11-28T14:00:00+00:00",
+        "ageHours": 31.1,
+        "position": 1,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 35.89,
+        "rank": 25,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Michelin's Winter Tires Were Put To The Test. The Results Reveal Some Surprising Differences",
+        "url": "https://www.motor1.com/news/816737/michelin-crossclimate-3-winter-test",
+        "source": "Motor1",
+        "publishedAt": "2026-11-28T17:00:00+00:00",
+        "ageHours": 28.1,
+        "position": 3,
+        "motor": true,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 32.68,
+        "rank": 26,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "I've Driven Dozens Of Chinese Cars. Americans Are Missing Out On These 4 Features",
+        "url": "https://insideevs.com/news/816685/chinese-ev-features-wild-four",
+        "source": "InsideEVs",
+        "publishedAt": "2026-11-28T13:00:00+00:00",
+        "ageHours": 32.1,
+        "position": 2,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 32.29,
+        "rank": 27,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Hurricane-hit Georgia driver reminds us: EVERY prepper should own an EV",
+        "url": "https://electrek.co/2026/11/28/hurricane-hit-georgia-driver-reminds-us-every-prepper-should-own-an-ev",
+        "source": "Electrek",
+        "publishedAt": "2026-11-28T15:41:29+00:00",
+        "ageHours": 29.41,
+        "position": 4,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 30.04,
+        "rank": 28,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Does Pre-Filling Your Oil Filter Really Make A Difference?",
+        "url": "https://www.carscoops.com/2326741/do-you-need-to-pre-fill-oil-filter",
+        "source": "Carscoops",
+        "publishedAt": "2026-11-28T21:00:00+00:00",
+        "ageHours": 24.1,
+        "position": 9,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 29.08,
+        "rank": 29,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "This Massive Off-Road Camper Has A Washing Machine. And Two Kitchens",
+        "url": "https://www.motor1.com/news/816792/armadillo-man-camper-washing-machine-china",
+        "source": "Motor1",
+        "publishedAt": "2026-11-28T14:00:00+00:00",
+        "ageHours": 31.1,
+        "position": 4,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 28.94,
+        "rank": 30,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      }
+    ]
+  }
+}
