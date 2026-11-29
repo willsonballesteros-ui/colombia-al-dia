@@ -1,0 +1,136 @@
+{
+  "editionDate": "2026-11-28",
+  "editionSlot": "18:00",
+  "status": "DRAFT_NOT_APPROVED",
+  "sourceOnly": true,
+  "editorialApproved": false,
+  "publicationAuthorized": false,
+  "notes": "Recuperación manual tras EDITORIAL_READY_MISSING. Fuentes localizadas y contrastadas con contenido visible o extractos indexados; completar revisión integral, reservas, no repetición respecto a la mañana, derechos y créditos de fotos, logos, producción y QA. No usar como ready.json.",
+  "brands": {
+    "orbiuno": [
+      {
+        "order": 1,
+        "category": "Colombia",
+        "title": "Salsa al Parque reúne generaciones en Bogotá",
+        "source": "Canal Capital",
+        "url": "https://www.canalcapital.gov.co/actualidad/willy-garcia-salsa-al-parque-canal-capital/",
+        "summary": "Willy García compartió sus recuerdos de Buenaventura, su etapa en Grupo Niche y el aporte de Bogotá a la salsa. El festival reúne artistas de distintas generaciones este fin de semana.",
+        "photoRightsVerified": false,
+        "photoMatchReviewed": false,
+        "originalArticleReviewed": false
+      },
+      {
+        "order": 2,
+        "category": "Deporte",
+        "title": "Bogotá combina deporte y videojuegos",
+        "source": "IDRD",
+        "url": "https://www.idrd.gov.co/index.php/noticias/bogota-recibe-el-phygital-rivals-colombia-2026-2027-el-torneo-que-une-deporte-y",
+        "summary": "El CEFE San Cristóbal acoge el 28 y 29 de noviembre un torneo que combina destrezas físicas y digitales, con más de cien competidores previstos.",
+        "photoRightsVerified": false,
+        "photoMatchReviewed": false,
+        "originalArticleReviewed": false
+      },
+      {
+        "order": 3,
+        "category": "Mundo",
+        "title": "Cine camerunés recibe el máximo premio en Marrakech",
+        "source": "SNRT News",
+        "url": "https://snrtnews.com/fr/article/fifm-le-film-la-maison-du-vent-remporte-letoile-dor-de-la-23e-edition-163188",
+        "summary": "La película La casa del viento, de Auguste Bernard Kouemo Yanghu, obtuvo la Estrella de Oro en la edición 23 del festival internacional de cine.",
+        "photoRightsVerified": false,
+        "photoMatchReviewed": false,
+        "originalArticleReviewed": false
+      },
+      {
+        "order": 4,
+        "category": "Ciencia",
+        "title": "Cartografían una gran formación coralina en Australia",
+        "source": "Xataka Ciencia",
+        "url": "https://www.xatakaciencia.com/biologia/grandes-mundo-cartografian-islas-cocos-australia-enorme-formacion-coral/amp",
+        "summary": "Investigadores cartografiaron una extensa formación de coral en las islas Cocos. Su edad exacta y si corresponde a un solo organismo todavía requieren confirmación.",
+        "photoRightsVerified": false,
+        "photoMatchReviewed": false,
+        "originalArticleReviewed": false
+      },
+      {
+        "order": 5,
+        "category": "Farándula",
+        "title": "Lanzan canción inédita de Yeison Jiménez",
+        "source": "Noticias Caracol",
+        "url": "https://www.noticiascaracol.com/entretenimiento/hablando-claro-asi-suena-la-cancion-que-yeison-jimenez-dejo-grabada-y-su-equipo-decidio-lanzar-rs15",
+        "summary": "El equipo del artista colombiano difundió Hablando claro, una grabación que el cantante había dejado preparada.",
+        "photoRightsVerified": false,
+        "photoMatchReviewed": false,
+        "originalArticleReviewed": false
+      },
+      {
+        "order": 6,
+        "category": "Viral",
+        "title": "Compromiso de atención veterinaria tras video viral en Florencia",
+        "source": "SomosCaquetá",
+        "url": "https://somoscaqueta.com/hombre-senalado-de-agredir-a-una-perrita-en-florencia-reconocio-su-error-y-pagara-sus-gastos-veterinarios/",
+        "summary": "Según el medio, la organización Plataforma ALTO informó que el hombre señalado por el incidente se comprometió a cubrir los gastos veterinarios. Falta verificar directamente el comunicado de la organización.",
+        "photoRightsVerified": false,
+        "photoMatchReviewed": false,
+        "originalArticleReviewed": false
+      }
+    ],
+    "mycar": [
+      {
+        "order": 1,
+        "category": "Mercado",
+        "title": "Balance parcial de ventas del Salón del Automóvil",
+        "source": "El Carro Colombiano",
+        "url": "https://www.elcarrocolombiano.com/industria/salon-del-automovil-de-bogota-2026-ranking-parcial-ventas-por-marcas/",
+        "summary": "El medio presenta un balance preliminar de ventas por marcas y destaca la participación de la Kia Seltos híbrida.",
+        "photoRightsVerified": false,
+        "photoMatchReviewed": false,
+        "originalArticleReviewed": false
+      },
+      {
+        "order": 2,
+        "category": "Movilidad",
+        "title": "Farizon amplía su oferta eléctrica en Colombia",
+        "source": "Autocosmos",
+        "url": "https://noticias.autocosmos.com.co/2026/11/27/farizon-amplia-su-oferta-de-vehiculos-electricos-en-colombia-y-anuncia-buses-para-2027",
+        "summary": "La marca de vehículos comerciales eléctricos amplía su oferta de carga y prevé incorporar buses eléctricos en 2027.",
+        "photoRightsVerified": false,
+        "photoMatchReviewed": false,
+        "originalArticleReviewed": false
+      },
+      {
+        "order": 3,
+        "category": "Historia",
+        "title": "Volvo cumple 50 años de su primer eléctrico",
+        "source": "Volvo Cars",
+        "url": "https://www.volvocars.com/uk/media/press-releases/EC5C8EDF59EF98D5/",
+        "summary": "Volvo recuerda el Elbil, presentado en noviembre de 1976, y vincula ese antecedente con su actual estrategia de electrificación.",
+        "photoRightsVerified": false,
+        "photoMatchReviewed": false,
+        "originalArticleReviewed": false
+      },
+      {
+        "order": 4,
+        "category": "Industria",
+        "title": "Fiat, Jeep y Ram reportan 417 pedidos",
+        "source": "Autocosmos",
+        "url": "https://noticias.autocosmos.com.co/2026/11/27/fiat-jeep-y-ram-lograron-417-pedidos-durante-el-salon-del-automovil-2026",
+        "summary": "Las tres marcas reportaron 417 pedidos durante la feria bogotana, según el balance publicado el 27 de noviembre.",
+        "photoRightsVerified": false,
+        "photoMatchReviewed": false,
+        "originalArticleReviewed": false
+      },
+      {
+        "order": 5,
+        "category": "Aventura",
+        "title": "Polaris celebra encuentro todoterreno en Colombia",
+        "source": "Autocosmos",
+        "url": "https://noticias.autocosmos.com.co/2026/11/25/polaris-realizara-la-cuarta-edicion-del-rzr-adventure-en-colombia",
+        "summary": "El RZR Adventure programó su cuarta edición entre el 27 y el 29 de noviembre, con rutas entre Cundinamarca y Tolima.",
+        "photoRightsVerified": false,
+        "photoMatchReviewed": false,
+        "originalArticleReviewed": false
+      }
+    ]
+  }
+}
