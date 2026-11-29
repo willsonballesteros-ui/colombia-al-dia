@@ -1,28 +1,42 @@
 {
   "date": "2026-11-29",
   "slot": "0800",
-  "observedAt": "2026-11-29T07:22:19.202910-05:00",
+  "observedAt": "2026-11-29T08:32:52.767283-05:00",
   "attempts": {},
   "brands": {
     "orbiuno": {
       "newsCount": 6,
       "editorial": "PRODUCED",
       "media": "APPROVED",
-      "web": "UNCONFIRMED",
-      "instagram": "NOT_SENT",
+      "web": "VERIFIED",
+      "instagram": "PUBLISHED_LINK_PENDING",
       "facebook": "UNCONFIRMED",
       "tiktok": "UNCONFIRMED",
-      "sha256": "63c7415fa8dea39fab74c8cdfd8fb26947aebc4bd2568b932e3c174c3b5fcbf4"
+      "sha256": "63c7415fa8dea39fab74c8cdfd8fb26947aebc4bd2568b932e3c174c3b5fcbf4",
+      "webProof": {
+        "sha256": "63c7415fa8dea39fab74c8cdfd8fb26947aebc4bd2568b932e3c174c3b5fcbf4",
+        "resources": 20,
+        "url": "https://colombia-al-dia.pages.dev/orbiuno-2026-11-29-0800.html",
+        "verifiedAt": "2026-11-29T08:32:54.787732-05:00"
+      },
+      "instagramId": "17980259349139858",
+      "instagramUrl": null
     },
     "mycar": {
       "newsCount": 5,
       "editorial": "PRODUCED",
       "media": "APPROVED",
-      "web": "UNCONFIRMED",
+      "web": "VERIFIED",
       "instagram": "EXTERNAL_SCHEDULE_UNVERIFIED",
       "facebook": "UNCONFIRMED",
       "tiktok": "UNCONFIRMED",
-      "sha256": "5c9016eae62e8d99ac378d0e48328b0bf315ed9987ab16a9b9cff4f5213f3fa5"
+      "sha256": "5c9016eae62e8d99ac378d0e48328b0bf315ed9987ab16a9b9cff4f5213f3fa5",
+      "webProof": {
+        "sha256": "5c9016eae62e8d99ac378d0e48328b0bf315ed9987ab16a9b9cff4f5213f3fa5",
+        "resources": 17,
+        "url": "https://colombia-al-dia.pages.dev/mycar-2026-11-29-0800.html",
+        "verifiedAt": "2026-11-29T08:32:56.159212-05:00"
+      }
     }
   },
   "actions": [],
