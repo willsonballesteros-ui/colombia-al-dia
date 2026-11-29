@@ -1,5 +1,5 @@
 name: Editorial internacional | ORBIUNO y MyCar
-# Solicitud editorial de la mañana del 25 de noviembre: ejecutar catálogo completo.
+# Inicio anticipado autorizado 2026-11-29 AM; conserva horarios y controles.
 on:
   push:
     branches: [main]
