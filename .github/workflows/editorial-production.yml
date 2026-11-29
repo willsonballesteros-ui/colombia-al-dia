@@ -38,7 +38,7 @@ jobs:
           day=$(TZ=America/Bogota date +%F)
           hour=$(TZ=America/Bogota date +%H)
           if (( 10#$hour >= 17 )); then stamp=1800; slot=18:00
-          elif (( 10#$hour >= 6 )); then stamp=0800; slot=08:00
+          elif (( 10#$hour >= 7 && 10#$hour < 10 )); then stamp=0800; slot=08:00
           else echo 'run=false' >> "$GITHUB_OUTPUT"; exit 0; fi
           printf 'EDITION_DAY=%s\nEDITION_SLOT=%s\nSTAMP=%s\n' "$day" "$slot" "$stamp" >> "$GITHUB_ENV"
           src="media/$day/edicion-$stamp-$NEWS_BRAND"
@@ -90,6 +90,11 @@ jobs:
         run: |
           set -euo pipefail
           day="$EDITION_DAY"; stamp="$STAMP"; b="$NEWS_BRAND"
+          # Conservar el render validado en este job hasta la ventana web.
+          target=$(TZ=America/Bogota date -d "$day $EDITION_SLOT" +%s)
+          target=$((target-1800))
+          now=$(date +%s)
+          if (( now < target )); then sleep "$((target-now))"; fi
           src="media/$day/edicion-$stamp-$b"; page="$b-$day-$stamp.html"
           mkdir -p "site/$src"
           cp -a "$src/." "site/$src/"
