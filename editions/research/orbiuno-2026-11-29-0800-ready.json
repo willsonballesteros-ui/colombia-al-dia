@@ -5,8 +5,8 @@
   "editorialApproved": true,
   "sourceOnly": false,
   "photoMatchReviewed": true,
-  "photoRightsVerified": false,
-  "notes": "Verificación editorial y fotografías de archivo identificadas; licencia, resolución, descarga y logo sujetos al QA real del productor. Sin duplicados con ediciones 27 y 28 consultadas. La reserva Dongfeng 007 es seguimiento fechado, no lanzamiento de hoy.",
+  "photoRightsVerified": true,
+  "notes": "Edición ya producida. Principales cotejadas con el manifiesto, fotografías acreditadas y logos comprobados. Reservas por categoría en primer lugar. El cierre comprueba la cuenta y los recibos antes de cualquier envío.",
   "news": [
     {
       "order": 1,
@@ -24,7 +24,19 @@
       "originalArticleTextEs": "Palmeiras consiguió su cuarto título continental el sábado 28 de noviembre, al imponerse por un gol a cero a Estudiantes de La Plata en el estadio Centenario de Montevideo. El colombiano Jhon Arias participó en la jugada decisiva: su asistencia permitió al paraguayo Ramón Sosa marcar en la segunda mitad. El triunfo suma otro capítulo a la trayectoria internacional del futbolista colombiano.\n\nLa final enfrentó a dos equipos de larga tradición sudamericana y se resolvió por la mínima diferencia. Para Palmeiras, representa el regreso a lo más alto de la competición que había conquistado en 2021. El resultado corresponde al encuentro del sábado, no a un partido programado para este domingo. La fotografía de archivo identifica a Arias en una etapa anterior.",
       "originalArticleSourceUrls": [
         "https://efe.com/deportes/2026-11-28/palmeiras-cuarta-copa-libertadores-2026/"
-      ]
+      ],
+      "photoRightsVerified": true,
+      "logoVerified": true,
+      "photoLicense": "CC BY-SA 4.0",
+      "photoAuthor": "F.edeeee1",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Jhon_Arias.jpg",
+      "corroborationUrls": [
+        "https://www.palmeiras.com.br/noticias/com-gol-de-sosa-palmeiras-vence-estudiantes-em-montevideu-e-conquista-tetra-da-libertadores/"
+      ],
+      "assetSha256": {
+        "photo": "be59123a1643473ec43a543c91e445116d76f5c7a5411b8a5d8dcbdf2b2095a5",
+        "logo": "dc2baf107781bed56a12ff893e3240a8096bf19e3057c840b620b2d8cd0f40cf"
+      }
     },
     {
       "order": 2,
@@ -42,7 +54,17 @@
       "originalArticleTextEs": "El Instituto Distrital de Recreación y Deporte confirmó que este domingo 29 de noviembre estará disponible el camino peatonal que conduce al cerro de Monserrate. La administración informa que sus 1.605 escalones podrán recorrerse dentro del horario habitual de cinco de la mañana a una de la tarde. Es una alternativa de actividad física para quienes estén en condiciones de afrontar una caminata exigente.\n\nEl Distrito recomienda calzado adecuado, hidratación, protección solar y atender las indicaciones del personal encargado. También advierte que el recorrido no dispone de baños públicos y que no es aconsejable para determinadas personas con problemas de salud. Los horarios de los otros medios de ascenso deben consultarse por separado en el sitio oficial.",
       "originalArticleSourceUrls": [
         "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-11/planes-en-bogota-sendero-de-monserrate-domingo-22-noviembre-2026-0"
-      ]
+      ],
+      "photoRightsVerified": true,
+      "logoVerified": true,
+      "photoLicense": "CC BY-SA 3.0",
+      "photoAuthor": "Mónica Alejandra Ortiz",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Entrada_sendero_peatonal_al_cerro_de_Monserrate_en_Bogot%C3%A1,_Colombia..JPG",
+      "corroborationUrls": [],
+      "assetSha256": {
+        "photo": "8c79abe3dcab554d721677d5505eaee548d0479abbe054612d5c6ff8795cdbef",
+        "logo": "a3ba23a114d80dadb73122e3efe1c52112952ba77a4f311a92e7e339e159d3bd"
+      }
     },
     {
       "order": 3,
@@ -60,7 +82,19 @@
       "originalArticleTextEs": "El zoológico de São Paulo anunció un nacimiento singular en su programa de conservación de la guacamaya de Spix. La nueva integrante se llama Hope y es el primer ejemplar de esta especie nacido en un zoológico de Brasil. El nacimiento ocurrió en octubre y fue dado a conocer durante noviembre por las autoridades ambientales y el centro zoológico.\n\nEl acontecimiento forma parte de una estrategia de reproducción y cuidado de una especie que enfrenta una situación de conservación especialmente delicada. Con la llegada de Hope, el establecimiento cuenta con 28 aves de esta especie bajo cuidado humano, según Agência Brasil. El nacimiento no equivale a una recuperación completa en libertad, pero constituye un aporte al trabajo de preservación y seguimiento de la población.",
       "originalArticleSourceUrls": [
         "https://agenciabrasil.ebc.com.br/es/meio-ambiente/noticia/2026-11/hope-la-primera-guacamaya-de-spix-nacida-en-un-zoo-de-brasil"
-      ]
+      ],
+      "photoRightsVerified": true,
+      "logoVerified": true,
+      "photoLicense": "CC BY-SA 4.0",
+      "photoAuthor": "Evan Centanni",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Spix's_Macaw_(Cyanopsitta_spixii)_at_Jurong_Bird_Park_in_Singapore.jpg",
+      "corroborationUrls": [
+        "https://www.gov.br/icmbio/pt-br/assuntos/noticias/nascimento-inedito-de-ararinha-azul-no-zoo-de-sao-paulo-marca-avanco-na-conservacao-da-especie/"
+      ],
+      "assetSha256": {
+        "photo": "1ba0c698d1c240692d4afb3bcdaadff8007745df6e136d8ed44340fa2be3046f",
+        "logo": "eb4ce0759655fc992d31fe1dee5131fd4889c12b6f70ba79e8463c3ee19eb239"
+      }
     },
     {
       "order": 4,
@@ -78,7 +112,19 @@
       "originalArticleTextEs": "La actriz australiana Cate Blanchett participó como madrina en la apertura de las celebraciones navideñas de los Campos Elíseos de París. La ceremonia tuvo lugar el 22 de noviembre, con presencia de autoridades locales y visitantes, y marcó el regreso de las tradicionales decoraciones a una de las avenidas más reconocibles de Francia.\n\nAdemás de la iluminación, la programación de este año recupera el mercado de Navidad de la avenida. Según la información municipal, las luces se distribuyen en centenares de árboles y emplean tecnología LED. La temporada se extiende hasta comienzos de enero. La noticia se presenta como seguimiento de la agenda festiva que continúa durante este fin de semana, no como un encendido ocurrido hoy.",
       "originalArticleSourceUrls": [
         "https://www.euronews.com/2026/11/23/champs-elysees-launch-christmas-lights-season-and-revive-paris-christmas-market"
-      ]
+      ],
+      "photoRightsVerified": true,
+      "logoVerified": true,
+      "photoLicense": "CC BY-SA 4.0",
+      "photoAuthor": "John Sears",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Cate_Blanchett_at_the_2024_Toronto_International_Film_Festival.jpg",
+      "corroborationUrls": [
+        "https://prod-v3.paris.fr/pages/les-champs-elysees-a-l-heure-des-illuminations-25395"
+      ],
+      "assetSha256": {
+        "photo": "72c42966ea531843ea6015d6c6d179ce7310ccc403b8e3b2e947d8b16930fc3e",
+        "logo": "76a6b344cf1e6cf12ec41b21cd8c7daa1e1c0626b64081d0f2c31fcd2e7a6f13"
+      }
     },
     {
       "order": 5,
@@ -96,7 +142,19 @@
       "originalArticleTextEs": "Un momento espontáneo durante una sesión del Senado australiano llamó la atención fuera del recinto legislativo. Mientras la senadora Fatima Payman intervenía con su pequeña hija en brazos, su colega Lidia Thorpe se puso a jugar con ella desde el asiento situado detrás. Las imágenes del intercambio fueron difundidas por medios y redes sociales.\n\nLa agencia Qazinform recogió el episodio en su selección de historias positivas publicada este domingo. El gesto llamó la atención por el contraste entre la formalidad de la sesión parlamentaria y una interacción familiar cotidiana. No se atribuye al video una cifra de reproducciones ni se reproduce la imagen de la menor. La fotografía utilizada es un retrato anterior de Thorpe, identificado como material de archivo.",
       "originalArticleSourceUrls": [
         "https://qazinform.com/news/keanu-reeves-in-las-vegas-cate-blanchett-in-paris-peekaboo-in-parliament-chamber-and-other-feel-good-news-0181d8"
-      ]
+      ],
+      "photoRightsVerified": true,
+      "logoVerified": true,
+      "photoLicense": "CC BY 2.0",
+      "photoAuthor": "julian meehan from Melbourne, Australia",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Lidia_Thorpe_2019.jpg",
+      "corroborationUrls": [
+        "https://www.theguardian.com/australia-news/video/2026/nov/26/fatima-payman-baby-senate-lidia-thorpe"
+      ],
+      "assetSha256": {
+        "photo": "4f8dcde5a5308939f8519971d9a6412e450dad24bacc915eaebed8b7f0172d98",
+        "logo": "0e8b243f35019e6b7bfd08980fdad5e999daf7e08df3adad7480436bc210ff65"
+      }
     },
     {
       "order": 6,
@@ -114,10 +172,222 @@
       "originalArticleTextEs": "El servicio de música Tidal anunció una modificación de su política de contenidos para excluir grabaciones enteramente producidas por inteligencia artificial. En su comunicación de noviembre, la plataforma indicó que ya había identificado alrededor de 27 millones de pistas de esa clase dentro de su catálogo, cifra que representaba algo más del seis por ciento de sus títulos disponibles.\n\nLa medida se dirige a la música cuyo resultado es completamente generado de manera automática, no a cualquier uso de herramientas digitales en una creación musical. La compañía presenta la decisión como una forma de proteger las remuneraciones de los artistas y diferenciar las obras. El anuncio describe una política y su aplicación prevista, por lo que no debe interpretarse como confirmación de que todas las pistas ya fueron retiradas.",
       "originalArticleSourceUrls": [
         "https://tidal.com/magazine/article/ai-music-is-banned/1-99745"
-      ]
+      ],
+      "photoRightsVerified": true,
+      "logoVerified": true,
+      "photoLicense": "CC BY-SA 4.0",
+      "photoAuthor": "Melissa Ursula Dawn Goldsmith",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Studio_Headphones.jpg",
+      "corroborationUrls": [],
+      "assetSha256": {
+        "photo": "0b3786ac93bc6c521ec280a4ac614c17223a8266616d2d7d54e2e8d6a002c7ec",
+        "logo": "0aba22812ddb138e4f63086c70f296b993566bc4795384546b34044705558878"
+      }
     }
   ],
   "reserveNews": [
+    {
+      "order": 1,
+      "title": "Dos bibliotecas de Bogotá reciben danza este domingo",
+      "category": "Colombia",
+      "source": "Alcaldía de Bogotá",
+      "url": "https://bogota.gov.co/que-hacer/cultura/2026-11/programacion-gratuita-festival-contracuerpo-2026-20-al-29-noviembre",
+      "summary": "Hoy hay funciones gratuitas del Festival Contracuerpo en Bogotá. La primera es a las once de la mañana en la Biblioteca Julio Mario Santo Domingo. La segunda, a las tres de la tarde en El Tintal.",
+      "spoken": "Hoy hay funciones gratuitas del Festival Contracuerpo en Bogotá. La primera es a las once de la mañana en la Biblioteca Julio Mario Santo Domingo. La segunda, a las tres de la tarde en El Tintal.",
+      "originalArticleTextEs": "Hoy hay funciones gratuitas del Festival Contracuerpo en Bogotá. La primera es a las once de la mañana en la Biblioteca Julio Mario Santo Domingo. La segunda, a las tres de la tarde en El Tintal.\n\nEl festival lleva la danza a los espacios que la gente suele visitar para leer. Algunas obras aprovechan auditorios y otras transcurren en pasillos, salas de exposición o salas de lectura. La red de bibliotecas anunció ocho propuestas ganadoras de la beca de creación y treinta funciones dentro del programa. Entre las agrupaciones está Kinesis Crew, un dúo de padre e hija que combina baile urbano y contemporáneo con la poesía de Jairo Aníbal Niño y la narrativa de Julio Cortázar. La programación distrital identifica la sede y la hora de cada presentación para que el público pueda elegir a cuál asistir.",
+      "originalArticleReviewed": true,
+      "originalArticleByline": "Redacción ORBIUNO",
+      "originalArticleSourceUrls": [
+        "https://bogota.gov.co/que-hacer/cultura/2026-11/programacion-gratuita-festival-contracuerpo-2026-20-al-29-noviembre"
+      ],
+      "corroborationUrls": [
+        "https://biblored.gov.co/sites/default/files/2026-11/pdf-contracuerpo.pdf"
+      ],
+      "photoCommonsTitle": "File:Biblioteca Pública Virgilio Barco en Bogotá (2022) 23.jpg",
+      "photoCaption": "Archivo de la Biblioteca Virgilio Barco, una de las sedes del festival. Las funciones anunciadas para hoy son en otras dos bibliotecas.",
+      "photoMatchReviewed": true,
+      "photoRightsVerified": true,
+      "photoLicense": "CC BY-SA 4.0",
+      "photoAuthor": "Alequihdez",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Biblioteca_P%C3%BAblica_Virgilio_Barco_en_Bogot%C3%A1_(2022)_23.jpg",
+      "photoOriginalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/18/Biblioteca_P%C3%BAblica_Virgilio_Barco_en_Bogot%C3%A1_%282022%29_23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "logoVerified": true,
+      "assetSha256": {
+        "photo": "abd7beeb343617ae0ebf413f105241c012687d2a6da457462272b0f1dd094a4b",
+        "logo": "a3ba23a114d80dadb73122e3efe1c52112952ba77a4f311a92e7e339e159d3bd"
+      },
+      "reviewKey": "biblio",
+      "reserveForCategories": [
+        "Colombia"
+      ]
+    },
+    {
+      "order": 2,
+      "title": "Jamie Miller iguala una marca galesa de 1970",
+      "category": "Farándula",
+      "source": "Official Charts",
+      "url": "https://www.officialcharts.com/chart-news/jamie-miller-babydoll-gta-6-soundtrack-singles-chart/",
+      "summary": "Babydoll, de Jamie Miller, completa seis semanas consecutivas al frente de la lista británica de sencillos. Otro cantante galés, Dave Edmunds, había logrado una permanencia igual hace cincuenta y seis años.",
+      "spoken": "Babydoll, de Jamie Miller, completa seis semanas consecutivas al frente de la lista británica de sencillos. Otro cantante galés, Dave Edmunds, había logrado una permanencia igual hace cincuenta y seis años.",
+      "originalArticleTextEs": "Babydoll, de Jamie Miller, completa seis semanas consecutivas al frente de la lista británica de sencillos. Otro cantante galés, Dave Edmunds, había logrado una permanencia igual hace cincuenta y seis años.\n\nOfficial Charts confirmó el dato al publicar la clasificación vigente del 27 de noviembre al 3 de diciembre. En 1970, la canción con la que Edmunds sostuvo el primer lugar fue I Hear You Knocking. La comparación se refiere a semanas consecutivas en el número uno de sencillos de artistas galeses, una medida distinta a la permanencia total de una grabación en las listas. Detrás de Miller apareció Ashe con Stop the Wedding! La compañía que elabora la clasificación combina reproducciones en audio y video, descargas y ventas de formatos físicos. Ese conjunto permite comparar cómo escucha y compra música el público británico.",
+      "originalArticleReviewed": true,
+      "originalArticleByline": "Redacción ORBIUNO",
+      "originalArticleSourceUrls": [
+        "https://www.officialcharts.com/chart-news/jamie-miller-babydoll-gta-6-soundtrack-singles-chart/"
+      ],
+      "corroborationUrls": [],
+      "photoCommonsTitle": "File:Microphone (Shure SM58) (4900485245).jpg",
+      "photoCaption": "Micrófono vocal de archivo. La imagen ilustra la música en directo y no corresponde a una presentación de Jamie Miller.",
+      "photoMatchReviewed": true,
+      "photoRightsVerified": true,
+      "photoLicense": "CC BY 2.0",
+      "photoAuthor": "Marcel Grieder from Switzerland",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Microphone_(Shure_SM58)_(4900485245).jpg",
+      "photoOriginalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Microphone_%28Shure_SM58%29_%284900485245%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "logoVerified": true,
+      "assetSha256": {
+        "photo": "16dac057a3a8d782cc58ec5e2cc5722bcf00dc86d16de94d13e7b8c6b5c8cf39",
+        "logo": "27b73b1566ad16e9ceb12ed4a1c1de11daadbdf4ba09e94166115c449ca562e5"
+      },
+      "reviewKey": "musica",
+      "reserveForCategories": [
+        "Farándula"
+      ]
+    },
+    {
+      "order": 3,
+      "title": "Un domicilio desencadena una colecta para un repartidor",
+      "category": "Viral",
+      "source": "ABC News",
+      "url": "https://abcnews.com/video/138500537/",
+      "summary": "Una clienta compartió el video de una entrega hecha por Brian Patrick, un repartidor estadounidense de setenta y nueve años. ABC News informó que la colecta que surgió después superó los cien mil dólares.",
+      "spoken": "Una clienta compartió el video de una entrega hecha por Brian Patrick, un repartidor estadounidense de setenta y nueve años. ABC News informó que la colecta que surgió después superó los cien mil dólares.",
+      "originalArticleTextEs": "Una clienta compartió el video de una entrega hecha por Brian Patrick, un repartidor estadounidense de setenta y nueve años. ABC News informó que la colecta que surgió después superó los cien mil dólares.\n\nEn la descripción de la campaña, la organizadora cuenta que el encuentro le recordó a su abuelo. Primero compartió lo ocurrido y luego, al recibir mensajes de personas que querían ayudar, abrió una recaudación para localizar al repartidor y ofrecerle el dinero. También pidió que quienes pudieran ponerlos en contacto lo hicieran por privado para proteger sus datos. La campaña identifica a Brian Charles Patrick como beneficiario. ABC News entrevistó a la promotora y publicó el balance el 28 de noviembre. La cifra corresponde al dinero recaudado hasta entonces y, por sí sola, no establece cuándo se transfirieron los fondos.",
+      "originalArticleReviewed": true,
+      "originalArticleByline": "Redacción ORBIUNO",
+      "originalArticleSourceUrls": [
+        "https://abcnews.com/video/138500537/"
+      ],
+      "corroborationUrls": [
+        "https://www.gofundme.com/f/lets-find-brian-the-doordash-delivery-driver"
+      ],
+      "photoCommonsTitle": "File:Food delivery driver delivering online order.jpg",
+      "photoCaption": "Paquetes de comida para llevar en una entrega de archivo. La foto es ilustrativa y no retrata al repartidor de esta historia.",
+      "photoMatchReviewed": true,
+      "photoRightsVerified": true,
+      "photoLicense": "CC BY 2.0",
+      "photoAuthor": "Meanwell Packaging",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Food_delivery_driver_delivering_online_order.jpg",
+      "photoOriginalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/69/Food_delivery_driver_delivering_online_order.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "logoVerified": true,
+      "assetSha256": {
+        "photo": "a19ef7f52df8cb48af6e21a7418a17c2a6d4a2de73f29493f3e80b90bea86b25",
+        "logo": "8e343abb58ebb8343d15f5f42e563f0492219028b3dde8ce4c00313e5f009b77"
+      },
+      "reviewKey": "viral",
+      "reserveForCategories": [
+        "Viral"
+      ]
+    },
+    {
+      "order": 4,
+      "title": "Brentford gana en Old Trafford después de 89 años",
+      "category": "Deportes",
+      "source": "Brentford FC",
+      "url": "https://www.brentfordfc.com/en/news/match-reports-manchester-united-0-brentford-4-premier-league-28-11-2026-callum-wilson-kristoffer-ajer-kevin-schade",
+      "summary": "Brentford derrotó cuatro a cero al Manchester United. Fue su primera victoria en Old Trafford desde febrero de mil novecientos treinta y siete, según el registro del club visitante.",
+      "spoken": "Brentford derrotó cuatro a cero al Manchester United. Fue su primera victoria en Old Trafford desde febrero de mil novecientos treinta y siete, según el registro del club visitante.",
+      "originalArticleTextEs": "Brentford derrotó cuatro a cero al Manchester United. Fue su primera victoria en Old Trafford desde febrero de mil novecientos treinta y siete, según el registro del club visitante.\n\nEl comienzo del partido fue más parejo de lo que sugiere el marcador. Harry Maguire cabeceó contra el travesaño para el equipo local y el defensor Sepp van den Berg intervino sobre la línea en el rebote. Brentford también remató al marco antes de ponerse en ventaja con Callum Wilson en el minuto 19. Wilson terminó con dos anotaciones y sus compañeros Kristoffer Ajer y Kevin Schade también marcaron. El triunfo del visitante llegó en la jornada de Premier League del sábado 28 de noviembre. La espera de casi nueve décadas corresponde específicamente a la última vez que Brentford había derrotado al United en ese estadio.",
+      "originalArticleReviewed": true,
+      "originalArticleByline": "Redacción ORBIUNO",
+      "originalArticleSourceUrls": [
+        "https://www.brentfordfc.com/en/news/match-reports-manchester-united-0-brentford-4-premier-league-28-11-2026-callum-wilson-kristoffer-ajer-kevin-schade"
+      ],
+      "corroborationUrls": [],
+      "photoCommonsTitle": "File:Stretford End, Old Trafford.jpg",
+      "photoCaption": "Vista de archivo de la tribuna Stretford End, en Old Trafford. La foto no es del partido del sábado.",
+      "photoMatchReviewed": true,
+      "photoRightsVerified": true,
+      "photoLicense": "CC BY-SA 4.0",
+      "photoAuthor": "HonorTheKing",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Stretford_End,_Old_Trafford.jpg",
+      "photoOriginalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Stretford_End%2C_Old_Trafford.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "logoVerified": true,
+      "assetSha256": {
+        "photo": "a77c21def8aaf3efb5796a488ed8696887121419af5fe7b22908f2cdf3a3f795",
+        "logo": "fb53ec5a35a1d3d08a7e1a63acaf82c68596eb94df90f96b632a2e9bd6aed1cb"
+      },
+      "reviewKey": "futbol",
+      "reserveForCategories": [
+        "Deportes"
+      ]
+    },
+    {
+      "order": 5,
+      "title": "Una imagen en relieve recupera el paisaje del Apolo 17",
+      "category": "Tecnología",
+      "source": "NASA Science",
+      "url": "https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/",
+      "summary": "El programa de imagen astronómica del día de la NASA mostró el valle lunar de Taurus-Littrow en tres dimensiones. La composición se observa con lentes rojos y azules y sitúa el vehículo explorador en primer plano.",
+      "spoken": "El programa de imagen astronómica del día de la NASA mostró el valle lunar de Taurus-Littrow en tres dimensiones. La composición se observa con lentes rojos y azules y sitúa el vehículo explorador en primer plano.",
+      "originalArticleTextEs": "El programa de imagen astronómica del día de la NASA mostró el valle lunar de Taurus-Littrow en tres dimensiones. La composición se observa con lentes rojos y azules y sitúa el vehículo explorador en primer plano.\n\nEl procedimiento recibe el nombre de anaglifo. Cada ojo observa una vista ligeramente distinta de la misma escena y, al combinarlas, el observador percibe la profundidad. En la imagen publicada el 28 de noviembre, detrás del vehículo se distinguen el módulo lunar y las colinas del valle. Los astronautas Eugene Cernan y Harrison Schmitt pasaron alrededor de 75 horas en la superficie en diciembre de 1972, mientras Ronald Evans permanecía en órbita. El lugar en el que estacionaron el vehículo permitía que su cámara de televisión siguiera el despegue del módulo. La foto de archivo que acompaña esta nota muestra otra vista de ese valle.",
+      "originalArticleReviewed": true,
+      "originalArticleByline": "Redacción ORBIUNO",
+      "originalArticleSourceUrls": [
+        "https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/"
+      ],
+      "corroborationUrls": [],
+      "photoCommonsTitle": "File:AS17-140-21493+AS17-140-21497.jpg",
+      "photoCaption": "Fotografía de archivo de la misión Apolo 17 en Taurus-Littrow. No es el anaglifo de la publicación de la NASA.",
+      "photoMatchReviewed": true,
+      "photoRightsVerified": true,
+      "photoLicense": "Public domain",
+      "photoAuthor": "Eugene A. Cernan Photomontage by Eric Hartwell",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:AS17-140-21493%2BAS17-140-21497.jpg",
+      "photoOriginalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0d/AS17-140-21493%2BAS17-140-21497.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "logoVerified": true,
+      "assetSha256": {
+        "photo": "a59926cef33174cef96a2194883b9982a6da97d72c6935ed66cbddfdb1590cb5",
+        "logo": "07b8c54e54d4cdf149bde62f7a2b58cfad261df17a7441ec01c919bb455de3bc"
+      },
+      "reviewKey": "apolo",
+      "reserveForCategories": [
+        "Tecnología"
+      ]
+    },
+    {
+      "order": 6,
+      "title": "Así fue el regreso de 33 animales a Norte de Santander",
+      "category": "Ambiente",
+      "source": "Alcaldía de Bogotá",
+      "url": "https://bogota.gov.co/mi-ciudad/ambiente/2026-11/bogota-devolvio-su-habitat-en-norte-de-santander-33-animales-rescate",
+      "summary": "La Secretaría de Ambiente de Bogotá reconstruyó el regreso de treinta y tres animales rehabilitados a Norte de Santander. En el grupo viajaron veintisiete canarios costeños, tres tortolitas, dos tortugas y una serpiente.",
+      "spoken": "La Secretaría de Ambiente de Bogotá reconstruyó el regreso de treinta y tres animales rehabilitados a Norte de Santander. En el grupo viajaron veintisiete canarios costeños, tres tortolitas, dos tortugas y una serpiente.",
+      "originalArticleTextEs": "La Secretaría de Ambiente de Bogotá reconstruyó el regreso de treinta y tres animales rehabilitados a Norte de Santander. En el grupo viajaron veintisiete canarios costeños, tres tortolitas, dos tortugas y una serpiente.\n\nEl balance que la Alcaldía compartió el 29 de noviembre sigue el recorrido desde Bogotá hasta el centro de atención en El Zulia. Los canarios costeños constituían el grupo más numeroso. También viajaron tres tortolitas rojizas, dos tortugas inguensas y una falsa coral. La Secretaría Distrital de Ambiente coordinó el traslado con Corponor, la autoridad ambiental del departamento de destino. El relato muestra por qué el rescate y la liberación son momentos distintos: antes de regresar a su entorno, los animales recibieron atención y rehabilitación en Bogotá. El Distrito informó que llegaron al centro en buenas condiciones.",
+      "originalArticleReviewed": true,
+      "originalArticleByline": "Redacción ORBIUNO",
+      "originalArticleSourceUrls": [
+        "https://bogota.gov.co/mi-ciudad/ambiente/2026-11/bogota-devolvio-su-habitat-en-norte-de-santander-33-animales-rescate"
+      ],
+      "corroborationUrls": [],
+      "photoCommonsTitle": "File:Sicalis flaveola (Canario coronado) (15276463787).jpg",
+      "photoCaption": "Canario de la especie Sicalis flaveola en una fotografía de archivo. No identifica a los ejemplares liberados.",
+      "photoMatchReviewed": true,
+      "photoRightsVerified": true,
+      "photoLicense": "CC BY-SA 2.0",
+      "photoAuthor": "Alejandro Bayer Tamayo from Armenia, Colombia",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Sicalis_flaveola_(Canario_coronado)_(15276463787).jpg",
+      "photoOriginalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Sicalis_flaveola_%28Canario_coronado%29_%2815276463787%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "logoVerified": true,
+      "assetSha256": {
+        "photo": "f2a48096dcd342550792be078b317dd91bbaf0ec4bf51f882176327aac61c195",
+        "logo": "a3ba23a114d80dadb73122e3efe1c52112952ba77a4f311a92e7e339e159d3bd"
+      },
+      "reviewKey": "fauna",
+      "reserveForCategories": [
+        "Ambiente"
+      ]
+    },
     {
       "order": 7,
       "title": "La Luna de noviembre fue protagonista de una observación astronómica",
@@ -172,5 +442,7 @@
         "https://www.myswitzerland.com/es-es/descubrir-suiza/eventos/el-arbol-de-navidad-cantor-y-el-wiehnachtsmaert/"
       ]
     }
-  ]
+  ],
+  "mediaSha256": "63c7415fa8dea39fab74c8cdfd8fb26947aebc4bd2568b932e3c174c3b5fcbf4",
+  "validatedCategoryReserves": 6
 }
