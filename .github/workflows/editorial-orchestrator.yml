@@ -5,6 +5,8 @@ on:
     paths:
       - 'tools/editorial/orchestrator.py'
       - '.github/workflows/editorial-orchestrator.yml'
+      - 'tools/editorial/produce_20261126_0800.py'
+      - 'tests/test_editorial_dynamic_recovery.py'
   workflow_dispatch:
   schedule:
     # UTC = Colombia +5. Recovery ticks throughout the existing allowed windows.
@@ -18,7 +20,7 @@ concurrency:
 jobs:
   controlar:
     runs-on: ubuntu-24.04
-    timeout-minutes: 6
+    timeout-minutes: 10
     env:
       GH_TOKEN: ${{ github.token }}
       ORBIUNO_DIRECT_READY: ${{ secrets.ORBIUNO_IG_ACCESS_TOKEN != '' && secrets.ORBIUNO_IG_USER_ID != '' }}
@@ -35,6 +37,12 @@ jobs:
         run: |
           python -m py_compile tools/editorial/orchestrator.py
           python tools/editorial/orchestrator.py --test
+      - name: Regresión del productor y reemplazo de noticias
+        if: github.event_name != 'schedule'
+        run: |
+          python -m pip install --timeout 20 --retries 1 Pillow requests
+          python -m py_compile tools/editorial/produce_20261126_0800.py
+          PYTHONPATH=. python -m unittest discover -s tests -p 'test_editorial_dynamic_recovery.py' -v
       - name: Persistir decisión antes de solicitar etapas
         id: plan
         shell: bash
