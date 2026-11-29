@@ -1,0 +1,392 @@
+#!/usr/bin/env python3
+"""Durable editorial supervisor. Reuses existing workflows; never posts directly.
+
+A discovery candidate is not a reviewed article. Missing editorial approval,
+credentials, or an ambiguous receipt are explicit states, never simulated success.
+"""
+from __future__ import annotations
+import argparse
+import base64
+import hashlib
+import json
+import os
+import re
+import subprocess
+import tempfile
+import unittest
+from datetime import datetime, timedelta
+from pathlib import Path
+from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode
+from zoneinfo import ZoneInfo
+
+ROOT = Path(__file__).resolve().parents[2]
+BOGOTA = ZoneInfo("America/Bogota")
+REPO = "willsonballesteros-ui/colombia-al-dia"
+MYCAR = "willsonballesteros-ui/mycar-al-dia"
+BRANDS = {"orbiuno": 6, "mycar": 5}
+LIMITS = {"discovery": 2, "production": 3, "verify": 3, "instagram-orbiuno": 3, "instagram-mycar": 3}
+WORKFLOWS = {
+    "discovery": (REPO, "editorial-internacional.yml"),
+    "production": (REPO, "editorial-production.yml"),
+    "verify": (REPO, "orbiuno-verify-existing.yml"),
+    "instagram-orbiuno": (REPO, "orbiuno-publicar-verificado.yml"),
+    "instagram-mycar": (MYCAR, "publish-mycar-daily.yml"),
+}
+ACTIVE = {"queued", "in_progress", "waiting", "requested", "pending", "action_required"}
+
+def read(path):
+    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
+
+def save(path, value):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_suffix(".tmp")
+    tmp.write_text(json.dumps(value, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    tmp.replace(path)
+
+def now_local():
+    return datetime.now(BOGOTA)
+
+def window(now):
+    minute = now.hour * 60 + now.minute
+    if 360 <= minute < 600:
+        return now.date().isoformat(), "0800", minute - 360
+    if 960 <= minute < 1440:
+        return now.date().isoformat(), "1800", minute - 960
+    return None
+
+def canonical(url):
+    try:
+        p = urlsplit(url)
+        if p.scheme != "https" or not p.hostname or p.username or p.password or p.path in ("", "/"):
+            return ""
+        q = [(k,v) for k,v in parse_qsl(p.query) if not k.lower().startswith("utm_") and k.lower() not in {"fbclid","gclid"}]
+        return urlunsplit(("https", p.netloc.lower().removeprefix("www."), p.path.rstrip("/"), urlencode(sorted(q)), ""))
+    except (TypeError, ValueError, AttributeError):
+        return ""
+
+def reviewed_item(item):
+    if not isinstance(item, dict):
+        return False
+    url = item.get("url")
+    return bool(canonical(url) and item.get("originalArticleReviewed") is True
+                and isinstance(item.get("originalArticleTextEs"), str)
+                and len(item["originalArticleTextEs"].strip()) >= 640
+                and item.get("originalArticleSourceUrls") == [url]
+                and item.get("photoMatchReviewed") is True
+                and (item.get("photoCommonsTitle") or item.get("alternatePhoto"))
+                and item.get("photoCaption") and item.get("title") and item.get("source"))
+
+def reviewed_pool(doc, brand, day, slot, historical=()):
+    if not isinstance(doc, dict) or doc.get("brand") != brand.upper() or doc.get("editionDate") != day:
+        return []
+    if doc.get("editionSlot") != slot[:2]+":"+slot[2:] or doc.get("sourceOnly") is not False or doc.get("editorialApproved") is not True:
+        return []
+    primary, reserves = doc.get("news"), doc.get("reserveNews", [])
+    if not isinstance(primary, list) or len(primary) != BRANDS[brand] or not isinstance(reserves, list):
+        return []
+    seen = {canonical(x) for x in historical}
+    pool = []
+    for item in primary + reserves[:12]:
+        if reviewed_item(item) and canonical(item["url"]) not in seen:
+            seen.add(canonical(item["url"]))
+            pool.append(item)
+    return pool
+
+def history(root, brand, day, slot):
+    if brand == "orbiuno":
+        data = read(root/"noticias.json") or {}
+        return [s["url"] for n in data.get("news", []) if not (n.get("date")==day and str(n.get("editionSlot","")).replace(":","")==slot)
+                for s in n.get("sources", []) if isinstance(s, dict) and s.get("url")]
+    data = read(root/"data/mycar-noticias.json") or {}
+    return [n["source_url"] for e in data.get("editions", []) if e.get("edition_id") != f"MYCAR-{day}-{slot}"
+            for n in e.get("items", []) if n.get("source_url")]
+
+def inspect_media(root, brand, day, slot):
+    folder = root/"media"/day/f"edicion-{slot}-{brand}"
+    manifest = read(folder/f"{brand}_manifest.json")
+    qa = read(folder/"qa.json")
+    n = BRANDS[brand]
+    if not isinstance(manifest, dict) or not isinstance(qa, dict) or qa.get("readyForWebSync") is not True:
+        return None
+    m = manifest
+    if (m.get("brand") != brand or m.get("edition") != day or m.get("slot") != slot[:2]+":"+slot[2:]
+        or any(m.get(k) != n for k in ("newsCount","imagesCount","logosCount","fullNewsAudioFiles"))
+        or m.get("voice") != "es-CO-SalomeNeural" or m.get("voiceSpeed") != 1.25
+        or not re.fullmatch(r"[a-f0-9]{64}", str(m.get("sha256","")))):
+        return None
+    sources, credits = m.get("sourceUrls", []), m.get("photoCredits", [])
+    if len(sources) != n or len({canonical(s) for s in sources}) != n or not all(canonical(s) for s in sources):
+        return None
+    if len(credits)!=n or not all(c.get("rightsVerified") is True and c.get("author") and c.get("license") and c.get("source") for c in credits):
+        return None
+    expected = f"{brand.upper()}_{day}_{slot}_{n}_NOTICIAS.mp4"
+    if m.get("video") != expected or not (folder/expected).is_file():
+        return None
+    with (folder/expected).open("rb") as f:
+        if hashlib.file_digest(f, "sha256").hexdigest() != m["sha256"]:
+            return None
+    if qa.get("brands", {}).get(brand, {}).get("sha256") != m["sha256"]:
+        return None
+    return m
+
+def receipt_state(receipt, sha, known=True):
+    if not known:
+        return "RECEIPT_UNAVAILABLE"
+    if receipt is None:
+        return "NOT_SENT"
+    if not isinstance(receipt,dict):
+        return "RECONCILE"
+    if receipt.get("state") == "published":
+        valid_id = str(receipt.get("id","")).isdigit()
+        if not valid_id or not sha or receipt.get("sha256") != sha:
+            return "RECONCILE"
+        link = receipt.get("permalink") or receipt.get("url") or ""
+        return "PUBLISHED" if re.fullmatch(r"https://(?:www\.)?instagram\.com/(?:reel|p)/[\w-]+/?",link) else "PUBLISHED_LINK_PENDING"
+    # A prior reservation, error or unknown result is never permission to retry a POST.
+    return "RECONCILE"
+
+def gh(args, repo=REPO, json_output=True):
+    env = os.environ.copy()
+    if repo == MYCAR:
+        token = env.get("MYCAR_ORCHESTRATOR_TOKEN")
+        if not token:
+            raise RuntimeError("MYCAR_CROSS_REPO_UNCONFIGURED")
+        env["GH_TOKEN"] = token
+    r = subprocess.run(["gh", *args], text=True, capture_output=True, timeout=35, env=env)
+    if r.returncode:
+        raise RuntimeError("GITHUB_API_UNAVAILABLE")
+    return json.loads(r.stdout) if json_output else None
+
+def remote_mycar_receipt(day, slot):
+    if not os.environ.get("MYCAR_ORCHESTRATOR_TOKEN"):
+        return None, False
+    try:
+        gh(["api",f"repos/{MYCAR}"],MYCAR)
+        path = f"publication-ledger/MYCAR-{day}-{slot}.json"
+        # List directory first so a missing edition differs from a failed authorization.
+        entries = gh(["api",f"repos/{MYCAR}/contents/publication-ledger?ref=main"],MYCAR)
+        if not any(x.get("path")==path for x in entries):
+            return None, True
+        f = gh(["api",f"repos/{MYCAR}/contents/{path}?ref=main"],MYCAR)
+        return json.loads(base64.b64decode(f["content"])), True
+    except (RuntimeError, ValueError, KeyError, subprocess.SubprocessError):
+        return None, False
+
+def local_orbiuno_receipt(root, day, slot):
+    doc = read(root/"editions"/"publication-ledger"/f"{day}-{slot}.json")
+    if doc is None:
+        return None
+    return doc.get("orbiuno") if isinstance(doc, dict) else doc
+
+def active_or_recent(stage, now):
+    repo, name = WORKFLOWS[stage]
+    result = gh(["api",f"repos/{repo}/actions/workflows/{name}/runs?branch=main&per_page=10"],repo)
+    for r in result["workflow_runs"]:
+        if r["status"] in ACTIVE:
+            return True
+        created = datetime.fromisoformat(r["created_at"].replace("Z","+00:00"))
+        if now-created < timedelta(minutes=12):
+            return True
+    return False
+
+def plan(root, now, previous, mycar_receipt=(None,False), direct=False, cross=False):
+    current = window(now)
+    if not current:
+        return None
+    day, slot, elapsed = current
+    attempts = dict(previous.get("attempts", {}))
+    result = {"date":day,"slot":slot,"observedAt":now.isoformat(),"attempts":attempts,
+              "brands":{},"actions":[],"sourceCount":0,"sourcesWithCandidates":0}
+    candidates = read(root/"editions"/"research"/f"{day}-{slot}-candidates.json")
+    if isinstance(candidates, dict):
+        result["sourceCount"] = candidates.get("sourcesAttempted",0)
+        result["sourcesWithCandidates"] = candidates.get("sourcesWithCurrentCandidates",0)
+    def request(stage):
+        if stage not in result["actions"] and attempts.get(stage,0) < LIMITS[stage]:
+            result["actions"].append(stage)
+    if not candidates:
+        request("discovery")
+    for brand,n in BRANDS.items():
+        b = {"newsCount":n, "editorial":"WAITING_REVIEW", "media":"PENDING", "web":"UNCONFIRMED",
+             "instagram":"NOT_SENT", "facebook":"UNCONFIRMED", "tiktok":"UNCONFIRMED"}
+        result["brands"][brand] = b
+        # Failure in one brand must not prevent inspecting the other.
+        try:
+            m = inspect_media(root,brand,day,slot)
+            receipt, known = (local_orbiuno_receipt(root,day,slot),True) if brand=="orbiuno" else mycar_receipt
+            state = receipt_state(receipt, m["sha256"] if m else None, known)
+            b["instagram"] = state
+            if m:
+                b.update(media="APPROVED",editorial="PRODUCED",sha256=m["sha256"])
+                if state in {"PUBLISHED","PUBLISHED_LINK_PENDING"}:
+                    b["instagramId"]=str(receipt["id"])
+                    b["instagramUrl"]=receipt.get("permalink") or receipt.get("url")
+                if state=="NOT_SENT" and elapsed >= 120 and brand=="orbiuno":
+                    if direct:
+                        request("instagram-orbiuno")
+                    else:
+                        b["instagram"]="AUTHORIZED_FALLBACK_REQUIRED"
+                if state=="NOT_SENT" and elapsed >= 120 and brand=="mycar":
+                    if cross: request("instagram-mycar")
+                if brand=="orbiuno" and 105 <= elapsed < 120 and state=="NOT_SENT":
+                    request("verify")
+            elif state in {"RECONCILE","PUBLISHED","PUBLISHED_LINK_PENDING"}:
+                b["editorial"]="LOCKED_BY_RECEIPT"
+            else:
+                doc=read(root/"editions"/"research"/f"{brand}-{day}-{slot}-ready.json")
+                pool=reviewed_pool(doc,brand,day,slot,history(root,brand,day,slot))
+                b["reviewedCandidates"]=len(pool)
+                if len(pool)>=n:
+                    b["editorial"]="READY" if len(pool)>=n+3 else "READY_RESERVES_LOW"
+                    if elapsed>=60: request("production")
+                elif elapsed>=30:
+                    b["editorial"]="REVIEW_REQUIRED_OR_RESERVES_EXHAUSTED"
+            if state=="RECEIPT_UNAVAILABLE" and brand=="mycar":
+                b["instagram"]="EXTERNAL_SCHEDULE_UNVERIFIED"
+        except (ValueError, OSError, KeyError, TypeError, AttributeError):
+            b["editorial"]="INPUT_INVALID"
+    return result
+
+def prepare(root, now):
+    current=window(now)
+    if not current: return None
+    day,slot,_=current
+    path=root/"editions"/"orchestrator"/f"{day}-{slot}.json"
+    previous=read(path) or {}
+    report=plan(root,now,previous,remote_mycar_receipt(day,slot),
+                direct=os.getenv("ORBIUNO_DIRECT_READY")=="true",cross=bool(os.getenv("MYCAR_ORCHESTRATOR_TOKEN")))
+    proposed=report["actions"]
+    report["actions"]=[]
+    report["deferred"]={}
+    for stage in proposed:
+        try:
+            if active_or_recent(stage,now):
+                report["deferred"][stage]="ACTIVE_OR_RECENT"
+                continue
+        except (RuntimeError, ValueError, KeyError, subprocess.SubprocessError):
+            report["deferred"][stage]="WORKFLOW_STATUS_UNAVAILABLE"
+            continue
+        report["actions"].append(stage)
+        report["attempts"][stage]=report["attempts"].get(stage,0)+1
+    save(path,report)
+    print(json.dumps(report,ensure_ascii=False))
+    return path
+
+def dispatch(path, now):
+    report=read(path)
+    current=window(now)
+    if not current or (report["date"],report["slot"])!=current[:2]:
+        raise RuntimeError("STALE_PLAN")
+    observed=datetime.fromisoformat(report["observedAt"])
+    if not timedelta(0)<=now-observed<=timedelta(minutes=10):
+        raise RuntimeError("STALE_PLAN")
+    for stage in report["actions"]:
+        repo,name=WORKFLOWS[stage]
+        try:
+            if stage.startswith("instagram") and current[2]<120:
+                raise RuntimeError("BEFORE_PUBLICATION")
+            if active_or_recent(stage,now):
+                print("SKIP_ACTIVE",stage)
+                continue
+            args=["workflow","run",name,"--repo",repo,"--ref","main"]
+            if stage=="instagram-orbiuno": args+=["-f","slot="+report["slot"]]
+            gh(args,repo,False)
+            print("WORKFLOW_REQUESTED",stage,flush=True)
+        except (RuntimeError, ValueError, KeyError, subprocess.SubprocessError) as exc:
+            # Dispatch failure is NOT a social send failure; leave existing ledger intact.
+            print("DISPATCH_UNCONFIRMED",stage,type(exc).__name__,flush=True)
+
+class Tests(unittest.TestCase):
+    def setUp(self):
+        self.tmp=tempfile.TemporaryDirectory()
+        self.root=Path(self.tmp.name)
+        self.day="2026-11-29"
+    def tearDown(self): self.tmp.cleanup()
+    def at(self,h,m=0):
+        return datetime(2026,11,29,h,m,tzinfo=BOGOTA)
+    def story(self,i):
+        url=f"https://example.org/story/{i}"
+        return dict(url=url,title=f"Noticia {i}",source="Example",originalArticleReviewed=True,
+                    originalArticleTextEs="texto "*120,originalArticleSourceUrls=[url],
+                    photoMatchReviewed=True,photoCommonsTitle="File:Example.jpg",photoCaption="Archivo")
+    def doc(self,b):
+        n=BRANDS[b]
+        return dict(brand=b.upper(),editionDate=self.day,editionSlot="08:00",sourceOnly=False,editorialApproved=True,
+                    news=[self.story(i) for i in range(n)],reserveNews=[self.story(i) for i in range(n,n+3)])
+    def media(self,b):
+        n=BRANDS[b]; p=self.root/"media"/self.day/f"edicion-0800-{b}";p.mkdir(parents=True)
+        name=f"{b.upper()}_{self.day}_0800_{n}_NOTICIAS.mp4";(p/name).write_bytes(b"fixture")
+        sha=hashlib.sha256(b"fixture").hexdigest()
+        save(p/f"{b}_manifest.json",dict(brand=b,edition=self.day,slot="08:00",video=name,sha256=sha,
+             newsCount=n,imagesCount=n,logosCount=n,fullNewsAudioFiles=n,voice="es-CO-SalomeNeural",voiceSpeed=1.25,
+             sourceUrls=[self.story(i)["url"] for i in range(n)],photoCredits=[dict(rightsVerified=True,author="a",license="CC0",source="s")]*n))
+        save(p/"qa.json",dict(readyForWebSync=True,brands={b:dict(sha256=sha)}))
+        return sha
+    def test_schedule(self):
+        self.assertIsNone(window(self.at(5,59)))
+        self.assertEqual(window(self.at(6)),(self.day,"0800",0))
+        self.assertEqual(window(self.at(16)),(self.day,"1800",0))
+        self.assertEqual(window(self.at(18))[2],120)
+    def test_reserve_dedupe(self):
+        d=self.doc("orbiuno"); d["news"][0]["photoMatchReviewed"]=False
+        pool=reviewed_pool(d,"orbiuno",self.day,"0800",[self.story(1)["url"]+"?utm_x=1"])
+        self.assertEqual(len(pool),7)
+        self.assertNotIn(self.story(0)["url"],[x["url"] for x in pool])
+    def test_source_only_blocks(self):
+        d=self.doc("mycar");d["sourceOnly"]=True
+        self.assertEqual(reviewed_pool(d,"mycar",self.day,"0800"),[])
+    def test_before_hour(self):
+        self.media("orbiuno")
+        r=plan(self.root,self.at(7,45),{},direct=True)
+        self.assertNotIn("instagram-orbiuno",r["actions"])
+        self.assertIn("verify",r["actions"])
+    def test_publish_gate_and_cap(self):
+        self.media("orbiuno")
+        self.assertIn("instagram-orbiuno",plan(self.root,self.at(8),{},direct=True)["actions"])
+        self.assertNotIn("instagram-orbiuno",plan(self.root,self.at(8),{"attempts":{"instagram-orbiuno":3}},direct=True)["actions"])
+    def test_published_missing_link_no_retry(self):
+        sha=self.media("orbiuno")
+        save(self.root/"editions/publication-ledger"/f"{self.day}-0800.json",{"orbiuno":{"state":"published","id":"123","sha256":sha}})
+        r=plan(self.root,self.at(8),{},direct=True)
+        self.assertEqual(r["brands"]["orbiuno"]["instagram"],"PUBLISHED_LINK_PENDING")
+        self.assertNotIn("instagram-orbiuno",r["actions"])
+    def test_uncertain_no_retry(self):
+        self.media("orbiuno")
+        save(self.root/"editions/publication-ledger"/f"{self.day}-0800.json",{"orbiuno":{"state":"publishing"}})
+        self.assertNotIn("instagram-orbiuno",plan(self.root,self.at(8),{},direct=True)["actions"])
+    def test_brand_independent_and_no_unapproved_promotion(self):
+        save(self.root/"editions/research"/f"mycar-{self.day}-0800-ready.json",self.doc("mycar"))
+        r=plan(self.root,self.at(7),{})
+        self.assertIn("production",r["actions"])
+        self.assertEqual(r["brands"]["orbiuno"]["editorial"],"REVIEW_REQUIRED_OR_RESERVES_EXHAUSTED")
+    def test_cross_repo_unknown_never_dispatch(self):
+        self.media("mycar")
+        self.assertNotIn("instagram-mycar",plan(self.root,self.at(8),{},cross=True)["actions"])
+    def test_no_credentials_no_send(self):
+        self.media("orbiuno")
+        r=plan(self.root,self.at(8),{})
+        self.assertEqual(r["brands"]["orbiuno"]["instagram"],"AUTHORIZED_FALLBACK_REQUIRED")
+        self.assertNotIn("instagram-orbiuno",r["actions"])
+    def test_bad_sha_blocks(self):
+        self.media("orbiuno")
+        (self.root/"media"/self.day/"edicion-0800-orbiuno"/f"ORBIUNO_{self.day}_0800_6_NOTICIAS.mp4").write_bytes(b"bad")
+        self.assertIsNone(inspect_media(self.root,"orbiuno",self.day,"0800"))
+
+def main():
+    p=argparse.ArgumentParser()
+    p.add_argument("--test",action="store_true")
+    p.add_argument("--prepare",action="store_true")
+    p.add_argument("--dispatch",type=Path)
+    args=p.parse_args()
+    if args.test:
+        suite=unittest.defaultTestLoader.loadTestsFromTestCase(Tests)
+        raise SystemExit(0 if unittest.TextTestRunner(verbosity=2).run(suite).wasSuccessful() else 1)
+    if args.prepare:
+        prepare(ROOT,now_local())
+    elif args.dispatch:
+        dispatch(args.dispatch,now_local())
+    else:
+        p.error("Specify --test, --prepare or --dispatch")
+
+if __name__=="__main__":
+    main()
