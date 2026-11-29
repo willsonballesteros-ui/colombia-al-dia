@@ -1,0 +1,102 @@
+{
+  "brand": "orbiuno",
+  "edition": "2026-11-29",
+  "slot": "18:00",
+  "newsCount": 6,
+  "video": "ORBIUNO_2026-11-29_1800_6_NOTICIAS.mp4",
+  "duration": 68.267234,
+  "sha256": "714d126f37a8aa5e8a1800633e5d56aa5fe59e91fd4785f4c733450df09eecad",
+  "photoCredits": [
+    {
+      "file": "foto-01.jpg",
+      "title": "Sicalis flaveola (Canario coronado) (15276463787).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Sicalis_flaveola_(Canario_coronado)_(15276463787).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Alejandro Bayer Tamayo from Armenia, Colombia",
+      "context": "Canario de la especie Sicalis flaveola en una fotografía de archivo. No identifica a los ejemplares liberados.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Sicalis_flaveola_%28Canario_coronado%29_%2815276463787%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-02.jpg",
+      "title": "Stretford End, Old Trafford.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Stretford_End,_Old_Trafford.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "HonorTheKing",
+      "context": "Vista de archivo de la tribuna Stretford End, en Old Trafford. La foto no es del partido del sábado.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Stretford_End%2C_Old_Trafford.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-03.jpg",
+      "title": "Movie Theater.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Movie_Theater.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "LlDayo",
+      "context": "Sala de cine de archivo. Las sedes de BOGOSHORTS se anuncian en el programa oficial.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Movie_Theater.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-04.jpg",
+      "title": "Microphone (Shure SM58) (4900485245).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Microphone_(Shure_SM58)_(4900485245).jpg",
+      "license": "CC BY 2.0",
+      "author": "Marcel Grieder from Switzerland",
+      "context": "Micrófono vocal de archivo. La imagen ilustra la música en directo y no corresponde a una presentación de Jamie Miller.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Microphone_%28Shure_SM58%29_%284900485245%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-05.jpg",
+      "title": "AS17-140-21493+AS17-140-21497.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:AS17-140-21493%2BAS17-140-21497.jpg",
+      "license": "Public domain",
+      "author": "Eugene A. Cernan Photomontage by Eric Hartwell",
+      "context": "Fotografía de archivo de la misión Apolo 17 en Taurus-Littrow. No es el anaglifo de la publicación de la NASA.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0d/AS17-140-21493%2BAS17-140-21497.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-06.jpg",
+      "title": "Food delivery driver delivering online order.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Food_delivery_driver_delivering_online_order.jpg",
+      "license": "CC BY 2.0",
+      "author": "Meanwell Packaging",
+      "context": "Paquetes de comida para llevar en una entrega de archivo. La foto es ilustrativa y no retrata al repartidor de esta historia.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/69/Food_delivery_driver_delivering_online_order.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    }
+  ],
+  "voice": "es-CO-SalomeNeural",
+  "voiceSpeed": 1.25,
+  "sourceUrls": [
+    "https://bogota.gov.co/mi-ciudad/ambiente/2026-11/bogota-devolvio-su-habitat-en-norte-de-santander-33-animales-rescate",
+    "https://www.brentfordfc.com/en/news/match-reports-manchester-united-0-brentford-4-premier-league-28-11-2026-callum-wilson-kristoffer-ajer-kevin-schade",
+    "https://bogota.gov.co/que-hacer/cultura/2026-11/planes-gratis-bogota-cortometrajes-bogoshorts-1-al-8-de-diciembre",
+    "https://www.officialcharts.com/chart-news/jamie-miller-babydoll-gta-6-soundtrack-singles-chart/",
+    "https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/",
+    "https://abcnews.com/video/138500537/"
+  ],
+  "imagesCount": 6,
+  "logosCount": 6,
+  "sourceLabelsCount": 6,
+  "audioSegments": 7,
+  "openingSpeech": false,
+  "openingCover": false,
+  "fullNewsAudioFiles": 6,
+  "published": false,
+  "qa": "media_licenses_and_render_verified"
+}
