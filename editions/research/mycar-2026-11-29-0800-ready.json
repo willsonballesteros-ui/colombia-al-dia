@@ -6,7 +6,7 @@
   "sourceOnly": false,
   "photoMatchReviewed": true,
   "photoRightsVerified": false,
-  "notes": "Verificación editorial y fotografías de archivo identificadas; licencia, resolución, descarga y logo sujetos al QA real del productor. Sin duplicados con ediciones 27 y 28 consultadas. La reserva Dongfeng 007 es seguimiento fechado, no lanzamiento de hoy.",
+  "notes": "Verificación editorial y fotografías de archivo identificadas; licencia, resolución, descarga y logo sujetos al QA real del productor. Dedupe de URLs contra feed histórico; se retiró la reserva Dongfeng 007 porque ya estaba publicada.",
   "news": [
     {
       "order": 1,
@@ -138,20 +138,20 @@
     },
     {
       "order": 8,
-      "title": "Dongfeng 007 amplía las opciones electrificadas",
-      "category": "Lanzamientos",
-      "source": "El Carro Colombiano",
-      "publishedAt": "2026-11-21",
-      "url": "https://www.elcarrocolombiano.com/lanzamientos/dongfeng-007-colombia-precio-autonomia-salon-automovil-bogota-2026/",
-      "photoCommonsTitle": "Dongfeng eπ 007 range extended electric sedan 01.jpg",
-      "photoCaption": "Dongfeng eπ 007 de rango extendido en una fotografía de archivo.",
+      "title": "Los eléctricos ganan terreno en Europa",
+      "category": "Industria",
+      "source": "InsideEVs",
+      "publishedAt": "2026-11-27",
+      "url": "https://insideevs.com/news/817061/eu-ev-sales-october-jump/",
+      "photoCommonsTitle": "Enefit volt.JPG",
+      "photoCaption": "Estaciones de carga en Tallin, Estonia, fotografiadas en febrero de 2025; imagen de referencia.",
       "photoMatchReviewed": true,
-      "summary": "El Dongfeng 007 fue presentado en Colombia con tecnología de rango extendido y autonomía combinada anunciada superior a 1.200 kilómetros.",
-      "spoken": "El Dongfeng 007 fue presentado en Colombia con tecnología de rango extendido y autonomía combinada anunciada superior a 1.200 kilómetros.",
+      "summary": "En octubre, las matriculaciones de eléctricos puros superaron a las de gasolina y diésel juntas en la Unión Europea.",
+      "spoken": "En octubre, las matriculaciones de eléctricos puros superaron a las de gasolina y diésel juntas en la Unión Europea.",
       "originalArticleReviewed": true,
-      "originalArticleTextEs": "Como seguimiento a las novedades del Salón del Automóvil de Bogotá, el sedán Dongfeng 007 incorpora una alternativa electrificada al mercado colombiano. El Carro Colombiano informó el 21 de noviembre que este modelo forma parte de la familia eπ del fabricante y que utiliza un sistema híbrido enchufable de rango extendido.\n\nSegún la ficha divulgada para el país, el vehículo anuncia más de 1.200 kilómetros de autonomía combinada y hasta 220 kilómetros exclusivamente eléctricos, medidos con el protocolo chino CLTC. Estas cifras homologadas no garantizan el mismo recorrido en todas las condiciones de uso. La información corresponde a una presentación anterior durante el salón y se incluye como seguimiento, no como lanzamiento de este domingo. La fotografía muestra el mismo tipo de sedán en otro mercado.",
+      "originalArticleTextEs": "Los registros de automóviles nuevos en la Unión Europea muestran un cambio en la composición del mercado durante octubre de 2026. Según el análisis de InsideEVs de las estadísticas de ACEA, se matricularon 279.799 eléctricos de batería, por encima de la suma de vehículos exclusivamente a gasolina y diésel durante ese mes.\n\nLa comparación distingue las categorías de propulsión: los híbridos se contabilizan aparte y siguen representando una parte importante de las compras. El resultado mensual tampoco significa que los eléctricos ya superen a todas las alternativas de combustión en el acumulado del año. La evolución de Alemania y Francia tuvo especial peso en el incremento de octubre. Las cifras corresponden a matriculaciones de vehículos nuevos en la Unión Europea, no a ventas en Colombia.",
       "originalArticleSourceUrls": [
-        "https://www.elcarrocolombiano.com/lanzamientos/dongfeng-007-colombia-precio-autonomia-salon-automovil-bogota-2026/"
+        "https://insideevs.com/news/817061/eu-ev-sales-october-jump/"
       ]
     }
   ]
