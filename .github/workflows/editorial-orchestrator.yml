@@ -1,0 +1,66 @@
+name: Editorial | Supervisor central de continuidad
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'tools/editorial/orchestrator.py'
+      - '.github/workflows/editorial-orchestrator.yml'
+  workflow_dispatch:
+  schedule:
+    # UTC = Colombia +5. Recovery ticks throughout the existing allowed windows.
+    - cron: '0,15,30,45 11,12,13,14,21,22,23,0,1,2,3,4 * * *'
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: editorial-supervisor-central
+  cancel-in-progress: false
+jobs:
+  controlar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ORBIUNO_DIRECT_READY: ${{ secrets.ORBIUNO_IG_ACCESS_TOKEN != '' && secrets.ORBIUNO_IG_USER_ID != '' }}
+      MYCAR_ORCHESTRATOR_TOKEN: ${{ secrets.MYCAR_ORCHESTRATOR_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Pruebas de estados, reservas, ventanas y no duplicación
+        run: |
+          python -m py_compile tools/editorial/orchestrator.py
+          python tools/editorial/orchestrator.py --test
+      - name: Persistir decisión antes de solicitar etapas
+        id: plan
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --hard origin/main
+            python tools/editorial/orchestrator.py --prepare
+            if [ ! -d editions/orchestrator ]; then exit 0; fi
+            git add editions/orchestrator/
+            if git diff --cached --quiet; then exit 0; fi
+            file=$(git diff --cached --name-only)
+            test "$(printf '%s\n' "$file" | wc -l)" -eq 1
+            git commit -m "Editorial: estado persistente de supervisión"
+            if git push origin HEAD:main; then
+              printf 'file=%s\n' "$file" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            sleep "$((attempt*2))"
+          done
+          exit 1
+      - name: Solicitar solo etapas pendientes mediante workflows existentes
+        if: steps.plan.outputs.file != ''
+        env:
+          PLAN_FILE: ${{ steps.plan.outputs.file }}
+        run: python tools/editorial/orchestrator.py --dispatch "$PLAN_FILE"
