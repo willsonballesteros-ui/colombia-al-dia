@@ -8,6 +8,8 @@ from __future__ import annotations
 import argparse
 import base64
 import hashlib
+import html
+import time
 import json
 import os
 import re
@@ -129,6 +131,30 @@ def inspect_media(root, brand, day, slot):
         return None
     return m
 
+def verify_web(root, brand, day, slot, manifest):
+    """Check exact public files using the existing ORBIUNO HTTP verifier."""
+    from scripts.verify_public_edition import fetch
+    folder=Path("media")/day/f"edicion-{slot}-{brand}"
+    page=f"{brand}-{day}-{slot}.html"
+    deadline=time.monotonic()+100
+    resources=[(page,"text/html",None),((folder/manifest["video"]).as_posix(),"video/",manifest["sha256"])]
+    for i in range(1,BRANDS[brand]+1):
+        for name,mime in ((f"{brand}-noticia-{i:02d}.mp3","audio/"),(f"foto-{brand}-{i:02d}.jpg","image/"),(f"{brand}-logo-{i:02d}.png","image/")):
+            local=root/folder/name
+            if not local.is_file(): raise ValueError("LOCAL_RESOURCE_MISSING")
+            resources.append(((folder/name).as_posix(),mime,hashlib.sha256(local.read_bytes()).hexdigest()))
+    for path,mime,digest in resources:
+        if time.monotonic()>deadline: raise TimeoutError("WEB_CHECK_TIMEOUT")
+        body=fetch(path,mime,digest)
+        if mime=="text/html":
+            text=html.unescape(body.decode("utf-8"))
+            if not all(u in text for u in manifest["sourceUrls"]):
+                raise ValueError("PUBLIC_SOURCES_MISMATCH")
+            if not all(f"{brand}-noticia-{i:02d}.mp3" in text for i in range(1,BRANDS[brand]+1)):
+                raise ValueError("PUBLIC_AUDIO_LINKS_MISSING")
+    return {"sha256":manifest["sha256"],"resources":len(resources),"url":"https://colombia-al-dia.pages.dev/"+page,
+            "verifiedAt":now_local().isoformat()}
+
 def receipt_state(receipt, sha, known=True):
     if not known:
         return "RECEIPT_UNAVAILABLE"
@@ -189,7 +215,7 @@ def active_or_recent(stage, now):
             return True
     return False
 
-def plan(root, now, previous, mycar_receipt=(None,False), direct=False, cross=False):
+def plan(root, now, previous, mycar_receipt=(None,False), direct=False, cross=False, web_proofs=None):
     current = window(now)
     if not current:
         return None
@@ -218,17 +244,20 @@ def plan(root, now, previous, mycar_receipt=(None,False), direct=False, cross=Fa
             b["instagram"] = state
             if m:
                 b.update(media="APPROVED",editorial="PRODUCED",sha256=m["sha256"])
+                proof=(web_proofs or {}).get(brand)
+                if isinstance(proof,dict) and proof.get("sha256")==m["sha256"] and proof.get("resources")==2+3*n:
+                    b.update(web="VERIFIED",webProof=proof)
                 if state in {"PUBLISHED","PUBLISHED_LINK_PENDING"}:
                     b["instagramId"]=str(receipt["id"])
                     b["instagramUrl"]=receipt.get("permalink") or receipt.get("url")
-                if state=="NOT_SENT" and elapsed >= 120 and brand=="orbiuno":
+                if state=="NOT_SENT" and elapsed >= 120 and brand=="orbiuno" and b["web"]=="VERIFIED":
                     if direct:
                         request("instagram-orbiuno")
                     else:
                         b["instagram"]="AUTHORIZED_FALLBACK_REQUIRED"
-                if state=="NOT_SENT" and elapsed >= 120 and brand=="mycar":
+                if state=="NOT_SENT" and elapsed >= 120 and brand=="mycar" and b["web"]=="VERIFIED":
                     if cross: request("instagram-mycar")
-                if brand=="orbiuno" and 105 <= elapsed < 120 and state=="NOT_SENT":
+                if brand=="orbiuno" and elapsed >= 105 and b["web"]!="VERIFIED" and state=="NOT_SENT":
                     request("verify")
             elif state in {"RECONCILE","PUBLISHED","PUBLISHED_LINK_PENDING"}:
                 b["editorial"]="LOCKED_BY_RECEIPT"
@@ -250,11 +279,24 @@ def plan(root, now, previous, mycar_receipt=(None,False), direct=False, cross=Fa
 def prepare(root, now):
     current=window(now)
     if not current: return None
-    day,slot,_=current
+    day,slot,elapsed=current
     path=root/"editions"/"orchestrator"/f"{day}-{slot}.json"
     previous=read(path) or {}
+    proofs={}
+    if elapsed>=90:
+        for brand in BRANDS:
+            try:
+                m=inspect_media(root,brand,day,slot)
+                if not m: continue
+                old=previous.get("brands",{}).get(brand,{}).get("webProof")
+                if isinstance(old,dict) and old.get("sha256")==m["sha256"] and old.get("resources")==2+3*BRANDS[brand]:
+                    proofs[brand]=old
+                else:
+                    proofs[brand]=verify_web(root,brand,day,slot,m)
+            except (ValueError,OSError,KeyError,TypeError,RuntimeError):
+                print("WEB_UNCONFIRMED",brand,flush=True)
     report=plan(root,now,previous,remote_mycar_receipt(day,slot),
-                direct=os.getenv("ORBIUNO_DIRECT_READY")=="true",cross=bool(os.getenv("MYCAR_ORCHESTRATOR_TOKEN")))
+                direct=os.getenv("ORBIUNO_DIRECT_READY")=="true",cross=bool(os.getenv("MYCAR_ORCHESTRATOR_TOKEN")),web_proofs=proofs)
     proposed=report["actions"]
     report["actions"]=[]
     report["deferred"]={}
@@ -341,9 +383,11 @@ class Tests(unittest.TestCase):
         self.assertNotIn("instagram-orbiuno",r["actions"])
         self.assertIn("verify",r["actions"])
     def test_publish_gate_and_cap(self):
-        self.media("orbiuno")
-        self.assertIn("instagram-orbiuno",plan(self.root,self.at(8),{},direct=True)["actions"])
-        self.assertNotIn("instagram-orbiuno",plan(self.root,self.at(8),{"attempts":{"instagram-orbiuno":3}},direct=True)["actions"])
+        sha=self.media("orbiuno")
+        proofs={"orbiuno":{"sha256":sha,"resources":20}}
+        self.assertNotIn("instagram-orbiuno",plan(self.root,self.at(8),{},direct=True)["actions"])
+        self.assertIn("instagram-orbiuno",plan(self.root,self.at(8),{},direct=True,web_proofs=proofs)["actions"])
+        self.assertNotIn("instagram-orbiuno",plan(self.root,self.at(8),{"attempts":{"instagram-orbiuno":3}},direct=True,web_proofs=proofs)["actions"])
     def test_published_missing_link_no_retry(self):
         sha=self.media("orbiuno")
         save(self.root/"editions/publication-ledger"/f"{self.day}-0800.json",{"orbiuno":{"state":"published","id":"123","sha256":sha}})
@@ -353,7 +397,7 @@ class Tests(unittest.TestCase):
     def test_uncertain_no_retry(self):
         self.media("orbiuno")
         save(self.root/"editions/publication-ledger"/f"{self.day}-0800.json",{"orbiuno":{"state":"publishing"}})
-        self.assertNotIn("instagram-orbiuno",plan(self.root,self.at(8),{},direct=True)["actions"])
+        self.assertNotIn("instagram-orbiuno",plan(self.root,self.at(8),{},direct=True,web_proofs={"orbiuno":{"sha256":inspect_media(self.root,"orbiuno",self.day,"0800")["sha256"],"resources":20}})["actions"])
     def test_brand_independent_and_no_unapproved_promotion(self):
         save(self.root/"editions/research"/f"mycar-{self.day}-0800-ready.json",self.doc("mycar"))
         r=plan(self.root,self.at(7),{})
@@ -363,8 +407,8 @@ class Tests(unittest.TestCase):
         self.media("mycar")
         self.assertNotIn("instagram-mycar",plan(self.root,self.at(8),{},cross=True)["actions"])
     def test_no_credentials_no_send(self):
-        self.media("orbiuno")
-        r=plan(self.root,self.at(8),{})
+        sha=self.media("orbiuno")
+        r=plan(self.root,self.at(8),{},web_proofs={"orbiuno":{"sha256":sha,"resources":20}})
         self.assertEqual(r["brands"]["orbiuno"]["instagram"],"AUTHORIZED_FALLBACK_REQUIRED")
         self.assertNotIn("instagram-orbiuno",r["actions"])
     def test_bad_sha_blocks(self):
