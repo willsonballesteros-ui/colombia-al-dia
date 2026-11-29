@@ -1,11 +1,15 @@
 {
   "edition": "2026-11-29-0800",
   "orbiuno": {
-    "state": "publishing",
+    "state": "published",
     "edition_key": "ORBIUNO-2026-11-29-0800",
     "publisher": "windsor_authorized_fallback",
     "sha256": "63c7415fa8dea39fab74c8cdfd8fb26947aebc4bd2568b932e3c174c3b5fcbf4",
     "web_verified_run": 46266000613,
-    "direct_failed_run": 46266076427
+    "direct_failed_run": 46266076427,
+    "id": "17980259349139858",
+    "confirmed_by": "Windsor Instagram create_video_post",
+    "confirmation": "Published video post (Reel) to Instagram account 17841438062554418. Media id: 17980259349139858.",
+    "permalink_status": "pending_readback"
   }
 }
