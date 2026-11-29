@@ -97,25 +97,45 @@ def source_logo(url,directory,idx):
     from urllib.parse import urlsplit
     h=urlsplit(url).hostname
     if not h or not re.fullmatch(r"[a-z0-9.-]+",h):raise ValueError("Fuente sin dominio")
-    try:
-        res=requests.get("https://www.google.com/s2/favicons",
-            params={"domain":h,"sz":"256"},timeout=20,headers={"User-Agent":"ORBIUNO-media/1.0"})
-    except requests.RequestException:
-        print("SOURCE_ICON_UNAVAILABLE_SHOW_NAME",h,flush=True)
-        return None
-    if res.status_code!=200:
-        # No inventar un logotipo; el nombre del medio queda en texto grande.
-        print("SOURCE_FAVICON_UNAVAILABLE_SHOW_NAME",h,flush=True)
-        return None
-    if len(res.content)<200:return None
-    with Image.open(io.BytesIO(res.content)) as f:
-        f.load()
-        if min(f.size)<16:return None
-        icon=f.convert("RGBA")
-        if min(icon.size)<96:
-            icon=ImageOps.contain(icon,(128,128),method=Image.Resampling.NEAREST)
-        icon.save(directory/f"fuente-{idx+1:02d}.png")
-    return f"fuente-{idx+1:02d}.png"
+    # Identidad verificada en la cabecera oficial de APA News en español.
+    official={
+        "es.apanews.net": (
+            "https://b3017194.assetcdn.net/2.0/3017194/wp-content/uploads/sites/10/2026/08/LOGO-APA-SPANISH.png?lossy=1&strip=1&webp=1",
+            "https://fr.apanews.net/wp-content/uploads/sites/2/2026/07/maincolor-apanews-2.png",
+        ),
+    }
+    candidates=[("https://www.google.com/s2/favicons",{"domain":h,"sz":"256"})]
+    candidates.extend((asset,None) for asset in official.get(h,()))
+    for endpoint,params in candidates:
+        try:
+            with requests.get(endpoint,params=params,timeout=(8,20),stream=True,
+                              allow_redirects=params is not None,
+                              headers={"User-Agent":"ORBIUNO-media/1.0"}) as res:
+                if res.status_code!=200 or not res.headers.get("Content-Type","").lower().startswith("image/"):
+                    continue
+                raw=bytearray()
+                for chunk in res.iter_content(65536):
+                    raw.extend(chunk)
+                    if len(raw)>2_000_000:
+                        raise ValueError("Logo demasiado grande")
+            if len(raw)<200:continue
+            with Image.open(io.BytesIO(raw)) as f:
+                if min(f.size)<16 or f.width*f.height>12_000_000:continue
+                f.load()
+                icon=f.convert("RGBA")
+                if icon.getbbox() is None:continue
+                if min(icon.size)<96:
+                    icon=ImageOps.contain(icon,(128,128),method=Image.Resampling.NEAREST)
+                elif max(icon.size)>512:
+                    icon=ImageOps.contain(icon,(512,512),method=Image.Resampling.LANCZOS)
+                name=f"fuente-{idx+1:02d}.png"
+                icon.save(directory/name)
+                print("SOURCE_LOGO_OK",h,"favicon" if params is not None else "official",flush=True)
+                return name
+        except (requests.RequestException,OSError,ValueError,Image.DecompressionBombError) as exc:
+            print("SOURCE_LOGO_CANDIDATE_FAILED",h,type(exc).__name__,flush=True)
+    print("SOURCE_LOGO_UNAVAILABLE",h,flush=True)
+    return None
 
 def frame(brand,n,credit,logo,number,mode,path,day=DAY,slot=SLOT):
     W,H=1080,1920
