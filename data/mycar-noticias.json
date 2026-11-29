@@ -5,6 +5,82 @@
   "updated_date": "2026-11-29",
   "editions": [
     {
+      "edition_id": "MYCAR-2026-11-29-0800",
+      "date": "2026-11-29",
+      "slot": "08:00",
+      "title": "Dongfeng 008 ofrece seis puestos en Colombia",
+      "video_url": "https://colombia-al-dia.pages.dev/media/2026-11-29/edicion-0800-mycar/MYCAR_2026-11-29_0800_5_NOTICIAS.mp4",
+      "edition_url": "https://colombia-al-dia.pages.dev/mycar-2026-11-29-0800.html",
+      "instagram_url": null,
+      "items": [
+        {
+          "title": "Dongfeng 008 ofrece seis puestos en Colombia",
+          "summary": "La Dongfeng 008 abre su preventa en Colombia con seis puestos y propulsión híbrida de rango extendido.",
+          "source": "El Carro Colombiano",
+          "source_url": "https://www.elcarrocolombiano.com/lanzamientos/dongfeng-008-colombia-precio-ficha-tecnica-equipamiento-6-puestos-rango-extendido/",
+          "image_file_title": "Dongfeng eπ 008 range extended electric crossover SUV 01.jpg",
+          "photo_credit": "Nuo Nuo cars",
+          "photo_license": "CC0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Dongfeng_e%CF%80_008_range_extended_electric_crossover_SUV_01.jpg",
+          "photo_context": "Dongfeng eπ 008 de rango extendido en China en 2024; no es la unidad colombiana.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-11-29/edicion-0800-mycar/mycar-noticia-01.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-11-29/edicion-0800-mycar/foto-mycar-01.jpg"
+        },
+        {
+          "title": "Arcfox y BAIC inauguran vitrina conjunta",
+          "summary": "Arcfox y BAIC abrieron su primera vitrina conjunta en Colombia, con una inversión reportada de 1.300 millones de pesos.",
+          "source": "Autocosmos",
+          "source_url": "https://noticias.autocosmos.com.co/2026/11/27/arcfox-y-baic-abren-su-primera-vitrina-conjunta-en-colombia",
+          "image_file_title": "Arcfox αT5 at Auto Guangzhou 2023 20231126.jpg",
+          "photo_credit": "Tim Wu",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Arcfox_%CE%B1T5_at_Auto_Guangzhou_2023_20231126.jpg",
+          "photo_context": "Arcfox Alpha T5 expuesto en Guangzhou en 2023; no es la nueva vitrina.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-11-29/edicion-0800-mycar/mycar-noticia-02.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-11-29/edicion-0800-mycar/foto-mycar-02.jpg"
+        },
+        {
+          "title": "Porsche Carrera GT vinculado a Schumacher irá a subasta",
+          "summary": "Un Porsche Carrera GT de 2004 vinculado a Michael Schumacher saldrá a subasta en enero de 2027.",
+          "source": "Motor1",
+          "source_url": "https://www.motor1.com/news/817030/michael-schumacher-porsche-carrera-gt",
+          "image_file_title": "Black Porsche Carrera GT (12708581384).jpg",
+          "photo_credit": "Axion23",
+          "photo_license": "CC BY 2.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Black_Porsche_Carrera_GT_(12708581384).jpg",
+          "photo_context": "Otro Porsche Carrera GT negro; no es el chasis de Schumacher.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-11-29/edicion-0800-mycar/mycar-noticia-03.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-11-29/edicion-0800-mycar/foto-mycar-03.jpg"
+        },
+        {
+          "title": "Yamaha RW700 combina scooter y aventura",
+          "summary": "La Yamaha RW700 combina un motor bicilíndrico de 689 centímetros cúbicos y cambio automatizado para su gama 2027.",
+          "source": "El Carro Colombiano",
+          "source_url": "https://www.elcarrocolombiano.com/dos-ruedas/yamaha-rw700-la-comodidad-de-una-scooter-con-el-alma-trail-para-salir-del-asfalto/",
+          "image_file_title": "Yamaha RW700.jpg",
+          "photo_credit": "802xr",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Yamaha_RW700.jpg",
+          "photo_context": "Yamaha RW700 en EICMA 2026, foto del 4 de noviembre.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-11-29/edicion-0800-mycar/mycar-noticia-04.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-11-29/edicion-0800-mycar/foto-mycar-04.jpg"
+        },
+        {
+          "title": "Un Audi e-tron vuelve a circular tras reemplazar su batería",
+          "summary": "Un Audi e-tron Sportback volvió a funcionar tras cambiar su batería, en una reparación que tomó cerca de una semana.",
+          "source": "InsideEVs",
+          "source_url": "https://insideevs.com/news/817033/audi-e-tron-battery-replacement-video",
+          "image_file_title": "2020 Audi e-Tron Sportback S Line 55 Quattro Front.jpg",
+          "photo_credit": "Vauxford",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:2020_Audi_e-Tron_Sportback_S_Line_55_Quattro_Front.jpg",
+          "photo_context": "Audi e-tron Sportback 2020 de referencia; no es la unidad reparada.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-11-29/edicion-0800-mycar/mycar-noticia-05.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-11-29/edicion-0800-mycar/foto-mycar-05.jpg"
+        }
+      ]
+    },
+    {
       "edition_id": "MYCAR-2026-11-28-1800",
       "date": "2026-11-28",
       "slot": "18:00",
