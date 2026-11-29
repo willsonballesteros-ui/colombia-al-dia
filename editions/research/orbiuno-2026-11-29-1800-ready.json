@@ -279,8 +279,7 @@
         "logo": "f6d983b535a44184814b32c3d25c6f77e504afea9a7c55bb4350a39b0adbd5c1"
       },
       "reserveForCategories": [
-        "Viral",
-        "Farándula"
+        "Viral"
       ],
       "order": 3,
       "originalArticleByline": "Redacción ORBIUNO"
@@ -347,8 +346,41 @@
       "reserveForCategories": [
         "Ambiente"
       ]
+    },
+    {
+      "order": 6,
+      "title": "Take That estrena Dreamers en el primer lugar británico",
+      "category": "Farándula",
+      "source": "Official Charts",
+      "url": "https://www.officialcharts.com/charts/albums-chart/20261127/7502/",
+      "summary": "Dreamers, de Take That, entró directamente al primer puesto de la lista británica de álbumes. La clasificación de Official Charts, vigente hasta el tres de diciembre, sitúa a Olivia Rodrigo segunda y a Olivia Dean tercera.",
+      "spoken": "Dreamers, de Take That, entró directamente al primer puesto de la lista británica de álbumes. La clasificación de Official Charts, vigente hasta el tres de diciembre, sitúa a Olivia Rodrigo segunda y a Olivia Dean tercera.",
+      "originalArticleTextEs": "Dreamers, de Take That, entró directamente al primer puesto de la lista británica de álbumes. La clasificación de Official Charts, vigente hasta el tres de diciembre, sitúa a Olivia Rodrigo segunda y a Olivia Dean tercera.\n\nEl listado semanal reúne discos completos y combina compras en vinilo o disco compacto, descargas digitales y reproducciones de audio y video. Para Dreamers es la primera semana registrada en esa tabla. The Art of Loving, el álbum de Olivia Dean, subió una posición y ya acumula sesenta y una semanas en el listado. El cuarto lugar corresponde a The Essential, la recopilación de Michael Jackson, y el quinto a The Great Divide, de Noah Kahan. En la ficha oficial se puede consultar la posición anterior de cada disco, su mejor puesto y cuántas semanas lleva en la clasificación. Son datos del mercado británico.",
+      "originalArticleReviewed": true,
+      "originalArticleByline": "Redacción ORBIUNO",
+      "originalArticleSourceUrls": [
+        "https://www.officialcharts.com/charts/albums-chart/20261127/7502/"
+      ],
+      "corroborationUrls": [],
+      "photoCommonsTitle": "File:Microphone (Shure SM58) (4900485245).jpg",
+      "photoCaption": "Micrófono vocal de archivo. Imagen ilustrativa del sector musical.",
+      "photoMatchReviewed": true,
+      "photoRightsVerified": true,
+      "photoLicense": "CC BY 2.0",
+      "photoAuthor": "Marcel Grieder from Switzerland",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Microphone_(Shure_SM58)_(4900485245).jpg",
+      "photoOriginalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Microphone_%28Shure_SM58%29_%284900485245%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "logoVerified": true,
+      "assetSha256": {
+        "photo": "16dac057a3a8d782cc58ec5e2cc5722bcf00dc86d16de94d13e7b8c6b5c8cf39",
+        "logo": "27b73b1566ad16e9ceb12ed4a1c1de11daadbdf4ba09e94166115c449ca562e5"
+      },
+      "reviewKey": "take-that-album",
+      "reserveForCategories": [
+        "Farándula"
+      ]
     }
   ],
   "notes": "Selección vespertina. Los pies de foto identifican material de archivo. En producción conservar el crédito y la licencia de cada imagen. Publicación a cargo del cierre.",
-  "validatedCategoryReserves": 5
+  "validatedCategoryReserves": 6
 }
