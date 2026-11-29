@@ -201,6 +201,24 @@ def encode_frame(image,audio,out):
         "-vf","format=yuv420p","-c:v","libx264","-preset","veryfast","-crf","25",
         "-r","30","-c:a","aac","-b:a","128k","-movflags","+faststart","-shortest",out)
 
+def verify_layout(story):
+    # Reject a story that cannot fit the approved slide before choosing it.
+    with Image.new("RGB",(1080,1920)) as img:
+        d=ImageDraw.Draw(img)
+        for text,sizes,width,maxlines in (
+            (story["title"],(58,54,50,46,42,38,34),915,3),
+            (story["source"].upper(),(44,40,36,32,28),680,2),
+        ):
+            for size in sizes:
+                try:
+                    lines(d,text,size,width,maxlines)
+                    break
+                except ValueError:
+                    continue
+            else:
+                raise ValueError("Texto no cabe en lámina")
+
+
 def compile_brand(brand,items,reserves=()):
     n_expected=6 if brand=="orbiuno" else 5
     assert len(items)==n_expected
@@ -216,10 +234,11 @@ def compile_brand(brand,items,reserves=()):
                 raise ValueError("Artículo no aprobado")
             if not n["url"].startswith("https://") or n.get("originalArticleSourceUrls")!=[n["url"]]:
                 raise ValueError("Fuente original no aprobada")
+            verify_layout(n)
             credit=photo_and_credit(brand,i,folder,n)
             logo=source_logo(n["url"],folder,i)
             if not logo: raise RuntimeError("Logo de fuente no disponible")
-        except (ValueError, OSError, RuntimeError, KeyError, AssertionError, requests.RequestException) as exc:
+        except (ValueError, OSError, RuntimeError, KeyError, TypeError, AttributeError, AssertionError, requests.RequestException) as exc:
             if getattr(getattr(exc,"response",None),"status_code",None)==429 or "429" in str(exc): raise
             print("CANDIDATE_REJECTED", n.get("url"), type(exc).__name__, str(exc)[:120] if isinstance(exc, ValueError) else "", flush=True)
             continue
@@ -333,7 +352,13 @@ def main():
     assert data["editionDate"]==DAY and data["editionSlot"]==SLOT
     assert data["brand"]==BRAND.upper() and data["editorialApproved"] is True
     assert not (OUT/"qa.json").exists(), "No duplicar la edición"
-    m=compile_brand(BRAND,data["news"],data.get("reserveNews",[]))
+    from tools.editorial.orchestrator import reviewed_pool, history, BRANDS
+    pool=reviewed_pool(data,BRAND,DAY,STAMP,history(ROOT,BRAND,DAY,STAMP))
+    count=BRANDS[BRAND]
+    if len(pool)<count:
+        raise RuntimeError("Reservas editoriales válidas insuficientes; volver a investigar")
+    print("REVIEWED_UNIQUE_POOL",BRAND,len(pool),flush=True)
+    m=compile_brand(BRAND,pool[:count],pool[count:])
     (OUT/"qa.json").write_text(json.dumps({"readyForWebSync":True,"brands":{BRAND:{"video":m["video"],"sha256":m["sha256"],"duration":m["duration"]}}},indent=2)+"\n",encoding="utf-8")
 
 if __name__=="__main__":
