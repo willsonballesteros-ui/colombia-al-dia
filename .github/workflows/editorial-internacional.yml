@@ -8,7 +8,7 @@ on:
       - '.github/workflows/editorial-internacional.yml'
   workflow_dispatch:
   schedule:
-    - cron: '0 12,22 * * *'
+    - cron: '0 11,21 * * *'
 permissions:
   contents: write
 concurrency:
@@ -37,7 +37,7 @@ jobs:
           set -euo pipefail
           day=$(TZ=America/Bogota date +%F)
           hour=$(TZ=America/Bogota date +%H)
-          if (( 10#$hour >= 17 )); then slot=1800; else slot=0800; fi
+          if (( 10#$hour >= 16 )); then slot=1800; else slot=0800; fi
           target="editions/research/$day-$slot-candidates.json"
           test -s dist/global-candidates.json
           python -m json.tool dist/global-candidates.json >/dev/null
