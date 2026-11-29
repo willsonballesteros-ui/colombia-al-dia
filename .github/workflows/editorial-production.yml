@@ -38,7 +38,7 @@ jobs:
           day=$(TZ=America/Bogota date +%F)
           hour=$(TZ=America/Bogota date +%H)
           if (( 10#$hour >= 17 )); then stamp=1800; slot=18:00
-          elif (( 10#$hour >= 7 )); then stamp=0800; slot=08:00
+          elif (( 10#$hour >= 6 )); then stamp=0800; slot=08:00
           else echo 'run=false' >> "$GITHUB_OUTPUT"; exit 0; fi
           printf 'EDITION_DAY=%s\nEDITION_SLOT=%s\nSTAMP=%s\n' "$day" "$slot" "$stamp" >> "$GITHUB_ENV"
           src="media/$day/edicion-$stamp-$NEWS_BRAND"
