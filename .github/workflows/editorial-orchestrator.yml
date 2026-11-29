@@ -22,6 +22,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     env:
+      PYTHONPATH: .
       GH_TOKEN: ${{ github.token }}
       ORBIUNO_DIRECT_READY: ${{ secrets.ORBIUNO_IG_ACCESS_TOKEN != '' && secrets.ORBIUNO_IG_USER_ID != '' }}
       MYCAR_ORCHESTRATOR_TOKEN: ${{ secrets.MYCAR_ORCHESTRATOR_TOKEN }}
