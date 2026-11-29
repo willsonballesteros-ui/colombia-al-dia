@@ -35,6 +35,22 @@ class Tests(unittest.TestCase):
             self.assertIn("Noticia 6",texts)
             self.assertEqual(len(texts),7)
 
+    def test_mycar_replaces_unrenderable_title_and_missing_logo(self):
+        def layout(n):
+            if n["url"].endswith("/0"): raise ValueError("Titular imposible")
+        def logo(url, folder, i):
+            return None if url.endswith("/1") else "logo.png"
+        with tempfile.TemporaryDirectory() as tmp, patch.object(m,"WORK",Path(tmp)), patch.object(m,"verify_layout",side_effect=layout), patch.object(m,"photo_and_credit",return_value={"license":"CC BY","author":"Autor"}), patch.object(m,"source_logo",side_effect=logo), patch.object(m,"run",side_effect=StopRender):
+            with self.assertRaises(StopRender):
+                m.compile_brand("mycar",[story(i) for i in range(5)],[story(5),story(6),story(7)])
+            voice=json.loads((Path(tmp)/"mycar/voice_input.json").read_text())
+            texts=[s["text"] for s in voice["segments"]]
+            self.assertNotIn("Noticia 0",texts)
+            self.assertNotIn("Noticia 1",texts)
+            self.assertIn("Noticia 5",texts)
+            self.assertIn("Noticia 6",texts)
+            self.assertEqual(len(texts),6)
+
     def test_exhaustion_blocks(self):
         with tempfile.TemporaryDirectory() as tmp, patch.object(m,"WORK",Path(tmp)), patch.object(m,"photo_and_credit",side_effect=ValueError("foto fallida")), patch.object(m,"run") as render:
             with self.assertRaisesRegex(RuntimeError,"Reservas"):
