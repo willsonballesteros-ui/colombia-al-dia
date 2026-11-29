@@ -54,9 +54,36 @@ def lines(d,content,sz,maxwidth,maxlines=3):
     if len(res)>maxlines:raise ValueError("Titular no cabe: "+content)
     return res
 
+def reuse_approved_asset(story, kind, output):
+    digest = (story.get("assetSha256") or {}).get(kind, "")
+    if not re.fullmatch(r"[a-f0-9]{64}", digest):
+        return False
+    cached = ROOT / "editorial" / "approved-assets" / (digest + output.suffix)
+    if not cached.is_file():
+        return False
+    data = cached.read_bytes()
+    if hashlib.sha256(data).hexdigest() != digest:
+        raise ValueError("La huella del recurso guardado no coincide")
+    with Image.open(io.BytesIO(data)) as asset:
+        if asset.format != ("JPEG" if kind == "photo" else "PNG"):
+            raise ValueError("Tipo de recurso guardado inesperado")
+        asset.verify()
+    output.write_bytes(data)
+    return True
+
+
 def photo_and_credit(brand,idx,directory,story):
     from urllib.parse import urlsplit
     from scripts.orbiuno_media_assets import decode_image
+    name = f"foto-{idx+1:02d}.jpg"
+    if (story.get("photoRightsVerified") is True and story.get("photoMatchReviewed") is True
+            and all(story.get(k) for k in ("photoAuthor","photoLicense","photoSource","photoCommonsTitle","photoOriginalUrl"))
+            and reuse_approved_asset(story, "photo", directory / name)):
+        return {"file": name, "title": story["photoCommonsTitle"].removeprefix("File:"),
+                "source": story["photoSource"], "license": story["photoLicense"],
+                "author": story["photoAuthor"], "context": story["photoCaption"],
+                "rightsVerified": True, "imageType": "archival_relevant_photo",
+                "originalUrl": story["photoOriginalUrl"], "modified": True}
     alt=story.get("alternatePhoto")
     if alt:
         if alt.get("license")!="Unsplash License" or urlsplit(alt["page"]).hostname!="unsplash.com" or urlsplit(alt["url"]).hostname!="images.unsplash.com":
@@ -225,25 +252,37 @@ def compile_brand(brand,items,reserves=()):
     folder=WORK/brand
     folder.mkdir(parents=True,exist_ok=True)
     creds=[]; logos=[]; selected=[]; seen=set()
-    for n in list(items)+list(reserves):
-        if len(selected)==n_expected: break
-        i=len(selected)
-        if n.get("url") in seen: continue
-        try:
-            if n.get("originalArticleReviewed") is not True or len(n.get("originalArticleTextEs",""))<640:
-                raise ValueError("Artículo no aprobado")
-            if not n["url"].startswith("https://") or n.get("originalArticleSourceUrls")!=[n["url"]]:
-                raise ValueError("Fuente original no aprobada")
-            verify_layout(n)
-            credit=photo_and_credit(brand,i,folder,n)
-            logo=source_logo(n["url"],folder,i)
-            if not logo: raise RuntimeError("Logo de fuente no disponible")
-        except (ValueError, OSError, RuntimeError, KeyError, TypeError, AttributeError, AssertionError, requests.RequestException) as exc:
-            if getattr(getattr(exc,"response",None),"status_code",None)==429 or "429" in str(exc): raise
-            print("CANDIDATE_REJECTED", n.get("url"), type(exc).__name__, str(exc)[:120] if isinstance(exc, ValueError) else "", flush=True)
-            continue
-        n=dict(n,order=i+1);selected.append(n);seen.add(n["url"]);creds.append(credit);logos.append(logo)
-        print("MEDIA_CHECK",brand,i+1,credit["license"],credit["author"],flush=True)
+    reserves = list(reserves)
+    rejected = set()
+    for i, primary in enumerate(items):
+        category = primary.get("category")
+        eligible = [r for r in reserves
+                    if not category or category in r.get("reserveForCategories", [r.get("category")])]
+        eligible.sort(key=lambda r: len(r.get("reserveForCategories", [r.get("category")])))
+        for n in [primary, *eligible]:
+            if not n.get("url") or n["url"] in seen or n["url"] in rejected:
+                continue
+            try:
+                if n.get("originalArticleReviewed") is not True or len(n.get("originalArticleTextEs",""))<640:
+                    raise ValueError("Artículo no aprobado")
+                if not n["url"].startswith("https://") or n.get("originalArticleSourceUrls")!=[n["url"]]:
+                    raise ValueError("Fuente original no aprobada")
+                verify_layout(n)
+                credit=photo_and_credit(brand,i,folder,n)
+                logo = f"fuente-{i+1:02d}.png"
+                if not (n.get("logoVerified") is True and reuse_approved_asset(n, "logo", folder / logo)):
+                    logo=source_logo(n["url"],folder,i)
+                if not logo: raise RuntimeError("Logo de fuente no disponible")
+            except (ValueError, OSError, RuntimeError, KeyError, TypeError, AttributeError, AssertionError, requests.RequestException) as exc:
+                if getattr(getattr(exc,"response",None),"status_code",None)==429 or "429" in str(exc): raise
+                rejected.add(n.get("url"))
+                print("CANDIDATE_REJECTED", n.get("url"), type(exc).__name__, str(exc)[:120] if isinstance(exc, ValueError) else "", flush=True)
+                continue
+            n=dict(n,order=i+1);selected.append(n);seen.add(n["url"]);creds.append(credit);logos.append(logo)
+            print("MEDIA_CHECK",brand,i+1,credit["license"],credit["author"],flush=True)
+            break
+        else:
+            raise RuntimeError(f"Reservas verificadas insuficientes para {category or brand}")
     if len(selected)!=n_expected: raise RuntimeError("Reservas verificadas insuficientes")
     items=selected
     # Sin saludo de ORBIUNO, sin portada resumen; primera lámina es noticia 1.
@@ -358,7 +397,11 @@ def main():
     if len(pool)<count:
         raise RuntimeError("Reservas editoriales válidas insuficientes; volver a investigar")
     print("REVIEWED_UNIQUE_POOL",BRAND,len(pool),flush=True)
-    m=compile_brand(BRAND,pool[:count],pool[count:])
+    eligible = {id(story) for story in pool}
+    primary = [story if id(story) in eligible else {"category": story.get("category") if isinstance(story,dict) else None}
+               for story in data["news"]]
+    reserves = [story for story in data.get("reserveNews",[]) if id(story) in eligible]
+    m=compile_brand(BRAND,primary,reserves)
     (OUT/"qa.json").write_text(json.dumps({"readyForWebSync":True,"brands":{BRAND:{"video":m["video"],"sha256":m["sha256"],"duration":m["duration"]}}},indent=2)+"\n",encoding="utf-8")
 
 if __name__=="__main__":
