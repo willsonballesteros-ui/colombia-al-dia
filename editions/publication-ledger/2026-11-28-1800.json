@@ -1,0 +1,11 @@
+{
+  "edition": "2026-11-28-1800",
+  "orbiuno": {
+    "state": "publishing",
+    "edition_key": "ORBIUNO-2026-11-28-1800",
+    "publisher": "windsor_authorized_fallback",
+    "sha256": "ec2a1de6536a9b93d9633b20c66c85dfde5546df8a506aa1fd3813fa8020c350",
+    "web_verified_run": 46225637812,
+    "direct_failed_run": 46225698458
+  }
+}
