@@ -50,7 +50,7 @@ def now_local():
 
 def window(now):
     minute = now.hour * 60 + now.minute
-    if 360 <= minute < 600:
+    if 360 <= minute < 960:
         return now.date().isoformat(), "0800", minute - 360
     if 960 <= minute < 1440:
         return now.date().isoformat(), "1800", minute - 960
@@ -386,6 +386,7 @@ class Tests(unittest.TestCase):
     def test_schedule(self):
         self.assertIsNone(window(self.at(5,59)))
         self.assertEqual(window(self.at(6)),(self.day,"0800",0))
+        self.assertEqual(window(self.at(15,59)),(self.day,"0800",599))
         self.assertEqual(window(self.at(16)),(self.day,"1800",0))
         self.assertEqual(window(self.at(18))[2],120)
     def test_reserve_dedupe(self):
