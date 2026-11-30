@@ -1,11 +1,14 @@
 {
   "edition": "2026-11-30-0800",
   "orbiuno": {
-    "state": "publishing",
+    "state": "published",
     "edition_key": "ORBIUNO-2026-11-30-0800",
     "publisher": "windsor_authorized_fallback",
     "sha256": "021a541b032636af21ef0e05941876229125f4d7730b6ebfe4ede2412c59c69e",
     "qa_run": 46455081901,
-    "prior_direct_run": 46452941244
+    "prior_direct_run": 46452941244,
+    "id": "17990837579887870",
+    "confirmed_by": "Windsor Instagram create_video_post",
+    "permalink_status": "pending_readback"
   }
 }
