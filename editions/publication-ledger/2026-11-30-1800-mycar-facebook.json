@@ -2,8 +2,12 @@
   "edition": "MYCAR-2026-11-30-1800",
   "platform": "facebook",
   "account": "100141169648736",
-  "state": "publishing",
+  "state": "published",
   "publisher": "windsor_authorized",
   "sha256": "4ead95efd04db7fb1472461f108511d0f7527841e02630769b85e30ef48ca580",
-  "web_verified_run": 46539704859
+  "web_verified_run": 46539704859,
+  "video_id": "4567521013508285",
+  "post_id": "100141169648736_1167783269544216",
+  "confirmed_by": "Windsor Facebook create_reel",
+  "permalink_status": "pending_readback"
 }
