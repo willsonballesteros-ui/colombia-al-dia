@@ -1,0 +1,89 @@
+{
+  "brand": "mycar",
+  "edition": "2026-11-30",
+  "slot": "08:00",
+  "newsCount": 5,
+  "video": "MYCAR_2026-11-30_0800_5_NOTICIAS.mp4",
+  "duration": 38.289229,
+  "sha256": "4d2266ab938d3c41f9a65317ac05520ceba65a263ca0ecc99a9cbf5c2d63dd08",
+  "photoCredits": [
+    {
+      "file": "foto-01.jpg",
+      "title": "2022 Genesis GV80.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:2022_Genesis_GV80.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Calreyn88",
+      "context": "Genesis GV80 de 2022, fotografía de archivo; no es una unidad identificada en la campaña.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/36/2022_Genesis_GV80.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-02.jpg",
+      "title": "2024 Toyota Highlander LE AWD in Magnetic Gray Met., front left.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:2024_Toyota_Highlander_LE_AWD_in_Magnetic_Gray_Met.,_front_left.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Mr.choppers",
+      "context": "Highlander de 2024, referencia de la familia; no muestra el futuro 9X.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0e/2024_Toyota_Highlander_LE_AWD_in_Magnetic_Gray_Met.%2C_front_left.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-03.jpg",
+      "title": "1970 Porsche 917K Gulf.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:1970_Porsche_917K_Gulf.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MrWalkr",
+      "context": "Porsche 917K fotografiado en Hampton Court en 2021; no se acredita que sea el chasis subastado.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/83/1970_Porsche_917K_Gulf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-04.jpg",
+      "title": "Volkswagen Jetta GLI 40th Anniversary Edition (2024) (53623916911).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Jetta_GLI_40th_Anniversary_Edition_(2024)_(53623916911).jpg",
+      "license": "CC BY 2.0",
+      "author": "Charles from Port Chester, New York",
+      "context": "Volkswagen Jetta GLI de 2024, imagen de archivo.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/12/Volkswagen_Jetta_GLI_40th_Anniversary_Edition_%282024%29_%2853623916911%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-05.jpg",
+      "title": "Koenigsegg Regera.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Koenigsegg_Regera.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MrWalkr",
+      "context": "Koenigsegg Regera de archivo, no corresponde al automóvil sometido a la prueba.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Koenigsegg_Regera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    }
+  ],
+  "voice": "es-CO-SalomeNeural",
+  "voiceSpeed": 1.25,
+  "sourceUrls": [
+    "https://www.motor1.com/news/817196/genesis-gv80-recall-suspension/",
+    "https://www.motor1.com/news/817141/toyota-highlander-9x-erev-china/",
+    "https://www.motor1.com/news/817153/porsche-917-steve-mcqueen-auction/",
+    "https://www.motor1.com/news/817171/volkswagen-us-lineup-reset-jetta/",
+    "https://www.motor1.com/news/817182/koenigsegg-regera-durability-test/"
+  ],
+  "imagesCount": 5,
+  "logosCount": 5,
+  "sourceLabelsCount": 5,
+  "audioSegments": 6,
+  "openingSpeech": false,
+  "openingCover": false,
+  "fullNewsAudioFiles": 5,
+  "published": false,
+  "qa": "media_licenses_and_render_verified"
+}
