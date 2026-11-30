@@ -5,6 +5,82 @@
   "updated_date": "2026-11-30",
   "editions": [
     {
+      "edition_id": "MYCAR-2026-11-30-1800",
+      "date": "2026-11-30",
+      "slot": "18:00",
+      "title": "Acura pausa el Integra manual A-Spec",
+      "video_url": "https://colombia-al-dia.pages.dev/media/2026-11-30/edicion-1800-mycar/MYCAR_2026-11-30_1800_5_NOTICIAS.mp4",
+      "edition_url": "https://colombia-al-dia.pages.dev/mycar-2026-11-30-1800.html",
+      "instagram_url": null,
+      "items": [
+        {
+          "title": "Acura pausa el Integra manual A-Spec",
+          "summary": "Acura suspende temporalmente el Integra A-Spec manual para 2027, pero conserva la transmisión en el Type S.",
+          "source": "Motor1",
+          "source_url": "https://www.motor1.com/news/817280/acura-pauses-integra-aspec-manual/",
+          "image_file_title": "Acura Integra A-Spec (2023) (53489751701).jpg",
+          "photo_credit": "Charles from Port Chester, New York",
+          "photo_license": "CC BY 2.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Acura_Integra_A-Spec_(2023)_(53489751701).jpg",
+          "photo_context": "Integra A-Spec 2023 de archivo, no es la versión 2027.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-11-30/edicion-1800-mycar/mycar-noticia-01.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-11-30/edicion-1800-mycar/foto-mycar-01.jpg"
+        },
+        {
+          "title": "Toyota lleva el Camry estadounidense a Japón",
+          "summary": "El Camry fabricado en Kentucky regresa al mercado japonés con dirección a la derecha y motorización híbrida.",
+          "source": "Carscoops",
+          "source_url": "https://www.carscoops.com/2330406/toyota-camry-in-japan-cheaper-than-america/",
+          "image_file_title": "2025 Toyota Camry Hybrid LE in Celestial Silver Metallic, front left.jpg",
+          "photo_credit": "Mr.choppers",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:2025_Toyota_Camry_Hybrid_LE_in_Celestial_Silver_Metallic,_front_left.jpg",
+          "photo_context": "Camry híbrido de 2025 de archivo; no es la variante japonesa.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-11-30/edicion-1800-mycar/mycar-noticia-02.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-11-30/edicion-1800-mycar/foto-mycar-02.jpg"
+        },
+        {
+          "title": "Kia EV3 recibe reconocimiento por su relación valor-precio",
+          "summary": "Motor1 eligió al Kia EV3 como su mejor propuesta de valor de 2026, destacando el equipamiento de serie.",
+          "source": "Motor1",
+          "source_url": "https://www.motor1.com/news/817085/motor1-best-value-2026-kia-ev3/",
+          "image_file_title": "Kia EV3 - 01.jpg",
+          "photo_credit": "Y.Leclercq",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Kia_EV3_-_01.jpg",
+          "photo_context": "Kia EV3 de archivo; no corresponde a la unidad evaluada.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-11-30/edicion-1800-mycar/mycar-noticia-03.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-11-30/edicion-1800-mycar/foto-mycar-03.jpg"
+        },
+        {
+          "title": "Kia prepara una renovación del EV5",
+          "summary": "El EV5 eléctrico de Kia prepara cambios de estilo e interior, según imágenes de una variante GT Line en pruebas.",
+          "source": "Electrek",
+          "source_url": "https://electrek.co/2026/11/30/kia-overhauling-ev5-new-style-high-tech-interior/",
+          "image_file_title": "2024 Kia EV5 EV in Sky Blue, front right.jpg",
+          "photo_credit": "Ethan Llamas",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:2024_Kia_EV5_EV_in_Sky_Blue,_front_right.jpg",
+          "photo_context": "Kia EV5 2024 de archivo; no muestra el prototipo renovado.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-11-30/edicion-1800-mycar/mycar-noticia-04.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-11-30/edicion-1800-mycar/foto-mycar-04.jpg"
+        },
+        {
+          "title": "Jeep presenta un Avenger inspirado en Marvel",
+          "summary": "Jeep anuncia en Brasil una serie Marvel de 400 unidades del Avenger, con pedidos desde el primero de diciembre.",
+          "source": "Carscoops",
+          "source_url": "https://www.carscoops.com/2331379/jeep-avenger-marvel-special-edition-brazil/",
+          "image_file_title": "Jeep Avenger.jpg",
+          "photo_credit": "Bene Riobó",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Jeep_Avenger.jpg",
+          "photo_context": "Jeep Avenger de archivo; no corresponde a la edición Marvel.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-11-30/edicion-1800-mycar/mycar-noticia-05.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-11-30/edicion-1800-mycar/foto-mycar-05.jpg"
+        }
+      ]
+    },
+    {
       "edition_id": "MYCAR-2026-11-30-0800",
       "date": "2026-11-30",
       "slot": "08:00",
