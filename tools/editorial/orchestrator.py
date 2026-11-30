@@ -222,7 +222,7 @@ def plan(root, now, previous, mycar_receipt=(None,False), direct=False, cross=Fa
     day, slot, elapsed = current
     attempts = dict(previous.get("attempts", {}))
     result = {"date":day,"slot":slot,"observedAt":now.isoformat(),"attempts":attempts,
-              "brands":{},"actions":[],"sourceCount":0,"sourcesWithCandidates":0}
+              "brands":{},"actions":[],"recoveryRequests":[],"sourceCount":0,"sourcesWithCandidates":0}
     candidates = read(root/"editions"/"research"/f"{day}-{slot}-candidates.json")
     if isinstance(candidates, dict):
         result["sourceCount"] = candidates.get("sourcesAttempted",0)
@@ -274,6 +274,25 @@ def plan(root, now, previous, mycar_receipt=(None,False), direct=False, cross=Fa
                 b["instagram"]="EXTERNAL_SCHEDULE_UNVERIFIED"
         except (ValueError, OSError, KeyError, TypeError, AttributeError):
             b["editorial"]="INPUT_INVALID"
+    # Actionable durable handoff for the authorized editorial/connector task.
+    # GitHub cannot execute that task itself; never pretend a request is completion.
+    for brand, b in result["brands"].items():
+        key=f"{brand}-{day}-{slot}"
+        review=b["editorial"] in {"WAITING_REVIEW","REVIEW_REQUIRED_OR_RESERVES_EXHAUSTED","INPUT_INVALID"}
+        if review and elapsed>=30:
+            result["recoveryRequests"].append({
+                "brand":brand,"stage":"EDITORIAL_REVIEW","state":"OPEN",
+                "candidatePath":f"editions/research/{day}-{slot}-candidates.json",
+                "outputPath":f"editions/research/{key}-ready.json",
+                "minimumReviewed":BRANDS[brand],"reserveTarget":3,
+                "instruction":"Review original articles and licensed photographs; skip rejected candidates, use other sources; never auto-approve RSS."
+            })
+        if b["instagram"] in {"AUTHORIZED_FALLBACK_REQUIRED","RECONCILE","EXTERNAL_SCHEDULE_UNVERIFIED"} and elapsed>=120 and not review:
+            result["recoveryRequests"].append({
+                "brand":brand,"stage":"PUBLICATION_RECONCILIATION","state":"OPEN",
+                "reason":b["instagram"],
+                "instruction":"Check actual account, receipts, web QA and exclusive reservation; use only authorized publisher; never retry uncertain POST."
+            })
     return result
 
 def prepare(root, now):
@@ -410,6 +429,18 @@ class Tests(unittest.TestCase):
         sha=self.media("orbiuno")
         r=plan(self.root,self.at(8),{},web_proofs={"orbiuno":{"sha256":sha,"resources":20}})
         self.assertEqual(r["brands"]["orbiuno"]["instagram"],"AUTHORIZED_FALLBACK_REQUIRED")
+        self.assertNotIn("instagram-orbiuno",r["actions"])
+    def test_review_handoff_is_actionable_and_independent(self):
+        save(self.root/"editions/research"/f"mycar-{self.day}-0800-ready.json",self.doc("mycar"))
+        r=plan(self.root,self.at(8),{})
+        requests=[x for x in r["recoveryRequests"] if x["stage"]=="EDITORIAL_REVIEW"]
+        self.assertEqual([x["brand"] for x in requests],["orbiuno"])
+        self.assertEqual(requests[0]["outputPath"],f"editions/research/orbiuno-{self.day}-0800-ready.json")
+        self.assertIn("production",r["actions"])
+    def test_fallback_handoff_does_not_send(self):
+        sha=self.media("orbiuno")
+        r=plan(self.root,self.at(8),{},web_proofs={"orbiuno":{"sha256":sha,"resources":20}})
+        self.assertTrue(any(x["brand"]=="orbiuno" and x["stage"]=="PUBLICATION_RECONCILIATION" for x in r["recoveryRequests"]))
         self.assertNotIn("instagram-orbiuno",r["actions"])
     def test_bad_sha_blocks(self):
         self.media("orbiuno")
