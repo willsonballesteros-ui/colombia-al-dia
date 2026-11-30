@@ -1,0 +1,1509 @@
+{
+  "generatedAt": "2026-11-30T11:52:15.638151+00:00",
+  "method": "Recency and feed position proxy; no measured views or country quota",
+  "publicationAuthorized": false,
+  "sourcesAttempted": 95,
+  "sourcesWithCurrentCandidates": 24,
+  "sourceResults": [
+    {
+      "source": "AP",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Reuters",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "AFP",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "EFE",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "DPA",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Bloomberg",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Xinhua",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "TASS",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "BBC",
+      "count": 31,
+      "errors": []
+    },
+    {
+      "source": "CNN",
+      "count": 0,
+      "errors": [
+        "ValueError",
+        "URLError"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "count": 25,
+      "errors": []
+    },
+    {
+      "source": "France 24",
+      "count": 24,
+      "errors": []
+    },
+    {
+      "source": "DW",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "The New York Times",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "The Guardian",
+      "count": 39,
+      "errors": []
+    },
+    {
+      "source": "Financial Times",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "The Wall Street Journal",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "El País",
+      "count": 39,
+      "errors": []
+    },
+    {
+      "source": "El Tiempo",
+      "count": 76,
+      "errors": [
+        "ParseError"
+      ]
+    },
+    {
+      "source": "El Espectador",
+      "count": 10,
+      "errors": []
+    },
+    {
+      "source": "La República",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Portafolio",
+      "count": 0,
+      "errors": [
+        "ParseError"
+      ]
+    },
+    {
+      "source": "Caracol Radio",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Noticias Caracol",
+      "count": 32,
+      "errors": [
+        "ParseError"
+      ]
+    },
+    {
+      "source": "Noticias RCN",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Semana",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "El Colombiano",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "El Heraldo",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Vanguardia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "El País Cali",
+      "count": 0,
+      "errors": [
+        "ValueError"
+      ]
+    },
+    {
+      "source": "El Universal Cartagena",
+      "count": 0,
+      "errors": [
+        "ValueError"
+      ]
+    },
+    {
+      "source": "Cambio Colombia",
+      "count": 19,
+      "errors": []
+    },
+    {
+      "source": "La Silla Vacía",
+      "count": 10,
+      "errors": []
+    },
+    {
+      "source": "Colombiacheck",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Vorágine",
+      "count": 0,
+      "errors": [
+        "TimeoutError"
+      ]
+    },
+    {
+      "source": "Forbes Colombia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Valora Analitik",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Infobae Colombia",
+      "count": 40,
+      "errors": []
+    },
+    {
+      "source": "Radio Nacional de Colombia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "RTVC Noticias",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Canal Capital",
+      "count": 3,
+      "errors": []
+    },
+    {
+      "source": "DANE",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Banco de la República",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "MinCiencias",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Ministerio de Educación",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Ministerio de Salud",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Ministerio de Ambiente",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "ProColombia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Parques Nacionales",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "IDEAM",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Instituto Humboldt",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "UNGRD",
+      "count": 0,
+      "errors": [
+        "TimeoutError"
+      ]
+    },
+    {
+      "source": "NASA",
+      "count": 8,
+      "errors": []
+    },
+    {
+      "source": "Agencia Espacial Europea",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "NOAA",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Noticias ONU",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "OMS",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "UNESCO",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "UNICEF",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "PNUD",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Nature",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Science",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Scientific American",
+      "count": 3,
+      "errors": []
+    },
+    {
+      "source": "National Geographic",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "The Conversation",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "MIT News",
+      "count": 1,
+      "errors": []
+    },
+    {
+      "source": "CSIC",
+      "count": 0,
+      "errors": [
+        "URLError"
+      ]
+    },
+    {
+      "source": "World Resources Institute",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "FIFA",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Comité Olímpico Internacional",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Unión Ciclista Internacional",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "ESPN Deportes",
+      "count": 0,
+      "errors": [
+        "ValueError"
+      ]
+    },
+    {
+      "source": "Variety",
+      "count": 20,
+      "errors": []
+    },
+    {
+      "source": "Billboard",
+      "count": 20,
+      "errors": []
+    },
+    {
+      "source": "Euronews",
+      "count": 40,
+      "errors": []
+    },
+    {
+      "source": "NPR",
+      "count": 20,
+      "errors": []
+    },
+    {
+      "source": "PBS News",
+      "count": 20,
+      "errors": []
+    },
+    {
+      "source": "The Economist",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Nikkei Asia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "ABC News Australia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Motor1",
+      "count": 12,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "InsideEVs",
+      "count": 3,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Electrek",
+      "count": 9,
+      "errors": []
+    },
+    {
+      "source": "Autocar",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Car and Driver",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Carscoops",
+      "count": 23,
+      "errors": []
+    },
+    {
+      "source": "Auto Express",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "El Carro Colombiano",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Autocosmos México",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Autocosmos Colombia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Stellantis Media",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Toyota Global",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Nissan Global",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "BMW PressClub",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Hyundai News",
+      "count": 0,
+      "errors": []
+    }
+  ],
+  "orbiuno": {
+    "target": 6,
+    "candidates": [
+      {
+        "title": "¿Quién es Alberto Núñez Feijóo, el líder de la derecha que ganó las elecciones en España?",
+        "url": "https://www.noticiascaracol.com/mundo/quien-es-alberto-nunez-feijoo-el-lider-de-la-derecha-que-gano-las-elecciones-en-espana-cb20",
+        "source": "Noticias Caracol",
+        "publishedAt": "2026-11-30T11:51:15+00:00",
+        "ageHours": 0.02,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 99.95,
+        "rank": 1,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Europa Cinemas Honors Valerio Carocci, Head of Rome’s Cinema America Collective, With Entrepreneur of the Year Award",
+        "url": "https://variety.com/2026/film/global/europa-cinemas-valerio-carocci-rome-cinema-america-1236960731",
+        "source": "Variety",
+        "publishedAt": "2026-11-30T11:02:12+00:00",
+        "ageHours": 0.83,
+        "position": 1,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 93.96,
+        "rank": 2,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Cate Blanchett, Olivia Colman and Kate Winslet Among Actors Urging U.K. Government to Tackle ‘Malicious’ AI Deepfakes",
+        "url": "https://variety.com/2026/film/news/cate-blanchett-olivia-colman-kate-winslet-uk-ai-deepfakes-1236960721",
+        "source": "Variety",
+        "publishedAt": "2026-11-30T10:33:17+00:00",
+        "ageHours": 1.32,
+        "position": 2,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 89.91,
+        "rank": 3,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Ellos son los cinco ganadores de Titanes Caracol 2026: las historias que transforman vidas",
+        "url": "https://www.noticiascaracol.com/colombia/ellos-son-los-cinco-ganadores-de-titanes-caracol-2026-las-historias-que-transforman-vidas-rg10",
+        "source": "Noticias Caracol",
+        "publishedAt": "2026-11-30T04:30:00+00:00",
+        "ageHours": 7.37,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 85.46,
+        "rank": 4,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Luis Amaranto Perea; \"no estoy contento, pero prefiero ganar así, que perder jugando bien\"",
+        "url": "https://www.noticiascaracol.com/golcaracol/futbol-colombiano/luis-amaranto-perea-no-estoy-contento-pero-prefiero-ganar-asi-que-perder-jugando-bien-rg10",
+        "source": "Noticias Caracol",
+        "publishedAt": "2026-11-30T03:06:37+00:00",
+        "ageHours": 8.76,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 83.18,
+        "rank": 5,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "How likely are Manchester United to be relegated from the Premier League?",
+        "url": "https://www.aljazeera.com/sports/2026/11/30/how-likely-are-manchester-united-to-be-relegated-premier-league?traffic_source=rss",
+        "source": "Al Jazeera",
+        "publishedAt": "2026-11-30T09:34:31+00:00",
+        "ageHours": 2.3,
+        "position": 7,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 80.39,
+        "rank": 6,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Comentario en Pedro Sánchez dimite como secretario general del PSOE tras derrota electoral en España por Usuario",
+        "url": "https://www.elespectador.com/mundo/europa/pedro-sanchez-dimite-como-secretario-general-del-psoe-tras-derrota-electoral-en-espana",
+        "source": "El Espectador",
+        "publishedAt": "2026-11-30T11:51:32+00:00",
+        "ageHours": 0.01,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 79.98,
+        "rank": 7,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "El presidente de Israel recibió las credenciales diplomáticas de la nueva embajadora de Abelardo de la Espriella en ese país, Tania Gilinski",
+        "url": "https://www.infobae.com/colombia/2026/11/30/el-presidente-de-israel-recibio-las-credenciales-diplomaticas-de-la-nueva-embajadora-de-abelardo-de-la-espriella-en-ese-pais-tania-gilinski",
+        "source": "Infobae Colombia",
+        "publishedAt": "2026-11-30T11:33:28+00:00",
+        "ageHours": 0.31,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 79.29,
+        "rank": 8,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "‘You Can See Everything’ Becomes Highest-Grossing Doc of All Time in India",
+        "url": "https://variety.com/2026/film/news/you-can-see-everything-india-biggest-doc-of-all-time-1236960750",
+        "source": "Variety",
+        "publishedAt": "2026-11-30T11:33:02+00:00",
+        "ageHours": 0.32,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 79.27,
+        "rank": 9,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "What was the Arsenal vs Man City handball controversy in the Premier League?",
+        "url": "https://www.aljazeera.com/sports/2026/11/30/what-was-the-arsenal-vs-man-city-handball-controversy-in-the-premier-league?traffic_source=rss",
+        "source": "Al Jazeera",
+        "publishedAt": "2026-11-30T09:23:59+00:00",
+        "ageHours": 2.47,
+        "position": 8,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 79.24,
+        "rank": 10,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Pedro Sánchez dimite como líder del PSOE y no será diputado tras la derrota electoral en España",
+        "url": "https://www.france24.com/es/europa/20261130-pedro-s%C3%A1nchez-dimite-como-l%C3%ADder-del-psoe-y-no-ser%C3%A1-diputado-tras-la-derrota-electoral-en-espa%C3%B1a",
+        "source": "France 24",
+        "publishedAt": "2026-11-30T11:26:58+00:00",
+        "ageHours": 0.42,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 79.05,
+        "rank": 11,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "La nave Shenzhou-23 vuelve con el primer astronauta paquistaní a bordo",
+        "url": "https://es.euronews.com/2026/11/30/nave-shenzhou-23-vuelve-primer-astronauta-paquistani-bordo",
+        "source": "Euronews",
+        "publishedAt": "2026-11-30T11:16:22+00:00",
+        "ageHours": 0.6,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 78.64,
+        "rank": 12,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "The winners and losers in Spain's election",
+        "url": "https://www.bbc.co.uk/news/articles/cxr5g4lyp94no?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "publishedAt": "2026-11-30T10:07:17+00:00",
+        "ageHours": 1.75,
+        "position": 12,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 78.49,
+        "rank": 13,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Record-breaking dos Santos, Russell named World Athletes of the Year",
+        "url": "https://www.aljazeera.com/sports/2026/11/30/record-breaking-dos-santos-russell-named-world-athletes-of-the-year?traffic_source=rss",
+        "source": "Al Jazeera",
+        "publishedAt": "2026-11-30T09:20:14+00:00",
+        "ageHours": 2.53,
+        "position": 9,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 78.43,
+        "rank": 14,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Houthis say ‘peace’ proposal sent to Oman for mediation with Saudis",
+        "url": "https://www.aljazeera.com/news/2026/11/30/houthis-say-peace-proposal-sent-to-oman-for-mediation-with-saudis?traffic_source=rss",
+        "source": "Al Jazeera",
+        "publishedAt": "2026-11-30T11:07:01+00:00",
+        "ageHours": 0.75,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 78.31,
+        "rank": 15,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Genesis Recalls 188 GV80 SUVs Over A Serious Suspension Risk",
+        "url": "https://www.motor1.com/news/817196/genesis-gv80-recall-suspension",
+        "source": "Motor1",
+        "publishedAt": "2026-11-30T11:05:59+00:00",
+        "ageHours": 0.77,
+        "position": 0,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 78.26,
+        "rank": 16,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Sánchez dimite como secretario general del PSOE tras la derrota electoral del 29-N y anuncia que no recogerá su acta de diputado",
+        "url": "https://elpais.com/espana/elecciones-generales/2026-11-30/sanchez-dimite-como-secretario-general-del-psoe-tras-la-derrota-electoral-del-29-n.html",
+        "source": "El País",
+        "publishedAt": "2026-11-30T11:00:33+00:00",
+        "ageHours": 0.86,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 78.06,
+        "rank": 17,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "It’s been a historically quiet Atlantic hurricane season. What gives?",
+        "url": "https://www.scientificamerican.com/article/its-been-a-historically-quiet-atlantic-hurricane-season-what-gives",
+        "source": "Scientific American",
+        "publishedAt": "2026-11-30T11:00:00+00:00",
+        "ageHours": 0.87,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 78.04,
+        "rank": 18,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Pedro Sánchez dimite como secretario general de los socialistas españoles tras la derrota electoral",
+        "url": "https://www.eltiempo.com/mundo/europa/pedro-sanchez-dimite-como-secretario-general-de-los-socialistas-espanoles-tras-la-derrota-electoral-3605457",
+        "source": "El Tiempo",
+        "publishedAt": "2026-11-30T10:45:05+00:00",
+        "ageHours": 1.12,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 77.49,
+        "rank": 19,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Santiago Abascal, líder de Vox, el gran ganador de las elecciones en España",
+        "url": "https://www.france24.com/es/video/20261130-santiago-abascal-l%C3%ADder-de-vox-el-gran-ganador-de-las-elecciones-en-espa%C3%B1a",
+        "source": "France 24",
+        "publishedAt": "2026-11-30T03:21:02+00:00",
+        "ageHours": 8.52,
+        "position": 2,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 76.42,
+        "rank": 20,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "La otra cara del ahorro en MinIgualdad: radiografía de los 7.800 millones en gastos de la liquidación",
+        "url": "https://cambiocolombia.com/poder/articulo/2026/11/liquidacion-ministerio-igualdad-austeridad-gastos-contratacion-publica",
+        "source": "Cambio Colombia",
+        "publishedAt": "2026-11-30T10:00:00+00:00",
+        "ageHours": 1.87,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 75.88,
+        "rank": 21,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Could today's AI data centers become tomorrow's abandoned eyesores?",
+        "url": "https://www.npr.org/2026/11/30/nx-s1-6022346/ai-data-centers-bankrupt",
+        "source": "NPR",
+        "publishedAt": "2026-11-30T10:00:00+00:00",
+        "ageHours": 1.87,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 75.88,
+        "rank": 22,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Democrats won big in Texas. Could they loosen the state's strict bans on abortion?",
+        "url": "https://www.npr.org/2026/11/30/nx-s1-6039272/democrats-texas-midterm-abortion-ban-gina-hinojosa-nathan-johnson",
+        "source": "NPR",
+        "publishedAt": "2026-11-30T10:00:00+00:00",
+        "ageHours": 1.87,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 75.88,
+        "rank": 23,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Resultados de las elecciones generales 29N, en directo | El PSOE convoca este fin de semana al comité federal para que apruebe la gestora que dirigirá al partido",
+        "url": "https://elpais.com/espana/elecciones-generales/2026-11-30/resultados-y-reacciones-tras-las-elecciones-generales-29n-en-directo.html",
+        "source": "El País",
+        "publishedAt": "2026-11-30T11:47:26+00:00",
+        "ageHours": 0.08,
+        "position": 1,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 75.65,
+        "rank": 24,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Comentario en La ralentización económica por Nelson",
+        "url": "https://www.elespectador.com/opinion/columnistas/salomon-kalmanovitz/la-ralentizacion-economica",
+        "source": "El Espectador",
+        "publishedAt": "2026-11-30T11:47:18+00:00",
+        "ageHours": 0.08,
+        "position": 1,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 75.65,
+        "rank": 25,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Toyota Teases Range-Extender Highlander Packed With Chinese Tech",
+        "url": "https://www.carscoops.com/2330475/toyota-highlander-9x",
+        "source": "Carscoops",
+        "publishedAt": "2026-11-30T09:50:14+00:00",
+        "ageHours": 2.03,
+        "position": 0,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 75.54,
+        "rank": 26,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Opinión | Subsidiar más para mover a menos pasajeros: la realidad de los buses azules",
+        "url": "https://www.eltiempo.com/bogota/opinion-subsidiar-mas-para-mover-a-menos-pasajeros-la-realidad-de-los-buses-azules-3605380",
+        "source": "El Tiempo",
+        "publishedAt": "2026-11-30T09:40:00+00:00",
+        "ageHours": 2.2,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 75.18,
+        "rank": 27,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Pronóstico del clima en Cartagena de Indias este 30 de noviembre: temperatura, lluvias y viento",
+        "url": "https://www.infobae.com/colombia/2026/11/30/pronostico-del-clima-en-cartagena-de-indias-este-30-de-noviembre-temperatura-lluvias-y-viento",
+        "source": "Infobae Colombia",
+        "publishedAt": "2026-11-30T11:32:55+00:00",
+        "ageHours": 0.32,
+        "position": 1,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 75.1,
+        "rank": 28,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Movilidad en Cali: la avenida Cañasgordas entra en su recta final con el 79 % de avance y nuevos tramos ya en servicio",
+        "url": "https://www.eltiempo.com/colombia/cali/movilidad-en-cali-la-avenida-canasgordas-entra-en-su-recta-final-con-el-79-de-avance-y-nuevos-tramos-ya-en-servicio-3605368",
+        "source": "El Tiempo",
+        "publishedAt": "2026-11-29T21:16:25+00:00",
+        "ageHours": 14.6,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 74.93,
+        "rank": 29,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "El PP gana las elecciones en España y podría gobernar con mayoría absoluta con el apoyo de Vox",
+        "url": "https://www.noticiascaracol.com/mundo/elecciones-en-espana-el-pp-ganaria-la-mayoria-y-podria-gobernar-con-el-apoyo-de-vox-cb20",
+        "source": "Noticias Caracol",
+        "publishedAt": "2026-11-29T20:37:56+00:00",
+        "ageHours": 15.24,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 74.15,
+        "rank": 30,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      }
+    ]
+  },
+  "mycar": {
+    "target": 5,
+    "candidates": [
+      {
+        "title": "Genesis Recalls 188 GV80 SUVs Over A Serious Suspension Risk",
+        "url": "https://www.motor1.com/news/817196/genesis-gv80-recall-suspension",
+        "source": "Motor1",
+        "publishedAt": "2026-11-30T11:05:59+00:00",
+        "ageHours": 0.77,
+        "position": 0,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 78.26,
+        "rank": 1,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Toyota Teases Range-Extender Highlander Packed With Chinese Tech",
+        "url": "https://www.carscoops.com/2330475/toyota-highlander-9x",
+        "source": "Carscoops",
+        "publishedAt": "2026-11-30T09:50:14+00:00",
+        "ageHours": 2.03,
+        "position": 0,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 75.54,
+        "rank": 2,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "YouTuber Destroys A $3.2 Million Koenigsegg Regera With Owner's Blessing",
+        "url": "https://www.motor1.com/news/817182/koenigsegg-regera-durability-test",
+        "source": "Motor1",
+        "publishedAt": "2026-11-30T10:29:52+00:00",
+        "ageHours": 1.37,
+        "position": 1,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 72.78,
+        "rank": 3,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Volkswagen Has Big Plans For America, But The Jetta Could Be Axed",
+        "url": "https://www.motor1.com/news/817171/volkswagen-us-lineup-reset-jetta",
+        "source": "Motor1",
+        "publishedAt": "2026-11-30T09:44:37+00:00",
+        "ageHours": 2.13,
+        "position": 2,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 68.19,
+        "rank": 4,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Watch A Live Hand Grenade Detonate Under This GAC SUV",
+        "url": "https://www.motor1.com/news/817166/gac-danxia-battery-grenade-test",
+        "source": "Motor1",
+        "publishedAt": "2026-11-30T09:03:25+00:00",
+        "ageHours": 2.81,
+        "position": 3,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 64.55,
+        "rank": 5,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Steve McQueen's Porsche 917K Gulf Racer Is Heading To Auction In 2027",
+        "url": "https://www.motor1.com/news/817153/porsche-917-steve-mcqueen-auction",
+        "source": "Motor1",
+        "publishedAt": "2026-11-30T08:12:51+00:00",
+        "ageHours": 3.66,
+        "position": 4,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 61.11,
+        "rank": 6,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "EU Freezes Tougher Plug-In Hybrid Emissions Rules Until 2030",
+        "url": "https://www.motor1.com/news/817149/eu-plug-in-hybrid-co2",
+        "source": "Motor1",
+        "publishedAt": "2026-11-30T07:26:35+00:00",
+        "ageHours": 4.43,
+        "position": 5,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 58.23,
+        "rank": 7,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Toyota Highlander 9X Is Coming In 2027 As The Brand’s First Range-Extended EV",
+        "url": "https://www.motor1.com/news/817141/toyota-highlander-9x-erev-china",
+        "source": "Motor1",
+        "publishedAt": "2026-11-30T06:50:24+00:00",
+        "ageHours": 5.03,
+        "position": 6,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 55.96,
+        "rank": 8,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "A Chinese Hybrid Just Towed A Boeing 747 On Two Wheels",
+        "url": "https://www.carscoops.com/2327651/denza-bao-5-uk-tow-test",
+        "source": "Carscoops",
+        "publishedAt": "2026-11-29T23:00:00+00:00",
+        "ageHours": 12.87,
+        "position": 1,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 53.0,
+        "rank": 9,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Could this leaked body-on-frame 4×4 PHEV preview the next Nissan Xterra?",
+        "url": "https://electrek.co/2026/11/29/could-this-leaked-body-on-frame-4x4-phev-preview-the-next-nissan-xterra",
+        "source": "Electrek",
+        "publishedAt": "2026-11-29T22:04:12+00:00",
+        "ageHours": 13.8,
+        "position": 1,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 51.78,
+        "rank": 10,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "What Made The Buick GNX So Much More Expensive Than The Grand National?",
+        "url": "https://www.carscoops.com/2325978/grand-national-vs-gnx-hardware-differences",
+        "source": "Carscoops",
+        "publishedAt": "2026-11-29T21:00:00+00:00",
+        "ageHours": 14.87,
+        "position": 2,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 47.46,
+        "rank": 11,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Tech companies reckon London’s the perfect testing ground for ‘driverless’ cars. Tell that to my mate Pete | Christian Wolmar",
+        "url": "https://www.theguardian.com/commentisfree/2026/nov/30/tech-companies-london-driverless-cars-automated-taxis",
+        "source": "The Guardian",
+        "publishedAt": "2026-11-30T06:00:30+00:00",
+        "ageHours": 5.86,
+        "position": 30,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 46.66,
+        "rank": 12,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Tesla Already Ate Up 90% Of Canada's Chinese EV Import Quota",
+        "url": "https://insideevs.com/news/816536/tesla-china-ev-import-canada",
+        "source": "InsideEVs",
+        "publishedAt": "2026-11-29T13:00:00+00:00",
+        "ageHours": 22.87,
+        "position": 0,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 46.21,
+        "rank": 13,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Survey Sunday: the long-awaited blue wave is finally here – now what?",
+        "url": "https://electrek.co/2026/11/29/survey-sunday-the-long-awaited-blue-wave-is-finally-here-now-what",
+        "source": "Electrek",
+        "publishedAt": "2026-11-29T18:25:14+00:00",
+        "ageHours": 17.45,
+        "position": 2,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 44.44,
+        "rank": 14,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Ford F-150 Coyote Vs. EcoBoost: Which Is Superior For Towing?",
+        "url": "https://www.carscoops.com/2326994/ford-f150-coyote-vs-ecoboost-which-better-towing",
+        "source": "Carscoops",
+        "publishedAt": "2026-11-29T20:00:00+00:00",
+        "ageHours": 15.87,
+        "position": 3,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 44.02,
+        "rank": 15,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "‘Grand Theft Auto VI: The Album’ Becomes First Game Soundtrack to Hit No. 1 on Billboard 200",
+        "url": "https://www.billboard.com/music/chart-beat/gta-6-album-first-game-soundtrack-number-one-billboard-200-1236390682",
+        "source": "Billboard",
+        "publishedAt": "2026-11-29T20:35:37+00:00",
+        "ageHours": 15.28,
+        "position": 4,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 42.99,
+        "rank": 16,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Is Your Engine Safe After Mixing Synthetic And Regular Oil?",
+        "url": "https://www.carscoops.com/2325618/can-you-mix-regular-and-synthetic-oil",
+        "source": "Carscoops",
+        "publishedAt": "2026-11-29T19:00:00+00:00",
+        "ageHours": 16.87,
+        "position": 4,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 41.12,
+        "rank": 17,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Moon mission: SANY the latest equipment brand to announce lunar ambitions",
+        "url": "https://electrek.co/2026/11/29/moon-mission-sany-the-latest-equipment-brand-to-announce-lunar-ambitions",
+        "source": "Electrek",
+        "publishedAt": "2026-11-29T16:57:03+00:00",
+        "ageHours": 18.92,
+        "position": 3,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 40.63,
+        "rank": 18,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Mazda Skyactiv Engines: How Reliable Are They Really?",
+        "url": "https://www.carscoops.com/2326843/mazda-skyactiv-why-reliability-reputation",
+        "source": "Carscoops",
+        "publishedAt": "2026-11-29T18:00:00+00:00",
+        "ageHours": 17.87,
+        "position": 5,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 38.62,
+        "rank": 19,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "I thought these rearview mirror sunglasses were a gimmick. Now I can’t ride my e-bikes without them",
+        "url": "https://electrek.co/2026/11/29/i-thought-these-rearview-mirror-sunglasses-were-a-gimmick-now-i-cant-ride-my-e-bikes-without-them",
+        "source": "Electrek",
+        "publishedAt": "2026-11-29T15:28:49+00:00",
+        "ageHours": 20.39,
+        "position": 4,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 37.41,
+        "rank": 20,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "The Aston Martin DB12 S Is A Sexy GT That Feels Like A Sports Car",
+        "url": "https://www.carscoops.com/2328002/2026-aston-martin-db12-s-review",
+        "source": "Carscoops",
+        "publishedAt": "2026-11-29T17:00:00+00:00",
+        "ageHours": 18.87,
+        "position": 6,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 36.42,
+        "rank": 21,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "This Is What Happens When Your Car Outlives Its Software Support",
+        "url": "https://www.carscoops.com/2325311/what-happens-when-car-outlives-software-support",
+        "source": "Carscoops",
+        "publishedAt": "2026-11-29T16:00:00+00:00",
+        "ageHours": 19.87,
+        "position": 7,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 34.45,
+        "rank": 22,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Russell's bad luck continues as Ferrari suffer 'painful' end to season",
+        "url": "https://www.bbc.co.uk/sport/formula1/articles/cwe85zdmgzjeo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "publishedAt": "2026-11-29T21:39:57+00:00",
+        "ageHours": 14.21,
+        "position": 29,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 34.1,
+        "rank": 23,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "McLaren Sues Gordon Murray Over Copied Car Designs",
+        "url": "https://www.motor1.com/news/817126/mclaren-sues-gordon-murray-over-stolen-designs",
+        "source": "Motor1",
+        "publishedAt": "2026-11-29T15:31:15+00:00",
+        "ageHours": 20.35,
+        "position": 7,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 33.97,
+        "rank": 24,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Can A Tonneau Cover Really Improve A Pickup Truck's Fuel Mileage?",
+        "url": "https://www.carscoops.com/2325138/can-tonneau-cover-improve-pickup-truck-gas-diesel-fuel-mileage",
+        "source": "Carscoops",
+        "publishedAt": "2026-11-29T15:00:00+00:00",
+        "ageHours": 20.87,
+        "position": 8,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 32.67,
+        "rank": 25,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "He Bought an $800 Toyota, Then Drove It 2,600 Miles With an ATV on the Roof",
+        "url": "https://www.motor1.com/news/816801/toyota-yaris-engine-swap-build",
+        "source": "Motor1",
+        "publishedAt": "2026-11-29T14:00:00+00:00",
+        "ageHours": 21.87,
+        "position": 8,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 31.73,
+        "rank": 26,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "How Well Do Fuel Stabilizers Work, And Will They Harm Your Engine?",
+        "url": "https://www.carscoops.com/2325135/how-well-fuel-stabilizers-work-will-they-harm-engine",
+        "source": "Carscoops",
+        "publishedAt": "2026-11-29T13:00:00+00:00",
+        "ageHours": 22.87,
+        "position": 9,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 30.14,
+        "rank": 27,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Tesla's FSD Update Looks Like Something Out Of A Video Game",
+        "url": "https://www.carscoops.com/2326624/tesla-fsd-update-v15",
+        "source": "Carscoops",
+        "publishedAt": "2026-11-28T23:00:00+00:00",
+        "ageHours": 36.87,
+        "position": 2,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 29.69,
+        "rank": 28,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Kimi Antonelli wins F1 Qatar GP after more bad luck dashes Russell’s hopes",
+        "url": "https://www.theguardian.com/sport/2026/nov/29/kimi-antonelli-wins-10th-race-of-season-f1-qatar-grand-prix-george-russell-rues-bad-luck",
+        "source": "The Guardian",
+        "publishedAt": "2026-11-29T17:48:11+00:00",
+        "ageHours": 18.07,
+        "position": 28,
+        "motor": true,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 29.69,
+        "rank": 29,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Schwinn Hurricane: A fun little moto-style e-bike that won’t break the bank",
+        "url": "https://electrek.co/2026/11/28/schwinn-hurricane-a-fun-little-moto-style-e-bike-that-wont-break-the-bank",
+        "source": "Electrek",
+        "publishedAt": "2026-11-29T07:00:16+00:00",
+        "ageHours": 28.87,
+        "position": 5,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 29.02,
+        "rank": 30,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      }
+    ]
+  }
+}
