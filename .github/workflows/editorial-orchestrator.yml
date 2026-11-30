@@ -10,7 +10,7 @@ on:
   workflow_dispatch:
   schedule:
     # UTC = Colombia +5. Recovery ticks throughout the existing allowed windows.
-    - cron: '0,15,30,45 11,12,13,14,21,22,23,0,1,2,3,4 * * *'
+    - cron: '0,15,30,45 11,12,13,14,15,16,17,18,19,20,21,22,23,0,1,2,3,4 * * *'
 permissions:
   contents: write
   actions: write
