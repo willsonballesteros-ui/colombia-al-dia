@@ -1,7 +1,7 @@
 {
   "date": "2026-11-30",
   "slot": "0800",
-  "observedAt": "2026-11-30T10:53:38.284890-05:00",
+  "observedAt": "2026-11-30T10:54:13.573654-05:00",
   "attempts": {
     "discovery": 1
   },
@@ -18,13 +18,13 @@
     },
     "mycar": {
       "newsCount": 5,
-      "editorial": "READY",
-      "media": "PENDING",
+      "editorial": "PRODUCED",
+      "media": "APPROVED",
       "web": "UNCONFIRMED",
       "instagram": "EXTERNAL_SCHEDULE_UNVERIFIED",
       "facebook": "UNCONFIRMED",
       "tiktok": "UNCONFIRMED",
-      "reviewedCandidates": 8
+      "sha256": "4d2266ab938d3c41f9a65317ac05520ceba65a263ca0ecc99a9cbf5c2d63dd08"
     }
   },
   "actions": [],
