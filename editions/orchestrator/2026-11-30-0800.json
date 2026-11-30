@@ -1,56 +1,45 @@
 {
   "date": "2026-11-30",
   "slot": "0800",
-  "observedAt": "2026-11-30T09:24:31.898079-05:00",
+  "observedAt": "2026-11-30T10:53:38.284890-05:00",
   "attempts": {
     "discovery": 1
   },
   "brands": {
     "orbiuno": {
       "newsCount": 6,
-      "editorial": "REVIEW_REQUIRED_OR_RESERVES_EXHAUSTED",
+      "editorial": "READY",
       "media": "PENDING",
       "web": "UNCONFIRMED",
       "instagram": "NOT_SENT",
       "facebook": "UNCONFIRMED",
       "tiktok": "UNCONFIRMED",
-      "reviewedCandidates": 0
+      "reviewedCandidates": 9
     },
     "mycar": {
       "newsCount": 5,
-      "editorial": "REVIEW_REQUIRED_OR_RESERVES_EXHAUSTED",
+      "editorial": "READY",
       "media": "PENDING",
       "web": "UNCONFIRMED",
       "instagram": "EXTERNAL_SCHEDULE_UNVERIFIED",
       "facebook": "UNCONFIRMED",
       "tiktok": "UNCONFIRMED",
-      "reviewedCandidates": 0
+      "reviewedCandidates": 8
     }
   },
   "actions": [],
   "recoveryRequests": [
     {
-      "brand": "orbiuno",
-      "stage": "EDITORIAL_REVIEW",
-      "state": "OPEN",
-      "candidatePath": "editions/research/2026-11-30-0800-candidates.json",
-      "outputPath": "editions/research/orbiuno-2026-11-30-0800-ready.json",
-      "minimumReviewed": 6,
-      "reserveTarget": 3,
-      "instruction": "Review original articles and licensed photographs; skip rejected candidates, use other sources; never auto-approve RSS."
-    },
-    {
       "brand": "mycar",
-      "stage": "EDITORIAL_REVIEW",
+      "stage": "PUBLICATION_RECONCILIATION",
       "state": "OPEN",
-      "candidatePath": "editions/research/2026-11-30-0800-candidates.json",
-      "outputPath": "editions/research/mycar-2026-11-30-0800-ready.json",
-      "minimumReviewed": 5,
-      "reserveTarget": 3,
-      "instruction": "Review original articles and licensed photographs; skip rejected candidates, use other sources; never auto-approve RSS."
+      "reason": "EXTERNAL_SCHEDULE_UNVERIFIED",
+      "instruction": "Check actual account, receipts, web QA and exclusive reservation; use only authorized publisher; never retry uncertain POST."
     }
   ],
   "sourceCount": 95,
   "sourcesWithCandidates": 24,
-  "deferred": {}
+  "deferred": {
+    "production": "ACTIVE_OR_RECENT"
+  }
 }
