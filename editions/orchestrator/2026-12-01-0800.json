@@ -1,18 +1,18 @@
 {
   "date": "2026-12-01",
   "slot": "0800",
-  "observedAt": "2026-12-01T10:55:22.640070-05:00",
+  "observedAt": "2026-12-01T11:00:51.930837-05:00",
   "attempts": {},
   "brands": {
     "orbiuno": {
       "newsCount": 6,
-      "editorial": "REVIEW_REQUIRED_OR_RESERVES_EXHAUSTED",
+      "editorial": "READY",
       "media": "PENDING",
       "web": "UNCONFIRMED",
       "instagram": "NOT_SENT",
       "facebook": "UNCONFIRMED",
       "tiktok": "UNCONFIRMED",
-      "reviewedCandidates": 0
+      "reviewedCandidates": 9
     },
     "mycar": {
       "newsCount": 5,
@@ -34,16 +34,6 @@
   "actions": [],
   "recoveryRequests": [
     {
-      "brand": "orbiuno",
-      "stage": "EDITORIAL_REVIEW",
-      "state": "OPEN",
-      "candidatePath": "editions/research/2026-12-01-0800-candidates.json",
-      "outputPath": "editions/research/orbiuno-2026-12-01-0800-ready.json",
-      "minimumReviewed": 6,
-      "reserveTarget": 3,
-      "instruction": "Review original articles and licensed photographs; skip rejected candidates, use other sources; never auto-approve RSS."
-    },
-    {
       "brand": "mycar",
       "stage": "PUBLICATION_RECONCILIATION",
       "state": "OPEN",
@@ -53,5 +43,7 @@
   ],
   "sourceCount": 95,
   "sourcesWithCandidates": 23,
-  "deferred": {}
+  "deferred": {
+    "production": "ACTIVE_OR_RECENT"
+  }
 }
