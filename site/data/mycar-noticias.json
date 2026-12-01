@@ -5,6 +5,82 @@
   "updated_date": "2026-12-01",
   "editions": [
     {
+      "edition_id": "MYCAR-2026-12-01-1800",
+      "date": "2026-12-01",
+      "slot": "18:00",
+      "title": "Acura lleva su Integra Type S a Japón",
+      "video_url": "https://colombia-al-dia.pages.dev/media/2026-12-01/edicion-1800-mycar/MYCAR_2026-12-01_1800_5_NOTICIAS.mp4",
+      "edition_url": "https://colombia-al-dia.pages.dev/mycar-2026-12-01-1800.html",
+      "instagram_url": null,
+      "items": [
+        {
+          "title": "Acura lleva su Integra Type S a Japón",
+          "summary": "El Integra Type S fabricado en Estados Unidos será el primer Acura comercializado oficialmente en Japón desde el 18 de diciembre.",
+          "source": "Carscoops",
+          "source_url": "https://www.carscoops.com/2330973/acura-integra-type-s-japan/",
+          "image_file_title": "Acura Integra Type-S (2024) (54090265154).jpg",
+          "photo_credit": "Charles from Port Chester, New York",
+          "photo_license": "CC BY 2.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Acura_Integra_Type-S_(2024)_(54090265154).jpg",
+          "photo_context": "Integra Type S 2024 de archivo; no muestra la entrega en Japón.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-01/edicion-1800-mycar/mycar-noticia-01.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-01/edicion-1800-mycar/foto-mycar-01.jpg"
+        },
+        {
+          "title": "Jeep revisará más de 81.000 Compass",
+          "summary": "Jeep revisará 81.541 Compass en Estados Unidos por una incompatibilidad entre velocidad máxima y capacidad de los neumáticos.",
+          "source": "Carscoops",
+          "source_url": "https://www.carscoops.com/2332711/jeep-compass-recall-speed-rating-tires/",
+          "image_file_title": "Jeep Compass MP Shishi 01 2022-05-18.jpg",
+          "photo_credit": "JamesYoung8167",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Jeep_Compass_MP_Shishi_01_2022-05-18.jpg",
+          "photo_context": "Jeep Compass de archivo, no es una unidad identificada en la campaña.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-01/edicion-1800-mycar/mycar-noticia-02.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-01/edicion-1800-mycar/foto-mycar-02.jpg"
+        },
+        {
+          "title": "VinFast proyecta producir vehículos en México",
+          "summary": "VinFast anunció una inversión de 370 millones de dólares para adquirir una planta de Mercedes-Benz y Nissan en Aguascalientes.",
+          "source": "Carscoops",
+          "source_url": "https://www.carscoops.com/2332366/vinfast-buys-mercedes-nissan-factory-mexico/",
+          "image_file_title": "Vinfast VF8.jpg",
+          "photo_credit": "Mliu92",
+          "photo_license": "CC BY-SA 3.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Vinfast_VF8.jpg",
+          "photo_context": "VinFast VF8 de 2022, imagen de archivo; no documenta la planta mexicana.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-01/edicion-1800-mycar/mycar-noticia-03.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-01/edicion-1800-mycar/foto-mycar-03.jpg"
+        },
+        {
+          "title": "Kia alcanza un noviembre récord en Estados Unidos",
+          "summary": "Kia America reportó 72.727 vehículos vendidos en noviembre y un crecimiento del 51 por ciento en electrificados.",
+          "source": "PR Newswire",
+          "source_url": "https://www.prnewswire.com/news-releases/kia-america-achieves-record-november-and-year-to-date-sales-302953751.html",
+          "image_file_title": "Kia Sportage 1.6 T-GDI 2WD (2023) (54725784019).jpg",
+          "photo_credit": "Charles from Port Chester, New York",
+          "photo_license": "CC0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Kia_Sportage_1.6_T-GDI_2WD_(2023)_(54725784019).jpg",
+          "photo_context": "Sportage 2023 de archivo; referencia de la gama.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-01/edicion-1800-mycar/mycar-noticia-04.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-01/edicion-1800-mycar/foto-mycar-04.jpg"
+        },
+        {
+          "title": "Tesla entrega cuatro camiones Semi a RoadEx",
+          "summary": "RoadEx America recibió cuatro Tesla Semi para sus operaciones de transporte de carga en Los Ángeles.",
+          "source": "Electrek",
+          "source_url": "https://electrek.co/2026/12/01/tesla-semi-delivery-roadex-america-port-drayage/?extended-comments=1",
+          "image_file_title": "Tesla Semi Pepsi 2023-10-31-13-39-37 DSCF2583 dllu.jpg",
+          "photo_credit": "Dllu",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Tesla_Semi_Pepsi_2023-10-31-13-39-37_DSCF2583_dllu.jpg",
+          "photo_context": "Tesla Semi operado por Pepsi en 2023; no es una unidad RoadEx.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-01/edicion-1800-mycar/mycar-noticia-05.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-01/edicion-1800-mycar/foto-mycar-05.jpg"
+        }
+      ]
+    },
+    {
       "edition_id": "MYCAR-2026-12-01-0800",
       "date": "2026-12-01",
       "slot": "08:00",
