@@ -256,10 +256,15 @@ def compile_brand(brand,items,reserves=()):
     rejected = set()
     for i, primary in enumerate(items):
         category = primary.get("category")
-        eligible = [r for r in reserves
-                    if not category or category in r.get("reserveForCategories", [r.get("category")])]
-        eligible.sort(key=lambda r: len(r.get("reserveForCategories", [r.get("category")])))
-        for n in [primary, *eligible]:
+        # Prefer the original category, but do not strand an otherwise approved edition.
+        # Preserve mandatory ORBIUNO entertainment/viral slots.
+        def compatible(r):
+            return not category or category in (r.get("reserveForCategories") or [r.get("category")])
+        matching = [r for r in reserves if compatible(r)]
+        matching.sort(key=lambda r: len(r.get("reserveForCategories") or [r.get("category")]))
+        mandatory = brand == "orbiuno" and str(category or "").casefold() in {"farandula", "farándula", "viral", "entretenimiento"}
+        alternatives = [] if mandatory else [r for r in reserves if not compatible(r)]
+        for n in [primary, *matching, *alternatives]:
             if not n.get("url") or n["url"] in seen or n["url"] in rejected:
                 continue
             try:
@@ -274,8 +279,12 @@ def compile_brand(brand,items,reserves=()):
                     logo=source_logo(n["url"],folder,i)
                 if not logo: raise RuntimeError("Logo de fuente no disponible")
             except (ValueError, OSError, RuntimeError, KeyError, TypeError, AttributeError, AssertionError, requests.RequestException) as exc:
-                if getattr(getattr(exc,"response",None),"status_code",None)==429 or "429" in str(exc): raise
+                # Never retry a rejected candidate in this render. On throttling, abandon
+                # this candidate and prefer already cached assets or a different provider;
+                # the normal supervisor cooldown governs any later render attempt.
                 rejected.add(n.get("url"))
+                if getattr(getattr(exc,"response",None),"status_code",None)==429 or "429" in str(exc):
+                    print("CANDIDATE_RATE_LIMITED", n.get("url"), flush=True)
                 print("CANDIDATE_REJECTED", n.get("url"), type(exc).__name__, str(exc)[:120] if isinstance(exc, ValueError) else "", flush=True)
                 continue
             n=dict(n,order=i+1);selected.append(n);seen.add(n["url"]);creds.append(credit);logos.append(logo)
