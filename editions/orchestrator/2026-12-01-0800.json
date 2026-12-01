@@ -1,7 +1,7 @@
 {
   "date": "2026-12-01",
   "slot": "0800",
-  "observedAt": "2026-12-01T08:04:30.164709-05:00",
+  "observedAt": "2026-12-01T10:25:01.998718-05:00",
   "attempts": {},
   "brands": {
     "orbiuno": {
@@ -16,13 +16,19 @@
     },
     "mycar": {
       "newsCount": 5,
-      "editorial": "REVIEW_REQUIRED_OR_RESERVES_EXHAUSTED",
-      "media": "PENDING",
-      "web": "UNCONFIRMED",
+      "editorial": "PRODUCED",
+      "media": "APPROVED",
+      "web": "VERIFIED",
       "instagram": "EXTERNAL_SCHEDULE_UNVERIFIED",
       "facebook": "UNCONFIRMED",
       "tiktok": "UNCONFIRMED",
-      "reviewedCandidates": 0
+      "sha256": "a0a65b9b9785188e6951c53c5f7006d1d7fe70417cd4b13c70b91c7eb261dc61",
+      "webProof": {
+        "sha256": "a0a65b9b9785188e6951c53c5f7006d1d7fe70417cd4b13c70b91c7eb261dc61",
+        "resources": 17,
+        "url": "https://colombia-al-dia.pages.dev/mycar-2026-12-01-0800.html",
+        "verifiedAt": "2026-12-01T10:25:04.407135-05:00"
+      }
     }
   },
   "actions": [],
@@ -39,18 +45,13 @@
     },
     {
       "brand": "mycar",
-      "stage": "EDITORIAL_REVIEW",
+      "stage": "PUBLICATION_RECONCILIATION",
       "state": "OPEN",
-      "candidatePath": "editions/research/2026-12-01-0800-candidates.json",
-      "outputPath": "editions/research/mycar-2026-12-01-0800-ready.json",
-      "minimumReviewed": 5,
-      "reserveTarget": 3,
-      "instruction": "Review original articles and licensed photographs; skip rejected candidates, use other sources; never auto-approve RSS."
+      "reason": "EXTERNAL_SCHEDULE_UNVERIFIED",
+      "instruction": "Check actual account, receipts, web QA and exclusive reservation; use only authorized publisher; never retry uncertain POST."
     }
   ],
-  "sourceCount": 0,
-  "sourcesWithCandidates": 0,
-  "deferred": {
-    "discovery": "ACTIVE_OR_RECENT"
-  }
+  "sourceCount": 95,
+  "sourcesWithCandidates": 23,
+  "deferred": {}
 }
