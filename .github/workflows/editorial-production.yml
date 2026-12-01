@@ -30,6 +30,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+      - name: Pruebas de lógica de recuperación editorial
+        run: python tools/editorial/test_media_recovery.py
       - name: Elegir franja actual sin duplicar
         id: edition
         shell: bash
