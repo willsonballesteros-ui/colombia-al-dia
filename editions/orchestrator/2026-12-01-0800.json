@@ -1,18 +1,24 @@
 {
   "date": "2026-12-01",
   "slot": "0800",
-  "observedAt": "2026-12-01T11:01:39.959971-05:00",
+  "observedAt": "2026-12-01T12:15:09.070450-05:00",
   "attempts": {},
   "brands": {
     "orbiuno": {
       "newsCount": 6,
-      "editorial": "READY",
-      "media": "PENDING",
-      "web": "UNCONFIRMED",
-      "instagram": "NOT_SENT",
+      "editorial": "PRODUCED",
+      "media": "APPROVED",
+      "web": "VERIFIED",
+      "instagram": "AUTHORIZED_FALLBACK_REQUIRED",
       "facebook": "UNCONFIRMED",
       "tiktok": "UNCONFIRMED",
-      "reviewedCandidates": 9
+      "sha256": "61add6a2f24b6ef99064cf010b2750f91cdbabb09e186a642622a8bfad462da9",
+      "webProof": {
+        "sha256": "61add6a2f24b6ef99064cf010b2750f91cdbabb09e186a642622a8bfad462da9",
+        "resources": 20,
+        "url": "https://colombia-al-dia.pages.dev/orbiuno-2026-12-01-0800.html",
+        "verifiedAt": "2026-12-01T12:15:11.423102-05:00"
+      }
     },
     "mycar": {
       "newsCount": 5,
@@ -34,6 +40,13 @@
   "actions": [],
   "recoveryRequests": [
     {
+      "brand": "orbiuno",
+      "stage": "PUBLICATION_RECONCILIATION",
+      "state": "OPEN",
+      "reason": "AUTHORIZED_FALLBACK_REQUIRED",
+      "instruction": "Check actual account, receipts, web QA and exclusive reservation; use only authorized publisher; never retry uncertain POST."
+    },
+    {
       "brand": "mycar",
       "stage": "PUBLICATION_RECONCILIATION",
       "state": "OPEN",
@@ -43,7 +56,5 @@
   ],
   "sourceCount": 95,
   "sourcesWithCandidates": 23,
-  "deferred": {
-    "production": "ACTIVE_OR_RECENT"
-  }
+  "deferred": {}
 }
