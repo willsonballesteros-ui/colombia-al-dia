@@ -257,13 +257,14 @@ def compile_brand(brand,items,reserves=()):
     for i, primary in enumerate(items):
         category = primary.get("category")
         # Prefer the original category, but do not strand an otherwise approved edition.
-        # Preserve mandatory ORBIUNO entertainment/viral slots.
+        # Prefer category coverage; never stop solely because a category has no reserve.
         def compatible(r):
             return not category or category in (r.get("reserveForCategories") or [r.get("category")])
         matching = [r for r in reserves if compatible(r)]
         matching.sort(key=lambda r: len(r.get("reserveForCategories") or [r.get("category")]))
-        mandatory = brand == "orbiuno" and str(category or "").casefold() in {"farandula", "farándula", "viral", "entretenimiento"}
-        alternatives = [] if mandatory else [r for r in reserves if not compatible(r)]
+        # Categories are preferences during recovery, not a terminal condition.
+        # Keep matching reserves first; any other fully approved item can fill a failed slot.
+        alternatives = [r for r in reserves if not compatible(r)]
         for n in [primary, *matching, *alternatives]:
             if not n.get("url") or n["url"] in seen or n["url"] in rejected:
                 continue
