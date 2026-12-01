@@ -252,7 +252,8 @@ def compile_brand(brand,items,reserves=()):
     folder=WORK/brand
     folder.mkdir(parents=True,exist_ok=True)
     creds=[]; logos=[]; selected=[]; seen=set()
-    reserves = list(reserves)
+    primary_urls = {item.get('url') for item in items}
+    reserves = [r for r in reserves if r.get('url') not in primary_urls]
     rejected = set()
     for i, primary in enumerate(items):
         category = primary.get("category")
