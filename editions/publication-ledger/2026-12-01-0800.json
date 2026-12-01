@@ -1,9 +1,12 @@
 {
   "orbiuno": {
-    "state": "publishing",
+    "state": "published",
     "edition_key": "ORBIUNO-2026-12-01-0800",
     "sha256": "61add6a2f24b6ef99064cf010b2750f91cdbabb09e186a642622a8bfad462da9",
     "publisher": "Windsor Instagram authorized fallback",
-    "direct_failure_run": 46688195759
+    "direct_failure_run": 46688195759,
+    "id": "17971138452203022",
+    "confirmation": "Published video post (Reel) to Instagram account 17841438062554418. Media id: 17971138452203022.",
+    "permalink_status": "pending_readback"
   }
 }
