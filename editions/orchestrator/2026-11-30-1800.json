@@ -1,7 +1,7 @@
 {
   "date": "2026-11-30",
   "slot": "1800",
-  "observedAt": "2026-11-30T20:27:09.036777-05:00",
+  "observedAt": "2026-11-30T22:34:09.317592-05:00",
   "attempts": {},
   "brands": {
     "orbiuno": {
@@ -9,7 +9,7 @@
       "editorial": "PRODUCED",
       "media": "APPROVED",
       "web": "VERIFIED",
-      "instagram": "AUTHORIZED_FALLBACK_REQUIRED",
+      "instagram": "PUBLISHED_LINK_PENDING",
       "facebook": "UNCONFIRMED",
       "tiktok": "UNCONFIRMED",
       "sha256": "b59428d7b24d8cb90396657fc14c4edca9d18ea26ce6ccec32925ddd3024b4ec",
@@ -18,7 +18,9 @@
         "resources": 20,
         "url": "https://colombia-al-dia.pages.dev/orbiuno-2026-11-30-1800.html",
         "verifiedAt": "2026-11-30T18:57:50.938080-05:00"
-      }
+      },
+      "instagramId": "18125288818995483",
+      "instagramUrl": null
     },
     "mycar": {
       "newsCount": 5,
@@ -39,13 +41,6 @@
   },
   "actions": [],
   "recoveryRequests": [
-    {
-      "brand": "orbiuno",
-      "stage": "PUBLICATION_RECONCILIATION",
-      "state": "OPEN",
-      "reason": "AUTHORIZED_FALLBACK_REQUIRED",
-      "instruction": "Check actual account, receipts, web QA and exclusive reservation; use only authorized publisher; never retry uncertain POST."
-    },
     {
       "brand": "mycar",
       "stage": "PUBLICATION_RECONCILIATION",
