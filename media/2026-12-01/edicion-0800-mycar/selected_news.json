@@ -1,0 +1,104 @@
+{
+  "editionDate": "2026-12-01",
+  "editionSlot": "08:00",
+  "brand": "MYCAR",
+  "news": [
+    {
+      "order": 1,
+      "title": "BMW entrega los primeros i3 eléctricos de nueva generación",
+      "category": "Lanzamientos",
+      "source": "InsideEVs",
+      "publishedAt": "2026-12-01",
+      "url": "https://insideevs.com/news/817311/bmw-i3-first-deliveries-us-next/",
+      "photoCommonsTitle": "BMW i3 50 xDrive Limousine in der BMW Welt Bild 1 2026-10-18.jpg",
+      "photoCaption": "BMW i3 50 xDrive exhibido en Múnich el 18 de octubre; no es la entrega.",
+      "photoMatchReviewed": true,
+      "summary": "BMW entregó los primeros i3 eléctricos a clientes en su fábrica de Múnich.",
+      "spoken": "BMW entregó los primeros i3 eléctricos a clientes en su fábrica de Múnich.",
+      "originalArticleReviewed": true,
+      "originalArticleTextEs": "BMW inició las entregas del nuevo sedán eléctrico i3 en Alemania. Los dos primeros compradores recibieron sus vehículos dentro de la histórica planta de Múnich, donde comenzó la producción en serie en agosto. Esta instalación ha sido reconvertida para fabricar vehículos eléctricos, lo que ilustra el cambio industrial que está realizando la compañía.\n\nInsideEVs informó que los primeros pedidos estadounidenses comenzaron a recibirse en septiembre y que las entregas en ese país están previstas para el primer trimestre de 2027. La versión europea i3 50 xDrive anuncia hasta 912 kilómetros de autonomía bajo el ciclo WLTP. Esa cifra de homologación no garantiza la misma distancia en todas las condiciones de conducción ni confirma una fecha de lanzamiento en Colombia.",
+      "originalArticleSourceUrls": [
+        "https://insideevs.com/news/817311/bmw-i3-first-deliveries-us-next/"
+      ]
+    },
+    {
+      "order": 2,
+      "title": "Nissan anuncia dos eléctricos para América Latina",
+      "category": "Mercado",
+      "source": "Motor1",
+      "publishedAt": "2026-11-30",
+      "url": "https://www.motor1.com/news/817216/nissan-arizon-primera-latin-america/",
+      "photoCommonsTitle": "Nissan Primera front.jpg",
+      "photoCaption": "Nissan Primera P12 de archivo; no muestra el futuro eléctrico.",
+      "photoMatchReviewed": true,
+      "summary": "Nissan confirmó los nombres Primera y Arizon para dos vehículos eléctricos que llegarían a América Latina en 2027.",
+      "spoken": "Nissan confirmó los nombres Primera y Arizon para dos vehículos eléctricos que llegarían a América Latina en 2027.",
+      "originalArticleReviewed": true,
+      "originalArticleTextEs": "El plan de electrificación de Nissan para América Latina incorpora dos referencias anunciadas por la compañía: Primera, un sedán mediano, y Arizon, una camioneta familiar. Motor1 informó el 30 de noviembre que los modelos aprovecharán tecnología que la marca ya comercializa en China y que su llegada regional está prevista para 2027.\n\nEl nombre Primera recupera una denominación histórica de los sedanes Nissan, mientras que Arizon ya había aparecido en un concepto eléctrico. El anuncio regional no especifica precios colombianos ni confirma las fechas para cada país. Los interesados deberán esperar la información de las versiones locales, sus garantías, la autonomía homologada y los puntos de servicio. La fotografía corresponde a una generación anterior del Primera.",
+      "originalArticleSourceUrls": [
+        "https://www.motor1.com/news/817216/nissan-arizon-primera-latin-america/"
+      ]
+    },
+    {
+      "order": 3,
+      "title": "Alpine pone el listón alto para su A110 eléctrico",
+      "category": "Deportivos",
+      "source": "Motor1",
+      "publishedAt": "2026-12-01",
+      "url": "https://www.motor1.com/news/817309/alpine-a110-ev-ferrari-benchmarks/",
+      "photoCommonsTitle": "2018 Alpine A110 Premiere Edition 1.8 Front.jpg",
+      "photoCaption": "A110 de 2018, modelo de combustión; no es el futuro eléctrico.",
+      "photoMatchReviewed": true,
+      "summary": "Alpine toma como referencias dinámicas al Ferrari 488 Pista y Porsche 718 para desarrollar su próximo A110 eléctrico.",
+      "spoken": "Alpine toma como referencias dinámicas al Ferrari 488 Pista y Porsche 718 para desarrollar su próximo A110 eléctrico.",
+      "originalArticleReviewed": true,
+      "originalArticleTextEs": "Alpine desarrolla una nueva generación de su deportivo A110 con propulsión eléctrica. Su director ejecutivo, Philippe Krief, explicó en una entrevista recogida por Motor1 que el equipo utiliza deportivos de Ferrari y Porsche como referencia para estudiar la dirección, agilidad y comportamiento dinámico. La compañía trabaja con un objetivo de masa cercano a 1.500 kilogramos.\n\nEl reto consiste en mantener el carácter de conducción del A110 anterior pese al peso adicional de la batería. El proyecto continúa en desarrollo y Alpine todavía no ha publicado cifras definitivas de potencia. También estudia alternativas de propulsión, dependiendo de la evolución del mercado. Por ello, las metas anunciadas no equivalen a especificaciones comerciales ni a una fecha confirmada de venta.",
+      "originalArticleSourceUrls": [
+        "https://www.motor1.com/news/817309/alpine-a110-ev-ferrari-benchmarks/"
+      ]
+    },
+    {
+      "order": 4,
+      "title": "Minería australiana prueba cargadores de seis megavatios",
+      "category": "Tecnología",
+      "source": "InsideEVs",
+      "publishedAt": "2026-12-01",
+      "url": "https://insideevs.com/news/816998/mining-dump-truck-6-mw-charger-fortescue-australia/",
+      "photoCommonsTitle": "That's a 20 ft tall dump truck.jpg",
+      "photoCaption": "Camión de una mina australiana en 2006; no es el vehículo eléctrico Fortescue.",
+      "photoMatchReviewed": true,
+      "summary": "Fortescue desarrolla recarga industrial de hasta seis megavatios para sus camiones mineros eléctricos.",
+      "spoken": "Fortescue desarrolla recarga industrial de hasta seis megavatios para sus camiones mineros eléctricos.",
+      "originalArticleReviewed": true,
+      "originalArticleTextEs": "La compañía minera australiana Fortescue está desarrollando sistemas de recarga de gran potencia para electrificar parte de sus operaciones. InsideEVs explicó que los camiones mineros de 240 toneladas previstos para el próximo año podrán utilizar una instalación con dos conectores de carga y una potencia máxima anunciada de seis megavatios.\n\nEl sistema integra almacenamiento de energía y fuentes renovables para atender una demanda muy distinta de la de los vehículos particulares. La empresa prevé recargar estas máquinas en menos de noventa minutos. Se trata de infraestructura especializada y no de un cargador para automóviles convencionales. La imagen de archivo muestra un camión minero australiano de otra operación.",
+      "originalArticleSourceUrls": [
+        "https://insideevs.com/news/816998/mining-dump-truck-6-mw-charger-fortescue-australia/"
+      ],
+      "reserveForCategories": [
+        "Lanzamientos",
+        "Mercado",
+        "Deportivos",
+        "Tecnología",
+        "Industria"
+      ]
+    },
+    {
+      "order": 5,
+      "title": "Range Rover amplía su programa de personalización",
+      "category": "Industria",
+      "source": "Motor1",
+      "publishedAt": "2026-12-01",
+      "url": "https://www.motor1.com/news/817302/jlr-bespoke-custom-car-strategy/",
+      "photoCommonsTitle": "Range Rover L460 HSE Belgravia Green Metallic - front.jpg",
+      "photoCaption": "Range Rover L460 de archivo, no corresponde a un pedido Bespoke.",
+      "photoMatchReviewed": true,
+      "summary": "Jaguar Land Rover amplía sus servicios de personalización de pintura, tapicería y acabados para clientes Range Rover.",
+      "spoken": "Jaguar Land Rover amplía sus servicios de personalización de pintura, tapicería y acabados para clientes Range Rover.",
+      "originalArticleReviewed": true,
+      "originalArticleTextEs": "Jaguar Land Rover está extendiendo su programa de personalización de vehículos Range Rover a más espacios comerciales, de acuerdo con el artículo publicado por Motor1. La estrategia contempla inversión en estudios de diseño y capacidad de pintura. Los clientes pueden consultar muestras físicas y combinar colores, tejidos y detalles interiores con ayuda de especialistas.\n\nLa marca presentó en Shanghái una exhibición interactiva que ilustró más de 1,6 millones de posibles combinaciones de acabados y materiales. También abrió un espacio dedicado a pedidos personalizados en Sídney. El programa se dirige principalmente a compradores de versiones superiores, y sus opciones concretas varían según el mercado. La imagen muestra un Range Rover de archivo.",
+      "originalArticleSourceUrls": [
+        "https://www.motor1.com/news/817302/jlr-bespoke-custom-car-strategy/"
+      ]
+    }
+  ]
+}

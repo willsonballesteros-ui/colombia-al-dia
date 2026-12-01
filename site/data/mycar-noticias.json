@@ -5,6 +5,82 @@
   "updated_date": "2026-12-01",
   "editions": [
     {
+      "edition_id": "MYCAR-2026-12-01-0800",
+      "date": "2026-12-01",
+      "slot": "08:00",
+      "title": "BMW entrega los primeros i3 eléctricos de nueva generación",
+      "video_url": "https://colombia-al-dia.pages.dev/media/2026-12-01/edicion-0800-mycar/MYCAR_2026-12-01_0800_5_NOTICIAS.mp4",
+      "edition_url": "https://colombia-al-dia.pages.dev/mycar-2026-12-01-0800.html",
+      "instagram_url": null,
+      "items": [
+        {
+          "title": "BMW entrega los primeros i3 eléctricos de nueva generación",
+          "summary": "BMW entregó los primeros i3 eléctricos a clientes en su fábrica de Múnich.",
+          "source": "InsideEVs",
+          "source_url": "https://insideevs.com/news/817311/bmw-i3-first-deliveries-us-next/",
+          "image_file_title": "BMW i3 50 xDrive Limousine in der BMW Welt Bild 1 2026-10-18.jpg",
+          "photo_credit": "Strubbl",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:BMW_i3_50_xDrive_Limousine_in_der_BMW_Welt_Bild_1_2026-10-18.jpg",
+          "photo_context": "BMW i3 50 xDrive exhibido en Múnich el 18 de octubre; no es la entrega.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-01/edicion-0800-mycar/mycar-noticia-01.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-01/edicion-0800-mycar/foto-mycar-01.jpg"
+        },
+        {
+          "title": "Nissan anuncia dos eléctricos para América Latina",
+          "summary": "Nissan confirmó los nombres Primera y Arizon para dos vehículos eléctricos que llegarían a América Latina en 2027.",
+          "source": "Motor1",
+          "source_url": "https://www.motor1.com/news/817216/nissan-arizon-primera-latin-america/",
+          "image_file_title": "Nissan Primera front.jpg",
+          "photo_credit": "M 93",
+          "photo_license": "CC BY-SA 3.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Nissan_Primera_front.jpg",
+          "photo_context": "Nissan Primera P12 de archivo; no muestra el futuro eléctrico.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-01/edicion-0800-mycar/mycar-noticia-02.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-01/edicion-0800-mycar/foto-mycar-02.jpg"
+        },
+        {
+          "title": "Alpine pone el listón alto para su A110 eléctrico",
+          "summary": "Alpine toma como referencias dinámicas al Ferrari 488 Pista y Porsche 718 para desarrollar su próximo A110 eléctrico.",
+          "source": "Motor1",
+          "source_url": "https://www.motor1.com/news/817309/alpine-a110-ev-ferrari-benchmarks/",
+          "image_file_title": "2018 Alpine A110 Premiere Edition 1.8 Front.jpg",
+          "photo_credit": "Vauxford",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:2018_Alpine_A110_Premiere_Edition_1.8_Front.jpg",
+          "photo_context": "A110 de 2018, modelo de combustión; no es el futuro eléctrico.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-01/edicion-0800-mycar/mycar-noticia-03.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-01/edicion-0800-mycar/foto-mycar-03.jpg"
+        },
+        {
+          "title": "Minería australiana prueba cargadores de seis megavatios",
+          "summary": "Fortescue desarrolla recarga industrial de hasta seis megavatios para sus camiones mineros eléctricos.",
+          "source": "InsideEVs",
+          "source_url": "https://insideevs.com/news/816998/mining-dump-truck-6-mw-charger-fortescue-australia/",
+          "image_file_title": "That's a 20 ft tall dump truck.jpg",
+          "photo_credit": "Rob and Stephanie Levy from Townsville, Australia",
+          "photo_license": "CC BY 2.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:That's_a_20_ft_tall_dump_truck.jpg",
+          "photo_context": "Camión de una mina australiana en 2006; no es el vehículo eléctrico Fortescue.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-01/edicion-0800-mycar/mycar-noticia-04.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-01/edicion-0800-mycar/foto-mycar-04.jpg"
+        },
+        {
+          "title": "Range Rover amplía su programa de personalización",
+          "summary": "Jaguar Land Rover amplía sus servicios de personalización de pintura, tapicería y acabados para clientes Range Rover.",
+          "source": "Motor1",
+          "source_url": "https://www.motor1.com/news/817302/jlr-bespoke-custom-car-strategy/",
+          "image_file_title": "Range Rover L460 HSE Belgravia Green Metallic - front.jpg",
+          "photo_credit": "Ethan Llamas",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Range_Rover_L460_HSE_Belgravia_Green_Metallic_-_front.jpg",
+          "photo_context": "Range Rover L460 de archivo, no corresponde a un pedido Bespoke.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-01/edicion-0800-mycar/mycar-noticia-05.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-01/edicion-0800-mycar/foto-mycar-05.jpg"
+        }
+      ]
+    },
+    {
       "edition_id": "MYCAR-2026-11-30-1800",
       "date": "2026-11-30",
       "slot": "18:00",

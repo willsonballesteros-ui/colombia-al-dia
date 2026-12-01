@@ -1,0 +1,89 @@
+{
+  "brand": "mycar",
+  "edition": "2026-12-01",
+  "slot": "08:00",
+  "newsCount": 5,
+  "video": "MYCAR_2026-12-01_0800_5_NOTICIAS.mp4",
+  "duration": 34.317234,
+  "sha256": "a0a65b9b9785188e6951c53c5f7006d1d7fe70417cd4b13c70b91c7eb261dc61",
+  "photoCredits": [
+    {
+      "file": "foto-01.jpg",
+      "title": "BMW i3 50 xDrive Limousine in der BMW Welt Bild 1 2026-10-18.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:BMW_i3_50_xDrive_Limousine_in_der_BMW_Welt_Bild_1_2026-10-18.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Strubbl",
+      "context": "BMW i3 50 xDrive exhibido en Múnich el 18 de octubre; no es la entrega.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ae/BMW_i3_50_xDrive_Limousine_in_der_BMW_Welt_Bild_1_2026-10-18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-02.jpg",
+      "title": "Nissan Primera front.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Nissan_Primera_front.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "M 93",
+      "context": "Nissan Primera P12 de archivo; no muestra el futuro eléctrico.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Nissan_Primera_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-03.jpg",
+      "title": "2018 Alpine A110 Premiere Edition 1.8 Front.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:2018_Alpine_A110_Premiere_Edition_1.8_Front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Vauxford",
+      "context": "A110 de 2018, modelo de combustión; no es el futuro eléctrico.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/79/2018_Alpine_A110_Premiere_Edition_1.8_Front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-04.jpg",
+      "title": "That's a 20 ft tall dump truck.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:That's_a_20_ft_tall_dump_truck.jpg",
+      "license": "CC BY 2.0",
+      "author": "Rob and Stephanie Levy from Townsville, Australia",
+      "context": "Camión de una mina australiana en 2006; no es el vehículo eléctrico Fortescue.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2c/That%27s_a_20_ft_tall_dump_truck.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-05.jpg",
+      "title": "Range Rover L460 HSE Belgravia Green Metallic - front.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Range_Rover_L460_HSE_Belgravia_Green_Metallic_-_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Ethan Llamas",
+      "context": "Range Rover L460 de archivo, no corresponde a un pedido Bespoke.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Range_Rover_L460_HSE_Belgravia_Green_Metallic_-_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    }
+  ],
+  "voice": "es-CO-SalomeNeural",
+  "voiceSpeed": 1.25,
+  "sourceUrls": [
+    "https://insideevs.com/news/817311/bmw-i3-first-deliveries-us-next/",
+    "https://www.motor1.com/news/817216/nissan-arizon-primera-latin-america/",
+    "https://www.motor1.com/news/817309/alpine-a110-ev-ferrari-benchmarks/",
+    "https://insideevs.com/news/816998/mining-dump-truck-6-mw-charger-fortescue-australia/",
+    "https://www.motor1.com/news/817302/jlr-bespoke-custom-car-strategy/"
+  ],
+  "imagesCount": 5,
+  "logosCount": 5,
+  "sourceLabelsCount": 5,
+  "audioSegments": 6,
+  "openingSpeech": false,
+  "openingCover": false,
+  "fullNewsAudioFiles": 5,
+  "published": false,
+  "qa": "media_licenses_and_render_verified"
+}
