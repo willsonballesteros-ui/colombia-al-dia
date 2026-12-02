@@ -1,18 +1,24 @@
 {
   "date": "2026-12-02",
   "slot": "0800",
-  "observedAt": "2026-12-02T07:57:15.799395-05:00",
+  "observedAt": "2026-12-02T10:13:24.206484-05:00",
   "attempts": {},
   "brands": {
     "orbiuno": {
       "newsCount": 6,
-      "editorial": "READY",
-      "media": "PENDING",
-      "web": "UNCONFIRMED",
-      "instagram": "NOT_SENT",
+      "editorial": "PRODUCED",
+      "media": "APPROVED",
+      "web": "VERIFIED",
+      "instagram": "AUTHORIZED_FALLBACK_REQUIRED",
       "facebook": "UNCONFIRMED",
       "tiktok": "UNCONFIRMED",
-      "reviewedCandidates": 11
+      "sha256": "a2abb7b3daf90dbd8c144bb1c50b2941c35cbc2820d071d5b24d1e471dddff1e",
+      "webProof": {
+        "sha256": "a2abb7b3daf90dbd8c144bb1c50b2941c35cbc2820d071d5b24d1e471dddff1e",
+        "resources": 20,
+        "url": "https://colombia-al-dia.pages.dev/orbiuno-2026-12-02-0800.html",
+        "verifiedAt": "2026-12-02T10:13:27.033613-05:00"
+      }
     },
     "mycar": {
       "newsCount": 5,
@@ -32,10 +38,23 @@
     }
   },
   "actions": [],
-  "recoveryRequests": [],
+  "recoveryRequests": [
+    {
+      "brand": "orbiuno",
+      "stage": "PUBLICATION_RECONCILIATION",
+      "state": "OPEN",
+      "reason": "AUTHORIZED_FALLBACK_REQUIRED",
+      "instruction": "Check actual account, receipts, web QA and exclusive reservation; use only authorized publisher; never retry uncertain POST."
+    },
+    {
+      "brand": "mycar",
+      "stage": "PUBLICATION_RECONCILIATION",
+      "state": "OPEN",
+      "reason": "EXTERNAL_SCHEDULE_UNVERIFIED",
+      "instruction": "Check actual account, receipts, web QA and exclusive reservation; use only authorized publisher; never retry uncertain POST."
+    }
+  ],
   "sourceCount": 95,
   "sourcesWithCandidates": 24,
-  "deferred": {
-    "production": "ACTIVE_OR_RECENT"
-  }
+  "deferred": {}
 }
