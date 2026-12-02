@@ -5,6 +5,82 @@
   "updated_date": "2026-12-02",
   "editions": [
     {
+      "edition_id": "MYCAR-2026-12-02-1800",
+      "date": "2026-12-02",
+      "slot": "18:00",
+      "title": "Colombia registró 110.171 motos nuevas en noviembre",
+      "video_url": "https://colombia-al-dia.pages.dev/media/2026-12-02/edicion-1800-mycar/MYCAR_2026-12-02_1800_5_NOTICIAS.mp4",
+      "edition_url": "https://colombia-al-dia.pages.dev/mycar-2026-12-02-1800.html",
+      "instagram_url": null,
+      "items": [
+        {
+          "title": "Colombia registró 110.171 motos nuevas en noviembre",
+          "summary": "En noviembre se matricularon ciento diez mil ciento setenta y una motocicletas nuevas en Colombia. Según la ANDI y Fenalco, el mercado creció casi veinticuatro por ciento frente al mismo mes del año pasado, aunque registró menos unidades que en octubre.",
+          "source": "ANDI y Fenalco",
+          "source_url": "https://andi.com.co/Home/Noticia/18113-andi-y-fenalco-en-noviembre-de-2026-se",
+          "image_file_title": "Bajaj pulsar NS 125.jpg",
+          "photo_credit": "Kolomoiskii",
+          "photo_license": "CC0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Bajaj_pulsar_NS_125.jpg",
+          "photo_context": "Archivo. Motocicleta Bajaj Pulsar NS 125 fotografiada en octubre de 2025.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-02/edicion-1800-mycar/mycar-noticia-01.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-02/edicion-1800-mycar/foto-mycar-01.jpg"
+        },
+        {
+          "title": "El Lucid Gravity supera mil kilómetros con una carga",
+          "summary": "Un Lucid Gravity Grand Touring recorrió más de mil kilómetros por carreteras francesas con una sola carga. Según el comunicado del fabricante, la prueba estableció un récord Guinness para un vehículo utilitario deportivo eléctrico. Al volante participaron Umit Sabanci y su equipo.",
+          "source": "Lucid / PR Newswire",
+          "source_url": "https://www.prnewswire.com/news-releases/lucid-gravity-establece-un-nuevo-titulo-de-guinness-world-records-con-1-002-kilometros-con-una-sola-carga-302955311.html",
+          "image_file_title": "Lucid Gravity IAA 2025 DSC 1972.jpg",
+          "photo_credit": "Alexander-93",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Lucid_Gravity_IAA_2025_DSC_1972.jpg",
+          "photo_context": "Archivo. Presentación de un Lucid Gravity en el salón IAA de 2025.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-02/edicion-1800-mycar/mycar-noticia-02.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-02/edicion-1800-mycar/foto-mycar-02.jpg"
+        },
+        {
+          "title": "Toyota detalla la autonomía del Mirai de hidrógeno",
+          "summary": "Toyota presentó en Estados Unidos los datos del Mirai para el año modelo dos mil veintisiete. La marca estima hasta seiscientos cuarenta y siete kilómetros de autonomía para este sedán eléctrico que lleva hidrógeno en sus depósitos.",
+          "source": "Toyota USA",
+          "source_url": "https://pressroom.toyota.com/2027-toyota-mirai-hydrogen-innovation-meets-refined-performance/",
+          "image_file_title": "Toyota-Mirai-Baujahr-2021.jpg",
+          "photo_credit": "Icke68746",
+          "photo_license": "CC0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Toyota-Mirai-Baujahr-2021.jpg",
+          "photo_context": "Archivo. Toyota Mirai del año 2021.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-02/edicion-1800-mycar/mycar-noticia-03.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-02/edicion-1800-mycar/foto-mycar-03.jpg"
+        },
+        {
+          "title": "Porsche muestra el próximo Boxster al repasar sus 30 años",
+          "summary": "Porsche abrió su colección para contar cómo nació el Boxster. En una serie de cuatro episodios, el diseñador Grant Larson y el presentador Jonny Smith recorren las generaciones del deportivo y muestran un primer dibujo y la silueta oficial del próximo modelo.",
+          "source": "Porsche Newsroom",
+          "source_url": "https://newsroom.porsche.com/en/2026/history/porsche-boxster-christmas-special-986-43861.html",
+          "image_file_title": "Porsche Boxster 986.jpg",
+          "photo_credit": "JaayJay",
+          "photo_license": "Public domain",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Porsche_Boxster_986.jpg",
+          "photo_context": "Archivo. Porsche Boxster de la generación 986.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-02/edicion-1800-mycar/mycar-noticia-04.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-02/edicion-1800-mycar/foto-mycar-04.jpg"
+        },
+        {
+          "title": "Mazda publica sus ventas de noviembre",
+          "summary": "Mazda reportó 27.676 ventas en Estados Unidos durante noviembre y un desempeño destacado del CX-50 híbrido.",
+          "source": "Mazda USA",
+          "source_url": "https://news.mazdausa.com/2026-12-01-Mazda-Reports-November-Sales-Results",
+          "image_file_title": "2024 Mazda MX-5 RF 2.0.jpg",
+          "photo_credit": "Chanokchon",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:2024_Mazda_MX-5_RF_2.0.jpg",
+          "photo_context": "Mazda MX-5 RF 2024 de archivo; referencia de la marca.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-02/edicion-1800-mycar/mycar-noticia-05.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-02/edicion-1800-mycar/foto-mycar-05.jpg"
+        }
+      ]
+    },
+    {
       "edition_id": "MYCAR-2026-12-02-0800",
       "date": "2026-12-02",
       "slot": "08:00",

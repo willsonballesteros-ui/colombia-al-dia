@@ -1,0 +1,89 @@
+{
+  "brand": "mycar",
+  "edition": "2026-12-02",
+  "slot": "18:00",
+  "newsCount": 5,
+  "video": "MYCAR_2026-12-02_1800_5_NOTICIAS.mp4",
+  "duration": 63.555238,
+  "sha256": "6365467d00462ad8caac16520e024b7fb351d235c34dc4bc0f2791a0bde5c7cf",
+  "photoCredits": [
+    {
+      "file": "foto-01.jpg",
+      "title": "Bajaj pulsar NS 125.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bajaj_pulsar_NS_125.jpg",
+      "license": "CC0",
+      "author": "Kolomoiskii",
+      "context": "Archivo. Motocicleta Bajaj Pulsar NS 125 fotografiada en octubre de 2025.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Bajaj_pulsar_NS_125.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-02.jpg",
+      "title": "Lucid Gravity IAA 2025 DSC 1972.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Lucid_Gravity_IAA_2025_DSC_1972.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander-93",
+      "context": "Archivo. Presentación de un Lucid Gravity en el salón IAA de 2025.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/98/Lucid_Gravity_IAA_2025_DSC_1972.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-03.jpg",
+      "title": "Toyota-Mirai-Baujahr-2021.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Toyota-Mirai-Baujahr-2021.jpg",
+      "license": "CC0",
+      "author": "Icke68746",
+      "context": "Archivo. Toyota Mirai del año 2021.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/98/Toyota-Mirai-Baujahr-2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-04.jpg",
+      "title": "Porsche Boxster 986.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Porsche_Boxster_986.jpg",
+      "license": "Public domain",
+      "author": "JaayJay",
+      "context": "Archivo. Porsche Boxster de la generación 986.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Porsche_Boxster_986.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-05.jpg",
+      "title": "2024 Mazda MX-5 RF 2.0.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:2024_Mazda_MX-5_RF_2.0.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Chanokchon",
+      "context": "Mazda MX-5 RF 2024 de archivo; referencia de la marca.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ad/2024_Mazda_MX-5_RF_2.0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    }
+  ],
+  "voice": "es-CO-SalomeNeural",
+  "voiceSpeed": 1.25,
+  "sourceUrls": [
+    "https://andi.com.co/Home/Noticia/18113-andi-y-fenalco-en-noviembre-de-2026-se",
+    "https://www.prnewswire.com/news-releases/lucid-gravity-establece-un-nuevo-titulo-de-guinness-world-records-con-1-002-kilometros-con-una-sola-carga-302955311.html",
+    "https://pressroom.toyota.com/2027-toyota-mirai-hydrogen-innovation-meets-refined-performance/",
+    "https://newsroom.porsche.com/en/2026/history/porsche-boxster-christmas-special-986-43861.html",
+    "https://news.mazdausa.com/2026-12-01-Mazda-Reports-November-Sales-Results"
+  ],
+  "imagesCount": 5,
+  "logosCount": 5,
+  "sourceLabelsCount": 5,
+  "audioSegments": 6,
+  "openingSpeech": false,
+  "openingCover": false,
+  "fullNewsAudioFiles": 5,
+  "published": false,
+  "qa": "media_licenses_and_render_verified"
+}
