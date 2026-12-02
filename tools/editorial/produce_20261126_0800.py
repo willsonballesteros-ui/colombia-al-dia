@@ -246,6 +246,30 @@ def verify_layout(story):
                 raise ValueError("Texto no cabe en lámina")
 
 
+class StoryAudioFailure(RuntimeError):
+    def __init__(self, urls):
+        self.urls = set(urls)
+        super().__init__("No se pudo validar el audio de la noticia")
+
+
+def generate_story_audio(input_path, output, story_ids):
+    # Solo se atribuye el fallo a una noticia si la misma tanda produjo otras voces.
+    report_path = output / "audio_report.json"
+    before = report_path.stat().st_mtime_ns if report_path.exists() else None
+    try:
+        run(sys.executable, ROOT/"scripts/generate_voice.py", "--input", input_path, "--out", output)
+    except subprocess.CalledProcessError:
+        if not report_path.exists() or report_path.stat().st_mtime_ns == before:
+            raise
+        report = json.loads(report_path.read_text())
+        errors = report.get("errors", [])
+        if (report.get("segments") and errors and all(e.get("id") in story_ids for e in errors)
+                and not any(re.search(r"HTTP (?:401|403|429|5\d\d)|Too Many Requests|ffmpeg:|Timeout|quota",
+                                      e.get("error",""), re.I) for e in errors)):
+            raise StoryAudioFailure(story_ids[e["id"]] for e in errors) from None
+        raise
+
+
 def compile_brand(brand,items,reserves=()):
     n_expected=6 if brand=="orbiuno" else 5
     assert len(items)==n_expected
@@ -304,10 +328,20 @@ def compile_brand(brand,items,reserves=()):
     voice_input=folder/"voice_input.json"
     voice_input.write_text(json.dumps(voices,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     audio=folder/"audio"
-    run(sys.executable,ROOT/"scripts/generate_voice.py","--input",voice_input,"--out",audio)
+    generate_story_audio(voice_input, audio, {sid: n["url"] for sid, n in zip(ids, items)})
     report=json.loads((audio/"audio_report.json").read_text())
     assert report["status"]=="ok" and report["voice"]=="es-CO-SalomeNeural"
     assert report["tempo"]==1.25 and len(report["segments"])==n_expected+1
+    # Narración WEB COMPLETA: redactado propio íntegro, sin leer resumen.
+    full_input=folder/"full_voice_input.json"
+    full_input.write_text(json.dumps({"segments":[{"id":f"full{i:02d}",
+        "text":n["originalArticleTextEs"]} for i,n in enumerate(items,1)]},
+        ensure_ascii=False),encoding="utf-8")
+    full_audio=folder/"full_audio"
+    generate_story_audio(full_input, full_audio, {f"full{i:02d}": n["url"] for i,n in enumerate(items,1)})
+    full_report=json.loads((full_audio/"audio_report.json").read_text())
+    assert full_report["status"]=="ok" and full_report["tempo"]==1.25
+    assert len(full_report["segments"])==n_expected
     scenes=[(n,credit,lo,"story",i) for i,(n,credit,lo) in enumerate(zip(items,creds,logos),1)]
     scenes.append((items[0],creds[0],logos[0],"outro",n_expected+1))
     segments=[]
@@ -348,16 +382,6 @@ def compile_brand(brand,items,reserves=()):
         shutil.copyfile(folder/c["file"],OUT/c["file"].replace("foto-","foto-"+brand+"-"))
         if logos[i]:
             shutil.copyfile(folder/logos[i],OUT/f"{brand}-logo-{i+1:02d}.png")
-    # Narración WEB COMPLETA: redactado propio íntegro, sin leer resumen.
-    full_input=folder/"full_voice_input.json"
-    full_input.write_text(json.dumps({"segments":[{"id":f"full{i:02d}",
-        "text":n["originalArticleTextEs"]} for i,n in enumerate(items,1)]},
-        ensure_ascii=False),encoding="utf-8")
-    full_audio=folder/"full_audio"
-    run(sys.executable,ROOT/"scripts/generate_voice.py","--input",full_input,"--out",full_audio)
-    full_report=json.loads((full_audio/"audio_report.json").read_text())
-    assert full_report["status"]=="ok" and full_report["tempo"]==1.25
-    assert len(full_report["segments"])==n_expected
     for i in range(1,n_expected+1):
         full_file=full_audio/f"full{i:02d}.mp3"
         assert full_file.is_file() and full_file.stat().st_size>1000
@@ -412,7 +436,21 @@ def main():
     primary = [story if id(story) in eligible else {"category": story.get("category") if isinstance(story,dict) else None}
                for story in data["news"]]
     reserves = [story for story in data.get("reserveNews",[]) if id(story) in eligible]
-    m=compile_brand(BRAND,primary,reserves)
+    audio_rejections = set()
+    while True:
+        try:
+            m=compile_brand(BRAND,primary,reserves)
+            break
+        except StoryAudioFailure as exc:
+            if not exc.urls - audio_rejections:
+                raise
+            audio_rejections.update(exc.urls)
+            for url in sorted(exc.urls):
+                print("CANDIDATE_REJECTED_AUDIO", url, flush=True)
+            primary = [r if r.get("url") not in audio_rejections else {"category": r.get("category")} for r in primary]
+            reserves = [r for r in reserves if r["url"] not in audio_rejections]
+    if audio_rejections:
+        (OUT/"audio_rejections.json").write_text(json.dumps(sorted(audio_rejections),indent=2)+"\n")
     (OUT/"qa.json").write_text(json.dumps({"readyForWebSync":True,"brands":{BRAND:{"video":m["video"],"sha256":m["sha256"],"duration":m["duration"]}}},indent=2)+"\n",encoding="utf-8")
 
 if __name__=="__main__":

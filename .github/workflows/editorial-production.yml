@@ -2,7 +2,7 @@ name: Editorial | Producción diaria por marca
 on:
   push:
     branches: [main]
-    paths: ['editions/research/*-ready.json', '.github/workflows/editorial-production.yml']
+    paths: ['editions/research/*-ready.json', 'tools/editorial/produce_20261126_0800.py', 'scripts/generate_voice.py', 'tools/editorial/test_media_recovery.py', '.github/workflows/editorial-production.yml']
   schedule:
     - cron: '15,30,45 12,22 * * *'
     - cron: '0,15 13,23 * * *'

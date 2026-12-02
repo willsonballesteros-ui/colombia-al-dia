@@ -17,6 +17,23 @@ def story(i):
 class StopRender(Exception): pass
 
 class Tests(unittest.TestCase):
+    def test_audio_rejects_only_failed_story_and_keeps_outage_global(self):
+        import subprocess
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = Path(tmp)
+            for error, expected in [("duración insuficiente", m.StoryAudioFailure),
+                                    ("Azure HTTP 429", subprocess.CalledProcessError)]:
+                report = folder/"audio_report.json"
+                report.unlink(missing_ok=True)
+                def failed(*args):
+                    report.write_text(json.dumps({"segments":[{"id":"n02"}],
+                        "errors":[{"id":"n01","error":error}]}))
+                    raise subprocess.CalledProcessError(1, "generate_voice")
+                with patch.object(m, "run", side_effect=failed), self.assertRaises(expected) as caught:
+                    m.generate_story_audio(folder/"input.json",folder,{"n01":"https://example.org/first"})
+                if expected is m.StoryAudioFailure:
+                    self.assertEqual(caught.exception.urls, {"https://example.org/first"})
+
     def test_dynamic_paths(self):
         self.assertEqual(m.STAMP,"1800")
         self.assertEqual(m.OUT.name,"edicion-1800-orbiuno")

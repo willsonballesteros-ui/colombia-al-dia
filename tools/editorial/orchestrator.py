@@ -383,6 +383,25 @@ class Tests(unittest.TestCase):
              sourceUrls=[self.story(i)["url"] for i in range(n)],photoCredits=[dict(rightsVerified=True,author="a",license="CC0",source="s")]*n))
         save(p/"qa.json",dict(readyForWebSync=True,brands={b:dict(sha256=sha)}))
         return sha
+    def test_discovery_review_replenishment_and_production(self):
+        folder=self.root/"editions/research"
+        save(folder/f"{self.day}-0800-candidates.json",{"sourcesAttempted":95,"sourcesWithCurrentCandidates":24})
+        report=plan(self.root,self.at(6,30),{})
+        self.assertEqual(report["brands"]["mycar"]["editorial"],"REVIEW_REQUIRED_OR_RESERVES_EXHAUSTED")
+        pack=self.doc("mycar")
+        for item in pack["news"][:3]:
+            item["photoMatchReviewed"]=False
+        pack["reserveNews"]=[]
+        path=folder/f"mycar-{self.day}-0800-ready.json"
+        save(path,pack)
+        self.assertNotIn("production",plan(self.root,self.at(7),{})["actions"])
+        pack["reserveNews"]=[self.story(i) for i in range(5,11)]
+        save(path,pack)
+        self.assertNotIn("production",plan(self.root,self.at(6,59),{})["actions"])
+        recovered=plan(self.root,self.at(7),{})
+        self.assertEqual(recovered["brands"]["mycar"]["editorial"],"READY")
+        self.assertIn("production",recovered["actions"])
+
     def test_schedule(self):
         self.assertIsNone(window(self.at(5,59)))
         self.assertEqual(window(self.at(6)),(self.day,"0800",0))

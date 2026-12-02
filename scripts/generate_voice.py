@@ -25,6 +25,7 @@ Requisitos: Python 3.8+, ffmpeg y ffprobe en el PATH, `pip install edge-tts`
 """
 import argparse
 import asyncio
+import hashlib
 import json
 import os
 import re
@@ -210,10 +211,30 @@ def main() -> int:
     out_dir = Path(args.out)
     out_dir.mkdir(parents=True, exist_ok=True)
 
+    cache_path = out_dir / "audio_report.json"
+    prior = {}
+    if cache_path.is_file():
+        try:
+            report = json.loads(cache_path.read_text())
+            if report.get("voice") == VOICE and report.get("tempo") == TEMPO:
+                prior = {item["id"]: item for item in report["segments"]}
+        except (ValueError, KeyError, TypeError):
+            prior = {}
     results, failed, errors = [], False, []
     for seg in segments:
         try:
-            info = synthesize(seg["id"], seg["text"], out_dir)
+            sid = seg["id"]
+            spoken = prepare_text(seg["text"])
+            text_hash = hashlib.sha256(spoken.encode()).hexdigest()
+            path = out_dir / (sid + ".mp3")
+            saved = prior.get(sid, {})
+            if (saved.get("textSha256") == text_hash and path.is_file()
+                    and hashlib.sha256(path.read_bytes()).hexdigest() == saved.get("sha256")):
+                validate(path, spoken, TEMPO)
+                info = saved
+            else:
+                info = synthesize(sid, seg["text"], out_dir)
+                info.update(textSha256=text_hash, sha256=hashlib.sha256(path.read_bytes()).hexdigest())
             print(f"OK   {info['id']:<12} {info['engine']:<9} {info['seconds']}s")
             results.append(info)
         except Exception as e:  # noqa: BLE001
