@@ -1,0 +1,113 @@
+{
+  "editionDate": "2026-12-02",
+  "editionSlot": "08:00",
+  "observedAt": "2026-12-02T06:15:26.544286-05:00",
+  "discoveryRun": 46867875251,
+  "sourceCount": 95,
+  "sourcesWithCandidates": 24,
+  "rejections": [
+    {
+      "url": "https://quindionoticias.com/quimbaya-encendera-la-magia-de-la-navidad-150-cuadras-de-velas-faroles-y-tradicion-iluminaran-sus-calles/",
+      "stage": "fuente",
+      "reason": "HTTP 403"
+    },
+    {
+      "url": "https://www.dimar.mil.co/colombia-tendra-un-centro-de-articulacion-para-la-ciencia-antartica-nace-el-instituto-colombiano-de",
+      "stage": "fuente",
+      "reason": "HTTP 403"
+    },
+    {
+      "url": "https://bogota.gov.co/mi-ciudad/habitat/2026-12/uaesp-pone-en-marcha-plan-de-limpieza-para-navidad-2026-en-bogota",
+      "stage": "foto inicial",
+      "reason": "La primera foto no pasó la comprobación de formato o resolución. Se aprobó otra fotografía de Bogotá."
+    },
+    {
+      "url": "https://www.andi.com.co/Home/Noticia/18112-andi-y-fenalco-en-noviembre-de-2026-se",
+      "stage": "logo",
+      "reason": "El productor no obtuvo un logo válido para ANDI. Se conserva como corroboración del informe de El Carro Colombiano."
+    },
+    {
+      "url": "https://mascolombia.com/escarabajos-bolax-colombia/",
+      "stage": "historial",
+      "reason": "El hallazgo de los escarabajos Bolax ya tiene cobertura en el portal, con otra URL."
+    },
+    {
+      "url": "https://bogota.gov.co/mi-ciudad/ambiente/2026-11/planes-en-bogota-actividades-del-jardin-botanico-en-noviembre-de-2026",
+      "stage": "actualidad",
+      "reason": "La actividad de noviembre ya concluyó."
+    },
+    {
+      "url": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-11/planes-bogota-actividades-maloka-de-noviembre-2026-enero-de-2027",
+      "stage": "cobertura",
+      "reason": "Se eligió la agenda de diciembre de Maloka; no repetir tema."
+    }
+  ],
+  "eligible": {
+    "ORBIUNO": {
+      "main": 6,
+      "reserve": 5
+    },
+    "MYCAR": {
+      "main": 5,
+      "reserve": 5
+    }
+  },
+  "ranking": "Recencia, posición editorial y relevancia. Métrica de YouTube atribuida a su informe anual estadounidense.",
+  "codeCommit": "de7c1848412969e8807f43606ef20681c04acef2",
+  "tests": {
+    "selector": 5,
+    "dynamicRecovery": 5,
+    "supervisor": 14
+  },
+  "controls": {
+    "ORBIUNO": {
+      "web": {
+        "status": "PENDIENTE_DE_HORARIO",
+        "responsable": "Motor de producción y supervisor GitHub",
+        "reanudar": "Desde 07:30 desplegar y comprobar recursos públicos, manifiesto y portada por marca."
+      },
+      "Instagram": {
+        "status": "PENDIENTE_DE_HORARIO",
+        "responsable": "Cierre y publicador oficial",
+        "reanudar": "Desde 08:00, web aprobada, cuenta y ledger conciliados; reserva exclusiva."
+      },
+      "Facebook": {
+        "status": "PENDIENTE_DE_HORARIO",
+        "responsable": "Cierre y publicador oficial Facebook de la marca",
+        "reanudar": "Desde 08:00, verificar identidad de la página y ledger de Facebook."
+      },
+      "TikTok": {
+        "status": "PENDIENTE_DE_HORARIO",
+        "responsable": "Cierre y conexión de publicación TikTok de la marca",
+        "reanudar": "Desde 08:00, verificar permisos y aprobación específica del proveedor."
+      }
+    },
+    "MYCAR": {
+      "web": {
+        "status": "PENDIENTE_DE_HORARIO",
+        "responsable": "Motor de producción y supervisor GitHub",
+        "reanudar": "Desde 07:30 desplegar y comprobar recursos públicos, manifiesto y portada por marca."
+      },
+      "Instagram": {
+        "status": "PENDIENTE_DE_HORARIO",
+        "responsable": "Cierre y publicador oficial",
+        "reanudar": "Desde 08:00, web aprobada, cuenta y ledger conciliados; reserva exclusiva."
+      },
+      "Facebook": {
+        "status": "PENDIENTE_DE_HORARIO",
+        "responsable": "Cierre y publicador oficial Facebook de la marca",
+        "reanudar": "Desde 08:00, verificar identidad de la página y ledger de Facebook."
+      },
+      "TikTok": {
+        "status": "PENDIENTE_DE_HORARIO",
+        "responsable": "Cierre y conexión de publicación TikTok de la marca",
+        "reanudar": "Desde 08:00, verificar permisos y aprobación específica del proveedor."
+      }
+    }
+  },
+  "costs": {
+    "purchases": 0,
+    "currency": "COP",
+    "providerBilling": "No se consultó facturación externa."
+  }
+}
