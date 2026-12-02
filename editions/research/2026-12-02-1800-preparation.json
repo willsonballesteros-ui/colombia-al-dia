@@ -1,0 +1,94 @@
+{
+  "brandEditionKeys": [
+    "ORBIUNO-2026-12-02-1800",
+    "MYCAR-2026-12-02-1800"
+  ],
+  "observedAt": "2026-12-02T16:11:24-05:00",
+  "discovery": {
+    "generatedAt": "2026-12-02T21:00:02.988030+00:00",
+    "attempted": 95,
+    "withCurrentCandidates": 25,
+    "rankedPerBrand": 30,
+    "sharedCommit": "300c9548e2e6c55801096958d64ea5ac9d8ccb5d",
+    "mycarCommit": "e950f856a22d2fea66be794f50f0a5f8648ca50b"
+  },
+  "ready": {
+    "productionRepoCommit": "8f746611132b0058fff3dda33162aefcf9753e44",
+    "mycarMirrorCommit": "4091dea8f9304cae01be835ad962025e3602d1bf",
+    "verifiedCount": {
+      "orbiuno": 11,
+      "mycar": 10
+    },
+    "reservesEach": 5,
+    "review": "Textos propios, historial canónico y ajuste tipográfico comprobados. Fotos y logos inspeccionados. Crédito, licencia, procedencia y SHA256 de ambos recursos en las selecciones."
+  },
+  "exceptions": [
+    {
+      "source": "https://quindionoticias.com/quimbaya-encendera-la-magia-de-la-navidad-150-cuadras-de-velas-faroles-y-tradicion-iluminaran-sus-calles/",
+      "stage": "artículo",
+      "reason": "HTTP 403. Se descartó y se reemplazó con otra noticia."
+    },
+    {
+      "source": "https://commons.wikimedia.org/wiki/File:Bajajpulsar.jpg",
+      "stage": "foto",
+      "reason": "Resolución insuficiente. Sustituida por Bajaj pulsar NS 125.jpg (1600 × 1200, CC0)."
+    },
+    {
+      "source": "https://commons.wikimedia.org/wiki/File:GIMS_2024,_Le_Grand-Saconnex_(GIMS0011-2).jpg",
+      "stage": "foto",
+      "reason": "Vehículo cubierto. Sustituida por foto visible del Gravity en IAA 2025."
+    },
+    {
+      "source": "https://www.prnewswire.com/",
+      "stage": "identidad",
+      "reason": "Tiempo agotado con servicio de favicon. Logo PRN obtenido de la cabecera del dominio de distribución y verificado visualmente."
+    },
+    {
+      "source": "https://newsroom.spotify.com/",
+      "stage": "identidad",
+      "reason": "Tiempo agotado con servicio de favicon. Se utilizó el icono enlazado por la sala de prensa oficial."
+    }
+  ],
+  "tests": {
+    "editorial": 24,
+    "portal": 4,
+    "log": "2026-12-02-1800-tests.log"
+  },
+  "production": {
+    "firstRun": "https://github.com/willsonballesteros-ui/colombia-al-dia/actions/runs/46970737237",
+    "firstRunStage": "Generar y comprobar medios omitido para ambas marcas por activación previa a 17:00",
+    "supervisor": "https://github.com/willsonballesteros-ui/colombia-al-dia/actions/runs/46970737398",
+    "resume": "17:00 America/Bogota, editorial-orchestrator.yml solicita editorial-production.yml; comprobar ejecuciones activas. Preservar cualquier MP4 aprobado."
+  },
+  "publicChecks": {
+    "orbiuno": {
+      "web": "Pendiente 17:30–17:45, 20 recursos y SHA256",
+      "instagram": "Pendiente cierre 18:00 con conciliación de cuenta, reserva exclusiva y recibo",
+      "facebook": "Pendiente cierre y recibo independiente",
+      "tiktok": "Pendiente conexión autorizada de la marca y recibo"
+    },
+    "mycar": {
+      "web": "Feed y portal independientes. Portal actual rechaza IDs numéricos de franja y video de colombia-al-dia.pages.dev. Aplicar corrección a componentes noticias.js y portada.js del proyecto busco-autos y comprobar publicación real de los archivos antes de aprobar.",
+      "instagram": "Publicador oficial verifica acceso en Busco Autos. Pendiente portal, QA, ventana y recibo privado.",
+      "facebook": "Pendiente mismo QA público, cuenta de página y recibo propio",
+      "tiktok": "Pendiente mismo QA, conexión de publicación autorizada y recibo propio"
+    }
+  },
+  "buscoAutos": {
+    "portal": "https://busco-autos.pages.dev/noticias/",
+    "productionScripts": [
+      "https://busco-autos.pages.dev/noticias/noticias.js?v=20261119v15",
+      "https://busco-autos.pages.dev/noticias/portada.js?v=20261119v15"
+    ],
+    "publicScriptHashes": [
+      "ba8622991576b1a9a3fbc68e6fa91314584bb73df1bfec680a761bb7e9abee3b",
+      "e95137b38c158d5e4dcbe66bb68e1958f7f448120b3fbda65aec4ed3a98f4f5a"
+    ],
+    "guard": "7ae81197fd4137a495cd8f500ec5ed2b40ddc149",
+    "testedPatch": "92edd2f3f1f0cdb9ade3f28a6b4b508c1b211479",
+    "observed": "De 29 ediciones del feed el filtro público admite 9 y excluye la del 2 de diciembre AM. El parche probado admite 27 y los IDs 0800/1800. Parche pendiente de despliegue en el proyecto Busco Autos."
+  },
+  "cost": "Sin compras ni nuevos servicios. Facturación de infraestructura no medida.",
+  "socialPostsByPreparation": 0,
+  "editorialScore": "Pendiente de QA real de medios desplegados"
+}
