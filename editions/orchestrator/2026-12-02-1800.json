@@ -1,32 +1,59 @@
 {
   "date": "2026-12-02",
   "slot": "1800",
-  "observedAt": "2026-12-02T16:27:09.507907-05:00",
+  "observedAt": "2026-12-02T18:19:23.214240-05:00",
   "attempts": {},
   "brands": {
     "orbiuno": {
       "newsCount": 6,
-      "editorial": "READY",
-      "media": "PENDING",
-      "web": "UNCONFIRMED",
-      "instagram": "NOT_SENT",
+      "editorial": "PRODUCED",
+      "media": "APPROVED",
+      "web": "VERIFIED",
+      "instagram": "AUTHORIZED_FALLBACK_REQUIRED",
       "facebook": "UNCONFIRMED",
       "tiktok": "UNCONFIRMED",
-      "reviewedCandidates": 11
+      "sha256": "d6e2fd778695720ba1288ba2d048fac28a07734c23918335ffd24755c64370b1",
+      "webProof": {
+        "sha256": "d6e2fd778695720ba1288ba2d048fac28a07734c23918335ffd24755c64370b1",
+        "resources": 20,
+        "url": "https://colombia-al-dia.pages.dev/orbiuno-2026-12-02-1800.html",
+        "verifiedAt": "2026-12-02T18:19:27.053122-05:00"
+      }
     },
     "mycar": {
       "newsCount": 5,
-      "editorial": "READY",
-      "media": "PENDING",
-      "web": "UNCONFIRMED",
+      "editorial": "PRODUCED",
+      "media": "APPROVED",
+      "web": "VERIFIED",
       "instagram": "EXTERNAL_SCHEDULE_UNVERIFIED",
       "facebook": "UNCONFIRMED",
       "tiktok": "UNCONFIRMED",
-      "reviewedCandidates": 10
+      "sha256": "6365467d00462ad8caac16520e024b7fb351d235c34dc4bc0f2791a0bde5c7cf",
+      "webProof": {
+        "sha256": "6365467d00462ad8caac16520e024b7fb351d235c34dc4bc0f2791a0bde5c7cf",
+        "resources": 17,
+        "url": "https://colombia-al-dia.pages.dev/mycar-2026-12-02-1800.html",
+        "verifiedAt": "2026-12-02T18:19:31.839765-05:00"
+      }
     }
   },
   "actions": [],
-  "recoveryRequests": [],
+  "recoveryRequests": [
+    {
+      "brand": "orbiuno",
+      "stage": "PUBLICATION_RECONCILIATION",
+      "state": "OPEN",
+      "reason": "AUTHORIZED_FALLBACK_REQUIRED",
+      "instruction": "Check actual account, receipts, web QA and exclusive reservation; use only authorized publisher; never retry uncertain POST."
+    },
+    {
+      "brand": "mycar",
+      "stage": "PUBLICATION_RECONCILIATION",
+      "state": "OPEN",
+      "reason": "EXTERNAL_SCHEDULE_UNVERIFIED",
+      "instruction": "Check actual account, receipts, web QA and exclusive reservation; use only authorized publisher; never retry uncertain POST."
+    }
+  ],
   "sourceCount": 95,
   "sourcesWithCandidates": 25,
   "deferred": {}
