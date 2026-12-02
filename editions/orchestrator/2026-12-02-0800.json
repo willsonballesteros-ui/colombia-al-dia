@@ -1,7 +1,7 @@
 {
   "date": "2026-12-02",
   "slot": "0800",
-  "observedAt": "2026-12-02T06:15:27.126820-05:00",
+  "observedAt": "2026-12-02T07:46:15.510403-05:00",
   "attempts": {},
   "brands": {
     "orbiuno": {
@@ -29,5 +29,7 @@
   "recoveryRequests": [],
   "sourceCount": 95,
   "sourcesWithCandidates": 24,
-  "deferred": {}
+  "deferred": {
+    "production": "ACTIVE_OR_RECENT"
+  }
 }
