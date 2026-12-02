@@ -1,7 +1,7 @@
 {
   "date": "2026-12-02",
   "slot": "0800",
-  "observedAt": "2026-12-02T07:46:15.510403-05:00",
+  "observedAt": "2026-12-02T07:57:15.799395-05:00",
   "attempts": {},
   "brands": {
     "orbiuno": {
@@ -16,13 +16,19 @@
     },
     "mycar": {
       "newsCount": 5,
-      "editorial": "READY",
-      "media": "PENDING",
-      "web": "UNCONFIRMED",
+      "editorial": "PRODUCED",
+      "media": "APPROVED",
+      "web": "VERIFIED",
       "instagram": "EXTERNAL_SCHEDULE_UNVERIFIED",
       "facebook": "UNCONFIRMED",
       "tiktok": "UNCONFIRMED",
-      "reviewedCandidates": 10
+      "sha256": "bca42db7dfbf3509d73cddbb0b078c065b9ecf274c1e0e60695f0e08beb00b23",
+      "webProof": {
+        "sha256": "bca42db7dfbf3509d73cddbb0b078c065b9ecf274c1e0e60695f0e08beb00b23",
+        "resources": 17,
+        "url": "https://colombia-al-dia.pages.dev/mycar-2026-12-02-0800.html",
+        "verifiedAt": "2026-12-02T07:57:20.744984-05:00"
+      }
     }
   },
   "actions": [],
