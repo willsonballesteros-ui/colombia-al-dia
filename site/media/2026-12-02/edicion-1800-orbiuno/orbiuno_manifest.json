@@ -1,0 +1,102 @@
+{
+  "brand": "orbiuno",
+  "edition": "2026-12-02",
+  "slot": "18:00",
+  "newsCount": 6,
+  "video": "ORBIUNO_2026-12-02_1800_6_NOTICIAS.mp4",
+  "duration": 74.528231,
+  "sha256": "d6e2fd778695720ba1288ba2d048fac28a07734c23918335ffd24755c64370b1",
+  "photoCredits": [
+    {
+      "file": "foto-01.jpg",
+      "title": "Linda Caicedo with Usaid.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Linda_Caicedo_with_Usaid.jpg",
+      "license": "Public domain",
+      "author": "US Embassy Bogota",
+      "context": "Archivo. Linda Caicedo en una actividad de la Embajada de Estados Unidos en Bogotá.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Linda_Caicedo_with_Usaid.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-02.jpg",
+      "title": "Bogotà - skyline.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bogot%C3%A0_-_skyline.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "AlMo18",
+      "context": "Archivo. Panorama urbano de Bogotá, sede de El Chato y Leo.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/Bogot%C3%A0_-_skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-03.jpg",
+      "title": "Bad Bunny Performs.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bad_Bunny_Performs.jpg",
+      "license": "CC0",
+      "author": "Comecoquito",
+      "context": "Archivo. Bad Bunny en una presentación en Puerto Rico, septiembre de 2025.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/76/Bad_Bunny_Performs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-04.jpg",
+      "title": "Autumn leaf color and Mount Fuji from Lake Kawaguchi.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Autumn_leaf_color_and_Mount_Fuji_from_Lake_Kawaguchi.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alpsdake",
+      "context": "Foto de archivo del monte Fuji desde el lago Kawaguchi. La toma terrestre ilustra el paisaje; la observación de Landsat está enlazada en la fuente.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Autumn_leaf_color_and_Mount_Fuji_from_Lake_Kawaguchi.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-05.jpg",
+      "title": "Biblioteca Pública Virgilio Barco en Bogotá (2022) 23.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Biblioteca_P%C3%BAblica_Virgilio_Barco_en_Bogot%C3%A1_(2022)_23.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alequihdez",
+      "context": "Archivo. Biblioteca Pública Virgilio Barco, sede anunciada para el 10 de diciembre.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/18/Biblioteca_P%C3%BAblica_Virgilio_Barco_en_Bogot%C3%A1_%282022%29_23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-06.jpg",
+      "title": "LedZeppelinChicago75.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:LedZeppelinChicago75.jpg",
+      "license": "CC BY 2.0",
+      "author": "more19562003",
+      "context": "Led Zeppelin en Chicago en 1975; fotografía histórica, no es una imagen del documental.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/80/LedZeppelinChicago75.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    }
+  ],
+  "voice": "es-CO-SalomeNeural",
+  "voiceSpeed": 1.25,
+  "sourceUrls": [
+    "https://fcf.com.co/2026/12/02/la-seleccion-colombia-femenina-de-mayores-culmina-su-gira-internacional-ante-australia-en-geelong/",
+    "https://www.prnewswire.com/news-releases/kjolle-es-nombrado-no1-en-la-lista-the-50-best-restaurants-latin-america-2026-302954880.html",
+    "https://newsroom.spotify.com/2026-12-02/2026-wrapped-bad-bunny-global-top-artist/",
+    "https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/",
+    "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-gratis-en-bogota-ensamble-de-guitarras-en-bibliotecas-publicas",
+    "https://www.disneyplus.com/explore/articles/new-to-disney-plus?msockid=371876e4c3fb663d36cb606ac224675e"
+  ],
+  "imagesCount": 6,
+  "logosCount": 6,
+  "sourceLabelsCount": 6,
+  "audioSegments": 7,
+  "openingSpeech": false,
+  "openingCover": false,
+  "fullNewsAudioFiles": 6,
+  "published": false,
+  "qa": "media_licenses_and_render_verified"
+}
