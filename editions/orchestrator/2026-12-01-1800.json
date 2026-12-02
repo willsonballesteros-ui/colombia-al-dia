@@ -1,53 +1,59 @@
 {
   "date": "2026-12-01",
   "slot": "1800",
-  "observedAt": "2026-12-01T17:52:01.959628-05:00",
+  "observedAt": "2026-12-01T19:30:53.034109-05:00",
   "attempts": {
     "discovery": 1
   },
   "brands": {
     "orbiuno": {
       "newsCount": 6,
-      "editorial": "REVIEW_REQUIRED_OR_RESERVES_EXHAUSTED",
-      "media": "PENDING",
-      "web": "UNCONFIRMED",
-      "instagram": "NOT_SENT",
+      "editorial": "PRODUCED",
+      "media": "APPROVED",
+      "web": "VERIFIED",
+      "instagram": "AUTHORIZED_FALLBACK_REQUIRED",
       "facebook": "UNCONFIRMED",
       "tiktok": "UNCONFIRMED",
-      "reviewedCandidates": 0
+      "sha256": "43c0de1cf40dfe4be910a138c92b6a5cdd49852f49cb48c104182b69b6df9c04",
+      "webProof": {
+        "sha256": "43c0de1cf40dfe4be910a138c92b6a5cdd49852f49cb48c104182b69b6df9c04",
+        "resources": 20,
+        "url": "https://colombia-al-dia.pages.dev/orbiuno-2026-12-01-1800.html",
+        "verifiedAt": "2026-12-01T19:30:55.094213-05:00"
+      }
     },
     "mycar": {
       "newsCount": 5,
-      "editorial": "REVIEW_REQUIRED_OR_RESERVES_EXHAUSTED",
-      "media": "PENDING",
-      "web": "UNCONFIRMED",
+      "editorial": "PRODUCED",
+      "media": "APPROVED",
+      "web": "VERIFIED",
       "instagram": "EXTERNAL_SCHEDULE_UNVERIFIED",
       "facebook": "UNCONFIRMED",
       "tiktok": "UNCONFIRMED",
-      "reviewedCandidates": 0
+      "sha256": "d814f654404958bd366835412445b827ae4e2c7497941875cb836cd7e8c0cfe2",
+      "webProof": {
+        "sha256": "d814f654404958bd366835412445b827ae4e2c7497941875cb836cd7e8c0cfe2",
+        "resources": 17,
+        "url": "https://colombia-al-dia.pages.dev/mycar-2026-12-01-1800.html",
+        "verifiedAt": "2026-12-01T19:30:56.798938-05:00"
+      }
     }
   },
   "actions": [],
   "recoveryRequests": [
     {
       "brand": "orbiuno",
-      "stage": "EDITORIAL_REVIEW",
+      "stage": "PUBLICATION_RECONCILIATION",
       "state": "OPEN",
-      "candidatePath": "editions/research/2026-12-01-1800-candidates.json",
-      "outputPath": "editions/research/orbiuno-2026-12-01-1800-ready.json",
-      "minimumReviewed": 6,
-      "reserveTarget": 3,
-      "instruction": "Review original articles and licensed photographs; skip rejected candidates, use other sources; never auto-approve RSS."
+      "reason": "AUTHORIZED_FALLBACK_REQUIRED",
+      "instruction": "Check actual account, receipts, web QA and exclusive reservation; use only authorized publisher; never retry uncertain POST."
     },
     {
       "brand": "mycar",
-      "stage": "EDITORIAL_REVIEW",
+      "stage": "PUBLICATION_RECONCILIATION",
       "state": "OPEN",
-      "candidatePath": "editions/research/2026-12-01-1800-candidates.json",
-      "outputPath": "editions/research/mycar-2026-12-01-1800-ready.json",
-      "minimumReviewed": 5,
-      "reserveTarget": 3,
-      "instruction": "Review original articles and licensed photographs; skip rejected candidates, use other sources; never auto-approve RSS."
+      "reason": "EXTERNAL_SCHEDULE_UNVERIFIED",
+      "instruction": "Check actual account, receipts, web QA and exclusive reservation; use only authorized publisher; never retry uncertain POST."
     }
   ],
   "sourceCount": 95,
