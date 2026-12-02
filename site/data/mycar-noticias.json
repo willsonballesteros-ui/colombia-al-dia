@@ -5,6 +5,82 @@
   "updated_date": "2026-12-02",
   "editions": [
     {
+      "edition_id": "MYCAR-2026-12-02-0800",
+      "date": "2026-12-02",
+      "slot": "08:00",
+      "title": "El Kia K3 lidera las matrículas de noviembre",
+      "video_url": "https://colombia-al-dia.pages.dev/media/2026-12-02/edicion-0800-mycar/MYCAR_2026-12-02_0800_5_NOTICIAS.mp4",
+      "edition_url": "https://colombia-al-dia.pages.dev/mycar-2026-12-02-0800.html",
+      "instagram_url": null,
+      "items": [
+        {
+          "title": "El Kia K3 lidera las matrículas de noviembre",
+          "summary": "El Kia K3 fue el carro nuevo más matriculado en Colombia durante noviembre. La familia del modelo sumó mil trescientas veinte unidades y quedó por delante del Tesla Model Y y del Mazda CX-30. El balance nacional cerró con treinta y tres mil cuatrocientos cincuenta y dos vehículos nuevos.",
+          "source": "El Carro Colombiano",
+          "source_url": "https://www.elcarrocolombiano.com/industria/20-carros-mas-vendidos-colombia-noviembre-2026/",
+          "image_file_title": "Kia Sportage 1.6 T-GDI 2WD (2023) (54725784019).jpg",
+          "photo_credit": "Charles from Port Chester, New York",
+          "photo_license": "CC0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Kia_Sportage_1.6_T-GDI_2WD_(2023)_(54725784019).jpg",
+          "photo_context": "Kia Sportage de archivo. El modelo fue séptimo en el informe colombiano de noviembre.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-02/edicion-0800-mycar/mycar-noticia-01.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-02/edicion-0800-mycar/foto-mycar-01.jpg"
+        },
+        {
+          "title": "El Mazda MX-5 conserva la caja manual para 2027",
+          "summary": "Mazda anunció que el MX-5 de 2027 partirá de treinta mil novecientos ochenta dólares en Estados Unidos. La versión Sport conserva el techo de lona y la caja manual de seis marchas. Las versiones Club y Grand Touring suman un verde metalizado a la carta de colores.",
+          "source": "Mazda Norteamérica",
+          "source_url": "https://news.mazdausa.com/2026-12-01-2027-Mazda-MX-5-Miata-Pricing-and-Packaging",
+          "image_file_title": "2024 Mazda MX-5 RF 2.0.jpg",
+          "photo_credit": "Chanokchon",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:2024_Mazda_MX-5_RF_2.0.jpg",
+          "photo_context": "Mazda MX-5 RF de archivo, año modelo 2024. Fotografía ilustrativa del descapotable.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-02/edicion-0800-mycar/mycar-noticia-02.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-02/edicion-0800-mycar/foto-mycar-02.jpg"
+        },
+        {
+          "title": "Mahle prueba estacionamiento y recarga automatizados",
+          "summary": "BMW ensaya en su iX3 un sistema de Mahle para automatizar el estacionamiento y la recarga eléctrica.",
+          "source": "InsideEVs",
+          "source_url": "https://insideevs.com/news/817355/mahle-autonomous-park-and-charge-ev/",
+          "image_file_title": "2026 BMW iX3 50 xDrive M Sport.jpg",
+          "photo_credit": "Chanokchon",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:2026_BMW_iX3_50_xDrive_M_Sport.jpg",
+          "photo_context": "BMW iX3 2026 de archivo; no documenta la prueba.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-02/edicion-0800-mycar/mycar-noticia-03.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-02/edicion-0800-mycar/foto-mycar-03.jpg"
+        },
+        {
+          "title": "Stellantis mantiene la apuesta por el motor Hemi",
+          "summary": "Stellantis reporta demanda por sus modelos Hemi mientras evalúa alternativas futuras de motorización.",
+          "source": "Motor1",
+          "source_url": "https://www.motor1.com/news/817366/stellantis-hemi-v8-second-act/",
+          "image_file_title": "2023 Ram 1500 HEMI.jpg",
+          "photo_credit": "Calreyn88",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:2023_Ram_1500_HEMI.jpg",
+          "photo_context": "Ram 1500 Hemi 2023, archivo; no muestra una nueva generación del motor.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-02/edicion-0800-mycar/mycar-noticia-04.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-02/edicion-0800-mycar/foto-mycar-04.jpg"
+        },
+        {
+          "title": "Japón busca estándares comunes para componentes automotrices",
+          "summary": "La asociación automotriz japonesa trabaja en criterios comunes para acero, cableado y reciclaje de plásticos.",
+          "source": "Carscoops",
+          "source_url": "https://www.carscoops.com/2331427/honda-nissan-toyota-standardize-parts-japan/",
+          "image_file_title": "Toyota-Motomachi-Plant-1.jpg",
+          "photo_credit": "Evelyn-rose",
+          "photo_license": "CC0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Toyota-Motomachi-Plant-1.jpg",
+          "photo_context": "Planta Toyota Motomachi de archivo.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-02/edicion-0800-mycar/mycar-noticia-05.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-02/edicion-0800-mycar/foto-mycar-05.jpg"
+        }
+      ]
+    },
+    {
       "edition_id": "MYCAR-2026-12-01-1800",
       "date": "2026-12-01",
       "slot": "18:00",

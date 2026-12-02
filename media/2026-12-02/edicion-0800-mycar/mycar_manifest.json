@@ -1,0 +1,89 @@
+{
+  "brand": "mycar",
+  "edition": "2026-12-02",
+  "slot": "08:00",
+  "newsCount": 5,
+  "video": "MYCAR_2026-12-02_0800_5_NOTICIAS.mp4",
+  "duration": 53.836236,
+  "sha256": "bca42db7dfbf3509d73cddbb0b078c065b9ecf274c1e0e60695f0e08beb00b23",
+  "photoCredits": [
+    {
+      "file": "foto-01.jpg",
+      "title": "Kia Sportage 1.6 T-GDI 2WD (2023) (54725784019).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Kia_Sportage_1.6_T-GDI_2WD_(2023)_(54725784019).jpg",
+      "license": "CC0",
+      "author": "Charles from Port Chester, New York",
+      "context": "Kia Sportage de archivo. El modelo fue séptimo en el informe colombiano de noviembre.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/38/Kia_Sportage_1.6_T-GDI_2WD_%282023%29_%2854725784019%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-02.jpg",
+      "title": "2024 Mazda MX-5 RF 2.0.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:2024_Mazda_MX-5_RF_2.0.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Chanokchon",
+      "context": "Mazda MX-5 RF de archivo, año modelo 2024. Fotografía ilustrativa del descapotable.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ad/2024_Mazda_MX-5_RF_2.0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-03.jpg",
+      "title": "2026 BMW iX3 50 xDrive M Sport.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:2026_BMW_iX3_50_xDrive_M_Sport.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Chanokchon",
+      "context": "BMW iX3 2026 de archivo; no documenta la prueba.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2d/2026_BMW_iX3_50_xDrive_M_Sport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-04.jpg",
+      "title": "2023 Ram 1500 HEMI.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:2023_Ram_1500_HEMI.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Calreyn88",
+      "context": "Ram 1500 Hemi 2023, archivo; no muestra una nueva generación del motor.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/75/2023_Ram_1500_HEMI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-05.jpg",
+      "title": "Toyota-Motomachi-Plant-1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Toyota-Motomachi-Plant-1.jpg",
+      "license": "CC0",
+      "author": "Evelyn-rose",
+      "context": "Planta Toyota Motomachi de archivo.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/48/Toyota-Motomachi-Plant-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    }
+  ],
+  "voice": "es-CO-SalomeNeural",
+  "voiceSpeed": 1.25,
+  "sourceUrls": [
+    "https://www.elcarrocolombiano.com/industria/20-carros-mas-vendidos-colombia-noviembre-2026/",
+    "https://news.mazdausa.com/2026-12-01-2027-Mazda-MX-5-Miata-Pricing-and-Packaging",
+    "https://insideevs.com/news/817355/mahle-autonomous-park-and-charge-ev/",
+    "https://www.motor1.com/news/817366/stellantis-hemi-v8-second-act/",
+    "https://www.carscoops.com/2331427/honda-nissan-toyota-standardize-parts-japan/"
+  ],
+  "imagesCount": 5,
+  "logosCount": 5,
+  "sourceLabelsCount": 5,
+  "audioSegments": 6,
+  "openingSpeech": false,
+  "openingCover": false,
+  "fullNewsAudioFiles": 5,
+  "published": false,
+  "qa": "media_licenses_and_render_verified"
+}
