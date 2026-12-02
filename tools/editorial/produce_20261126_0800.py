@@ -178,8 +178,7 @@ def frame(brand,n,credit,logo,number,mode,path,day=DAY,slot=SLOT):
     d.text((74,401),LABEL,font=font(37),fill="#FFDD85")
     if mode=="outro":
         d.rounded_rectangle((60,610,1030,1370),radius=25,fill=(5,22,45,242))
-        segments=["ESCUCHA LA LECTURA","COMPLETA DE CADA NOTICIA","EN EL ENLACE DEL PERFIL",
-                  HANDLES[brand],LINKS[brand].removeprefix("https://")]
+        segments=(["¿VENDES TU CARRO?","PUBLICA TU VEHÍCULO","EN BUSCO AUTOS",HANDLES[brand],LINKS[brand].removeprefix("https://")] if brand=="mycar" else ["ESCUCHA LA LECTURA","COMPLETA DE CADA NOTICIA","EN EL ENLACE DEL PERFIL",HANDLES[brand],LINKS[brand].removeprefix("https://")])
         for i,t in enumerate(segments):
             for sz in (48,45,42,39,34,30):
                 try:
@@ -321,7 +320,7 @@ def compile_brand(brand,items,reserves=()):
     if len(selected)!=n_expected: raise RuntimeError("Reservas verificadas insuficientes")
     items=selected
     # Sin saludo de ORBIUNO, sin portada resumen; primera lámina es noticia 1.
-    outro="Escucha la lectura completa de cada noticia en el enlace de nuestro perfil."
+    outro=("¿Vendes tu carro? Publica tu vehículo en Busco Autos. Encuentra el enlace en nuestro perfil." if brand=="mycar" else "Escucha la lectura completa de cada noticia en el enlace de nuestro perfil.")
     ids=[f"n{i:02d}" for i in range(1,n_expected+1)]+["despedida"]
     scripts=[(n.get("spoken") or n.get("reelLine") or n["summary"]) for n in items]+[outro]
     voices={"segments":[{"id":sid,"text":text} for sid,text in zip(ids,scripts)]}
@@ -368,7 +367,7 @@ def compile_brand(brand,items,reserves=()):
         f"{n_expected} noticias verificadas con enlaces a las fuentes originales."]
     for i,n in enumerate(items,1):
         caption.append(f"{i}. {n['title']}\n{n['url']}")
-    caption.extend(["",f"Escucha la lectura completa en el enlace del perfil {HANDLES[brand]}:",url,"",
+    caption.extend(["",(f"¿Vendes tu carro? Publica tu vehículo en Busco Autos. Enlace en el perfil {HANDLES[brand]}:" if brand=="mycar" else f"Escucha la lectura completa en el enlace del perfil {HANDLES[brand]}:"),url,"",
      "Fotografías de archivo ilustrativas, con autor y licencias identificados.",
      "#ORBIUNO #NoticiasColombia" if brand=="orbiuno" else "#MyCar #AutosColombia",
      f"[{brand.upper()}-{DAY}-{STAMP}]"])
