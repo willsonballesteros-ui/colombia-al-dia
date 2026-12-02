@@ -1,0 +1,102 @@
+{
+  "brand": "orbiuno",
+  "edition": "2026-12-01",
+  "slot": "18:00",
+  "newsCount": 6,
+  "video": "ORBIUNO_2026-12-01_1800_6_NOTICIAS.mp4",
+  "duration": 35.837211,
+  "sha256": "43c0de1cf40dfe4be910a138c92b6a5cdd49852f49cb48c104182b69b6df9c04",
+  "photoCredits": [
+    {
+      "file": "foto-01.jpg",
+      "title": "Bogotà - skyline.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bogot%C3%A0_-_skyline.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "AlMo18",
+      "context": "Vista panorámica de Bogotá en archivo, no muestra la medición de hoy.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/Bogot%C3%A0_-_skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-02.jpg",
+      "title": "Show de navidad \"Más cerca de las estrellas\" (2018) en la Plaza de Bolivar.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Show_de_navidad_%22M%C3%A1s_cerca_de_las_estrellas%22_(2018)_en_la_Plaza_de_Bolivar.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Felipe Ortega Grijalba",
+      "context": "Espectáculo navideño de 2018 en la Plaza de Bolívar; no corresponde a los montajes de 2026.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/81/Show_de_navidad_%22M%C3%A1s_cerca_de_las_estrellas%22_%282018%29_en_la_Plaza_de_Bolivar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-03.jpg",
+      "title": "Last image showing all of Didymos & Dimorphos by DART.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Last_image_showing_all_of_Didymos_%26_Dimorphos_by_DART.png",
+      "license": "Public domain",
+      "author": "NASA/Johns Hopkins APL",
+      "context": "Imagen de los asteroides captada por DART en 2022, no es la nueva fotografía de Hera.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Last_image_showing_all_of_Didymos_%26_Dimorphos_by_DART.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-04.jpg",
+      "title": "Penelope Cruz Cannes 2018.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Penelope_Cruz_Cannes_2018.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Georges Biard",
+      "context": "Penélope Cruz en Cannes en 2018; no corresponde a la gala Gotham.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Penelope_Cruz_Cannes_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-05.jpg",
+      "title": "The Cygnus XL cargo spacecraft at its capture point 12 meters from the International Space Station (iss074e0458241).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Cygnus_XL_cargo_spacecraft_at_its_capture_point_12_meters_from_the_International_Space_Station_(iss074e0458241).jpg",
+      "license": "Public domain",
+      "author": "NASA Johnson Space Center",
+      "context": "Cygnus XL en abril de 2026, imagen de archivo de NASA; no es el acoplamiento de hoy.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5c/The_Cygnus_XL_cargo_spacecraft_at_its_capture_point_12_meters_from_the_International_Space_Station_%28iss074e0458241%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-06.jpg",
+      "title": "MariahRAH270519-5 (49621639392).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:MariahRAH270519-5_(49621639392).jpg",
+      "license": "CC BY 2.0",
+      "author": "Raph_PH",
+      "context": "Mariah Carey en concierto en 2019, imagen de archivo.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4b/MariahRAH270519-5_%2849621639392%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    }
+  ],
+  "voice": "es-CO-SalomeNeural",
+  "voiceSpeed": 1.25,
+  "sourceUrls": [
+    "https://bogota.gov.co/mi-ciudad/ambiente/2026-12/bogota-levanta-alerta-fase-1-por-calidad-del-aire-en-el-suroccidente",
+    "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/planes-gratis-en-bogota-de-navidad-es-cultura-2026-diciembre-11-al-23",
+    "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/",
+    "https://cadenaser.com/nacional/2026/12/01/penelope-cruz-gana-el-premio-gotham-a-mejor-actriz-de-reparto-por-the-invite-cadena-ser/",
+    "https://www.nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-installed-on-station-for-cargo-operations/",
+    "https://ca.billboard.com/music/chart-beat/mariah-carey-billboard-canada-charts"
+  ],
+  "imagesCount": 6,
+  "logosCount": 6,
+  "sourceLabelsCount": 6,
+  "audioSegments": 7,
+  "openingSpeech": false,
+  "openingCover": false,
+  "fullNewsAudioFiles": 6,
+  "published": false,
+  "qa": "media_licenses_and_render_verified"
+}
