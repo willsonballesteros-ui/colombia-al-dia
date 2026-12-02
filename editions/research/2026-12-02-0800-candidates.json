@@ -1,0 +1,1505 @@
+{
+  "generatedAt": "2026-12-02T11:07:03.206282+00:00",
+  "method": "Recency and feed position proxy; no measured views or country quota",
+  "publicationAuthorized": false,
+  "sourcesAttempted": 95,
+  "sourcesWithCurrentCandidates": 24,
+  "sourceResults": [
+    {
+      "source": "AP",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Reuters",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "AFP",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "EFE",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "DPA",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Bloomberg",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Xinhua",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "TASS",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "BBC",
+      "count": 34,
+      "errors": []
+    },
+    {
+      "source": "CNN",
+      "count": 0,
+      "errors": [
+        "ValueError",
+        "URLError"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "count": 25,
+      "errors": []
+    },
+    {
+      "source": "France 24",
+      "count": 24,
+      "errors": []
+    },
+    {
+      "source": "DW",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "The New York Times",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "The Guardian",
+      "count": 40,
+      "errors": []
+    },
+    {
+      "source": "Financial Times",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "The Wall Street Journal",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "El País",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "El Tiempo",
+      "count": 73,
+      "errors": [
+        "ParseError"
+      ]
+    },
+    {
+      "source": "El Espectador",
+      "count": 10,
+      "errors": []
+    },
+    {
+      "source": "La República",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Portafolio",
+      "count": 0,
+      "errors": [
+        "ParseError"
+      ]
+    },
+    {
+      "source": "Caracol Radio",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Noticias Caracol",
+      "count": 39,
+      "errors": [
+        "ParseError"
+      ]
+    },
+    {
+      "source": "Noticias RCN",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Semana",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "El Colombiano",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "El Heraldo",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Vanguardia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "El País Cali",
+      "count": 0,
+      "errors": [
+        "ValueError"
+      ]
+    },
+    {
+      "source": "El Universal Cartagena",
+      "count": 0,
+      "errors": [
+        "ValueError"
+      ]
+    },
+    {
+      "source": "Cambio Colombia",
+      "count": 19,
+      "errors": []
+    },
+    {
+      "source": "La Silla Vacía",
+      "count": 10,
+      "errors": []
+    },
+    {
+      "source": "Colombiacheck",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Vorágine",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Forbes Colombia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Valora Analitik",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Infobae Colombia",
+      "count": 40,
+      "errors": []
+    },
+    {
+      "source": "Radio Nacional de Colombia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "RTVC Noticias",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Canal Capital",
+      "count": 10,
+      "errors": []
+    },
+    {
+      "source": "DANE",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Banco de la República",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "MinCiencias",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Ministerio de Educación",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Ministerio de Salud",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Ministerio de Ambiente",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "ProColombia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Parques Nacionales",
+      "count": 3,
+      "errors": []
+    },
+    {
+      "source": "IDEAM",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Instituto Humboldt",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "UNGRD",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "NASA",
+      "count": 16,
+      "errors": []
+    },
+    {
+      "source": "Agencia Espacial Europea",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "NOAA",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Noticias ONU",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "OMS",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "UNESCO",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "UNICEF",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "PNUD",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Nature",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Science",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Scientific American",
+      "count": 14,
+      "errors": []
+    },
+    {
+      "source": "National Geographic",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "The Conversation",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "MIT News",
+      "count": 7,
+      "errors": []
+    },
+    {
+      "source": "CSIC",
+      "count": 0,
+      "errors": [
+        "URLError"
+      ]
+    },
+    {
+      "source": "World Resources Institute",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "FIFA",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Comité Olímpico Internacional",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Unión Ciclista Internacional",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "ESPN Deportes",
+      "count": 0,
+      "errors": [
+        "ValueError"
+      ]
+    },
+    {
+      "source": "Variety",
+      "count": 20,
+      "errors": []
+    },
+    {
+      "source": "Billboard",
+      "count": 20,
+      "errors": []
+    },
+    {
+      "source": "Euronews",
+      "count": 40,
+      "errors": []
+    },
+    {
+      "source": "NPR",
+      "count": 20,
+      "errors": []
+    },
+    {
+      "source": "PBS News",
+      "count": 20,
+      "errors": []
+    },
+    {
+      "source": "The Economist",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Nikkei Asia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "ABC News Australia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Motor1",
+      "count": 19,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "InsideEVs",
+      "count": 13,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Electrek",
+      "count": 23,
+      "errors": []
+    },
+    {
+      "source": "Autocar",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Car and Driver",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Carscoops",
+      "count": 40,
+      "errors": []
+    },
+    {
+      "source": "Auto Express",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "El Carro Colombiano",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Autocosmos México",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Autocosmos Colombia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Stellantis Media",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Toyota Global",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Nissan Global",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "BMW PressClub",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Hyundai News",
+      "count": 0,
+      "errors": []
+    }
+  ],
+  "orbiuno": {
+    "target": 6,
+    "candidates": [
+      {
+        "title": "Aval Asset Management lanza app para hacer inversiones desde el celular y apunta a un millón de clientes",
+        "url": "https://www.eltiempo.com/economia/sector-financiero/aval-asset-management-lanza-app-para-hacer-inversiones-desde-el-celular-y-apunta-a-un-millon-de-clientes-3606081",
+        "source": "El Tiempo",
+        "publishedAt": "2026-12-02T10:30:00+00:00",
+        "ageHours": 0.62,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 98.6,
+        "rank": 1,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Caracol Radio denuncia que lanzaron un artefacto explosivo contra el edificio de su sede en Cali: el objetivo habría sido la Librería Nacional",
+        "url": "https://www.eltiempo.com/colombia/cali/caracol-radio-denuncia-que-lanzaron-un-aparente-artefacto-explosivo-contra-su-sede-en-cali-el-objetivo-habria-sido-la-libreria-nacional-3606163",
+        "source": "El Tiempo",
+        "publishedAt": "2026-12-02T08:28:00+00:00",
+        "ageHours": 2.65,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 94.25,
+        "rank": 2,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Gaia’s latest, greatest data release is a gold mine of galactic discovery",
+        "url": "https://www.scientificamerican.com/article/gaias-latest-greatest-data-release-is-a-gold-mine-of-galactic-discovery",
+        "source": "Scientific American",
+        "publishedAt": "2026-12-02T09:00:00+00:00",
+        "ageHours": 2.12,
+        "position": 1,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 91.18,
+        "rank": 3,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Winter storm exposes Gaza’s fragile shelters, risks meningitis outbreak",
+        "url": "https://www.aljazeera.com/news/2026/12/2/winter-storm-exposes-gazas-fragile-shelters-risks-meningitis-outbreak?traffic_source=rss",
+        "source": "Al Jazeera",
+        "publishedAt": "2026-12-02T10:10:35+00:00",
+        "ageHours": 0.94,
+        "position": 2,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 90.74,
+        "rank": 4,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "The Lucid Gravity Just Set A New EV Range Record",
+        "url": "https://insideevs.com/news/817456/lucid-gravity-range-record",
+        "source": "InsideEVs",
+        "publishedAt": "2026-12-02T08:11:06+00:00",
+        "ageHours": 2.93,
+        "position": 1,
+        "motor": true,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 89.51,
+        "rank": 5,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Las mejores aerolíneas del mundo según los pasajeros: solo una europea entre las premiadas",
+        "url": "https://es.euronews.com/2026/12/02/premios-apex-2027-turkish-airlines-unica-europea-entre-5-ganadores-globales",
+        "source": "Euronews",
+        "publishedAt": "2026-12-02T10:31:53+00:00",
+        "ageHours": 0.59,
+        "position": 3,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 89.29,
+        "rank": 6,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Diez restaurantes colombianos entre los mejores de Latinoamérica: El Chato quedó segundo y Celele, séptimo",
+        "url": "https://www.eltiempo.com/cultura/gastronomia/diez-restaurantes-colombianos-entre-los-mejores-de-latinoamerica-el-chato-quedo-segundo-y-celele-septimo-3606155",
+        "source": "El Tiempo",
+        "publishedAt": "2026-12-02T04:09:34+00:00",
+        "ageHours": 6.96,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 86.15,
+        "rank": 7,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Shades of Autumn and Winter in Japan",
+        "url": "https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan",
+        "source": "NASA",
+        "publishedAt": "2026-12-02T05:01:00+00:00",
+        "ageHours": 6.1,
+        "position": 1,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 83.49,
+        "rank": 8,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Nuevo ataque contra un medio de comunicación en Colombia: lanzaron explosivo contra edificio donde funciona Caracol Radio en Cali",
+        "url": "https://www.infobae.com/colombia/2026/12/02/nuevo-ataque-contra-un-medio-de-comunicacion-en-colombia-lanzaron-artefacto-explosivo-contra-la-sede-de-caracol-radio-en-cali",
+        "source": "Infobae Colombia",
+        "publishedAt": "2026-12-02T10:00:27+00:00",
+        "ageHours": 1.11,
+        "position": 7,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 82.93,
+        "rank": 9,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Andi lanza advertencia: subir impuesto de renta al 40 % castigaría el empleo y más empresas podrían irse de Colombia",
+        "url": "https://www.eltiempo.com/economia/sectores/andi-lanza-advertencia-subir-impuesto-de-renta-al-40-castigaria-el-empleo-y-mas-empresas-podrian-irse-de-colombia-3606139",
+        "source": "El Tiempo",
+        "publishedAt": "2026-12-02T01:56:19+00:00",
+        "ageHours": 9.18,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 82.52,
+        "rank": 10,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Rubio se reúne con los ministros de la OTAN en medio de crecientes divisiones sobre Rusia",
+        "url": "https://es.euronews.com/2026/12/02/otan-crecientes-tensiones-eeuu-rusia-ucrania",
+        "source": "Euronews",
+        "publishedAt": "2026-12-02T09:42:32+00:00",
+        "ageHours": 1.41,
+        "position": 7,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 82.28,
+        "rank": 11,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Sinuano Noche: Resultado y números ganadores del sorteo de este 1 de diciembre de 2026",
+        "url": "https://www.infobae.com/colombia/2026/12/02/resultado-sinuano-noche-hoy-1-de-diciembre",
+        "source": "Infobae Colombia",
+        "publishedAt": "2026-12-02T10:00:00+00:00",
+        "ageHours": 1.12,
+        "position": 8,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 82.11,
+        "rank": 12,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Subaru BRZ ZC15 Price Revealed, But Only 300 Are Being Made",
+        "url": "https://www.motor1.com/news/817501/subaru-brz-ts-zc15-price",
+        "source": "Motor1",
+        "publishedAt": "2026-12-02T11:04:25+00:00",
+        "ageHours": 0.04,
+        "position": 0,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 79.91,
+        "rank": 13,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "El Salvador juzga a más de 500 presuntos miembros de la pandilla Barrio 18",
+        "url": "https://es.euronews.com/video/2026/12/02/el-salvador-juzga-a-mas-de-500-presuntos-miembros-de-la-pandilla-barrio-18",
+        "source": "Euronews",
+        "publishedAt": "2026-12-02T11:03:36+00:00",
+        "ageHours": 0.06,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 79.86,
+        "rank": 14,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Comentario en Sainete heroico por DONALDO",
+        "url": "https://www.elespectador.com/opinion/columnistas/pascual-gaviria/sainete-heroico",
+        "source": "El Espectador",
+        "publishedAt": "2026-12-02T11:01:12+00:00",
+        "ageHours": 0.1,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 79.77,
+        "rank": 15,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Así cayo Pablo Escobar el 2 de noviembre de 1993: historia de la muerte de uno de los hombres más perseguidos del mundo",
+        "url": "https://www.infobae.com/colombia/2026/12/02/asi-cayo-pablo-escobar-el-2-de-noviembre-de-1993-historia-de-la-muerte-de-uno-de-los-hombres-mas-perseguidos-del-mundo",
+        "source": "Infobae Colombia",
+        "publishedAt": "2026-12-02T11:01:12+00:00",
+        "ageHours": 0.1,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 79.77,
+        "rank": 16,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Kornél Mundruczó Wraps Stalin Epic ‘The Revolution According to Kamo,’ Written by Paweł Pawlikowski, as MK2 Films Unveils First-Look Still (EXCLUSIVE)",
+        "url": "https://variety.com/2026/film/global/kornel-mundruczo-wraps-stalin-epic-revolution-according-to-kamo-1236962136",
+        "source": "Variety",
+        "publishedAt": "2026-12-02T11:00:00+00:00",
+        "ageHours": 0.12,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 79.73,
+        "rank": 17,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "The physicist Marvel calls to help build its cinematic universe",
+        "url": "https://www.scientificamerican.com/podcast/episode/the-physicist-marvel-calls-to-help-build-its-cinematic-universe",
+        "source": "Scientific American",
+        "publishedAt": "2026-12-02T11:00:00+00:00",
+        "ageHours": 0.12,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 79.73,
+        "rank": 18,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Chontico Noche hoy, 1 de diciembre: resultado del sorteo y número ganador",
+        "url": "https://www.noticiascaracol.com/economia/chontico-noche-hoy-1-de-diciembre-resultado-del-sorteo-y-numero-ganador-so35",
+        "source": "Noticias Caracol",
+        "publishedAt": "2026-12-01T23:54:51+00:00",
+        "ageHours": 11.2,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 79.49,
+        "rank": 19,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "EE.UU. espera que el futuro Gobierno español avance hacia el 5% del PIB en Defensa",
+        "url": "https://es.euronews.com/2026/12/02/eeuu-espera-proximo-gobierno-espanol-mantenga-senda-gasto-defensa-alcance-5-pib-otan",
+        "source": "Euronews",
+        "publishedAt": "2026-12-02T09:11:58+00:00",
+        "ageHours": 1.92,
+        "position": 10,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 79.1,
+        "rank": 20,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "US Supreme Court to hear cases against assault weapon bans: What we know",
+        "url": "https://www.aljazeera.com/news/2026/12/2/us-supreme-court-to-hear-cases-against-assault-weapon-bans-what-we-know?traffic_source=rss",
+        "source": "Al Jazeera",
+        "publishedAt": "2026-12-02T10:38:46+00:00",
+        "ageHours": 0.47,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 78.93,
+        "rank": 21,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Ataque con granada en sede de Caracol Radio en Cali: explosivo habría sido arrojado al edificio",
+        "url": "https://www.noticiascaracol.com/colombia/ataque-con-granada-en-sede-de-caracol-radio-en-cali-explosivo-habria-sido-arrojado-al-edificio-so35",
+        "source": "Noticias Caracol",
+        "publishedAt": "2026-12-02T10:37:32+00:00",
+        "ageHours": 0.49,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 78.89,
+        "rank": 22,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Premier League panel backs Yoro red despite FA overturning ban",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cqm2jv435g2po?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "publishedAt": "2026-12-02T11:03:18+00:00",
+        "ageHours": 0.06,
+        "position": 29,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 78.54,
+        "rank": 23,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation",
+        "url": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea",
+        "source": "NPR",
+        "publishedAt": "2026-12-02T10:22:26+00:00",
+        "ageHours": 0.74,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 78.33,
+        "rank": 24,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Lotería de la Cruz Roja: revisa el premio mayor y resultados de hoy, martes 1 de diciembre de 2026",
+        "url": "https://www.infobae.com/colombia/2026/12/02/resultados-loteria-de-la-cruz-roja-martes-1-de-diciembre-de-2026-numeros-ganadores-del-premio-mayor",
+        "source": "Infobae Colombia",
+        "publishedAt": "2026-12-02T09:00:00+00:00",
+        "ageHours": 2.12,
+        "position": 11,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 78.16,
+        "rank": 25,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "El Sandero gris: aparece pieza clave de la violenta toma de rehenes en Cartagena y se indaga si alguien borró videos de cámaras de la zona",
+        "url": "https://www.eltiempo.com/unidad-investigativa/el-sandero-gris-aparece-pieza-clave-de-la-violenta-toma-de-rehenes-en-cartagena-y-se-indaga-si-alguien-borro-videos-de-camaras-de-la-zona-3606052",
+        "source": "El Tiempo",
+        "publishedAt": "2026-12-02T10:14:14+00:00",
+        "ageHours": 0.88,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 78.02,
+        "rank": 26,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Comisiones Económicas no lograron acuerdos finales con el Gobierno y radicación de ponencia de ley de ajuste fiscal se aplazó para este miércoles",
+        "url": "https://www.eltiempo.com/politica/congreso/comisiones-economicas-no-lograron-acuerdos-finales-con-gobierno-y-radicacion-de-ponencia-de-ley-de-ajuste-fiscal-se-aplazo-para-este-miercoles-3606088",
+        "source": "El Tiempo",
+        "publishedAt": "2026-12-01T22:31:02+00:00",
+        "ageHours": 12.6,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 77.54,
+        "rank": 27,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Aún sin acuerdo, Gobierno tiene los días contados para llevar la reforma fiscal en el Congreso",
+        "url": "https://www.eltiempo.com/podcast/el-cafe-de-hoy/aun-sin-acuerdo-gobierno-tiene-los-dias-contados-para-llevar-la-reforma-fiscal-en-el-congreso-3606165",
+        "source": "El Tiempo",
+        "publishedAt": "2026-12-02T09:53:37+00:00",
+        "ageHours": 1.22,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 77.27,
+        "rank": 28,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Hong Kong-Set Mixed Reality Noir ‘Coltrane,’ Starring Diana Glenn, Launches in China as Pico Space Pro Launch Title (EXCLUSIVE)",
+        "url": "https://variety.com/2026/digital/news/mixed-reality-noir-coltrane-diana-glenn-china-pico-1236962926",
+        "source": "Variety",
+        "publishedAt": "2026-12-02T06:40:00+00:00",
+        "ageHours": 4.45,
+        "position": 6,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 77.06,
+        "rank": 29,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Regiones y empresarios, protagonistas de la apuesta del gobierno De La Espriella para crecer al 6 %: las propuestas del encuentro de RedPRO",
+        "url": "https://www.eltiempo.com/politica/gobierno/regiones-y-empresarios-protagonistas-de-la-apuesta-del-gobierno-de-la-espriella-para-crecer-al-6-las-propuestas-del-encuentro-de-redpro-3606008",
+        "source": "El Tiempo",
+        "publishedAt": "2026-12-01T22:01:21+00:00",
+        "ageHours": 13.1,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 76.86,
+        "rank": 30,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      }
+    ]
+  },
+  "mycar": {
+    "target": 5,
+    "candidates": [
+      {
+        "title": "Subaru BRZ ZC15 Price Revealed, But Only 300 Are Being Made",
+        "url": "https://www.motor1.com/news/817501/subaru-brz-ts-zc15-price",
+        "source": "Motor1",
+        "publishedAt": "2026-12-02T11:04:25+00:00",
+        "ageHours": 0.04,
+        "position": 0,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 79.91,
+        "rank": 1,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "The 2027 Volvo EX90 Ditches The Single-Motor Version",
+        "url": "https://insideevs.com/news/817471/2027-volvo-ex90-ditches-single-motor",
+        "source": "InsideEVs",
+        "publishedAt": "2026-12-02T09:26:40+00:00",
+        "ageHours": 1.67,
+        "position": 0,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 76.3,
+        "rank": 2,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Porsche 718 Boxster EV Unmasked In Official Design Sketch",
+        "url": "https://www.carscoops.com/2333238/porsche-boxster-ev-design-sketch",
+        "source": "Carscoops",
+        "publishedAt": "2026-12-02T09:21:24+00:00",
+        "ageHours": 1.76,
+        "position": 0,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 76.11,
+        "rank": 3,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Porsche Reveals First Official Sketch Of The Electric 718 Boxster",
+        "url": "https://www.motor1.com/news/817476/porsche-718-boxster-electric-sketch",
+        "source": "Motor1",
+        "publishedAt": "2026-12-02T10:02:21+00:00",
+        "ageHours": 1.08,
+        "position": 1,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 73.41,
+        "rank": 4,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Fully electric cars just outsold gas cars over a year in an EU first",
+        "url": "https://electrek.co/2026/12/01/fully-electric-cars-just-outsold-gas-cars-over-a-year-in-an-eu-first",
+        "source": "Electrek",
+        "publishedAt": "2026-12-02T07:00:00+00:00",
+        "ageHours": 4.12,
+        "position": 0,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 71.32,
+        "rank": 5,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "The Lucid Gravity Just Set A New EV Range Record",
+        "url": "https://insideevs.com/news/817456/lucid-gravity-range-record",
+        "source": "InsideEVs",
+        "publishedAt": "2026-12-02T08:11:06+00:00",
+        "ageHours": 2.93,
+        "position": 1,
+        "motor": true,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 69.51,
+        "rank": 6,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Range Rover Puts A Rare Ruby Into A One-Of-One Electric SUV",
+        "url": "https://www.motor1.com/news/817469/range-rover-sv-aura-ruby",
+        "source": "Motor1",
+        "publishedAt": "2026-12-02T09:21:31+00:00",
+        "ageHours": 1.76,
+        "position": 2,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 68.97,
+        "rank": 7,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "The Toyota Mirai Is Still Alive. And It's Better For 2027",
+        "url": "https://www.motor1.com/news/817465/2027-toyota-mirai-range-price",
+        "source": "Motor1",
+        "publishedAt": "2026-12-02T08:50:07+00:00",
+        "ageHours": 2.28,
+        "position": 3,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 65.64,
+        "rank": 8,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Mercedes-Benz Is Bringing Meta's AI Glasses Into Its Cars",
+        "url": "https://www.motor1.com/news/817452/mercedes-benz-meta-ai-glasses",
+        "source": "Motor1",
+        "publishedAt": "2026-12-02T08:10:31+00:00",
+        "ageHours": 2.94,
+        "position": 4,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 62.55,
+        "rank": 9,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Mazda Bumps 2027 MX-5 Miata Prices And Adds Zinc Green Metallic",
+        "url": "https://www.motor1.com/news/817446/2027-mazda-mx-5-miata",
+        "source": "Motor1",
+        "publishedAt": "2026-12-02T07:16:03+00:00",
+        "ageHours": 3.85,
+        "position": 5,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 59.35,
+        "rank": 10,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Made in China: Mercedes’ newest C-Class EV debuts with 68 kWh battery, $30K price",
+        "url": "https://electrek.co/2026/12/01/made-in-china-mercedes-newest-c-class-ev-debuts-with-68-kwh-battery",
+        "source": "Electrek",
+        "publishedAt": "2026-12-02T01:54:06+00:00",
+        "ageHours": 9.22,
+        "position": 1,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 58.29,
+        "rank": 11,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Audi Just Scrapped Its Cheapest EV In America",
+        "url": "https://www.motor1.com/news/817440/audi-q4-e-tron-us",
+        "source": "Motor1",
+        "publishedAt": "2026-12-02T06:34:11+00:00",
+        "ageHours": 4.55,
+        "position": 6,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 56.87,
+        "rank": 12,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Chinese copycats? Cars that look like European brands, from Range Rover to BMW",
+        "url": "https://www.theguardian.com/business/2026/dec/02/chinese-cars-european-brands-range-rover-bmw",
+        "source": "The Guardian",
+        "publishedAt": "2026-12-02T09:00:26+00:00",
+        "ageHours": 2.11,
+        "position": 18,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 55.81,
+        "rank": 13,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Trueque de fentanilo por criptomonedas: así operaba 'Tito', el capo mexicano que movía dólares en un BMW negro",
+        "url": "https://www.eltiempo.com/unidad-investigativa/trueque-de-fentanilo-por-criptomonedas-asi-operaba-tito-el-capo-mexicano-que-movia-dolares-en-un-bmw-negro-3605673",
+        "source": "El Tiempo",
+        "publishedAt": "2026-12-01T20:21:00+00:00",
+        "ageHours": 14.77,
+        "position": 0,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 54.72,
+        "rank": 14,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Lamborghini's Next Act Includes A Hybrid GT And Dreams Of Another Rambo Lambo",
+        "url": "https://www.carscoops.com/2331894/lamborghini-next-hybrid-gt",
+        "source": "Carscoops",
+        "publishedAt": "2026-12-01T23:00:00+00:00",
+        "ageHours": 12.12,
+        "position": 1,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 54.03,
+        "rank": 15,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Audi Has Scrapped Its Cheapest EV In The U.S.",
+        "url": "https://insideevs.com/news/817431/audi-scrapped-cheapest-ev-us-q4-e-tron",
+        "source": "InsideEVs",
+        "publishedAt": "2026-12-02T00:35:17+00:00",
+        "ageHours": 10.53,
+        "position": 2,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 53.32,
+        "rank": 16,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "EVs outsell petrol cars in EU over a full year for the first time",
+        "url": "https://www.theguardian.com/environment/2026/dec/02/evs-outsell-petrol-cars-eu-full-year-first-time",
+        "source": "The Guardian",
+        "publishedAt": "2026-12-02T07:00:23+00:00",
+        "ageHours": 4.11,
+        "position": 13,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 53.29,
+        "rank": 17,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Coming to America: Janus battery-swap electric semi gets to work in the US",
+        "url": "https://electrek.co/2026/12/01/coming-to-america-first-janus-electric-semi-gets-to-work-in-the-us",
+        "source": "Electrek",
+        "publishedAt": "2026-12-02T00:30:19+00:00",
+        "ageHours": 10.61,
+        "position": 2,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 53.21,
+        "rank": 18,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "EV And Energy Storage Battery Prices Shot Up For The First Time In Years. Here’s Why That’s Good News",
+        "url": "https://insideevs.com/news/817428/ev-battery-prices-increase-bnef-report",
+        "source": "InsideEVs",
+        "publishedAt": "2026-12-01T23:02:18+00:00",
+        "ageHours": 12.08,
+        "position": 3,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 48.87,
+        "rank": 19,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "This Lifted Brabus Police G-Wagon Is Ready For Anything Except A G63",
+        "url": "https://www.carscoops.com/2331110/brabus-g-wagon-police-vehicle",
+        "source": "Carscoops",
+        "publishedAt": "2026-12-01T21:00:00+00:00",
+        "ageHours": 14.12,
+        "position": 2,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 48.4,
+        "rank": 20,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "623 miles, zero charging stops — Lucid’s luxury electric SUV sets a new world record",
+        "url": "https://electrek.co/2026/12/01/623-miles-zero-charging-stops-lucids-luxury-suv-sets-new-world-record",
+        "source": "Electrek",
+        "publishedAt": "2026-12-01T22:21:17+00:00",
+        "ageHours": 12.76,
+        "position": 3,
+        "motor": true,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 47.94,
+        "rank": 21,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "David Alonso debuta con Honda LCR en MotoGP: así le fue en las pruebas de Valencia",
+        "url": "https://www.canalcapital.gov.co/actualidad/david-alonso-debuta-en-motogp-honda-test-2027",
+        "source": "Canal Capital",
+        "publishedAt": "2026-12-01T21:26:58+00:00",
+        "ageHours": 13.67,
+        "position": 4,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 45.01,
+        "rank": 22,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Nearly 82,000 Jeep Compass Units Recalled For Being *Checks Notes* Too Fast",
+        "url": "https://www.carscoops.com/2332711/jeep-compass-recall-speed-rating-tires",
+        "source": "Carscoops",
+        "publishedAt": "2026-12-01T19:32:32+00:00",
+        "ageHours": 15.58,
+        "position": 3,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 44.36,
+        "rank": 23,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "6 of the world’s 10 biggest automakers are betting on this solid-state EV battery maker",
+        "url": "https://electrek.co/2026/12/01/6-of-worlds-10-biggest-automakers-betting-on-this-solid-state-ev-battery-maker",
+        "source": "Electrek",
+        "publishedAt": "2026-12-01T20:38:45+00:00",
+        "ageHours": 14.47,
+        "position": 4,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 43.99,
+        "rank": 24,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "BYD Offered Some Cars At 50% Off For German Black Friday Sale",
+        "url": "https://www.carscoops.com/2332693/byd-black-friday-germany-2026",
+        "source": "Carscoops",
+        "publishedAt": "2026-12-01T19:25:11+00:00",
+        "ageHours": 15.7,
+        "position": 4,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 42.48,
+        "rank": 25,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Two More Fords Are Headed For The EV Graveyard",
+        "url": "https://insideevs.com/news/817416/ford-capri-explorer-discontinued-germany",
+        "source": "InsideEVs",
+        "publishedAt": "2026-12-01T18:33:14+00:00",
+        "ageHours": 16.56,
+        "position": 4,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 41.48,
+        "rank": 26,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "EcoFlow launches RIVER 260 + 520 Gen4 power stations at up to $260 off, Greenworks snow shovels and blowers from $178, more",
+        "url": "https://electrek.co/2026/12/01/ecoflow-river-260-river-520-gen4-power-stations-greenworks-snow-shovel-blowers-more",
+        "source": "Electrek",
+        "publishedAt": "2026-12-01T19:00:00+00:00",
+        "ageHours": 16.12,
+        "position": 5,
+        "motor": true,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 40.6,
+        "rank": 27,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Acura Has Just Launched The Fabulous Integra Type S In Japan",
+        "url": "https://www.carscoops.com/2330973/acura-integra-type-s-japan",
+        "source": "Carscoops",
+        "publishedAt": "2026-12-01T19:00:00+00:00",
+        "ageHours": 16.12,
+        "position": 5,
+        "motor": true,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 40.6,
+        "rank": 28,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Nissan Can't Decide What To Call Its Next SUV",
+        "url": "https://www.motor1.com/news/817425/nissan-cant-decide-name-new-suv",
+        "source": "Motor1",
+        "publishedAt": "2026-12-01T20:32:04+00:00",
+        "ageHours": 14.58,
+        "position": 7,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 40.38,
+        "rank": 29,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "BMW begins delivering its new i3, promising ultra-long range and next-gen EV tech",
+        "url": "https://electrek.co/2026/12/01/bmw-begins-delivering-new-i3-ultra-long-range-next-gen-ev-tech",
+        "source": "Electrek",
+        "publishedAt": "2026-12-01T18:20:44+00:00",
+        "ageHours": 16.77,
+        "position": 6,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 38.71,
+        "rank": 30,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      }
+    ]
+  }
+}
