@@ -295,6 +295,43 @@ def plan(root, now, previous, mycar_receipt=(None,False), direct=False, cross=Fa
             })
     return result
 
+def promote_review(root, brand, day, slot):
+    """Only accept a complete, editor-reviewed handoff with its approved binary assets."""
+    folder = root / "editions" / "research"
+    key = f"{brand}-{day}-{slot}"
+    ready = folder / f"{key}-ready.json"
+    reviewed = folder / f"{key}-reviewed.json"
+    if ready.exists() or not reviewed.is_file():
+        return None
+    doc = read(reviewed)
+    items = reviewed_pool(doc, brand, day, slot, history(root, brand, day, slot))
+    reserve_count = len(doc.get("reserveNews", []))
+    if reserve_count < 3 or len(items) != BRANDS[brand] + reserve_count:
+        raise ValueError("REVIEWED_POOL_INCOMPLETE_OR_DUPLICATE")
+    for item in items:
+        if (item.get("photoRightsVerified") is not True or item.get("logoVerified") is not True
+                or not all(item.get(k) for k in ("publishedAt", "photoAuthor", "photoLicense",
+                                                 "photoSource", "photoOriginalUrl"))):
+            raise ValueError("REVIEW_EVIDENCE_INCOMPLETE")
+        for kind, suffix in (("photo", ".jpg"), ("logo", ".png")):
+            digest = (item.get("assetSha256") or {}).get(kind, "")
+            if not re.fullmatch(r"[a-f0-9]{64}", digest):
+                raise ValueError("ASSET_DIGEST_MISSING")
+            asset = root / "editorial" / "approved-assets" / (digest + suffix)
+            if not asset.is_file() or hashlib.sha256(asset.read_bytes()).hexdigest() != digest:
+                raise ValueError("APPROVED_ASSET_UNAVAILABLE")
+    # Link a complete temporary copy so concurrent writers cannot replace an existing ready.
+    with tempfile.NamedTemporaryFile(dir=folder, mode="w", encoding="utf-8") as temp:
+        json.dump(doc, temp, ensure_ascii=False, indent=2)
+        temp.write("\n")
+        temp.flush()
+        try:
+            os.link(temp.name, ready)
+        except FileExistsError:
+            return None
+    return ready.relative_to(root).as_posix()
+
+
 def prepare(root, now):
     current=window(now)
     if not current: return None
@@ -314,8 +351,24 @@ def prepare(root, now):
                     proofs[brand]=verify_web(root,brand,day,slot,m)
             except (ValueError,OSError,KeyError,TypeError,RuntimeError):
                 print("WEB_UNCONFIRMED",brand,flush=True)
-    report=plan(root,now,previous,remote_mycar_receipt(day,slot),
+    private_receipt = remote_mycar_receipt(day, slot)
+    promotions = {}
+    if elapsed >= 30:
+        for brand in BRANDS:
+            try:
+                receipt = private_receipt[0] if brand == "mycar" else local_orbiuno_receipt(root, day, slot)
+                media_dir = root / "media" / day / f"edicion-{slot}-{brand}"
+                if receipt is not None or (media_dir / "qa.json").exists() or (media_dir / f"{brand}_manifest.json").exists():
+                    continue
+                promoted = promote_review(root, brand, day, slot)
+                if promoted:
+                    promotions[brand] = {"readyPath": promoted}
+            except (OSError, ValueError, TypeError, KeyError, AttributeError) as exc:
+                promotions[brand] = {"error": str(exc)[:200]}
+    report=plan(root,now,previous,private_receipt,
                 direct=os.getenv("ORBIUNO_DIRECT_READY")=="true",cross=bool(os.getenv("MYCAR_ORCHESTRATOR_TOKEN")),web_proofs=proofs)
+    if promotions:
+        report["reviewPromotion"] = promotions
     proposed=report["actions"]
     report["actions"]=[]
     report["deferred"]={}
@@ -401,6 +454,38 @@ class Tests(unittest.TestCase):
         recovered=plan(self.root,self.at(7),{})
         self.assertEqual(recovered["brands"]["mycar"]["editorial"],"READY")
         self.assertIn("production",recovered["actions"])
+
+    def test_review_handoff_checks_hashes_and_preserves_existing_ready(self):
+        brand = "mycar"
+        key = f"{brand}-{self.day}-0800"
+        folder = self.root / "editions" / "research"
+        approved = self.root / "editorial" / "approved-assets"
+        approved.mkdir(parents=True)
+        doc = self.doc(brand)
+        hashes = {}
+        for kind, suffix in (("photo", ".jpg"), ("logo", ".png")):
+            content = kind.encode()
+            digest = hashlib.sha256(content).hexdigest()
+            hashes[kind] = digest
+            (approved / (digest + suffix)).write_bytes(content)
+        for item in doc["news"] + doc["reserveNews"]:
+            item.update(assetSha256=hashes, publishedAt=self.day, photoAuthor="author",
+                        photoLicense="CC0", photoSource="source", photoOriginalUrl="original",
+                        photoRightsVerified=True, logoVerified=True)
+        reviewed = folder / (key + "-reviewed.json")
+        ready = folder / (key + "-ready.json")
+        save(reviewed, doc)
+        cached = approved / (hashes["photo"] + ".jpg")
+        cached.write_bytes(b"wrong")
+        with self.assertRaisesRegex(ValueError, "APPROVED_ASSET"):
+            promote_review(self.root, brand, self.day, "0800")
+        self.assertFalse(ready.exists())
+        cached.write_bytes(b"photo")
+        self.assertTrue(promote_review(self.root, brand, self.day, "0800"))
+        self.assertEqual(read(ready), doc)
+        save(reviewed, {"replacement": True})
+        self.assertIsNone(promote_review(self.root, brand, self.day, "0800"))
+        self.assertEqual(read(ready), doc)
 
     def test_schedule(self):
         self.assertIsNone(window(self.at(5,59)))
