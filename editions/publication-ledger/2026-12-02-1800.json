@@ -13,5 +13,12 @@
     "confirmed_at": "2026-12-03T01:23:00Z",
     "confirmed_by": "Instagram Graph API via Windsor",
     "permalink_status": "pending"
+  },
+  "facebook": {
+    "state": "publishing",
+    "edition_key": "ORBIUNO-2026-12-02-1800",
+    "platform": "facebook",
+    "publisher": "Windsor Facebook",
+    "reservation_id": "windsor-fb-orbiuno-20261202-1800"
   }
 }
