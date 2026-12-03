@@ -4,6 +4,7 @@ test_brand_independent_and_no_unapproved_promotion (__main__.Tests.test_brand_in
 test_cross_repo_unknown_never_dispatch (__main__.Tests.test_cross_repo_unknown_never_dispatch) ... ok
 test_discovery_review_replenishment_and_production (__main__.Tests.test_discovery_review_replenishment_and_production) ... ok
 test_fallback_handoff_does_not_send (__main__.Tests.test_fallback_handoff_does_not_send) ... ok
+test_mycar_requires_reader_portal_and_current_feed (__main__.Tests.test_mycar_requires_reader_portal_and_current_feed) ... ok
 test_no_credentials_no_send (__main__.Tests.test_no_credentials_no_send) ... ok
 test_publish_gate_and_cap (__main__.Tests.test_publish_gate_and_cap) ... ok
 test_published_missing_link_no_retry (__main__.Tests.test_published_missing_link_no_retry) ... ok
@@ -15,7 +16,7 @@ test_source_only_blocks (__main__.Tests.test_source_only_blocks) ... ok
 test_uncertain_no_retry (__main__.Tests.test_uncertain_no_retry) ... ok
 
 ----------------------------------------------------------------------
-Ran 15 tests in 0.011s
+Ran 16 tests in 0.012s
 
 OK
 CANDIDATE_RATE_LIMITED https://example.com/0
@@ -51,7 +52,7 @@ MEDIA_CHECK orbiuno 5 CC0 Test
 MEDIA_CHECK orbiuno 6 CC0 Test
 .
 ----------------------------------------------------------------------
-Ran 5 tests in 0.038s
+Ran 5 tests in 0.040s
 
 OK
 test_audio_rejects_only_failed_story_and_keeps_outage_global (test_editorial_dynamic_recovery.Tests.test_audio_rejects_only_failed_story_and_keeps_outage_global) ... ok

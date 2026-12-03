@@ -152,8 +152,31 @@ def verify_web(root, brand, day, slot, manifest):
                 raise ValueError("PUBLIC_SOURCES_MISMATCH")
             if not all(f"{brand}-noticia-{i:02d}.mp3" in text for i in range(1,BRANDS[brand]+1)):
                 raise ValueError("PUBLIC_AUDIO_LINKS_MISSING")
-    return {"sha256":manifest["sha256"],"resources":len(resources),"url":"https://colombia-al-dia.pages.dev/"+page,
-            "verifiedAt":now_local().isoformat()}
+    site = "https://colombia-al-dia.pages.dev/"
+    proof = {"sha256": manifest["sha256"], "resources": len(resources), "url": site + page,
+             "verifiedAt": now_local().isoformat()}
+    if brand == "mycar":
+        from scripts.verify_mycar_portal import PORTAL, verify_portal
+        feed = json.loads(fetch("data/mycar-noticias.json", "application/json", None))
+        edition_id = f"MYCAR-{day}-{slot}"
+        found = [e for e in feed["editions"] if e.get("edition_id") == edition_id]
+        if len(found) != 1 or found[0].get("video_url") != site + resources[1][0]:
+            raise ValueError("MYCAR_FEED_EDITION_MISMATCH")
+        items = found[0]["items"]
+        if [item.get("source_url") for item in items] != manifest["sourceUrls"]:
+            raise ValueError("MYCAR_FEED_SOURCES_MISMATCH")
+        verify_portal(site + page, items, site + resources[1][0], [site + path for path, _, _ in resources[2:]])
+        proof.update(readerPortal=PORTAL, feedEditionId=edition_id)
+    return proof
+
+
+def proof_matches(brand, proof, manifest, day, slot):
+    if not isinstance(proof, dict) or proof.get("sha256") != manifest["sha256"]:
+        return False
+    if proof.get("resources") != 2 + 3 * BRANDS[brand]:
+        return False
+    return brand != "mycar" or (proof.get("readerPortal") == "https://busco-autos.pages.dev/noticias/"
+                                 and proof.get("feedEditionId") == f"MYCAR-{day}-{slot}")
 
 def receipt_state(receipt, sha, known=True):
     if not known:
@@ -245,7 +268,7 @@ def plan(root, now, previous, mycar_receipt=(None,False), direct=False, cross=Fa
             if m:
                 b.update(media="APPROVED",editorial="PRODUCED",sha256=m["sha256"])
                 proof=(web_proofs or {}).get(brand)
-                if isinstance(proof,dict) and proof.get("sha256")==m["sha256"] and proof.get("resources")==2+3*n:
+                if proof_matches(brand, proof, m, day, slot):
                     b.update(web="VERIFIED",webProof=proof)
                 if state in {"PUBLISHED","PUBLISHED_LINK_PENDING"}:
                     b["instagramId"]=str(receipt["id"])
@@ -339,18 +362,20 @@ def prepare(root, now):
     path=root/"editions"/"orchestrator"/f"{day}-{slot}.json"
     previous=read(path) or {}
     proofs={}
+    web_errors={}
     if elapsed>=90:
         for brand in BRANDS:
             try:
                 m=inspect_media(root,brand,day,slot)
                 if not m: continue
                 old=previous.get("brands",{}).get(brand,{}).get("webProof")
-                if isinstance(old,dict) and old.get("sha256")==m["sha256"] and old.get("resources")==2+3*BRANDS[brand]:
+                if proof_matches(brand, old, m, day, slot):
                     proofs[brand]=old
                 else:
                     proofs[brand]=verify_web(root,brand,day,slot,m)
-            except (ValueError,OSError,KeyError,TypeError,RuntimeError):
-                print("WEB_UNCONFIRMED",brand,flush=True)
+            except (ValueError,OSError,KeyError,TypeError,RuntimeError,subprocess.SubprocessError) as exc:
+                web_errors[brand]=type(exc).__name__ + ": " + str(exc)[:180]
+                print("WEB_UNCONFIRMED",brand,web_errors[brand],flush=True)
     private_receipt = remote_mycar_receipt(day, slot)
     promotions = {}
     if elapsed >= 30:
@@ -367,6 +392,8 @@ def prepare(root, now):
                 promotions[brand] = {"error": str(exc)[:200]}
     report=plan(root,now,previous,private_receipt,
                 direct=os.getenv("ORBIUNO_DIRECT_READY")=="true",cross=bool(os.getenv("MYCAR_ORCHESTRATOR_TOKEN")),web_proofs=proofs)
+    for brand, reason in web_errors.items():
+        report["brands"][brand]["webError"] = reason
     if promotions:
         report["reviewPromotion"] = promotions
     proposed=report["actions"]
@@ -486,6 +513,15 @@ class Tests(unittest.TestCase):
         save(reviewed, {"replacement": True})
         self.assertIsNone(promote_review(self.root, brand, self.day, "0800"))
         self.assertEqual(read(ready), doc)
+
+    def test_mycar_requires_reader_portal_and_current_feed(self):
+        manifest = {"sha256": "a" * 64}
+        proof = {"sha256": manifest["sha256"], "resources": 17}
+        self.assertFalse(proof_matches("mycar", proof, manifest, self.day, "0800"))
+        proof.update(readerPortal="https://busco-autos.pages.dev/noticias/", feedEditionId=f"MYCAR-{self.day}-1800")
+        self.assertFalse(proof_matches("mycar", proof, manifest, self.day, "0800"))
+        proof["feedEditionId"] = f"MYCAR-{self.day}-0800"
+        self.assertTrue(proof_matches("mycar", proof, manifest, self.day, "0800"))
 
     def test_schedule(self):
         self.assertIsNone(window(self.at(5,59)))
