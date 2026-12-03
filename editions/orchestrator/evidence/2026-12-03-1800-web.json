@@ -1,0 +1,434 @@
+{
+  "run": 47202804136,
+  "productionGitSha": "9785abf5398033afc2bac98525f00fd3a488e7ea",
+  "editionDate": "2026-12-03",
+  "editionSlot": "18:00",
+  "observedAt": "2026-12-03T17:35:00-05:00",
+  "socialOwner": "Tarea de cierre a partir de 18:00 Bogotá; conciliar cada cuenta y recibo antes de reservar y enviar.",
+  "orbiuno": {
+    "media": {
+      "brand": "orbiuno",
+      "editionDate": "2026-12-03",
+      "editionSlot": "18:00",
+      "audios": [
+        {
+          "file": "orbiuno-noticia-01.mp3",
+          "seconds": 45.714286,
+          "sha256": "9429bb8b1af98df815e1ca2f469650d73f1b52d513b3722ba0123022d4b1d609",
+          "codecs": [
+            "mp3"
+          ],
+          "completeDecode": true
+        },
+        {
+          "file": "orbiuno-noticia-02.mp3",
+          "seconds": 44.956735,
+          "sha256": "992a22a5d11e5e1bb36b0fd82e8339e22eba296845212c7aa630aa9b44adf6a3",
+          "codecs": [
+            "mp3"
+          ],
+          "completeDecode": true
+        },
+        {
+          "file": "orbiuno-noticia-03.mp3",
+          "seconds": 41.586939,
+          "sha256": "af063a95172dd689b3dcf5d2a6fda8f2169a6c7b44f00912ee68dfbc4d55e4cd",
+          "codecs": [
+            "mp3"
+          ],
+          "completeDecode": true
+        },
+        {
+          "file": "orbiuno-noticia-04.mp3",
+          "seconds": 39.105306,
+          "sha256": "01eb76eadcf845ab0445bc8847a07ff59ee5217cfc0aef941ea1afd988ca493a",
+          "codecs": [
+            "mp3"
+          ],
+          "completeDecode": true
+        },
+        {
+          "file": "orbiuno-noticia-05.mp3",
+          "seconds": 43.206531,
+          "sha256": "e4ff7b83f89e395663e12e5cd937a9470b107529c5169bcd202ff4c938570ef0",
+          "codecs": [
+            "mp3"
+          ],
+          "completeDecode": true
+        },
+        {
+          "file": "orbiuno-noticia-06.mp3",
+          "seconds": 42.684082,
+          "sha256": "dd2597a28d90ea830912637d185d525ca8328de9c75da5fccc64c6cc3d825d33",
+          "codecs": [
+            "mp3"
+          ],
+          "completeDecode": true
+        }
+      ],
+      "video": {
+        "file": "ORBIUNO_2026-12-03_1800_6_NOTICIAS.mp4",
+        "seconds": 84.741224,
+        "sha256": "52ac5506abfea87096fd7c7e847ba7fef4f782310ed970d833fe7f57120f58fa",
+        "codecs": [
+          "h264",
+          "aac"
+        ],
+        "completeDecode": true,
+        "width": 1080,
+        "height": 1920
+      }
+    },
+    "public": {
+      "brand": "orbiuno",
+      "editionDate": "2026-12-03",
+      "editionSlot": "18:00",
+      "gitCommit": "9785abf5398033afc2bac98525f00fd3a488e7ea",
+      "checkedAt": "2026-12-03T17:34:03.829585-05:00",
+      "resources": [
+        {
+          "path": "orbiuno-2026-12-03-1800.html",
+          "sha256": "6ee596f3f4de986aba14cef615a0d4e71bc7835ff7aa0c08a45cf6c41dbe00ab",
+          "bytes": 11017
+        },
+        {
+          "path": "media/2026-12-03/edicion-1800-orbiuno/ORBIUNO_2026-12-03_1800_6_NOTICIAS.mp4",
+          "sha256": "52ac5506abfea87096fd7c7e847ba7fef4f782310ed970d833fe7f57120f58fa",
+          "bytes": 3268506,
+          "durationSeconds": 84.741224
+        },
+        {
+          "path": "media/2026-12-03/edicion-1800-orbiuno/orbiuno-noticia-01.mp3",
+          "sha256": "9429bb8b1af98df815e1ca2f469650d73f1b52d513b3722ba0123022d4b1d609",
+          "bytes": 731890,
+          "durationSeconds": 45.714286
+        },
+        {
+          "path": "media/2026-12-03/edicion-1800-orbiuno/foto-orbiuno-01.jpg",
+          "sha256": "3cdd606dc7e4963535ec389fc9fae766d72984f6c719059ed3d4ff184535b46f",
+          "bytes": 183526
+        },
+        {
+          "path": "media/2026-12-03/edicion-1800-orbiuno/orbiuno-logo-01.png",
+          "sha256": "f8f949a38ceac1eb91fe392256e0e43e6ce7e58fa6dda481127f5b914597ccb1",
+          "bytes": 18116
+        },
+        {
+          "path": "media/2026-12-03/edicion-1800-orbiuno/orbiuno-noticia-02.mp3",
+          "sha256": "992a22a5d11e5e1bb36b0fd82e8339e22eba296845212c7aa630aa9b44adf6a3",
+          "bytes": 719769,
+          "durationSeconds": 44.956735
+        },
+        {
+          "path": "media/2026-12-03/edicion-1800-orbiuno/foto-orbiuno-02.jpg",
+          "sha256": "d8e977c51f6472eb71bb1e376e9a0ff81e04e9fbf97e93ea51338c3b02dd25c2",
+          "bytes": 229862
+        },
+        {
+          "path": "media/2026-12-03/edicion-1800-orbiuno/orbiuno-logo-02.png",
+          "sha256": "81982a2b568dc10c049387806007acc1b884ade450523486e93a45c1b34fa6d8",
+          "bytes": 9611
+        },
+        {
+          "path": "media/2026-12-03/edicion-1800-orbiuno/orbiuno-noticia-03.mp3",
+          "sha256": "af063a95172dd689b3dcf5d2a6fda8f2169a6c7b44f00912ee68dfbc4d55e4cd",
+          "bytes": 665853,
+          "durationSeconds": 41.586939
+        },
+        {
+          "path": "media/2026-12-03/edicion-1800-orbiuno/foto-orbiuno-03.jpg",
+          "sha256": "b1652d3d6be8ce143412da33259acad8a8dac06ebd4beef70e19a42dfb4c5ac8",
+          "bytes": 335029
+        },
+        {
+          "path": "media/2026-12-03/edicion-1800-orbiuno/orbiuno-logo-03.png",
+          "sha256": "a3ba23a114d80dadb73122e3efe1c52112952ba77a4f311a92e7e339e159d3bd",
+          "bytes": 1990
+        },
+        {
+          "path": "media/2026-12-03/edicion-1800-orbiuno/orbiuno-noticia-04.mp3",
+          "sha256": "01eb76eadcf845ab0445bc8847a07ff59ee5217cfc0aef941ea1afd988ca493a",
+          "bytes": 626146,
+          "durationSeconds": 39.105306
+        },
+        {
+          "path": "media/2026-12-03/edicion-1800-orbiuno/foto-orbiuno-04.jpg",
+          "sha256": "f5086c7082f30cf0335f1890a463b99e165ac482d5949b94d27fa76f894fc3b4",
+          "bytes": 92769
+        },
+        {
+          "path": "media/2026-12-03/edicion-1800-orbiuno/orbiuno-logo-04.png",
+          "sha256": "93b403069ba4db111e95c336e57c6e6674a43d7f70b371a25d2d1d2916a54564",
+          "bytes": 11573
+        },
+        {
+          "path": "media/2026-12-03/edicion-1800-orbiuno/orbiuno-noticia-05.mp3",
+          "sha256": "e4ff7b83f89e395663e12e5cd937a9470b107529c5169bcd202ff4c938570ef0",
+          "bytes": 691766,
+          "durationSeconds": 43.206531
+        },
+        {
+          "path": "media/2026-12-03/edicion-1800-orbiuno/foto-orbiuno-05.jpg",
+          "sha256": "851e8fb182e063091bbfc9bb2a8183e5272c92fcc7e8663d6af4b63535e3cd46",
+          "bytes": 164000
+        },
+        {
+          "path": "media/2026-12-03/edicion-1800-orbiuno/orbiuno-logo-05.png",
+          "sha256": "a16db4c039cc267c3cfed7f9a5950fbd4a72db7faa6739136a2f2d0bd627e994",
+          "bytes": 3534
+        },
+        {
+          "path": "media/2026-12-03/edicion-1800-orbiuno/orbiuno-noticia-06.mp3",
+          "sha256": "dd2597a28d90ea830912637d185d525ca8328de9c75da5fccc64c6cc3d825d33",
+          "bytes": 683407,
+          "durationSeconds": 42.684082
+        },
+        {
+          "path": "media/2026-12-03/edicion-1800-orbiuno/foto-orbiuno-06.jpg",
+          "sha256": "fc24d35fb216ed15f61b5172afcc7945cd4e716be54c5e0a8ff3d8a95fd42e1b",
+          "bytes": 421399
+        },
+        {
+          "path": "media/2026-12-03/edicion-1800-orbiuno/orbiuno-logo-06.png",
+          "sha256": "a3ba23a114d80dadb73122e3efe1c52112952ba77a4f311a92e7e339e159d3bd",
+          "bytes": 1990
+        }
+      ],
+      "errors": [
+        [
+          "edition",
+          "HTTP Error 403: Forbidden"
+        ]
+      ],
+      "videoSha256": "52ac5506abfea87096fd7c7e847ba7fef4f782310ed970d833fe7f57120f58fa"
+    },
+    "home": {
+      "url": "https://colombia-al-dia.pages.dev/",
+      "status": 200,
+      "matchedTitles": 6,
+      "linksEdition": true
+    },
+    "officialPublicVerification": [
+      "2026-12-03T22:33:12.3793910Z VERIFIED orbiuno-2026-12-03-1800.html",
+      "2026-12-03T22:33:12.9173959Z VERIFIED media/2026-12-03/edicion-1800-orbiuno/ORBIUNO_2026-12-03_1800_6_NOTICIAS.mp4",
+      "2026-12-03T22:33:13.4219442Z VERIFIED media/2026-12-03/edicion-1800-orbiuno/orbiuno-noticia-01.mp3",
+      "2026-12-03T22:33:13.5463967Z VERIFIED media/2026-12-03/edicion-1800-orbiuno/foto-orbiuno-01.jpg",
+      "2026-12-03T22:33:13.6214104Z VERIFIED media/2026-12-03/edicion-1800-orbiuno/orbiuno-logo-01.png",
+      "2026-12-03T22:33:13.9324030Z VERIFIED media/2026-12-03/edicion-1800-orbiuno/orbiuno-noticia-02.mp3",
+      "2026-12-03T22:33:14.0484694Z VERIFIED media/2026-12-03/edicion-1800-orbiuno/foto-orbiuno-02.jpg",
+      "2026-12-03T22:33:14.2740079Z VERIFIED media/2026-12-03/edicion-1800-orbiuno/orbiuno-logo-02.png",
+      "2026-12-03T22:33:14.5443617Z VERIFIED media/2026-12-03/edicion-1800-orbiuno/orbiuno-noticia-03.mp3",
+      "2026-12-03T22:33:14.7030948Z VERIFIED media/2026-12-03/edicion-1800-orbiuno/foto-orbiuno-03.jpg",
+      "2026-12-03T22:33:14.9345705Z VERIFIED media/2026-12-03/edicion-1800-orbiuno/orbiuno-logo-03.png",
+      "2026-12-03T22:33:15.2636498Z VERIFIED media/2026-12-03/edicion-1800-orbiuno/orbiuno-noticia-04.mp3",
+      "2026-12-03T22:33:15.3982892Z VERIFIED media/2026-12-03/edicion-1800-orbiuno/foto-orbiuno-04.jpg",
+      "2026-12-03T22:33:15.6527889Z VERIFIED media/2026-12-03/edicion-1800-orbiuno/orbiuno-logo-04.png",
+      "2026-12-03T22:33:15.9444095Z VERIFIED media/2026-12-03/edicion-1800-orbiuno/orbiuno-noticia-05.mp3",
+      "2026-12-03T22:33:16.0473264Z VERIFIED media/2026-12-03/edicion-1800-orbiuno/foto-orbiuno-05.jpg",
+      "2026-12-03T22:33:16.1640551Z VERIFIED media/2026-12-03/edicion-1800-orbiuno/orbiuno-logo-05.png",
+      "2026-12-03T22:33:16.4797384Z VERIFIED media/2026-12-03/edicion-1800-orbiuno/orbiuno-noticia-06.mp3",
+      "2026-12-03T22:33:16.5806741Z VERIFIED media/2026-12-03/edicion-1800-orbiuno/foto-orbiuno-06.jpg",
+      "2026-12-03T22:33:16.6666506Z VERIFIED media/2026-12-03/edicion-1800-orbiuno/orbiuno-logo-06.png"
+    ],
+    "runnerMediaQA": "2026-12-03T17:02:41-05:00",
+    "webVerifiedAt": "2026-12-03T17:33:16-05:00",
+    "visualQA": "6 láminas y cierre comprobados. Fecha/franja, logo, fuente y crédito visibles. El encuadre de la primera foto corta parte del rostro.",
+    "editorialScore": 8
+  },
+  "mycar": {
+    "media": {
+      "brand": "mycar",
+      "editionDate": "2026-12-03",
+      "editionSlot": "18:00",
+      "audios": [
+        {
+          "file": "mycar-noticia-01.mp3",
+          "seconds": 46.18449,
+          "sha256": "2fb34f19639c24238857789d808044f75ac9917315affe9c35d1901dddadc3eb",
+          "codecs": [
+            "mp3"
+          ],
+          "completeDecode": true
+        },
+        {
+          "file": "mycar-noticia-02.mp3",
+          "seconds": 47.203265,
+          "sha256": "b9ea590aa4e3c5b91c7db79cd3e0929d9b6a6219ebe7c008042d87af1acf42df",
+          "codecs": [
+            "mp3"
+          ],
+          "completeDecode": true
+        },
+        {
+          "file": "mycar-noticia-03.mp3",
+          "seconds": 42.13551,
+          "sha256": "1a198f61f5a7b07fb8060a670fb37a614999a6fa0b905f0d7fd45d238bfe92d1",
+          "codecs": [
+            "mp3"
+          ],
+          "completeDecode": true
+        },
+        {
+          "file": "mycar-noticia-04.mp3",
+          "seconds": 43.102041,
+          "sha256": "b8a7399ad0bb9e2eceba80d29ea8ee406f186a163c9564d1add180c4de40bf51",
+          "codecs": [
+            "mp3"
+          ],
+          "completeDecode": true
+        },
+        {
+          "file": "mycar-noticia-05.mp3",
+          "seconds": 44.146939,
+          "sha256": "b620e19f37100db00c91aecfb9d788c09c8ebfbf0d34b0dfe76a791a977b1473",
+          "codecs": [
+            "mp3"
+          ],
+          "completeDecode": true
+        }
+      ],
+      "video": {
+        "file": "MYCAR_2026-12-03_1800_5_NOTICIAS.mp4",
+        "seconds": 75.082222,
+        "sha256": "c6273e6e57ecf7ebb13c33463152b88b55935a4374fbbf97e1825aa0682a47fb",
+        "codecs": [
+          "h264",
+          "aac"
+        ],
+        "completeDecode": true,
+        "width": 1080,
+        "height": 1920
+      }
+    },
+    "public": {
+      "brand": "mycar",
+      "editionDate": "2026-12-03",
+      "editionSlot": "18:00",
+      "gitCommit": "9785abf5398033afc2bac98525f00fd3a488e7ea",
+      "checkedAt": "2026-12-03T17:34:03.829585-05:00",
+      "resources": [
+        {
+          "path": "mycar-2026-12-03-1800.html",
+          "sha256": "24325aee439d14b459e048e4b7751ce19eaeca9c9dd005acac1f954bb6ffc1d2",
+          "bytes": 9516
+        },
+        {
+          "path": "media/2026-12-03/edicion-1800-mycar/MYCAR_2026-12-03_1800_5_NOTICIAS.mp4",
+          "sha256": "c6273e6e57ecf7ebb13c33463152b88b55935a4374fbbf97e1825aa0682a47fb",
+          "bytes": 3291274,
+          "durationSeconds": 75.082222
+        },
+        {
+          "path": "media/2026-12-03/edicion-1800-mycar/mycar-noticia-01.mp3",
+          "sha256": "2fb34f19639c24238857789d808044f75ac9917315affe9c35d1901dddadc3eb",
+          "bytes": 739413,
+          "durationSeconds": 46.18449
+        },
+        {
+          "path": "media/2026-12-03/edicion-1800-mycar/foto-mycar-01.jpg",
+          "sha256": "99d01a0e935ae50aafa213c21aa13482f291be23b6cfc7623c3cdbeda4ef00fd",
+          "bytes": 403188
+        },
+        {
+          "path": "media/2026-12-03/edicion-1800-mycar/mycar-logo-01.png",
+          "sha256": "3e0e16a76d5508ad5f4da0a73a9acfcf4b2497157c9aa63fb207085c3a5c32a3",
+          "bytes": 2495
+        },
+        {
+          "path": "media/2026-12-03/edicion-1800-mycar/mycar-noticia-02.mp3",
+          "sha256": "b9ea590aa4e3c5b91c7db79cd3e0929d9b6a6219ebe7c008042d87af1acf42df",
+          "bytes": 755714,
+          "durationSeconds": 47.203265
+        },
+        {
+          "path": "media/2026-12-03/edicion-1800-mycar/foto-mycar-02.jpg",
+          "sha256": "eafbf7cc93851712009475038309c023ac0ec8389901196edba81d88fe556476",
+          "bytes": 471285
+        },
+        {
+          "path": "media/2026-12-03/edicion-1800-mycar/mycar-logo-02.png",
+          "sha256": "e5bdbef5ccf93617d628064c3316dcbd4a8738d2e6cbf8da65883e4bba2e416d",
+          "bytes": 14183
+        },
+        {
+          "path": "media/2026-12-03/edicion-1800-mycar/mycar-noticia-03.mp3",
+          "sha256": "1a198f61f5a7b07fb8060a670fb37a614999a6fa0b905f0d7fd45d238bfe92d1",
+          "bytes": 674630,
+          "durationSeconds": 42.13551
+        },
+        {
+          "path": "media/2026-12-03/edicion-1800-mycar/foto-mycar-03.jpg",
+          "sha256": "47d7d7769a1706b8144f3f83277b77c8f6b48be577d9e6ada7e6aea637a00682",
+          "bytes": 440153
+        },
+        {
+          "path": "media/2026-12-03/edicion-1800-mycar/mycar-logo-03.png",
+          "sha256": "3e0e16a76d5508ad5f4da0a73a9acfcf4b2497157c9aa63fb207085c3a5c32a3",
+          "bytes": 2495
+        },
+        {
+          "path": "media/2026-12-03/edicion-1800-mycar/mycar-noticia-04.mp3",
+          "sha256": "b8a7399ad0bb9e2eceba80d29ea8ee406f186a163c9564d1add180c4de40bf51",
+          "bytes": 690094,
+          "durationSeconds": 43.102041
+        },
+        {
+          "path": "media/2026-12-03/edicion-1800-mycar/foto-mycar-04.jpg",
+          "sha256": "6c8b97f9841a83ad92f5b6ea6cb091bc8f0ab6514f06126ab9399ad1aaa0e0a1",
+          "bytes": 203699
+        },
+        {
+          "path": "media/2026-12-03/edicion-1800-mycar/mycar-logo-04.png",
+          "sha256": "e5bdbef5ccf93617d628064c3316dcbd4a8738d2e6cbf8da65883e4bba2e416d",
+          "bytes": 14183
+        },
+        {
+          "path": "media/2026-12-03/edicion-1800-mycar/mycar-noticia-05.mp3",
+          "sha256": "b620e19f37100db00c91aecfb9d788c09c8ebfbf0d34b0dfe76a791a977b1473",
+          "bytes": 706813,
+          "durationSeconds": 44.146939
+        },
+        {
+          "path": "media/2026-12-03/edicion-1800-mycar/foto-mycar-05.jpg",
+          "sha256": "422a88785da901c22b2cbe16114f3bd5924c64ce8433b48a640753e34d56df37",
+          "bytes": 369764
+        },
+        {
+          "path": "media/2026-12-03/edicion-1800-mycar/mycar-logo-05.png",
+          "sha256": "9c087a89cb4687239817e03873a2d041345decf70feab9398852f86b68f1d623",
+          "bytes": 3901
+        }
+      ],
+      "errors": [
+        [
+          "edition",
+          "HTTP Error 403: Forbidden"
+        ]
+      ],
+      "videoSha256": "c6273e6e57ecf7ebb13c33463152b88b55935a4374fbbf97e1825aa0682a47fb"
+    },
+    "readerFeed": {
+      "url": "https://raw.githubusercontent.com/willsonballesteros-ui/colombia-al-dia/main/data/mycar-noticias.json",
+      "status": 200,
+      "currentEdition": true,
+      "matchedTitles": 5,
+      "video": "https://colombia-al-dia.pages.dev/media/2026-12-03/edicion-1800-mycar/MYCAR_2026-12-03_1800_5_NOTICIAS.mp4",
+      "editionUrl": "https://colombia-al-dia.pages.dev/mycar-2026-12-03-1800.html"
+    },
+    "runnerMediaQA": "2026-12-03T17:03:06-05:00",
+    "portal": {
+      "url": "https://busco-autos.pages.dev/noticias/",
+      "verifiedInBrowser": true,
+      "sorting": "Más recientes",
+      "latestVisible": "MYCAR-2026-11-22-PM-5",
+      "currentEditionVisible": false,
+      "archiveStats": "9 ediciones · 42 noticias",
+      "blockedBeforeSocial": true,
+      "fix": "Desplegar portal/busco-autos-noticias.patch en el proyecto autorizado de Busco Autos. Volver a verificar la edición visible y sus enlaces."
+    },
+    "visualQA": "5 láminas y cierre comprobados. Logos, fecha y créditos visibles. Varias fotografías de archivo ilustran el tema y no el anuncio puntual.",
+    "editorialScore": 8
+  },
+  "purchaseCost": 0,
+  "providerCosts": "Sin medición de facturación de infraestructura."
+}
