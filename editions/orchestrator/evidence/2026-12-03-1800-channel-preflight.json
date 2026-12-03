@@ -1,0 +1,55 @@
+{
+  "checkedAt": "2026-12-03T17:37:02-05:00",
+  "editionDate": "2026-12-03",
+  "editionSlot": "18:00",
+  "facebookPages": [
+    {
+      "id": "1516359454884058",
+      "name": "Orbiuno Noticias"
+    },
+    {
+      "id": "100141169648736",
+      "name": "MyCar"
+    }
+  ],
+  "instagramConnections": [
+    {
+      "id": "17841438062554418",
+      "name": "resumen.noticias"
+    },
+    {
+      "id": "17841463710112709",
+      "name": "mycar.buscoautos"
+    }
+  ],
+  "facebookReelActionAvailable": true,
+  "tiktokOrganicBrandAccountAvailable": false,
+  "facebookScheduledPosts": {
+    "orbiuno": 0,
+    "mycar": 0
+  },
+  "facebookObservedEditionHeaders": [
+    "ORBIUNO | 02/12/2026 · 06:00 p. m. · Colombia",
+    "MYCAR | 02/12/2026 · 06:00 p. m. · Colombia"
+  ],
+  "instagramObservedEditionHeaders": [
+    "ORBIUNO | 02/12/2026 · 06:00 p. m. · Colombia",
+    "MYCAR | 02/12/2026 · 06:00 p. m. · Colombia"
+  ],
+  "ledgerLookup": "Both current edition receipt paths returned 404 at 17:35. Check again immediately before any send.",
+  "next": {
+    "orbiuno": {
+      "web": "Verified at 17:33:16, 20/20. Aprobada para el cierre.",
+      "instagram": "Cierre oficial, desde 18:00. Conciliar cuenta, ledger y ejecuciones. Usar ruta directa autorizada o reserva durable antes del fallback autorizado.",
+      "facebook": "Cierre oficial, desde 18:00. Conciliar y reservar exclusivamente en Orbiuno Noticias; verificar ID y permalink.",
+      "tiktok": "Bloqueado en la conexión consultada: no figura cuenta TikTok orgánica autorizada. Reanudar con cuenta de marca y aprobación exigida."
+    },
+    "mycar": {
+      "web": "Portal más reciente 22 noviembre. Aplicar parche al proyecto Cloudflare autorizado y verificar el portal antes de dar paso al cierre.",
+      "instagram": "Publicador Meta oficial. Tras verificar portal y apertura, consultar recibo privado y cuenta y reservar antes de enviar.",
+      "facebook": "Tras verificar portal y apertura, conciliar y reservar exclusivamente en página MyCar antes de enviar.",
+      "tiktok": "Se requieren portal vigente y conexión de publicación TikTok de marca."
+    }
+  },
+  "socialSendsByPreparation": 0
+}
