@@ -1,0 +1,39 @@
+{
+  "checkedAt": "2026-12-03T17:45:31.857955-05:00",
+  "checks": [
+    {
+      "key": "orbiuno",
+      "url": "https://colombia-al-dia.pages.dev/media/2026-12-03/edicion-1800-orbiuno/ORBIUNO_2026-12-03_1800_6_NOTICIAS.mp4",
+      "http": 200,
+      "sha256": "52ac5506abfea87096fd7c7e847ba7fef4f782310ed970d833fe7f57120f58fa",
+      "matched": true
+    },
+    {
+      "key": "mycar",
+      "url": "https://colombia-al-dia.pages.dev/media/2026-12-03/edicion-1800-mycar/MYCAR_2026-12-03_1800_5_NOTICIAS.mp4",
+      "http": 200,
+      "sha256": "c6273e6e57ecf7ebb13c33463152b88b55935a4374fbbf97e1825aa0682a47fb",
+      "matched": true
+    },
+    {
+      "key": "noticias",
+      "url": "https://busco-autos.pages.dev/noticias/noticias.js?v=20261119v15",
+      "http": 200,
+      "sha256": "ba8622991576b1a9a3fbc68e6fa91314584bb73df1bfec680a761bb7e9abee3b",
+      "matched": true
+    },
+    {
+      "key": "portada",
+      "url": "https://busco-autos.pages.dev/noticias/portada.js?v=20261119v15",
+      "http": 200,
+      "sha256": "e95137b38c158d5e4dcbe66bb68e1958f7f448120b3fbda65aec4ed3a98f4f5a",
+      "matched": true
+    }
+  ],
+  "run": 47202804136,
+  "results": {
+    "orbiuno": "WEB_VERIFIED",
+    "mycar": "BUSCO_AUTOS_EDITION_NOT_VISIBLE",
+    "socialReceipts": "Ambos recibos vigentes seguían ausentes en la consulta de las 17:45. Ningún envío en preparación."
+  }
+}
