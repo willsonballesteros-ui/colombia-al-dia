@@ -55,3 +55,28 @@ test_uncertain_no_retry (__main__.Tests.test_uncertain_no_retry) ... ok
 Ran 16 tests in 0.013s
 
 OK
+test_audio_rejects_only_failed_story_and_keeps_outage_global (test_editorial_dynamic_recovery.Tests.test_audio_rejects_only_failed_story_and_keeps_outage_global) ... ok
+test_dynamic_paths (test_editorial_dynamic_recovery.Tests.test_dynamic_paths) ... ok
+test_exhaustion_blocks (test_editorial_dynamic_recovery.Tests.test_exhaustion_blocks) ... CANDIDATE_REJECTED https://example.org/0 ValueError foto fallida
+ok
+test_mycar_replaces_unrenderable_title_and_missing_logo (test_editorial_dynamic_recovery.Tests.test_mycar_replaces_unrenderable_title_and_missing_logo) ... CANDIDATE_REJECTED https://example.org/0 ValueError Titular imposible
+MEDIA_CHECK mycar 1 CC BY Autor
+CANDIDATE_REJECTED https://example.org/1 RuntimeError 
+MEDIA_CHECK mycar 2 CC BY Autor
+MEDIA_CHECK mycar 3 CC BY Autor
+MEDIA_CHECK mycar 4 CC BY Autor
+MEDIA_CHECK mycar 5 CC BY Autor
+ok
+test_reserve_before_render (test_editorial_dynamic_recovery.Tests.test_reserve_before_render) ... CANDIDATE_REJECTED https://example.org/0 ValueError foto fallida
+MEDIA_CHECK orbiuno 1 CC BY Autor
+MEDIA_CHECK orbiuno 2 CC BY Autor
+MEDIA_CHECK orbiuno 3 CC BY Autor
+MEDIA_CHECK orbiuno 4 CC BY Autor
+MEDIA_CHECK orbiuno 5 CC BY Autor
+MEDIA_CHECK orbiuno 6 CC BY Autor
+ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.037s
+
+OK
