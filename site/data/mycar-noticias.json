@@ -5,6 +5,82 @@
   "updated_date": "2026-12-03",
   "editions": [
     {
+      "edition_id": "MYCAR-2026-12-03-1800",
+      "date": "2026-12-03",
+      "slot": "18:00",
+      "title": "Hyundai estrena en Ulsan una planta para 200.000 eléctricos al año",
+      "video_url": "https://colombia-al-dia.pages.dev/media/2026-12-03/edicion-1800-mycar/MYCAR_2026-12-03_1800_5_NOTICIAS.mp4",
+      "edition_url": "https://colombia-al-dia.pages.dev/mycar-2026-12-03-1800.html",
+      "instagram_url": null,
+      "items": [
+        {
+          "title": "Hyundai estrena en Ulsan una planta para 200.000 eléctricos al año",
+          "summary": "Hyundai celebró en Ulsan, Corea del Sur, la terminación de una planta dedicada a vehículos eléctricos. Tiene capacidad para fabricar hasta doscientas mil unidades por año. El primer modelo que entró en producción en serie fue el Genesis GV noventa, en octubre.",
+          "source": "InsideEVs / Hyundai Motor",
+          "source_url": "https://insideevs.com/news/817632/hyundai-motor-new-ev-factory-ulsan-korea-output/",
+          "image_file_title": "Hyundai car assembly line.jpg",
+          "photo_credit": "User: Anonyme",
+          "photo_license": "CC BY 2.5",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Hyundai_car_assembly_line.jpg",
+          "photo_context": "Archivo. Línea de montaje de Hyundai en Ulsan, anterior a la fábrica eléctrica presentada en 2026.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-03/edicion-1800-mycar/mycar-noticia-01.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-03/edicion-1800-mycar/foto-mycar-01.jpg"
+        },
+        {
+          "title": "La BAIC X55 llega a Colombia con dos versiones híbridas",
+          "summary": "La oferta colombiana de camionetas híbridas suma la BAIC X55. El modelo llega en dos versiones y parte de unos noventa y nueve millones novecientos mil pesos, según El Carro Colombiano. Las ruedas delanteras reciben la fuerza de un motor eléctrico y el conductor reposta gasolina.",
+          "source": "El Carro Colombiano",
+          "source_url": "https://www.elcarrocolombiano.com/lanzamientos/baic-x55-colombia-precios-versiones-ficha-tecnica/",
+          "image_file_title": "BAIC (Beijing) X55 162254.jpg",
+          "photo_credit": "Trop86",
+          "photo_license": "CC0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:BAIC_(Beijing)_X55_162254.jpg",
+          "photo_context": "Archivo. BAIC Beijing X55 fotografiada fuera de Colombia. La imagen ilustra la familia del modelo.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-03/edicion-1800-mycar/mycar-noticia-02.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-03/edicion-1800-mycar/foto-mycar-02.jpg"
+        },
+        {
+          "title": "Ford prepara una nueva asistencia de manejo para la Fathom",
+          "summary": "Ford estrenará en la camioneta eléctrica Fathom una nueva generación de BlueCruise. Todas las unidades llevarán los sensores y el computador previstos para el sistema. Usar la asistencia tendrá un costo adicional y el conductor seguirá a cargo.",
+          "source": "InsideEVs",
+          "source_url": "https://insideevs.com/news/817587/ford-fathom-next-generation-hands-free-blue-cruise/",
+          "image_file_title": "2022 Ford F-150 Lightning.jpg",
+          "photo_credit": "Calreyn88",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:2022_Ford_F-150_Lightning.jpg",
+          "photo_context": "Archivo. Ford F-150 Lightning, otra camioneta eléctrica de Ford. La fotografía corresponde a la Lightning.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-03/edicion-1800-mycar/mycar-noticia-03.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-03/edicion-1800-mycar/foto-mycar-03.jpg"
+        },
+        {
+          "title": "La nueva Mercedes GLB conserva siete puestos en Colombia",
+          "summary": "La segunda generación de la Mercedes-Benz GLB llega a Colombia con una tercera fila de asientos y tracción en las cuatro ruedas. La versión elegida para el país es la dos veinte, una camioneta híbrida de cuarenta y ocho voltios que la marca presentó en el Salón del Automóvil de Bogotá.",
+          "source": "El Carro Colombiano",
+          "source_url": "https://www.elcarrocolombiano.com/lanzamientos/mercedes-benz-glb-220-4matic-colombia-hibrida-precio-ficha-tecnica/",
+          "image_file_title": "Mercedes-Benz GLB 200d (X247) front.jpg",
+          "photo_credit": "Tokumeigakarinoaoshima",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_GLB_200d_(X247)_front.jpg",
+          "photo_context": "Archivo. Mercedes-Benz GLB 200 d de la generación X247. La edición colombiana descrita es la nueva GLB 220 4MATIC.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-03/edicion-1800-mycar/mycar-noticia-04.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-03/edicion-1800-mycar/foto-mycar-04.jpg"
+        },
+        {
+          "title": "Los paquetes de baterías suben un 5 % en 2026",
+          "summary": "El precio mundial de los paquetes de baterías aumentó cinco por ciento en términos reales durante dos mil veintiséis. BloombergNEF sitúa el promedio en ciento diecisiete dólares por kilovatio hora. La medición pondera los precios según el volumen y abarca distintas aplicaciones de las baterías.",
+          "source": "BloombergNEF",
+          "source_url": "https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/",
+          "image_file_title": "ChargingStation-ElectricCars-Portugal.jpg",
+          "photo_credit": "Bextrel",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:ChargingStation-ElectricCars-Portugal.jpg",
+          "photo_context": "Archivo. Punto de recarga para vehículos eléctricos. Imagen ilustrativa de una de las aplicaciones estudiadas.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-03/edicion-1800-mycar/mycar-noticia-05.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-03/edicion-1800-mycar/foto-mycar-05.jpg"
+        }
+      ]
+    },
+    {
       "edition_id": "MYCAR-2026-12-02-1800",
       "date": "2026-12-02",
       "slot": "18:00",
