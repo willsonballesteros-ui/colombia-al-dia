@@ -19,7 +19,7 @@ jobs:
       group: editorial-produce-${{ matrix.brand }}
       cancel-in-progress: false
     runs-on: ubuntu-24.04
-    timeout-minutes: 40
+    timeout-minutes: 120
     env:
       NEWS_BRAND: ${{ matrix.brand }}
     steps:
@@ -39,6 +39,20 @@ jobs:
           set -euo pipefail
           day=$(TZ=America/Bogota date +%F)
           hour=$(TZ=America/Bogota date +%H)
+          if [[ "$GITHUB_EVENT_NAME" == push && ( "$hour" == 06 || "$hour" == 16 ) ]]; then
+            if [[ "$hour" == 06 ]]; then pending=0800; start=07:00; else pending=1800; start=17:00; fi
+            file="editions/research/$NEWS_BRAND-$day-$pending-ready.json"
+            before=$(jq -r .before "$GITHUB_EVENT_PATH")
+            if [[ -f "$file" ]] && ! git diff --quiet "$before" "$GITHUB_SHA" -- "$file"; then
+              start_epoch=$(TZ=America/Bogota date -d "$day $start" +%s)
+              delay=$((start_epoch-$(date +%s)))
+              if (( delay > 0 )); then sleep "$delay"; fi
+              git fetch origin main
+              git merge --ff-only origin/main
+              [[ "$(TZ=America/Bogota date +%F)" == "$day" ]] || exit 1
+              hour=$(TZ=America/Bogota date +%H)
+            fi
+          fi
           if (( 10#$hour >= 17 )); then stamp=1800; slot=18:00
           elif (( 10#$hour >= 7 && 10#$hour < 16 )); then stamp=0800; slot=08:00
           else echo 'run=false' >> "$GITHUB_OUTPUT"; exit 0; fi
@@ -49,6 +63,22 @@ jobs:
             echo 'LEDGER_EXISTS: no regenerar'; echo 'run=false' >> "$GITHUB_OUTPUT"; exit 0
           fi
           if [ -f "$src/qa.json" ]; then echo 'APPROVED_MEDIA_EXISTS: no regenerar'; echo 'run=false' >> "$GITHUB_OUTPUT"; exit 0; fi
+          ready="editions/research/$NEWS_BRAND-$day-$stamp-ready.json"
+          if [[ ! -f "$ready" ]]; then
+            python -c 'from pathlib import Path; from tools.editorial.orchestrator import promote_review; import sys; promote_review(Path.cwd(), *sys.argv[1:])' "$NEWS_BRAND" "$day" "$stamp"
+            if [[ -f "$ready" ]]; then
+              git config user.name 'github-actions[bot]'
+              git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+              git add -- "$ready"
+              git commit -m "$NEWS_BRAND: recuperar selección revisada $day $stamp"
+              for attempt in 1 2 3; do
+                git fetch origin main
+                git rebase origin/main || exit 1
+                if git push origin HEAD:main; then break; fi
+                if [[ "$attempt" == 3 ]]; then exit 1; fi
+              done
+            fi
+          fi
           test -f "editions/research/$NEWS_BRAND-$day-$stamp-ready.json" || { echo 'EDITORIAL_READY_MISSING'; exit 1; }
           echo 'run=true' >> "$GITHUB_OUTPUT"
       - name: Dependencias y pruebas

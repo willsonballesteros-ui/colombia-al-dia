@@ -1,0 +1,57 @@
+CANDIDATE_RATE_LIMITED https://example.com/0
+CANDIDATE_REJECTED https://example.com/0 RuntimeError 
+MEDIA_CHECK orbiuno 1 CC0 Test
+MEDIA_CHECK orbiuno 2 CC0 Test
+MEDIA_CHECK orbiuno 3 CC0 Test
+MEDIA_CHECK orbiuno 4 CC0 Test
+MEDIA_CHECK orbiuno 5 CC0 Test
+MEDIA_CHECK orbiuno 6 CC0 Test
+.CANDIDATE_REJECTED https://example.com/0 RuntimeError 
+MEDIA_CHECK orbiuno 1 CC0 Test
+MEDIA_CHECK orbiuno 2 CC0 Test
+MEDIA_CHECK orbiuno 3 CC0 Test
+MEDIA_CHECK orbiuno 4 CC0 Test
+MEDIA_CHECK orbiuno 5 CC0 Test
+MEDIA_CHECK orbiuno 6 CC0 Test
+.CANDIDATE_REJECTED https://example.com/0 RuntimeError 
+.CANDIDATE_REJECTED https://example.com/0 RuntimeError 
+MEDIA_CHECK orbiuno 1 CC0 Test
+MEDIA_CHECK orbiuno 2 CC0 Test
+MEDIA_CHECK orbiuno 3 CC0 Test
+MEDIA_CHECK orbiuno 4 CC0 Test
+MEDIA_CHECK orbiuno 5 CC0 Test
+MEDIA_CHECK orbiuno 6 CC0 Test
+.CANDIDATE_REJECTED https://example.com/0 RuntimeError 
+CANDIDATE_REJECTED https://example.com/6 ValueError Artículo no aprobado
+MEDIA_CHECK orbiuno 1 CC0 Test
+MEDIA_CHECK orbiuno 2 CC0 Test
+MEDIA_CHECK orbiuno 3 CC0 Test
+MEDIA_CHECK orbiuno 4 CC0 Test
+MEDIA_CHECK orbiuno 5 CC0 Test
+MEDIA_CHECK orbiuno 6 CC0 Test
+.
+----------------------------------------------------------------------
+Ran 5 tests in 0.040s
+
+OK
+test_bad_sha_blocks (__main__.Tests.test_bad_sha_blocks) ... ok
+test_before_hour (__main__.Tests.test_before_hour) ... ok
+test_brand_independent_and_no_unapproved_promotion (__main__.Tests.test_brand_independent_and_no_unapproved_promotion) ... ok
+test_cross_repo_unknown_never_dispatch (__main__.Tests.test_cross_repo_unknown_never_dispatch) ... ok
+test_discovery_review_replenishment_and_production (__main__.Tests.test_discovery_review_replenishment_and_production) ... ok
+test_fallback_handoff_does_not_send (__main__.Tests.test_fallback_handoff_does_not_send) ... ok
+test_mycar_requires_reader_portal_and_current_feed (__main__.Tests.test_mycar_requires_reader_portal_and_current_feed) ... ok
+test_no_credentials_no_send (__main__.Tests.test_no_credentials_no_send) ... ok
+test_publish_gate_and_cap (__main__.Tests.test_publish_gate_and_cap) ... ok
+test_published_missing_link_no_retry (__main__.Tests.test_published_missing_link_no_retry) ... ok
+test_reserve_dedupe (__main__.Tests.test_reserve_dedupe) ... ok
+test_review_handoff_checks_hashes_and_preserves_existing_ready (__main__.Tests.test_review_handoff_checks_hashes_and_preserves_existing_ready) ... ok
+test_review_handoff_is_actionable_and_independent (__main__.Tests.test_review_handoff_is_actionable_and_independent) ... ok
+test_schedule (__main__.Tests.test_schedule) ... ok
+test_source_only_blocks (__main__.Tests.test_source_only_blocks) ... ok
+test_uncertain_no_retry (__main__.Tests.test_uncertain_no_retry) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.013s
+
+OK
