@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-03",
+  "editionSlot": "18:00",
+  "observedBogota": "17:04",
+  "run": 47202804136,
+  "jobs": [
+    {
+      "id": 144598765455,
+      "name": "producir (mycar)",
+      "steps": [
+        {
+          "name": "Pruebas de lógica de recuperación editorial",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4
+        },
+        {
+          "name": "Elegir franja actual sin duplicar",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5
+        },
+        {
+          "name": "Dependencias y pruebas",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6
+        },
+        {
+          "name": "Generar y comprobar medios",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7
+        },
+        {
+          "name": "Sincronizar medios y web sin sobrescribir otra marca",
+          "status": "in_progress",
+          "conclusion": null,
+          "number": 8
+        }
+      ]
+    },
+    {
+      "id": 144598766174,
+      "name": "producir (orbiuno)",
+      "steps": [
+        {
+          "name": "Pruebas de lógica de recuperación editorial",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4
+        },
+        {
+          "name": "Elegir franja actual sin duplicar",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5
+        },
+        {
+          "name": "Dependencias y pruebas",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6
+        },
+        {
+          "name": "Generar y comprobar medios",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7
+        },
+        {
+          "name": "Sincronizar medios y web sin sobrescribir otra marca",
+          "status": "in_progress",
+          "conclusion": null,
+          "number": 8
+        }
+      ]
+    }
+  ],
+  "runnerMediaChecks": "passed",
+  "publicResourceChecks": "pending at web window",
+  "portal": {
+    "observedLiveScripts": {
+      "noticias.js": "ba8622991576b1a9a3fbc68e6fa91314584bb73df1bfec680a761bb7e9abee3b",
+      "portada.js": "e95137b38c158d5e4dcbe66bb68e1958f7f448120b3fbda65aec4ed3a98f4f5a"
+    },
+    "patch": "portal/busco-autos-noticias.patch",
+    "patchAppliesToBothLiveScripts": true,
+    "nodeSyntaxChecks": "passed",
+    "deployment": "not observed"
+  },
+  "next": {
+    "owner": "editorial-production.yml / editorial-orchestrator.yml",
+    "web": "17:30",
+    "preflight": "17:45",
+    "social": "Cierre oficial a partir de las 18:00; solo tras validar web y recibos por canal."
+  }
+}
