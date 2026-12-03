@@ -40,21 +40,42 @@ jobs:
           python-version: '3.12'
 
       - name: Instalar dependencias de pruebas
-        run: python -m pip install --disable-pip-version-check 'Pillow>=10,<12'
+        run: python -m pip install --disable-pip-version-check 'Pillow>=10,<12' 'requests>=2,<3'
 
       - name: Ejecutar pruebas de regresión
         run: python -m unittest discover -s tests -p 'test_*.py'
 
+      - name: Identificar el productor de la franja
+        id: owner
+        if: github.event_name != 'push'
+        shell: bash
+        run: |
+          set -euo pipefail
+          day=$(TZ=America/Bogota date +%F)
+          hour=$(TZ=America/Bogota date +%H)
+          slot=0800
+          if (( 10#$hour >= 16 )); then slot=1800; fi
+          base="editions/research/orbiuno-$day-$slot"
+          if [[ -f "$base-reviewed.json" || -f "$base-ready.json" || -f "media/$day/edicion-$slot-orbiuno/qa.json" ]]; then
+            echo 'El productor editorial conserva el control de esta edición.'
+          else
+            echo 'legacy=true' >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Incorporar titulares
+        if: steps.owner.outputs.legacy == 'true'
         run: python scripts/sync_sources.py --data noticias.json
 
       - name: Preparar narración propia ampliada en español
+        if: steps.owner.outputs.legacy == 'true'
         run: python scripts/prepare_audio.py noticias.json
 
       - name: Instalar codificador MP3 requerido por la voz
+        if: steps.owner.outputs.legacy == 'true'
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
 
       - name: Preparar la única voz de la web
+        if: steps.owner.outputs.legacy == 'true'
         run: |
           python -m pip install kokoro-onnx==0.6.1 soundfile
           curl --fail --location --retry 3 https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx -o /tmp/kokoro-v1.0.onnx
@@ -64,12 +85,15 @@ jobs:
           python scripts/generate_web_voice.py
 
       - name: Validar integridad y clasificación
+        if: steps.owner.outputs.legacy == 'true'
         run: python scripts/validate_news.py noticias.json
 
       - name: Actualizar portada HTML accesible
+        if: steps.owner.outputs.legacy == 'true'
         run: python scripts/prepare_site.py
 
       - name: Verificar sintaxis del frontend y botón de escucha
+        if: steps.owner.outputs.legacy == 'true'
         run: |
           python - <<'PY'
           import re
@@ -82,9 +106,11 @@ jobs:
           node --check /tmp/orbiuno-frontend.js
 
       - name: Instalar Pillow para carrusel editorial
+        if: steps.owner.outputs.legacy == 'true'
         run: python -m pip install Pillow
 
       - name: Generar carrusel únicamente con noticias verificadas de hoy
+        if: steps.owner.outputs.legacy == 'true'
         run: |
           python - <<'PY'
           import json
@@ -107,9 +133,11 @@ jobs:
           fi
 
       - name: Crear RSS con fuentes y enlaces originales
+        if: steps.owner.outputs.legacy == 'true'
         run: python scripts/build_feed.py
 
       - name: Guardar actualizaciones sobre la última main sin perder cambios
+        if: steps.owner.outputs.legacy == 'true'
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'

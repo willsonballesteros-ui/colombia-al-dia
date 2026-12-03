@@ -65,7 +65,13 @@
       "spoken": "El primer avance de Star Wars: Starfighter registró ciento veintiséis millones de visualizaciones en sus primeras veinticuatro horas, según Disney. Es la cifra más alta que Lucasfilm había comunicado para el lanzamiento de un avance de sus películas.",
       "summary": "El primer avance de Star Wars: Starfighter registró ciento veintiséis millones de visualizaciones en sus primeras veinticuatro horas, según Disney. Es la cifra más alta que Lucasfilm había comunicado para el lanzamiento de un avance de sus películas.",
       "originalArticleTextEs": "El primer avance de Star Wars: Starfighter registró ciento veintiséis millones de visualizaciones en sus primeras veinticuatro horas, según Disney. Es la cifra más alta que Lucasfilm había comunicado para el lanzamiento de un avance de sus películas.\n\nComo referencia, Disney sitúa el adelanto de Los últimos Jedi en 120 millones de vistas durante su primer día y el de The Mandalorian and Grogu en 119 millones. El recuento de Starfighter corresponde a visualizaciones globales y una persona puede haber visto el video varias veces. La película está dirigida por Shawn Levy y tiene a Ryan Gosling como protagonista. Su estreno en salas está anunciado para el 28 de mayo de 2027, durante la celebración de los cincuenta años de la primera película de la saga. El público también podrá ver el avance en salas este mes antes de las funciones de Avengers: Doomsday.",
-      "order": 2
+      "order": 2,
+      "audienceEvidence": {
+        "metric": "Visualizaciones globales en las primeras 24 horas",
+        "value": 126000000,
+        "source": "https://thewaltdisneycompany.com/news/star-wars-starfighter-teaser-trailer-views/",
+        "attribution": "The Walt Disney Company"
+      }
     },
     {
       "title": "Karol G abre tres noches de conciertos en El Campín",
@@ -124,7 +130,8 @@
       "spoken": "Ochenta y una milésimas de segundo bastaron para que un robot resolviera un cubo de colores en Japón. Guinness World Records acreditó el tiempo al equipo de Mitsubishi Electric en Nagoya. El registro anterior era de ciento tres milésimas.",
       "summary": "Ochenta y una milésimas de segundo bastaron para que un robot resolviera un cubo de colores en Japón. Guinness World Records acreditó el tiempo al equipo de Mitsubishi Electric en Nagoya. El registro anterior era de ciento tres milésimas.",
       "originalArticleTextEs": "Ochenta y una milésimas de segundo bastaron para que un robot resolviera un cubo de colores en Japón. Guinness World Records acreditó el tiempo al equipo de Mitsubishi Electric en Nagoya. El registro anterior era de ciento tres milésimas.\n\nLa compañía explicó que la segunda versión de su robot combina cámaras de alta velocidad, motores y un sistema que sincroniza el movimiento con lo que detectan las cámaras. Esa coordinación permitió completar un giro de noventa grados en cuatro milésimas de segundo. El equipo recibió el certificado el 26 de noviembre y anunció el resultado el primero de diciembre. Los componentes proceden de equipos de automatización industrial. La firma tiene previsto mostrar el robot en la feria SEMICON Japan, que abre el 9 de diciembre en Tokio.",
-      "order": 4
+      "order": 4,
+      "corroboratingOriginalUrl": "https://www.guinnessworldrecords.com/world-records/fastest-robot-to-solve-a-rubiks-cube"
     },
     {
       "title": "Red Bull y McLaren llegan empatados a Abu Dabi",
@@ -216,7 +223,8 @@
       "originalArticleByline": "Redacción ORBIUNO",
       "order": 7,
       "reserveForCategories": [
-        "Ciencia"
+        "Ciencia",
+        "Tecnología"
       ]
     },
     {
@@ -348,7 +356,9 @@
       "originalArticleTextEs": "Olivia Rodrigo amplió su lanzamiento navideño con una segunda canción, Miss This Christmas, disponible en Amazon Music. La pieza acompaña a Take Me Home for Christmas, que abrió la temporada de la cantante en la lista británica de sencillos.\n\nSegún Official Charts, el primer tema debutó en el octavo lugar. Fue la primera canción navideña que entró entre las diez más escuchadas y compradas del Reino Unido en la temporada de 2026, y la decimotercera entrada de Rodrigo en ese grupo a lo largo de su carrera. En el segundo sencillo vuelve a trabajar con los compositores Dan Nigro y Amy Allen, con Nigro también a cargo de la producción. El resultado del primer tema y el lanzamiento del segundo son datos distintos. La clasificación navideña británica se dará a conocer el 25 de diciembre.",
       "order": 11,
       "reserveForCategories": [
-        "Música"
+        "Música",
+        "Farándula",
+        "Viral"
       ]
     }
   ]
