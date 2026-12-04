@@ -5,6 +5,82 @@
   "updated_date": "2026-12-04",
   "editions": [
     {
+      "edition_id": "MYCAR-2026-12-04-1800",
+      "date": "2026-12-04",
+      "slot": "18:00",
+      "title": "Honda suma una versión de entrada al Accord híbrido en EE. UU.",
+      "video_url": "https://colombia-al-dia.pages.dev/media/2026-12-04/edicion-1800-mycar/MYCAR_2026-12-04_1800_5_NOTICIAS.mp4",
+      "edition_url": "https://colombia-al-dia.pages.dev/mycar-2026-12-04-1800.html",
+      "instagram_url": null,
+      "items": [
+        {
+          "title": "Honda suma una versión de entrada al Accord híbrido en EE. UU.",
+          "summary": "Honda incorporó el LX Hybrid a la gama estadounidense del Accord. El sedán híbrido tiene un precio de lista de treinta mil novecientos noventa y cinco dólares antes del cargo de destino y queda por debajo del Sport Hybrid.",
+          "source": "Motor1",
+          "source_url": "https://www.motor1.com/news/817791/2027-honda-accord-lx-hybrid/",
+          "image_file_title": "2023 Honda Accord EX in Canyon River Blue Metallic, Front Left, 04-07-2023.jpg",
+          "photo_credit": "Elise240SX",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:2023_Honda_Accord_EX_in_Canyon_River_Blue_Metallic,_Front_Left,_04-07-2023.jpg",
+          "photo_context": "Archivo. Honda Accord EX modelo 2023. La noticia corresponde al LX Hybrid modelo 2027.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-04/edicion-1800-mycar/mycar-noticia-01.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-04/edicion-1800-mycar/foto-mycar-01.jpg"
+        },
+        {
+          "title": "Chevrolet muestra en Brasil el Joy eléctrico que llegará a Colombia",
+          "summary": "Chevrolet mostró en São Paulo el Joy eléctrico y confirmó su llegada a Colombia para dos mil veintisiete, según El Carro Colombiano. El nombre regresa en un vehículo distinto del anterior Joy de gasolina.",
+          "source": "El Carro Colombiano",
+          "source_url": "https://www.elcarrocolombiano.com/autos-del-mundo/chevrolet-joy-ev-2027-carro-electrico-popular-colombia-adelanto/",
+          "image_file_title": "85-90 Chevrolet Camaro IROC-Z.jpg",
+          "photo_credit": "IFCAR",
+          "photo_license": "Public domain",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:85-90_Chevrolet_Camaro_IROC-Z.jpg",
+          "photo_context": "Archivo de marca. Chevrolet Camaro de otra época; el Joy EV se presentó en Brasil.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-04/edicion-1800-mycar/mycar-noticia-02.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-04/edicion-1800-mycar/foto-mycar-02.jpg"
+        },
+        {
+          "title": "Toyota inicia en Argentina la producción de la nueva Hilux",
+          "summary": "La fábrica de Toyota en Zárate inició la producción de la nueva Hilux. El proyecto argentino contempla dos variantes electrificadas de la camioneta: una completamente eléctrica y otra con asistencia híbrida ligera.",
+          "source": "El Carro Colombiano",
+          "source_url": "https://www.elcarrocolombiano.com/noticias/toyota-hilux-2027-produccion-argentina-hibrida-electrica-colombia/",
+          "image_file_title": "Toyota-Motomachi-Plant-1.jpg",
+          "photo_credit": "Evelyn-rose",
+          "photo_license": "CC0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Toyota-Motomachi-Plant-1.jpg",
+          "photo_context": "Archivo. Planta de Toyota en Motomachi, Japón. La producción anunciada se realiza en Zárate, Argentina.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-04/edicion-1800-mycar/mycar-noticia-03.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-04/edicion-1800-mycar/foto-mycar-03.jpg"
+        },
+        {
+          "title": "Un BMW i3 recorre 666 kilómetros en una prueba británica",
+          "summary": "El BMW i3 recorrió seiscientos sesenta y seis kilómetros en una comparación de cinco sedanes eléctricos organizada por Carwow. El Tesla Model tres llegó segundo y fue el que más distancia obtuvo por cada unidad de energía consumida.",
+          "source": "InsideEVs",
+          "source_url": "https://insideevs.com/news/817826/electric-sedans-group-range-test",
+          "image_file_title": "2026 BMW iX3 50 xDrive M Sport.jpg",
+          "photo_credit": "Chanokchon",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:2026_BMW_iX3_50_xDrive_M_Sport.jpg",
+          "photo_context": "Archivo. BMW iX3 de la marca. La prueba se realizó con el sedán i3.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-04/edicion-1800-mycar/mycar-noticia-04.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-04/edicion-1800-mycar/foto-mycar-04.jpg"
+        },
+        {
+          "title": "Una pintora francesa transforma un Porsche 911 con flores de jazmín",
+          "summary": "La artista francesa Angélique Landrin dedicó seis días a pintar a mano flores de jazmín sobre un Porsche restaurado por Singer. El propietario había pedido que el motivo floral fuera parte del diseño desde las primeras conversaciones.",
+          "source": "Motor1",
+          "source_url": "https://www.motor1.com/news/817737/singer-jasmine-porsche-911-floral/",
+          "image_file_title": "1998 Porsche 911 GT1 low LC25.jpg",
+          "photo_credit": "MrWalkr",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:1998_Porsche_911_GT1_low_LC25.jpg",
+          "photo_context": "Archivo de la familia Porsche 911. El GT1 de la fotografía es distinto del 964 intervenido por Singer.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-04/edicion-1800-mycar/mycar-noticia-05.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-04/edicion-1800-mycar/foto-mycar-05.jpg"
+        }
+      ]
+    },
+    {
       "edition_id": "MYCAR-2026-12-04-0800",
       "date": "2026-12-04",
       "slot": "08:00",
