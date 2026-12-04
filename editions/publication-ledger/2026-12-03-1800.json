@@ -1,11 +1,19 @@
 {
   "edition": "2026-12-03-1800",
   "orbiuno": {
-    "state": "publishing",
+    "state": "published",
     "edition_key": "ORBIUNO-2026-12-03-1800",
     "sha256": "52ac5506abfea87096fd7c7e847ba7fef4f782310ed970d833fe7f57120f58fa",
     "video_url": "https://colombia-al-dia.pages.dev/media/2026-12-03/edicion-1800-orbiuno/ORBIUNO_2026-12-03_1800_6_NOTICIAS.mp4",
     "publisher": "Windsor Instagram",
-    "reservation_id": "windsor-orbiuno-20261203-1800"
+    "reservation_id": "windsor-orbiuno-20261203-1800",
+    "id": "18099583814691243",
+    "confirmed_by": "Instagram API via Windsor",
+    "permalink_status": "pending"
+  },
+  "facebook": {
+    "state": "publishing",
+    "edition_key": "ORBIUNO-2026-12-03-1800",
+    "reservation_id": "windsor-fb-orbiuno-20261203-1800"
   }
 }
