@@ -1,0 +1,426 @@
+{
+  "brand": "ORBIUNO",
+  "editionDate": "2026-12-04",
+  "editionSlot": "18:00",
+  "catalogSize": 95,
+  "sourcesWithCurrentCandidates": 25,
+  "reviewed": [
+    {
+      "title": "Técnicos de la Sub-19 comparten sus métodos en Barranquilla",
+      "url": "https://fcf.com.co/2026/12/04/la-fcf-fortalece-la-formacion-y-actualizacion-de-conocimientos-en-la-cuarta-edicion-del-congreso-del-futbol/",
+      "source": {
+        "resolved": "https://fcf.com.co/2026/12/04/la-fcf-fortalece-la-formacion-y-actualizacion-de-conocimientos-en-la-cuarta-edicion-del-congreso-del-futbol/",
+        "articleTitle": [
+          "La FCF fortalece la formación y actualización de conocimientos en la cuarta edición del Congreso del Fútbol – Federación Colombiana de Futbol"
+        ],
+        "http": 200,
+        "bodyParagraphsRead": 6
+      },
+      "assets": {
+        "photo": {
+          "sha256": "7f552839dcb5b267d0e83f54b27d3eb72709ef7d531d32928f16ded8a8f5090f",
+          "size": [
+            1280,
+            960
+          ],
+          "previousApproval": "editions/research/orbiuno-2026-12-04-0800-ready.json",
+          "cachePath": "editorial/approved-assets/7f552839dcb5b267d0e83f54b27d3eb72709ef7d531d32928f16ded8a8f5090f.jpg"
+        },
+        "logo": {
+          "sha256": "f8f949a38ceac1eb91fe392256e0e43e6ce7e58fa6dda481127f5b914597ccb1",
+          "size": [
+            192,
+            192
+          ],
+          "previousApproval": "editions/research/orbiuno-2026-12-04-0800-ready.json",
+          "cachePath": "editorial/approved-assets/f8f949a38ceac1eb91fe392256e0e43e6ce7e58fa6dda481127f5b914597ccb1.png"
+        }
+      },
+      "credit": "Sahaquiel9102",
+      "license": "CC BY-SA 3.0",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Colombia_Sub_17_Pascual_3.JPG",
+      "caption": "Archivo del fútbol juvenil colombiano. La imagen muestra a la Sub-17 en un partido anterior."
+    },
+    {
+      "title": "Ashe sube al primer lugar de la lista británica de sencillos",
+      "url": "https://www.officialcharts.com/charts/singles-chart/20261204/7501/",
+      "source": {
+        "pageTitle": "Official Singles Chart Top 100 on 4/12/2026",
+        "observedChartPositions": {
+          "Ashe": 1,
+          "Wham": 2,
+          "Mariah Carey": 5
+        }
+      },
+      "assets": {
+        "photo": {
+          "sha256": "16dac057a3a8d782cc58ec5e2cc5722bcf00dc86d16de94d13e7b8c6b5c8cf39",
+          "size": [
+            1280,
+            853
+          ],
+          "previousApproval": "editions/research/orbiuno-2026-12-04-0800-ready.json",
+          "cachePath": "editorial/approved-assets/16dac057a3a8d782cc58ec5e2cc5722bcf00dc86d16de94d13e7b8c6b5c8cf39.jpg"
+        },
+        "logo": {
+          "sha256": "27b73b1566ad16e9ceb12ed4a1c1de11daadbdf4ba09e94166115c449ca562e5",
+          "size": [
+            180,
+            180
+          ],
+          "previousApproval": "editions/research/orbiuno-2026-12-04-0800-ready.json",
+          "cachePath": "editorial/approved-assets/27b73b1566ad16e9ceb12ed4a1c1de11daadbdf4ba09e94166115c449ca562e5.png"
+        }
+      },
+      "credit": "Marcel Grieder from Switzerland",
+      "license": "CC BY 2.0",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Microphone_(Shure_SM58)_(4900485245).jpg",
+      "caption": "Archivo ilustrativo. Micrófono de escenario, ajeno a la grabación de Ashe."
+    },
+    {
+      "title": "Dos caminos estarán abiertos en los Cerros Orientales de Bogotá",
+      "url": "https://bogota.gov.co/mi-ciudad/habitat/2026-12/restricciones-en-los-cerros-orientales-de-bogota-el-5-y-6-de-diciembre",
+      "source": {
+        "resolved": "https://bogota.gov.co/mi-ciudad/habitat/2026-12/restricciones-en-los-cerros-orientales-de-bogota-el-5-y-6-de-diciembre",
+        "articleTitle": [
+          "Restricciones en los Cerros Orientales de Bogotá el 5 y 6 de diciembre | Bogota.gov.co"
+        ],
+        "http": 200,
+        "bodyParagraphsRead": 11
+      },
+      "assets": {
+        "photo": {
+          "sha256": "fc24d35fb216ed15f61b5172afcc7945cd4e716be54c5e0a8ff3d8a95fd42e1b",
+          "size": [
+            1280,
+            1706
+          ],
+          "previousApproval": "editions/research/orbiuno-2026-12-04-0800-ready.json",
+          "cachePath": "editorial/approved-assets/fc24d35fb216ed15f61b5172afcc7945cd4e716be54c5e0a8ff3d8a95fd42e1b.jpg"
+        },
+        "logo": {
+          "sha256": "a3ba23a114d80dadb73122e3efe1c52112952ba77a4f311a92e7e339e159d3bd",
+          "size": [
+            128,
+            128
+          ],
+          "previousApproval": "editions/research/orbiuno-2026-12-04-0800-ready.json",
+          "cachePath": "editorial/approved-assets/a3ba23a114d80dadb73122e3efe1c52112952ba77a4f311a92e7e339e159d3bd.png"
+        }
+      },
+      "credit": "AlMo18",
+      "license": "CC BY-SA 4.0",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Bogot%C3%A0_-_skyline.jpg",
+      "caption": "Archivo. Vista general de Bogotá, ciudad de los dos senderos anunciados."
+    },
+    {
+      "title": "Cómo Jennie se sumó a Drácula, la canción de Tame Impala",
+      "url": "https://variety.com/2026/music/news/how-blackpink-jennie-gave-tame-impala-dracula-second-life-1236958228/",
+      "source": {
+        "resolved": "https://variety.com/2026/music/news/how-blackpink-jennie-gave-tame-impala-dracula-second-life-1236958228/",
+        "articleTitle": [
+          "How Blackpink's Jennie Gave Tame Impala's 'Dracula' a Second Life  ",
+          "How Blackpink's Jennie Gave Tame Impala's 'Dracula' a Second Life  "
+        ],
+        "http": 200,
+        "bodyParagraphsRead": 12
+      },
+      "assets": {
+        "photo": {
+          "sha256": "16dac057a3a8d782cc58ec5e2cc5722bcf00dc86d16de94d13e7b8c6b5c8cf39",
+          "size": [
+            1280,
+            853
+          ],
+          "previousApproval": "editions/research/orbiuno-2026-12-04-0800-ready.json",
+          "cachePath": "editorial/approved-assets/16dac057a3a8d782cc58ec5e2cc5722bcf00dc86d16de94d13e7b8c6b5c8cf39.jpg"
+        },
+        "logo": {
+          "sha256": "fefb66145a82c74b3f516f87db4976d9c8dc7547a8cce54530846276c034f623",
+          "size": [
+            128,
+            128
+          ],
+          "previousApproval": "editions/research/orbiuno-2026-12-04-0800-ready.json",
+          "cachePath": "editorial/approved-assets/fefb66145a82c74b3f516f87db4976d9c8dc7547a8cce54530846276c034f623.png"
+        }
+      },
+      "credit": "Marcel Grieder from Switzerland",
+      "license": "CC BY 2.0",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Microphone_(Shure_SM58)_(4900485245).jpg",
+      "caption": "Archivo ilustrativo. Micrófono de escenario, ajeno a la grabación."
+    },
+    {
+      "title": "La NASA pone fecha a las Gemínidas de diciembre",
+      "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/",
+      "source": {
+        "resolved": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/",
+        "articleTitle": [
+          "What's Up: December 2026 Skywatching Tips from NASA - NASA Science"
+        ],
+        "http": 200,
+        "bodyParagraphsRead": 14
+      },
+      "assets": {
+        "photo": {
+          "sha256": "f7e6a033c5e641a52634d3c703b2c3c8ef6fea80f25ca73988a8031012423fb2",
+          "size": [
+            1280,
+            1216
+          ],
+          "previousApproval": "editions/research/orbiuno-2026-12-04-0800-ready.json",
+          "cachePath": "editorial/approved-assets/f7e6a033c5e641a52634d3c703b2c3c8ef6fea80f25ca73988a8031012423fb2.jpg"
+        },
+        "logo": {
+          "sha256": "07b8c54e54d4cdf149bde62f7a2b58cfad261df17a7441ec01c919bb455de3bc",
+          "size": [
+            180,
+            180
+          ],
+          "previousApproval": "editions/research/orbiuno-2026-12-04-0800-ready.json",
+          "cachePath": "editorial/approved-assets/07b8c54e54d4cdf149bde62f7a2b58cfad261df17a7441ec01c919bb455de3bc.png"
+        }
+      },
+      "credit": "Gregory H. Revera",
+      "license": "CC BY-SA 3.0",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:FullMoon2010.jpg",
+      "caption": "Luna llena de archivo. La guía de diciembre incluye las fases lunares y las condiciones para ver meteoros."
+    },
+    {
+      "title": "La Media Torta celebra los 40 años de Aliens",
+      "url": "https://bogota.gov.co/que-hacer/cultura/2026-11/planes-cinemateca-de-bogota-noche-frankenstein-vol-10-diciembre-5",
+      "source": {
+        "resolved": "https://bogota.gov.co/que-hacer/cultura/2026-11/planes-cinemateca-de-bogota-noche-frankenstein-vol-10-diciembre-5",
+        "articleTitle": [
+          "Planes Cinemateca de Bogotá Noche Frankenstein Vol. 10 diciembre 5 | Bogota.gov.co"
+        ],
+        "http": 200,
+        "bodyParagraphsRead": 7
+      },
+      "assets": {
+        "photo": {
+          "sha256": "63c3b007151f97ed4ab6806e1395cc1790ba6e7fd88791c16aa4ed1710522b2b",
+          "size": [
+            1280,
+            717
+          ],
+          "previousApproval": "editions/research/orbiuno-2026-12-02-1800-ready.json",
+          "cachePath": "editorial/approved-assets/63c3b007151f97ed4ab6806e1395cc1790ba6e7fd88791c16aa4ed1710522b2b.jpg"
+        },
+        "logo": {
+          "sha256": "a3ba23a114d80dadb73122e3efe1c52112952ba77a4f311a92e7e339e159d3bd",
+          "size": [
+            128,
+            128
+          ],
+          "previousApproval": "editions/research/orbiuno-2026-12-04-0800-ready.json",
+          "cachePath": "editorial/approved-assets/a3ba23a114d80dadb73122e3efe1c52112952ba77a4f311a92e7e339e159d3bd.png"
+        }
+      },
+      "credit": "Peter Angritt",
+      "license": "CC BY-SA 4.0",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:La_Media_Torta.jpg",
+      "caption": "Archivo. Vista del Teatro al Aire Libre La Media Torta en Bogotá."
+    },
+    {
+      "title": "Dos películas de Joy Gharoro-Akpojotor reúnen doce nominaciones",
+      "url": "https://variety.com/2026/film/global/joy-gharoro-akpojotor-on-landing-12-bifa-nominations-1236965839/",
+      "source": {
+        "resolved": "https://variety.com/2026/film/global/joy-gharoro-akpojotor-on-landing-12-bifa-nominations-1236965839/",
+        "articleTitle": [
+          "Brit Producer Joy Gharoro-Akpojotor on Landing 12 BIFA Noms",
+          "Brit Producer Joy Gharoro-Akpojotor on Landing 12 BIFA Noms"
+        ],
+        "http": 200,
+        "bodyParagraphsRead": 22
+      },
+      "assets": {
+        "photo": {
+          "sha256": "d8e977c51f6472eb71bb1e376e9a0ff81e04e9fbf97e93ea51338c3b02dd25c2",
+          "size": [
+            1280,
+            720
+          ],
+          "previousApproval": "editions/research/orbiuno-2026-12-04-0800-ready.json",
+          "cachePath": "editorial/approved-assets/d8e977c51f6472eb71bb1e376e9a0ff81e04e9fbf97e93ea51338c3b02dd25c2.jpg"
+        },
+        "logo": {
+          "sha256": "fefb66145a82c74b3f516f87db4976d9c8dc7547a8cce54530846276c034f623",
+          "size": [
+            128,
+            128
+          ],
+          "previousApproval": "editions/research/orbiuno-2026-12-04-0800-ready.json",
+          "cachePath": "editorial/approved-assets/fefb66145a82c74b3f516f87db4976d9c8dc7547a8cce54530846276c034f623.png"
+        }
+      },
+      "credit": "LlDayo",
+      "license": "CC BY-SA 4.0",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Movie_Theater.jpg",
+      "caption": "Archivo ilustrativo. Sala de cine ajena a la ceremonia de los premios."
+    },
+    {
+      "title": "Bogotá habilitará 91 kilómetros de ciclovía nocturna",
+      "url": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/actividades-gratis-navidad-es-cultura-2026-bogota-7-al-23-de-diciembre",
+      "source": {
+        "resolved": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/actividades-gratis-navidad-es-cultura-2026-bogota-7-al-23-de-diciembre",
+        "articleTitle": [
+          "Actividades gratis Navidad es Cultura 2026 Bogotá 7 al 23 de diciembre | Bogota.gov.co"
+        ],
+        "http": 200,
+        "bodyParagraphsRead": 44
+      },
+      "assets": {
+        "photo": {
+          "sha256": "fc24d35fb216ed15f61b5172afcc7945cd4e716be54c5e0a8ff3d8a95fd42e1b",
+          "size": [
+            1280,
+            1706
+          ],
+          "previousApproval": "editions/research/orbiuno-2026-12-04-0800-ready.json",
+          "cachePath": "editorial/approved-assets/fc24d35fb216ed15f61b5172afcc7945cd4e716be54c5e0a8ff3d8a95fd42e1b.jpg"
+        },
+        "logo": {
+          "sha256": "a3ba23a114d80dadb73122e3efe1c52112952ba77a4f311a92e7e339e159d3bd",
+          "size": [
+            128,
+            128
+          ],
+          "previousApproval": "editions/research/orbiuno-2026-12-04-0800-ready.json",
+          "cachePath": "editorial/approved-assets/a3ba23a114d80dadb73122e3efe1c52112952ba77a4f311a92e7e339e159d3bd.png"
+        }
+      },
+      "credit": "AlMo18",
+      "license": "CC BY-SA 4.0",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Bogot%C3%A0_-_skyline.jpg",
+      "caption": "Panorámica de Bogotá de archivo. La imagen identifica la ciudad sede de la ciclovía."
+    },
+    {
+      "title": "Bogotá dedica una retrospectiva a Pedro Almodóvar",
+      "url": "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-bogota-retrospectiva-cinematografica-pedro-almodovar-cinemateca",
+      "source": {
+        "resolved": "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-bogota-retrospectiva-cinematografica-pedro-almodovar-cinemateca",
+        "articleTitle": [
+          "Planes Bogotá retrospectiva cinematográfica Pedro Almodóvar Cinemateca | Bogota.gov.co"
+        ],
+        "http": 200,
+        "bodyParagraphsRead": 26
+      },
+      "assets": {
+        "photo": {
+          "sha256": "d8e977c51f6472eb71bb1e376e9a0ff81e04e9fbf97e93ea51338c3b02dd25c2",
+          "size": [
+            1280,
+            720
+          ],
+          "previousApproval": "editions/research/orbiuno-2026-12-04-0800-ready.json",
+          "cachePath": "editorial/approved-assets/d8e977c51f6472eb71bb1e376e9a0ff81e04e9fbf97e93ea51338c3b02dd25c2.jpg"
+        },
+        "logo": {
+          "sha256": "a3ba23a114d80dadb73122e3efe1c52112952ba77a4f311a92e7e339e159d3bd",
+          "size": [
+            128,
+            128
+          ],
+          "previousApproval": "editions/research/orbiuno-2026-12-04-0800-ready.json",
+          "cachePath": "editorial/approved-assets/a3ba23a114d80dadb73122e3efe1c52112952ba77a4f311a92e7e339e159d3bd.png"
+        }
+      },
+      "credit": "LlDayo",
+      "license": "CC BY-SA 4.0",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Movie_Theater.jpg",
+      "caption": "Archivo ilustrativo de una sala de cine. La fotografía no muestra la Cinemateca de Bogotá."
+    },
+    {
+      "title": "Terra capta el cambio de color de la costa atlántica",
+      "url": "https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters/",
+      "source": {
+        "resolved": "https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters/",
+        "articleTitle": [
+          "Nor’easter Churns Atlantic Waters - NASA Science"
+        ],
+        "http": 200,
+        "bodyParagraphsRead": 14
+      },
+      "assets": {
+        "photo": {
+          "sha256": "8737788003dd18ade17af82daf43c772e394754450e0a56067185bb1f17eb287",
+          "size": [
+            768,
+            640
+          ],
+          "previousApproval": "editions/research/orbiuno-2026-12-04-0800-ready.json",
+          "cachePath": "editorial/approved-assets/8737788003dd18ade17af82daf43c772e394754450e0a56067185bb1f17eb287.jpg"
+        },
+        "logo": {
+          "sha256": "d55480ecd0b86f6a2d37d39e0408660c233614f00eb10c1e27052e6faa378e49",
+          "size": [
+            121,
+            102
+          ],
+          "previousApproval": "editions/research/orbiuno-2026-12-04-0800-ready.json",
+          "cachePath": "editorial/approved-assets/d55480ecd0b86f6a2d37d39e0408660c233614f00eb10c1e27052e6faa378e49.png"
+        }
+      },
+      "credit": "NASA Earth Observatory / Lauren Dauphin",
+      "license": "NASA Earth Observatory: uso editorial con crédito",
+      "rightsSource": "https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters/",
+      "caption": "Archivo satelital del 28 de noviembre de 2026. MODIS/Terra observó sedimentos frente a la costa estadounidense."
+    },
+    {
+      "title": "Olivia Rodrigo suma una segunda canción de Navidad",
+      "url": "https://www.officialcharts.com/chart-news/olivia-rodrigo-miss-this-christmas-new-single/",
+      "source": {
+        "resolved": "https://www.officialcharts.com/chart-news/olivia-rodrigo-miss-this-christmas-new-single/",
+        "articleTitle": [
+          "Olivia Rodrigo unwraps surprise second festive single miss this christmas | Official Charts"
+        ],
+        "http": 200,
+        "bodyParagraphsRead": 15
+      },
+      "assets": {
+        "photo": {
+          "sha256": "16dac057a3a8d782cc58ec5e2cc5722bcf00dc86d16de94d13e7b8c6b5c8cf39",
+          "size": [
+            1280,
+            853
+          ],
+          "previousApproval": "editions/research/orbiuno-2026-12-04-0800-ready.json",
+          "cachePath": "editorial/approved-assets/16dac057a3a8d782cc58ec5e2cc5722bcf00dc86d16de94d13e7b8c6b5c8cf39.jpg"
+        },
+        "logo": {
+          "sha256": "27b73b1566ad16e9ceb12ed4a1c1de11daadbdf4ba09e94166115c449ca562e5",
+          "size": [
+            180,
+            180
+          ],
+          "previousApproval": "editions/research/orbiuno-2026-12-04-0800-ready.json",
+          "cachePath": "editorial/approved-assets/27b73b1566ad16e9ceb12ed4a1c1de11daadbdf4ba09e94166115c449ca562e5.png"
+        }
+      },
+      "credit": "Marcel Grieder from Switzerland",
+      "license": "CC BY 2.0",
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Microphone_(Shure_SM58)_(4900485245).jpg",
+      "caption": "Archivo ilustrativo. Micrófono de escenario. La imagen no corresponde a la grabación de Olivia Rodrigo."
+    }
+  ],
+  "rejected": [
+    {
+      "url": "https://fcf.com.co/2026/12/04/la-seleccion-colombia-masculina-sub-17-finaliza-su-participacion-en-la-copa-mundial-de-la-fifa-qatar-2026/",
+      "reason": "Mismo encuentro de la mañana. Se seleccionó formación deportiva como noticia independiente."
+    },
+    {
+      "url": "https://bogota.gov.co/que-hacer/cultura/2026-11/planes-gratis-bogota-cortometrajes-bogoshorts-1-al-8-de-diciembre",
+      "reason": "Festival ya cubierto. La nota de Aliens documenta una función específica."
+    },
+    {
+      "url": "https://quindionoticias.com/quimbaya-encendera-la-magia-de-la-navidad-150-cuadras-de-velas-faroles-y-tradicion-iluminaran-sus-calles/",
+      "reason": "Original devolvió HTTP 403."
+    }
+  ],
+  "mediaApproval": "PENDING_RENDER",
+  "testLog": "test_bad_sha_blocks (__main__.Tests.test_bad_sha_blocks) ... ok\ntest_before_hour (__main__.Tests.test_before_hour) ... ok\ntest_brand_independent_and_no_unapproved_promotion (__main__.Tests.test_brand_independent_and_no_unapproved_promotion) ... ok\ntest_cross_repo_unknown_never_dispatch (__main__.Tests.test_cross_repo_unknown_never_dispatch) ... ok\ntest_discovery_review_replenishment_and_production (__main__.Tests.test_discovery_review_replenishment_and_production) ... ok\ntest_fallback_handoff_does_not_send (__main__.Tests.test_fallback_handoff_does_not_send) ... ok\ntest_mycar_requires_reader_portal_and_current_feed (__main__.Tests.test_mycar_requires_reader_portal_and_current_feed) ... ok\ntest_no_credentials_no_send (__main__.Tests.test_no_credentials_no_send) ... ok\ntest_publish_gate_and_cap (__main__.Tests.test_publish_gate_and_cap) ... ok\ntest_published_missing_link_no_retry (__main__.Tests.test_published_missing_link_no_retry) ... ok\ntest_reserve_dedupe (__main__.Tests.test_reserve_dedupe) ... ok\ntest_review_handoff_checks_hashes_and_preserves_existing_ready (__main__.Tests.test_review_handoff_checks_hashes_and_preserves_existing_ready) ... ok\ntest_review_handoff_is_actionable_and_independent (__main__.Tests.test_review_handoff_is_actionable_and_independent) ... ok\ntest_schedule (__main__.Tests.test_schedule) ... ok\ntest_source_only_blocks (__main__.Tests.test_source_only_blocks) ... ok\ntest_uncertain_no_retry (__main__.Tests.test_uncertain_no_retry) ... ok\n\n----------------------------------------------------------------------\nRan 16 tests in 0.013s\n\nOK\nCANDIDATE_RATE_LIMITED https://example.com/0\nCANDIDATE_REJECTED https://example.com/0 RuntimeError \nMEDIA_CHECK orbiuno 1 CC0 Test\nMEDIA_CHECK orbiuno 2 CC0 Test\nMEDIA_CHECK orbiuno 3 CC0 Test\nMEDIA_CHECK orbiuno 4 CC0 Test\nMEDIA_CHECK orbiuno 5 CC0 Test\nMEDIA_CHECK orbiuno 6 CC0 Test\n.CANDIDATE_REJECTED https://example.com/0 RuntimeError \nMEDIA_CHECK orbiuno 1 CC0 Test\nMEDIA_CHECK orbiuno 2 CC0 Test\nMEDIA_CHECK orbiuno 3 CC0 Test\nMEDIA_CHECK orbiuno 4 CC0 Test\nMEDIA_CHECK orbiuno 5 CC0 Test\nMEDIA_CHECK orbiuno 6 CC0 Test\n.CANDIDATE_REJECTED https://example.com/0 RuntimeError \n.CANDIDATE_REJECTED https://example.com/0 RuntimeError \nMEDIA_CHECK orbiuno 1 CC0 Test\nMEDIA_CHECK orbiuno 2 CC0 Test\nMEDIA_CHECK orbiuno 3 CC0 Test\nMEDIA_CHECK orbiuno 4 CC0 Test\nMEDIA_CHECK orbiuno 5 CC0 Test\nMEDIA_CHECK orbiuno 6 CC0 Test\n.CANDIDATE_REJECTED https://example.com/0 RuntimeError \nCANDIDATE_REJECTED https://example.com/6 ValueError Artículo no aprobado\nMEDIA_CHECK orbiuno 1 CC0 Test\nMEDIA_CHECK orbiuno 2 CC0 Test\nMEDIA_CHECK orbiuno 3 CC0 Test\nMEDIA_CHECK orbiuno 4 CC0 Test\nMEDIA_CHECK orbiuno 5 CC0 Test\nMEDIA_CHECK orbiuno 6 CC0 Test\n.\n----------------------------------------------------------------------\nRan 5 tests in 0.060s\n\nOK\ntest_audio_rejects_only_failed_story_and_keeps_outage_global (test_editorial_dynamic_recovery.Tests.test_audio_rejects_only_failed_story_and_keeps_outage_global) ... ok\ntest_dynamic_paths (test_editorial_dynamic_recovery.Tests.test_dynamic_paths) ... ok\ntest_exhaustion_blocks (test_editorial_dynamic_recovery.Tests.test_exhaustion_blocks) ... CANDIDATE_REJECTED https://example.org/0 ValueError foto fallida\nok\ntest_mycar_replaces_unrenderable_title_and_missing_logo (test_editorial_dynamic_recovery.Tests.test_mycar_replaces_unrenderable_title_and_missing_logo) ... CANDIDATE_REJECTED https://example.org/0 ValueError Titular imposible\nMEDIA_CHECK mycar 1 CC BY Autor\nCANDIDATE_REJECTED https://example.org/1 RuntimeError \nMEDIA_CHECK mycar 2 CC BY Autor\nMEDIA_CHECK mycar 3 CC BY Autor\nMEDIA_CHECK mycar 4 CC BY Autor\nMEDIA_CHECK mycar 5 CC BY Autor\nok\ntest_reserve_before_render (test_editorial_dynamic_recovery.Tests.test_reserve_before_render) ... CANDIDATE_REJECTED https://example.org/0 ValueError foto fallida\nMEDIA_CHECK orbiuno 1 CC BY Autor\nMEDIA_CHECK orbiuno 2 CC BY Autor\nMEDIA_CHECK orbiuno 3 CC BY Autor\nMEDIA_CHECK orbiuno 4 CC BY Autor\nMEDIA_CHECK orbiuno 5 CC BY Autor\nMEDIA_CHECK orbiuno 6 CC BY Autor\nok\n\n----------------------------------------------------------------------\nRan 5 tests in 0.017s\n\nOK\n",
+  "rightsCheck": "Copias previamente aprobadas, atribución enlazada y SHA256 comprobado localmente. Consulta adicional a la API Commons HTTP 403.",
+  "producerRepository": "willsonballesteros-ui/colombia-al-dia",
+  "purchases": 0
+}
