@@ -4,7 +4,7 @@ on:
     branches: [main]
     paths: ['.github/workflows/orbiuno-verify-existing.yml']
   schedule:
-    - cron: '45 12,22 * * *'
+    - cron: '15,45 11,12,21,22 * * *'
   workflow_dispatch:
   workflow_run:
     workflows: ['Editorial | Producción diaria por marca']
@@ -34,8 +34,8 @@ jobs:
           set -euo pipefail
           day=$(TZ=America/Bogota date +%F)
           hour=$(TZ=America/Bogota date +%H)
-          if (( 10#$hour >= 17 )); then slot=1800
-          elif (( 10#$hour >= 7 )); then slot=0800
+          if (( 10#$hour >= 16 )); then slot=1800
+          elif (( 10#$hour >= 6 )); then slot=0800
           else exit 1; fi
           test -s "media/$day/edicion-$slot-orbiuno/orbiuno_manifest.json"
           python scripts/verify_public_edition.py --day "$day" --slot "$slot"
