@@ -5,6 +5,82 @@
   "updated_date": "2026-12-04",
   "editions": [
     {
+      "edition_id": "MYCAR-2026-12-04-0800",
+      "date": "2026-12-04",
+      "slot": "08:00",
+      "title": "Honda registra su mejor mes en Colombia con 407 carros",
+      "video_url": "https://colombia-al-dia.pages.dev/media/2026-12-04/edicion-0800-mycar/MYCAR_2026-12-04_0800_5_NOTICIAS.mp4",
+      "edition_url": "https://colombia-al-dia.pages.dev/mycar-2026-12-04-0800.html",
+      "instagram_url": null,
+      "items": [
+        {
+          "title": "Honda registra su mejor mes en Colombia con 407 carros",
+          "summary": "Honda vendió cuatrocientos siete vehículos en Colombia durante noviembre, su mayor volumen mensual en el país, según el balance divulgado por El Carro Colombiano. Los modelos HR-V y WR-V impulsaron el resultado.",
+          "source": "El Carro Colombiano",
+          "source_url": "https://www.elcarrocolombiano.com/recomendados/honda-record-ventas-colombia-407-carros-noviembre-2026/",
+          "image_file_title": "2023 Honda Accord EX in Canyon River Blue Metallic, Front Left, 04-07-2023.jpg",
+          "photo_credit": "Elise240SX",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:2023_Honda_Accord_EX_in_Canyon_River_Blue_Metallic,_Front_Left,_04-07-2023.jpg",
+          "photo_context": "Archivo de marca. Honda Accord EX de 2023. El informe colombiano destaca las camionetas HR-V y WR-V.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-04/edicion-0800-mycar/mycar-noticia-01.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-04/edicion-0800-mycar/foto-mycar-01.jpg"
+        },
+        {
+          "title": "Usuarios británicos reportan cuánta autonomía conserva su eléctrico",
+          "summary": "Una encuesta británica encontró que los eléctricos matriculados en dos mil diecinueve o dos mil veinte conservaban, en promedio, el noventa y tres por ciento de la autonomía inicial declarada por sus usuarios.",
+          "source": "InsideEVs",
+          "source_url": "https://insideevs.com/news/817700/used-ev-owners-range-loss",
+          "image_file_title": "ChargingStation-ElectricCars-Portugal.jpg",
+          "photo_credit": "Bextrel",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:ChargingStation-ElectricCars-Portugal.jpg",
+          "photo_context": "Archivo. Punto de recarga en Portugal. La encuesta citada se realizó en el Reino Unido.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-04/edicion-0800-mycar/mycar-noticia-02.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-04/edicion-0800-mycar/foto-mycar-02.jpg"
+        },
+        {
+          "title": "Hyundai busca ingenieros de chasis para sus próximos todoterrenos",
+          "summary": "Las vacantes de ingeniería de Hyundai en Michigan ofrecen detalles sobre el trabajo de la marca en camionetas y todoterrenos. Una de ellas busca un especialista en bastidores y otra se concentra en la suspensión delantera y trasera.",
+          "source": "Carscoops",
+          "source_url": "https://www.carscoops.com/2335786/hyundai-new-off-road-truck-suv-job-listings",
+          "image_file_title": "Hyundai car assembly line.jpg",
+          "photo_credit": "User: Anonyme",
+          "photo_license": "CC BY 2.5",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Hyundai_car_assembly_line.jpg",
+          "photo_context": "Archivo de marca. Línea de montaje de Hyundai en Ulsan. Las vacantes corresponden a Michigan.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-04/edicion-0800-mycar/mycar-noticia-03.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-04/edicion-0800-mycar/foto-mycar-03.jpg"
+        },
+        {
+          "title": "Porsche reúne tres generaciones del 911 GT1 en Weissach",
+          "summary": "Porsche reunió en su pista de Weissach las tres versiones del nueve once GT uno que compitieron entre mil novecientos noventa y seis y mil novecientos noventa y ocho. La marca publicó los recuerdos de los pilotos y diseñadores que participaron en su desarrollo.",
+          "source": "Porsche Newsroom",
+          "source_url": "https://newsroom.porsche.com/es/2026/historia/pla-porsche-raceborn-moment-911-gt1-43882.html",
+          "image_file_title": "1998 Porsche 911 GT1 low LC25.jpg",
+          "photo_credit": "MrWalkr",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:1998_Porsche_911_GT1_low_LC25.jpg",
+          "photo_context": "Archivo. Porsche 911 GT1 de 1998. La fotografía ilustra el modelo y corresponde a otra ocasión.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-04/edicion-0800-mycar/mycar-noticia-04.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-04/edicion-0800-mycar/foto-mycar-04.jpg"
+        },
+        {
+          "title": "Electrify America prepara cargadores de 800 kW",
+          "summary": "Electrify America planea ensayar en 2027 cargadores rápidos de hasta 800 kilovatios en Estados Unidos.",
+          "source": "Electrek",
+          "source_url": "https://electrek.co/2026/11/30/electrify-america-is-gearing-up-for-800-kw-ev-charging/?extended-comments=1",
+          "image_file_title": "Electrify America DC fast charging station hub.jpg",
+          "photo_credit": "Oleg Yunakov",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Electrify_America_DC_fast_charging_station_hub.jpg",
+          "photo_context": "Estación de carga de archivo; no es el equipo piloto de 800 kW.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-04/edicion-0800-mycar/mycar-noticia-05.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-04/edicion-0800-mycar/foto-mycar-05.jpg"
+        }
+      ]
+    },
+    {
       "edition_id": "MYCAR-2026-12-03-1800",
       "date": "2026-12-03",
       "slot": "18:00",
