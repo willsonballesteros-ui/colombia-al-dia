@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-04",
+  "slot": "1800",
+  "observedAt": "2026-12-04T16:11:31.195298-05:00",
+  "attempts": {},
+  "brands": {
+    "orbiuno": {
+      "newsCount": 6,
+      "editorial": "READY",
+      "media": "PENDING",
+      "web": "UNCONFIRMED",
+      "instagram": "NOT_SENT",
+      "facebook": "UNCONFIRMED",
+      "tiktok": "UNCONFIRMED",
+      "reviewedCandidates": 11,
+      "jobId": 145366599171,
+      "reserveCount": 5
+    },
+    "mycar": {
+      "newsCount": 5,
+      "editorial": "READY",
+      "media": "PENDING",
+      "web": "UNCONFIRMED",
+      "instagram": "NOT_SENT",
+      "facebook": "UNCONFIRMED",
+      "tiktok": "UNCONFIRMED",
+      "reviewedCandidates": 10,
+      "jobId": 145366598538,
+      "reserveCount": 5,
+      "readerPortalObservation": {
+        "url": "https://busco-autos.pages.dev/noticias/noticias.js?v=20261119v15",
+        "http": 200,
+        "legacyEditionFilter": true,
+        "acceptsNumericSlotIds": false,
+        "linksToEditionPage": false,
+        "repairPath": "willsonballesteros-ui/mycar-al-dia:portal/busco-autos-noticias.patch",
+        "resumeCondition": "Desplegar versión compatible en el portal y verificar la edición vigente con verify_mycar_portal."
+      }
+    }
+  },
+  "actions": [],
+  "recoveryRequests": [],
+  "sourceCount": 95,
+  "sourcesWithCandidates": 25,
+  "productionRun": {
+    "url": "https://github.com/willsonballesteros-ui/colombia-al-dia/actions/runs/47426015171",
+    "readyCommit": "5163f5150a0f391cedce31612253695e3e32cc9c",
+    "renderNotBefore": "17:00",
+    "deployNotBefore": "17:30",
+    "preflight": "17:45",
+    "releaseNotBefore": "18:00"
+  },
+  "handoff": {
+    "media": "El productor de cada marca continúa con el ready revisado, reutiliza MP4 aprobado y comprueba FFmpeg, SHA y audios.",
+    "web": "A las 17:30 sincronizar y a las 17:45 contrastar recursos y manifiesto públicos.",
+    "social": "Responsable: cierre oficial a partir de las 18:00. Conciliar cuentas y recibos por plataforma. Ningún POST por preparación.",
+    "cost": "Sin compras; uso o facturación de runners y voz sin liquidar.",
+    "editorialScore": null
+  }
+}
