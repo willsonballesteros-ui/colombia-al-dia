@@ -12,8 +12,11 @@
     "permalink_status": "pending"
   },
   "facebook": {
-    "state": "publishing",
+    "state": "published",
     "edition_key": "ORBIUNO-2026-12-03-1800",
-    "reservation_id": "windsor-fb-orbiuno-20261203-1800"
+    "reservation_id": "windsor-fb-orbiuno-20261203-1800",
+    "id": "1516359454884058_122116744329535309",
+    "video_id": "980245891561357",
+    "confirmed_by": "Facebook API via Windsor"
   }
 }
