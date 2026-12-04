@@ -273,14 +273,14 @@ def plan(root, now, previous, mycar_receipt=(None,False), direct=False, cross=Fa
                 if state in {"PUBLISHED","PUBLISHED_LINK_PENDING"}:
                     b["instagramId"]=str(receipt["id"])
                     b["instagramUrl"]=receipt.get("permalink") or receipt.get("url")
-                if state=="NOT_SENT" and elapsed >= 120 and brand=="orbiuno" and b["web"]=="VERIFIED":
+                if state=="NOT_SENT" and brand=="orbiuno" and b["web"]=="VERIFIED":
                     if direct:
                         request("instagram-orbiuno")
                     else:
                         b["instagram"]="AUTHORIZED_FALLBACK_REQUIRED"
                 if state=="NOT_SENT" and elapsed >= 120 and brand=="mycar" and b["web"]=="VERIFIED":
                     if cross: request("instagram-mycar")
-                if brand=="orbiuno" and elapsed >= 105 and b["web"]!="VERIFIED" and state=="NOT_SENT":
+                if brand=="orbiuno" and b["web"]!="VERIFIED" and state=="NOT_SENT":
                     request("verify")
             elif state in {"RECONCILE","PUBLISHED","PUBLISHED_LINK_PENDING"}:
                 b["editorial"]="LOCKED_BY_RECEIPT"
@@ -310,7 +310,7 @@ def plan(root, now, previous, mycar_receipt=(None,False), direct=False, cross=Fa
                 "minimumReviewed":BRANDS[brand],"reserveTarget":3,
                 "instruction":"Review original articles and licensed photographs; skip rejected candidates, use other sources; never auto-approve RSS."
             })
-        if b["instagram"] in {"AUTHORIZED_FALLBACK_REQUIRED","RECONCILE","EXTERNAL_SCHEDULE_UNVERIFIED"} and elapsed>=120 and not review:
+        if b["instagram"] in {"AUTHORIZED_FALLBACK_REQUIRED","RECONCILE","EXTERNAL_SCHEDULE_UNVERIFIED"} and (brand=="orbiuno" or elapsed>=120) and not review:
             result["recoveryRequests"].append({
                 "brand":brand,"stage":"PUBLICATION_RECONCILIATION","state":"OPEN",
                 "reason":b["instagram"],
@@ -538,10 +538,12 @@ class Tests(unittest.TestCase):
         d=self.doc("mycar");d["sourceOnly"]=True
         self.assertEqual(reviewed_pool(d,"mycar",self.day,"0800"),[])
     def test_before_hour(self):
-        self.media("orbiuno")
+        sha=self.media("orbiuno")
         r=plan(self.root,self.at(7,45),{},direct=True)
         self.assertNotIn("instagram-orbiuno",r["actions"])
         self.assertIn("verify",r["actions"])
+        proofs={"orbiuno":{"sha256":sha,"resources":20}}
+        self.assertIn("instagram-orbiuno",plan(self.root,self.at(6,15),{},direct=True,web_proofs=proofs)["actions"])
     def test_publish_gate_and_cap(self):
         sha=self.media("orbiuno")
         proofs={"orbiuno":{"sha256":sha,"resources":20}}
