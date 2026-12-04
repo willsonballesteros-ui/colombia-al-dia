@@ -1,0 +1,102 @@
+{
+  "brand": "orbiuno",
+  "edition": "2026-12-04",
+  "slot": "18:00",
+  "newsCount": 6,
+  "video": "ORBIUNO_2026-12-04_1800_6_NOTICIAS.mp4",
+  "duration": 74.559864,
+  "sha256": "4e4c0e4a45b97c0b31332db1459f31fa56f3a1a6fdd024e549a9c11a41b0d645",
+  "photoCredits": [
+    {
+      "file": "foto-01.jpg",
+      "title": "Colombia Sub 17 Pascual 3.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Colombia_Sub_17_Pascual_3.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Sahaquiel9102",
+      "context": "Archivo del fútbol juvenil colombiano. La imagen muestra a la Sub-17 en un partido anterior.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/27/Colombia_Sub_17_Pascual_3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-02.jpg",
+      "title": "Microphone (Shure SM58) (4900485245).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Microphone_(Shure_SM58)_(4900485245).jpg",
+      "license": "CC BY 2.0",
+      "author": "Marcel Grieder from Switzerland",
+      "context": "Archivo ilustrativo. Micrófono de escenario, ajeno a la grabación de Ashe.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Microphone_%28Shure_SM58%29_%284900485245%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-03.jpg",
+      "title": "Bogotà - skyline.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bogot%C3%A0_-_skyline.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "AlMo18",
+      "context": "Archivo. Vista general de Bogotá, ciudad de los dos senderos anunciados.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/Bogot%C3%A0_-_skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-04.jpg",
+      "title": "Microphone (Shure SM58) (4900485245).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Microphone_(Shure_SM58)_(4900485245).jpg",
+      "license": "CC BY 2.0",
+      "author": "Marcel Grieder from Switzerland",
+      "context": "Archivo ilustrativo. Micrófono de escenario, ajeno a la grabación.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Microphone_%28Shure_SM58%29_%284900485245%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-05.jpg",
+      "title": "FullMoon2010.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:FullMoon2010.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Gregory H. Revera",
+      "context": "Luna llena de archivo. La guía de diciembre incluye las fases lunares y las condiciones para ver meteoros.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/FullMoon2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-06.jpg",
+      "title": "La Media Torta.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:La_Media_Torta.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Peter Angritt",
+      "context": "Archivo. Vista del Teatro al Aire Libre La Media Torta en Bogotá.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/La_Media_Torta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    }
+  ],
+  "voice": "es-CO-SalomeNeural",
+  "voiceSpeed": 1.25,
+  "sourceUrls": [
+    "https://fcf.com.co/2026/12/04/la-fcf-fortalece-la-formacion-y-actualizacion-de-conocimientos-en-la-cuarta-edicion-del-congreso-del-futbol/",
+    "https://www.officialcharts.com/charts/singles-chart/20261204/7501/",
+    "https://bogota.gov.co/mi-ciudad/habitat/2026-12/restricciones-en-los-cerros-orientales-de-bogota-el-5-y-6-de-diciembre",
+    "https://variety.com/2026/music/news/how-blackpink-jennie-gave-tame-impala-dracula-second-life-1236958228/",
+    "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/",
+    "https://bogota.gov.co/que-hacer/cultura/2026-11/planes-cinemateca-de-bogota-noche-frankenstein-vol-10-diciembre-5"
+  ],
+  "imagesCount": 6,
+  "logosCount": 6,
+  "sourceLabelsCount": 6,
+  "audioSegments": 7,
+  "openingSpeech": false,
+  "openingCover": false,
+  "fullNewsAudioFiles": 6,
+  "published": false,
+  "qa": "media_licenses_and_render_verified"
+}
