@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-04",
+  "slot": "0800",
+  "observedAt": "2026-12-04T14:35:39.529330-05:00",
+  "attempts": {},
+  "brands": {
+    "orbiuno": {
+      "newsCount": 6,
+      "editorial": "PRODUCED",
+      "media": "APPROVED",
+      "web": "VERIFIED",
+      "instagram": "AUTHORIZED_FALLBACK_REQUIRED",
+      "facebook": "UNCONFIRMED",
+      "tiktok": "UNCONFIRMED",
+      "sha256": "f1977461c3efa5cecdc272dcf81fe7bd0f7266da025b55e04a715f0e0756faac",
+      "webProof": {
+        "sha256": "f1977461c3efa5cecdc272dcf81fe7bd0f7266da025b55e04a715f0e0756faac",
+        "resources": 20,
+        "url": "https://colombia-al-dia.pages.dev/orbiuno-2026-12-04-0800.html",
+        "verifiedAt": "2026-12-04T14:35:42.123615-05:00"
+      }
+    },
+    "mycar": {
+      "newsCount": 5,
+      "editorial": "PRODUCED",
+      "media": "APPROVED",
+      "web": "UNCONFIRMED",
+      "instagram": "EXTERNAL_SCHEDULE_UNVERIFIED",
+      "facebook": "UNCONFIRMED",
+      "tiktok": "UNCONFIRMED",
+      "sha256": "968b1f9f0dc680e8029564c9649be3bd46c623a9c23be59fd0123f6510dda6aa",
+      "webError": "RuntimeError: BUSCO_AUTOS_EDITION_NOT_VISIBLE"
+    }
+  },
+  "actions": [],
+  "recoveryRequests": [
+    {
+      "brand": "orbiuno",
+      "stage": "PUBLICATION_RECONCILIATION",
+      "state": "OPEN",
+      "reason": "AUTHORIZED_FALLBACK_REQUIRED",
+      "instruction": "Check actual account, receipts, web QA and exclusive reservation; use only authorized publisher; never retry uncertain POST."
+    },
+    {
+      "brand": "mycar",
+      "stage": "PUBLICATION_RECONCILIATION",
+      "state": "OPEN",
+      "reason": "EXTERNAL_SCHEDULE_UNVERIFIED",
+      "instruction": "Check actual account, receipts, web QA and exclusive reservation; use only authorized publisher; never retry uncertain POST."
+    }
+  ],
+  "sourceCount": 95,
+  "sourcesWithCandidates": 24,
+  "deferred": {}
+}
