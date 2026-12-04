@@ -424,7 +424,7 @@ def dispatch(path, now):
     for stage in report["actions"]:
         repo,name=WORKFLOWS[stage]
         try:
-            if stage.startswith("instagram") and current[2]<120:
+            if stage=="instagram-mycar" and current[2]<120:
                 raise RuntimeError("BEFORE_PUBLICATION")
             if active_or_recent(stage,now):
                 print("SKIP_ACTIVE",stage)
