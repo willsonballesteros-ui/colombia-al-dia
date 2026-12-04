@@ -1,0 +1,106 @@
+{
+  "brand": "ORBIUNO",
+  "editionDate": "2026-12-04",
+  "editionSlot": "08:00",
+  "sourcesAttempted": 95,
+  "sourcesWithCurrentCandidates": 24,
+  "originalArticleChecks": [
+    {
+      "url": "https://fcf.com.co/2026/12/04/hoy-juega-colombia-387/",
+      "resolved": "https://fcf.com.co/2026/12/04/hoy-juega-colombia-387/",
+      "http": 200,
+      "pageTitle": "¡Hoy juega Colombia! – Federación Colombiana de Futbol",
+      "bytes": 103572
+    },
+    {
+      "url": "https://www.filmindependent.org/press-releases/film-independent-announces-nominees-for-the-2027-spirit-awards/",
+      "resolved": "https://www.filmindependent.org/press-releases/film-independent-announces-nominees-for-the-2027-spirit-awards/",
+      "http": 200,
+      "pageTitle": "Film Independent Announces Nominees for the 2027 Spirit Awards - Film Independent",
+      "bytes": 128923
+    },
+    {
+      "url": "https://science.nasa.gov/blogs/europa-clipper/2026/12/03/nasas-europa-clipper-successfully-completes-earth-gravity-assist/",
+      "resolved": "https://science.nasa.gov/blogs/europa-clipper/2026/12/03/nasas-europa-clipper-successfully-completes-earth-gravity-assist/",
+      "http": 200,
+      "pageTitle": "NASA’s Europa Clipper Successfully Completes Earth Gravity Assist - NASA Science",
+      "bytes": 261048
+    },
+    {
+      "url": "https://variety.com/2026/music/news/lana-del-rey-holiday-song-calico-christmas-1236965492",
+      "resolved": "https://variety.com/2026/music/news/lana-del-rey-holiday-song-calico-christmas-1236965492/",
+      "http": 200,
+      "pageTitle": "Lana Del Rey Drops First Holiday Song 'Calico Christmas'",
+      "bytes": 550940
+    },
+    {
+      "url": "https://culturarecreacionydeporte.gov.co/es/eventos/llegan-las-biblovacaciones-biblored-en-escena",
+      "resolved": "https://culturarecreacionydeporte.gov.co/es/eventos/llegan-las-biblovacaciones-biblored-en-escena",
+      "http": 200,
+      "pageTitle": "¡Llegan las BibloVacaciones: BibloRed en escena!",
+      "bytes": 75562
+    },
+    {
+      "url": "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-gratis-en-bogota-conciertos-filarmonica-bogota-diciembre-4-y-5",
+      "resolved": "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-gratis-en-bogota-conciertos-filarmonica-bogota-diciembre-4-y-5",
+      "http": 200,
+      "pageTitle": "Planes gratis en Bogotá conciertos Filarmónica Bogotá diciembre 4 y 5 | Bogota.gov.co",
+      "bytes": 59564
+    },
+    {
+      "url": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/actividades-gratis-navidad-es-cultura-2026-bogota-7-al-23-de-diciembre",
+      "resolved": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/actividades-gratis-navidad-es-cultura-2026-bogota-7-al-23-de-diciembre",
+      "http": 200,
+      "pageTitle": "Actividades gratis Navidad es Cultura 2026 Bogotá 7 al 23 de diciembre | Bogota.gov.co",
+      "bytes": 74365
+    },
+    {
+      "url": "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-bogota-retrospectiva-cinematografica-pedro-almodovar-cinemateca",
+      "resolved": "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-bogota-retrospectiva-cinematografica-pedro-almodovar-cinemateca",
+      "http": 200,
+      "pageTitle": "Planes Bogotá retrospectiva cinematográfica Pedro Almodóvar Cinemateca | Bogota.gov.co",
+      "bytes": 64959
+    },
+    {
+      "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/",
+      "resolved": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/",
+      "http": 200,
+      "pageTitle": "What's Up: December 2026 Skywatching Tips from NASA - NASA Science",
+      "bytes": 309001
+    },
+    {
+      "url": "https://www.officialcharts.com/chart-news/olivia-rodrigo-miss-this-christmas-new-single/",
+      "resolved": "https://www.officialcharts.com/chart-news/olivia-rodrigo-miss-this-christmas-new-single/",
+      "http": 200,
+      "pageTitle": "Olivia Rodrigo unwraps surprise second festive single miss this christmas | Official Charts",
+      "bytes": 306340
+    },
+    {
+      "url": "https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters/",
+      "resolved": "https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters/",
+      "http": 200,
+      "pageTitle": "Nor’easter Churns Atlantic Waters - NASA Science",
+      "bytes": 338808
+    }
+  ],
+  "rejections": [
+    {
+      "url": "https://es.euronews.com/2026/12/04/la-bola-negra-los-javis-dan-nueva-vida-a-lorca-y-ganan-mejor-direccion-en-cannes",
+      "stage": "artículo",
+      "reason": "HTTP 406"
+    },
+    {
+      "url": "https://www.parquesnacionales.gov.co/sala-prensa/descubren-una-nueva-planta-para-la-ciencia-en-el-parque-nacional-natural-munchique",
+      "stage": "foto",
+      "reason": "HTTP 403 al obtener la fotografía Munchique.JPG"
+    }
+  ],
+  "audienceMetricsAvailable": false,
+  "renderPending": true,
+  "preflightOwner": "editorial-orchestrator.yml",
+  "producerRepository": "willsonballesteros-ui/colombia-al-dia",
+  "tests": [
+    "CANDIDATE_RATE_LIMITED https://example.com/0\nCANDIDATE_REJECTED https://example.com/0 RuntimeError \nMEDIA_CHECK orbiuno 1 CC0 Test\nMEDIA_CHECK orbiuno 2 CC0 Test\nMEDIA_CHECK orbiuno 3 CC0 Test\nMEDIA_CHECK orbiuno 4 CC0 Test\nMEDIA_CHECK orbiuno 5 CC0 Test\nMEDIA_CHECK orbiuno 6 CC0 Test\n.CANDIDATE_REJECTED https://example.com/0 RuntimeError \nMEDIA_CHECK orbiuno 1 CC0 Test\nMEDIA_CHECK orbiuno 2 CC0 Test\nMEDIA_CHECK orbiuno 3 CC0 Test\nMEDIA_CHECK orbiuno 4 CC0 Test\nMEDIA_CHECK orbiuno 5 CC0 Test\nMEDIA_CHECK orbiuno 6 CC0 Test\n.CANDIDATE_REJECTED https://example.com/0 RuntimeError \n.CANDIDATE_REJECTED https://example.com/0 RuntimeError \nMEDIA_CHECK orbiuno 1 CC0 Test\nMEDIA_CHECK orbiuno 2 CC0 Test\nMEDIA_CHECK orbiuno 3 CC0 Test\nMEDIA_CHECK orbiuno 4 CC0 Test\nMEDIA_CHECK orbiuno 5 CC0 Test\nMEDIA_CHECK orbiuno 6 CC0 Test\n.CANDIDATE_REJECTED https://example.com/0 RuntimeError \nCANDIDATE_REJECTED https://example.com/6 ValueError Artículo no aprobado\nMEDIA_CHECK orbiuno 1 CC0 Test\nMEDIA_CHECK orbiuno 2 CC0 Test\nMEDIA_CHECK orbiuno 3 CC0 Test\nMEDIA_CHECK orbiuno 4 CC0 Test\nMEDIA_CHECK orbiuno 5 CC0 Test\nMEDIA_CHECK orbiuno 6 CC0 Test\n.\n----------------------------------------------------------------------\nRan 5 tests in 0.033s\n\nOK",
+    "test_audio_rejects_only_failed_story_and_keeps_outage_global (test_editorial_dynamic_recovery.Tests.test_audio_rejects_only_failed_story_and_keeps_outage_global) ... ok\ntest_dynamic_paths (test_editorial_dynamic_recovery.Tests.test_dynamic_paths) ... ok\ntest_exhaustion_blocks (test_editorial_dynamic_recovery.Tests.test_exhaustion_blocks) ... CANDIDATE_REJECTED https://example.org/0 ValueError foto fallida\nok\ntest_mycar_replaces_unrenderable_title_and_missing_logo (test_editorial_dynamic_recovery.Tests.test_mycar_replaces_unrenderable_title_and_missing_logo) ... CANDIDATE_REJECTED https://example.org/0 ValueError Titular imposible\nMEDIA_CHECK mycar 1 CC BY Autor\nCANDIDATE_REJECTED https://example.org/1 RuntimeError \nMEDIA_CHECK mycar 2 CC BY Autor\nMEDIA_CHECK mycar 3 CC BY Autor\nMEDIA_CHECK mycar 4 CC BY Autor\nMEDIA_CHECK mycar 5 CC BY Autor\nok\ntest_reserve_before_render (test_editorial_dynamic_recovery.Tests.test_reserve_before_render) ... CANDIDATE_REJECTED https://example.org/0 ValueError foto fallida\nMEDIA_CHECK orbiuno 1 CC BY Autor\nMEDIA_CHECK orbiuno 2 CC BY Autor\nMEDIA_CHECK orbiuno 3 CC BY Autor\nMEDIA_CHECK orbiuno 4 CC BY Autor\nMEDIA_CHECK orbiuno 5 CC BY Autor\nMEDIA_CHECK orbiuno 6 CC BY Autor\nok\n\n----------------------------------------------------------------------\nRan 5 tests in 0.034s\n\nOK"
+  ]
+}
