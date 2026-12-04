@@ -1,7 +1,7 @@
 {
   "date": "2026-12-03",
   "slot": "1800",
-  "observedAt": "2026-12-03T17:35:50-05:00",
+  "observedAt": "2026-12-03T19:50:13.852879-05:00",
   "attempts": {},
   "brands": {
     "orbiuno": {
@@ -9,10 +9,9 @@
       "editorial": "PRODUCED",
       "media": "APPROVED",
       "web": "VERIFIED",
-      "instagram": "NOT_SENT",
+      "instagram": "AUTHORIZED_FALLBACK_REQUIRED",
       "facebook": "UNCONFIRMED",
       "tiktok": "UNCONFIRMED",
-      "reviewedCandidates": 11,
       "sha256": "52ac5506abfea87096fd7c7e847ba7fef4f782310ed970d833fe7f57120f58fa",
       "webProof": {
         "sha256": "52ac5506abfea87096fd7c7e847ba7fef4f782310ed970d833fe7f57120f58fa",
@@ -26,37 +25,31 @@
       "editorial": "PRODUCED",
       "media": "APPROVED",
       "web": "UNCONFIRMED",
-      "instagram": "NOT_SENT",
+      "instagram": "EXTERNAL_SCHEDULE_UNVERIFIED",
       "facebook": "UNCONFIRMED",
       "tiktok": "UNCONFIRMED",
-      "reviewedCandidates": 10,
       "sha256": "c6273e6e57ecf7ebb13c33463152b88b55935a4374fbbf97e1825aa0682a47fb",
-      "webError": "BUSCO_AUTOS_EDITION_NOT_VISIBLE: 17/17 edition resources validated. Latest edition displayed by reader portal is MYCAR-2026-11-22-PM-5"
+      "webError": "RuntimeError: BUSCO_AUTOS_EDITION_NOT_VISIBLE"
     }
   },
   "actions": [],
-  "recoveryRequests": [],
+  "recoveryRequests": [
+    {
+      "brand": "orbiuno",
+      "stage": "PUBLICATION_RECONCILIATION",
+      "state": "OPEN",
+      "reason": "AUTHORIZED_FALLBACK_REQUIRED",
+      "instruction": "Check actual account, receipts, web QA and exclusive reservation; use only authorized publisher; never retry uncertain POST."
+    },
+    {
+      "brand": "mycar",
+      "stage": "PUBLICATION_RECONCILIATION",
+      "state": "OPEN",
+      "reason": "EXTERNAL_SCHEDULE_UNVERIFIED",
+      "instruction": "Check actual account, receipts, web QA and exclusive reservation; use only authorized publisher; never retry uncertain POST."
+    }
+  ],
   "sourceCount": 95,
   "sourcesWithCandidates": 25,
-  "productionRun": {
-    "id": 47202804136,
-    "url": "https://github.com/willsonballesteros-ui/colombia-al-dia/actions/runs/47202804136",
-    "jobIds": {
-      "mycar": 144598765455,
-      "orbiuno": 144598766174
-    },
-    "lastVerifiedStage": "COMPLETE",
-    "productionWindowOpens": "2026-12-03T17:00:00-05:00",
-    "webWindowOpens": "2026-12-03T17:30:00-05:00",
-    "preflight": "2026-12-03T17:45:00-05:00",
-    "conclusion": "success"
-  },
-  "mycarPortalObservation": {
-    "url": "https://busco-autos.pages.dev/noticias/portada.js?v=20261119v15",
-    "sha256": "e95137b38c158d5e4dcbe66bb68e1958f7f448120b3fbda65aec4ed3a98f4f5a",
-    "observedFilter": "AM|PM|PM-5 and video_url on raw.githubusercontent.com",
-    "resume": "Deploy authorized portal fix and verify live date, current source links, resources and hash."
-  },
-  "publicationOwner": "Tarea de cierre y publicadores oficiales, desde las 18:00 tras QA y conciliación",
-  "mediaEvidence": "editions/orchestrator/evidence/2026-12-03-1800-web.json"
+  "deferred": {}
 }
