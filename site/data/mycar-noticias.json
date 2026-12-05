@@ -5,6 +5,82 @@
   "updated_date": "2026-12-05",
   "editions": [
     {
+      "edition_id": "MYCAR-2026-12-05-0800",
+      "date": "2026-12-05",
+      "slot": "08:00",
+      "title": "Híbridos y eléctricos superaron la mitad de las matrículas de noviembre",
+      "video_url": "https://colombia-al-dia.pages.dev/media/2026-12-05/edicion-0800-mycar/MYCAR_2026-12-05_0800_5_NOTICIAS.mp4",
+      "edition_url": "https://colombia-al-dia.pages.dev/mycar-2026-12-05-0800.html",
+      "instagram_url": null,
+      "items": [
+        {
+          "title": "Híbridos y eléctricos superaron la mitad de las matrículas de noviembre",
+          "summary": "Colombia matriculó dieciséis mil novecientos seis vehículos híbridos y eléctricos en noviembre. Juntos superaron la mitad de los treinta y tres mil cuatrocientos ochenta y seis vehículos nuevos registrados en el mes, según las cifras de Andemos basadas en el RUNT.",
+          "source": "El Carro Colombiano",
+          "source_url": "https://www.elcarrocolombiano.com/industria/ventas-carros-colombia-noviembre-2026-hibridos-electricos-300-mil/",
+          "image_file_title": "Kia Sportage 1.6 T-GDI 2WD (2023) (54725784019).jpg",
+          "photo_credit": "Charles from Port Chester, New York",
+          "photo_license": "CC0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Kia_Sportage_1.6_T-GDI_2WD_(2023)_(54725784019).jpg",
+          "photo_context": "Archivo de marca. Kia Sportage de 2023. El balance incluye todas las marcas y tecnologías del país.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-05/edicion-0800-mycar/mycar-noticia-01.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-05/edicion-0800-mycar/foto-mycar-01.jpg"
+        },
+        {
+          "title": "BMW y Mini integran Apple Music directamente en carros compatibles",
+          "summary": "Propietarios de determinados BMW y Mini ya pueden instalar Apple Music en el sistema del carro. La aplicación funciona directamente en la pantalla del vehículo y permite escuchar música sin conectar un teléfono.",
+          "source": "InsideEVs",
+          "source_url": "https://insideevs.com/news/817652/bmw-mini-native-apple-music-app/",
+          "image_file_title": "2026 BMW iX3 50 xDrive M Sport.jpg",
+          "photo_credit": "Chanokchon",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:2026_BMW_iX3_50_xDrive_M_Sport.jpg",
+          "photo_context": "Archivo. BMW iX3 de nueva generación, uno de los modelos compatibles.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-05/edicion-0800-mycar/mycar-noticia-02.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-05/edicion-0800-mycar/foto-mycar-02.jpg"
+        },
+        {
+          "title": "Norris marcó el mejor tiempo del viernes en Yas Marina",
+          "summary": "Lando Norris cerró el viernes con el mejor registro de la segunda práctica del Gran Premio de Abu Dabi. El británico de McLaren aventajó por ciento cuarenta y una milésimas de segundo al Red Bull de Max Verstappen en el circuito de Yas Marina.",
+          "source": "Fórmula 1",
+          "source_url": "https://www.formula1.com/en/latest/article/fp2-norris-beats-verstappen-to-top-spot-in-second-practice-at-abu-dhabi-grand-prix.1gtQ2m62uZSdyDg3i2Hmv1",
+          "image_file_title": "George Russell 2022.jpg",
+          "photo_credit": "Wastrick",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:George_Russell_2022.jpg",
+          "photo_context": "Archivo. George Russell en 2022. El piloto terminó tercero en la segunda práctica de Abu Dabi de 2026.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-05/edicion-0800-mycar/mycar-noticia-03.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-05/edicion-0800-mycar/foto-mycar-03.jpg"
+        },
+        {
+          "title": "Ford registró un noviembre sin ventas de la F-150 Lightning en EE. UU.",
+          "summary": "Ford registró cero ventas nuevas de la camioneta eléctrica F ciento cincuenta Lightning en Estados Unidos durante noviembre. En el mismo mes del año anterior había vendido mil seis unidades. El dato aparece en el informe mensual del fabricante.",
+          "source": "American Cars And Racing",
+          "source_url": "https://americancarsandracing.com/2026/12/03/ford-ran-out-f-150-lightnings/",
+          "image_file_title": "2022 Ford F-150 Lightning.jpg",
+          "photo_credit": "Calreyn88",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:2022_Ford_F-150_Lightning.jpg",
+          "photo_context": "Archivo. Ford F-150 Lightning de 2022, modelo eléctrico al que corresponde el balance.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-05/edicion-0800-mycar/mycar-noticia-04.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-05/edicion-0800-mycar/foto-mycar-04.jpg"
+        },
+        {
+          "title": "Toyota ofrece un incentivo en EE. UU. para el bZ Woodland",
+          "summary": "Toyota incluyó el bZ Woodland eléctrico modelo dos mil veintiséis en su promoción de fin de año en Estados Unidos. Electrek reporta un bono de mil dólares y financiación al cero por ciento a setenta y dos meses, sujetos a condiciones regionales.",
+          "source": "Electrek",
+          "source_url": "https://electrek.co/2026/12/03/toyota-adds-1000-discount-0-apr-to-bigger-electric-suv",
+          "image_file_title": "Electric Car charging.jpg",
+          "photo_credit": "KEACINADO",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Electric_Car_charging.jpg",
+          "photo_context": "Archivo ilustrativo. Recarga de un eléctrico. La foto no muestra el bZ Woodland de la promoción.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-05/edicion-0800-mycar/mycar-noticia-05.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-05/edicion-0800-mycar/foto-mycar-05.jpg"
+        }
+      ]
+    },
+    {
       "edition_id": "MYCAR-2026-12-04-1800",
       "date": "2026-12-04",
       "slot": "18:00",
