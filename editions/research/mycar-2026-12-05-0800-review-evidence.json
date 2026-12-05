@@ -1,0 +1,371 @@
+{
+  "brand": "MYCAR",
+  "editionDate": "2026-12-05",
+  "editionSlot": "08:00",
+  "sourcesAttempted": 95,
+  "sourcesWithCandidates": 25,
+  "shortlistedPerBrand": 30,
+  "reviewed": [
+    {
+      "title": "Híbridos y eléctricos superaron la mitad de las matrículas de noviembre",
+      "article": "https://www.elcarrocolombiano.com/industria/ventas-carros-colombia-noviembre-2026-hibridos-electricos-300-mil/",
+      "resolved": "https://www.elcarrocolombiano.com/industria/ventas-carros-colombia-noviembre-2026-hibridos-electricos-300-mil/",
+      "httpStatus": 200,
+      "documentTitle": "Híbridos y eléctricos ya son mayoría: Colombia superó 300.000 carros vendidos este año",
+      "publishedAt": "2026-12-02",
+      "credit": "Charles from Port Chester, New York",
+      "license": "CC0",
+      "creditPage": "https://commons.wikimedia.org/wiki/File:Kia_Sportage_1.6_T-GDI_2WD_(2023)_(54725784019).jpg",
+      "caption": "Archivo de marca. Kia Sportage de 2023. El balance incluye todas las marcas y tecnologías del país.",
+      "assets": {
+        "photo": {
+          "sha256": "b321383985b74f9e3b633b0448f561d9c1bc0e6e1df75e6663442a7190842e42",
+          "path": "editorial/approved-assets/b321383985b74f9e3b633b0448f561d9c1bc0e6e1df75e6663442a7190842e42.jpg",
+          "resolution": [
+            1280,
+            834
+          ],
+          "priorApproval": "editions/research/mycar-2026-12-02-0800-ready.json",
+          "source": "https://commons.wikimedia.org/wiki/File:Kia_Sportage_1.6_T-GDI_2WD_(2023)_(54725784019).jpg"
+        },
+        "logo": {
+          "sha256": "e5bdbef5ccf93617d628064c3316dcbd4a8738d2e6cbf8da65883e4bba2e416d",
+          "path": "editorial/approved-assets/e5bdbef5ccf93617d628064c3316dcbd4a8738d2e6cbf8da65883e4bba2e416d.png",
+          "resolution": [
+            192,
+            192
+          ],
+          "priorApproval": "editions/research/mycar-2026-12-04-1800-ready.json",
+          "source": null
+        }
+      }
+    },
+    {
+      "title": "BMW y Mini integran Apple Music directamente en carros compatibles",
+      "article": "https://insideevs.com/news/817652/bmw-mini-native-apple-music-app/",
+      "resolved": "https://insideevs.com/news/817652/bmw-mini-native-apple-music-app/",
+      "httpStatus": 200,
+      "documentTitle": "BMW And Mini Bring Native Apple Music Integration To Two Million Vehicles",
+      "publishedAt": "2026-12-03",
+      "credit": "Chanokchon",
+      "license": "CC BY-SA 4.0",
+      "creditPage": "https://commons.wikimedia.org/wiki/File:2026_BMW_iX3_50_xDrive_M_Sport.jpg",
+      "caption": "Archivo. BMW iX3 de nueva generación, uno de los modelos compatibles.",
+      "assets": {
+        "photo": {
+          "sha256": "78253f24f02e66f77292a3a523c11a0fe682fe1fbe4421285a755f7904de4445",
+          "path": "editorial/approved-assets/78253f24f02e66f77292a3a523c11a0fe682fe1fbe4421285a755f7904de4445.jpg",
+          "resolution": [
+            1280,
+            720
+          ],
+          "priorApproval": "editions/research/mycar-2026-12-04-1800-ready.json",
+          "source": "https://commons.wikimedia.org/wiki/File:2026_BMW_iX3_50_xDrive_M_Sport.jpg"
+        },
+        "logo": {
+          "sha256": "3e0e16a76d5508ad5f4da0a73a9acfcf4b2497157c9aa63fb207085c3a5c32a3",
+          "path": "editorial/approved-assets/3e0e16a76d5508ad5f4da0a73a9acfcf4b2497157c9aa63fb207085c3a5c32a3.png",
+          "resolution": [
+            228,
+            228
+          ],
+          "priorApproval": "editions/research/mycar-2026-12-04-1800-ready.json",
+          "source": null
+        }
+      }
+    },
+    {
+      "title": "Norris marcó el mejor tiempo del viernes en Yas Marina",
+      "article": "https://www.formula1.com/en/latest/article/fp2-norris-beats-verstappen-to-top-spot-in-second-practice-at-abu-dhabi-grand-prix.1gtQ2m62uZSdyDg3i2Hmv1",
+      "resolved": "https://www.formula1.com/en/latest/article/fp2-norris-beats-verstappen-to-top-spot-in-second-practice-at-abu-dhabi-grand-prix.1gtQ2m62uZSdyDg3i2Hmv1",
+      "httpStatus": 200,
+      "documentTitle": "2026 Formula 1 Abu Dhabi Grand Prix Free Practice 2 report: Lando Norris beats Max Verstappen to top spot in second practice at Abu Dhabi GP",
+      "publishedAt": "2026-12-04",
+      "credit": "Wastrick",
+      "license": "CC BY-SA 4.0",
+      "creditPage": "https://commons.wikimedia.org/wiki/File:George_Russell_2022.jpg",
+      "caption": "Archivo. George Russell en 2022. El piloto terminó tercero en la segunda práctica de Abu Dabi de 2026.",
+      "assets": {
+        "photo": {
+          "sha256": "851e8fb182e063091bbfc9bb2a8183e5272c92fcc7e8663d6af4b63535e3cd46",
+          "path": "editorial/approved-assets/851e8fb182e063091bbfc9bb2a8183e5272c92fcc7e8663d6af4b63535e3cd46.jpg",
+          "resolution": [
+            1280,
+            753
+          ],
+          "priorApproval": "editions/research/orbiuno-2026-12-03-1800-ready.json",
+          "source": "https://commons.wikimedia.org/wiki/File:George_Russell_2022.jpg"
+        },
+        "logo": {
+          "sha256": "a16db4c039cc267c3cfed7f9a5950fbd4a72db7faa6739136a2f2d0bd627e994",
+          "path": "editorial/approved-assets/a16db4c039cc267c3cfed7f9a5950fbd4a72db7faa6739136a2f2d0bd627e994.png",
+          "resolution": [
+            256,
+            256
+          ],
+          "priorApproval": "editions/research/orbiuno-2026-12-03-1800-ready.json",
+          "source": null
+        }
+      }
+    },
+    {
+      "title": "Ford registró un noviembre sin ventas de la F-150 Lightning en EE. UU.",
+      "article": "https://americancarsandracing.com/2026/12/03/ford-ran-out-f-150-lightnings/",
+      "resolved": "https://americancarsandracing.com/2026/12/03/ford-ran-out-f-150-lightnings/",
+      "httpStatus": 200,
+      "documentTitle": "It Looks Like Ford Ran Out Of F-150 Lightnings - American Cars And Racing",
+      "publishedAt": "2026-12-03",
+      "credit": "Calreyn88",
+      "license": "CC BY-SA 4.0",
+      "creditPage": "https://commons.wikimedia.org/wiki/File:2022_Ford_F-150_Lightning.jpg",
+      "caption": "Archivo. Ford F-150 Lightning de 2022, modelo eléctrico al que corresponde el balance.",
+      "assets": {
+        "photo": {
+          "sha256": "47d7d7769a1706b8144f3f83277b77c8f6b48be577d9e6ada7e6aea637a00682",
+          "path": "editorial/approved-assets/47d7d7769a1706b8144f3f83277b77c8f6b48be577d9e6ada7e6aea637a00682.jpg",
+          "resolution": [
+            1280,
+            772
+          ],
+          "priorApproval": "editions/research/mycar-2026-12-04-1800-ready.json",
+          "source": "https://commons.wikimedia.org/wiki/File:2022_Ford_F-150_Lightning.jpg"
+        },
+        "logo": {
+          "sha256": "a34f6176af2c4db43eed806b4e0631056d86b66ead99ee3126c398514beaba0b",
+          "path": "editorial/approved-assets/a34f6176af2c4db43eed806b4e0631056d86b66ead99ee3126c398514beaba0b.png",
+          "resolution": [
+            180,
+            180
+          ],
+          "priorApproval": null,
+          "source": "https://i0.wp.com/americancarsandracing.com/wp-content/uploads/2026/01/cropped-acar-site-icon.png?fit=180%2C180&ssl=1"
+        }
+      }
+    },
+    {
+      "title": "Toyota ofrece un incentivo en EE. UU. para el bZ Woodland",
+      "article": "https://electrek.co/2026/12/03/toyota-adds-1000-discount-0-apr-to-bigger-electric-suv",
+      "resolved": "https://electrek.co/2026/12/03/toyota-adds-1000-discount-0-apr-to-bigger-electric-suv/",
+      "httpStatus": 200,
+      "documentTitle": "Toyota adds a $1,000 discount and 0% APR to its bigger electric SUV",
+      "publishedAt": "2026-12-03",
+      "credit": "KEACINADO",
+      "license": "CC BY-SA 4.0",
+      "creditPage": "https://commons.wikimedia.org/wiki/File:Electric_Car_charging.jpg",
+      "caption": "Archivo ilustrativo. Recarga de un eléctrico. La foto no muestra el bZ Woodland de la promoción.",
+      "assets": {
+        "photo": {
+          "sha256": "a198026069c49678af13df791a10db3053f287ebde9dc43c8efb909d7179840e",
+          "path": "editorial/approved-assets/a198026069c49678af13df791a10db3053f287ebde9dc43c8efb909d7179840e.jpg",
+          "resolution": [
+            1280,
+            960
+          ],
+          "priorApproval": "editions/research/mycar-2026-12-04-1800-ready.json",
+          "source": "https://commons.wikimedia.org/wiki/File:Electric_Car_charging.jpg"
+        },
+        "logo": {
+          "sha256": "1899ff67a80be50939cee45075da270de934a78570a834c1702a0e7943f75b16",
+          "path": "editorial/approved-assets/1899ff67a80be50939cee45075da270de934a78570a834c1702a0e7943f75b16.png",
+          "resolution": [
+            192,
+            192
+          ],
+          "priorApproval": "editions/research/mycar-2026-12-04-1800-ready.json",
+          "source": null
+        }
+      }
+    },
+    {
+      "title": "El precio base del Hyundai Ioniq 5 baja en Estados Unidos",
+      "article": "https://electrek.co/2026/12/04/top-10-ev-price-drops-since-tax-credit-ended-hyundai-ioniq-5-leads-7350-in-savings",
+      "resolved": "https://electrek.co/2026/12/04/top-10-ev-price-drops-since-tax-credit-ended-hyundai-ioniq-5-leads-7350-in-savings/",
+      "httpStatus": 200,
+      "documentTitle": "Top 10 EV price drops since the tax credit ended: Hyundai IONIQ 5 leads with $7,350 in savings",
+      "publishedAt": "2026-12-04",
+      "credit": "User: Anonyme",
+      "license": "CC BY 2.5",
+      "creditPage": "https://commons.wikimedia.org/wiki/File:Hyundai_car_assembly_line.jpg",
+      "caption": "Archivo industrial de Hyundai en Ulsan. La comparación se refiere a precios en Estados Unidos.",
+      "assets": {
+        "photo": {
+          "sha256": "99d01a0e935ae50aafa213c21aa13482f291be23b6cfc7623c3cdbeda4ef00fd",
+          "path": "editorial/approved-assets/99d01a0e935ae50aafa213c21aa13482f291be23b6cfc7623c3cdbeda4ef00fd.jpg",
+          "resolution": [
+            1280,
+            964
+          ],
+          "priorApproval": "editions/research/mycar-2026-12-04-0800-ready.json",
+          "source": "https://commons.wikimedia.org/wiki/File:Hyundai_car_assembly_line.jpg"
+        },
+        "logo": {
+          "sha256": "1899ff67a80be50939cee45075da270de934a78570a834c1702a0e7943f75b16",
+          "path": "editorial/approved-assets/1899ff67a80be50939cee45075da270de934a78570a834c1702a0e7943f75b16.png",
+          "resolution": [
+            192,
+            192
+          ],
+          "priorApproval": "editions/research/mycar-2026-12-04-1800-ready.json",
+          "source": null
+        }
+      }
+    },
+    {
+      "title": "Euro 7 incorpora requisitos de durabilidad de baterías",
+      "article": "https://insideevs.com/news/817194/euro-7-standard-electric-vehicles/",
+      "resolved": "https://insideevs.com/news/817194/euro-7-standard-electric-vehicles/",
+      "httpStatus": 200,
+      "documentTitle": "Euro 7 Sets EV Battery Health Standards. Here’s What Drivers Can Check",
+      "publishedAt": "2026-11-30",
+      "credit": "Bextrel",
+      "license": "CC BY-SA 4.0",
+      "creditPage": "https://commons.wikimedia.org/wiki/File:ChargingStation-ElectricCars-Portugal.jpg",
+      "caption": "Estación de carga en Portugal de archivo.",
+      "assets": {
+        "photo": {
+          "sha256": "422a88785da901c22b2cbe16114f3bd5924c64ce8433b48a640753e34d56df37",
+          "path": "editorial/approved-assets/422a88785da901c22b2cbe16114f3bd5924c64ce8433b48a640753e34d56df37.jpg",
+          "resolution": [
+            1280,
+            2276
+          ],
+          "priorApproval": "editions/research/mycar-2026-12-04-1800-ready.json",
+          "source": "https://commons.wikimedia.org/wiki/File:ChargingStation-ElectricCars-Portugal.jpg"
+        },
+        "logo": {
+          "sha256": "3e0e16a76d5508ad5f4da0a73a9acfcf4b2497157c9aa63fb207085c3a5c32a3",
+          "path": "editorial/approved-assets/3e0e16a76d5508ad5f4da0a73a9acfcf4b2497157c9aa63fb207085c3a5c32a3.png",
+          "resolution": [
+            228,
+            228
+          ],
+          "priorApproval": "editions/research/mycar-2026-12-04-1800-ready.json",
+          "source": null
+        }
+      }
+    },
+    {
+      "title": "Electrify America ofrece un reintegro en una sesión de carga",
+      "article": "https://electrek.co/2026/12/03/capital-one-is-offering-25-back-on-an-electrify-america-charge",
+      "resolved": "https://electrek.co/2026/12/03/capital-one-is-offering-25-back-on-an-electrify-america-charge/",
+      "httpStatus": 200,
+      "documentTitle": "Capital One is offering 25% back on an Electrify America charge | Electrek",
+      "publishedAt": "2026-12-03",
+      "credit": "Oleg Yunakov",
+      "license": "CC BY-SA 4.0",
+      "creditPage": "https://commons.wikimedia.org/wiki/File:Electrify_America_DC_fast_charging_station_hub.jpg",
+      "caption": "Archivo. Estación de la red Electrify America.",
+      "assets": {
+        "photo": {
+          "sha256": "de82d3b5962f8f2ed1c7c9342b47dc6746fba088df8020552257b423b4756398",
+          "path": "editorial/approved-assets/de82d3b5962f8f2ed1c7c9342b47dc6746fba088df8020552257b423b4756398.jpg",
+          "resolution": [
+            1280,
+            960
+          ],
+          "priorApproval": "editions/research/mycar-2026-12-04-1800-ready.json",
+          "source": "https://commons.wikimedia.org/wiki/File:Electrify_America_DC_fast_charging_station_hub.jpg"
+        },
+        "logo": {
+          "sha256": "1899ff67a80be50939cee45075da270de934a78570a834c1702a0e7943f75b16",
+          "path": "editorial/approved-assets/1899ff67a80be50939cee45075da270de934a78570a834c1702a0e7943f75b16.png",
+          "resolution": [
+            192,
+            192
+          ],
+          "priorApproval": "editions/research/mycar-2026-12-04-1800-ready.json",
+          "source": null
+        }
+      }
+    },
+    {
+      "title": "Toyota estudia el futuro eléctrico del Yaris",
+      "article": "https://electrek.co/2026/11/30/toyotas-top-seller-europe-become-ev-after-corolla/",
+      "resolved": "https://electrek.co/2026/11/30/toyotas-top-seller-europe-become-ev-after-corolla/",
+      "httpStatus": 200,
+      "documentTitle": "Toyota's top-seller in Europe will become an EV, after the Corolla",
+      "publishedAt": "2026-11-30",
+      "credit": "Alexander Migl",
+      "license": "CC BY-SA 4.0",
+      "creditPage": "https://commons.wikimedia.org/wiki/File:Toyota_Yaris_Hybrid_(XP210)_1X7A0354.jpg",
+      "caption": "Yaris híbrido de generación actual de archivo; no es el futuro EV.",
+      "assets": {
+        "photo": {
+          "sha256": "62aaad134733bff62d78af52c208738621699da62350f4329b4b758156d83fad",
+          "path": "editorial/approved-assets/62aaad134733bff62d78af52c208738621699da62350f4329b4b758156d83fad.jpg",
+          "resolution": [
+            1280,
+            773
+          ],
+          "priorApproval": "editions/research/mycar-2026-12-04-1800-ready.json",
+          "source": "https://commons.wikimedia.org/wiki/File:Toyota_Yaris_Hybrid_(XP210)_1X7A0354.jpg"
+        },
+        "logo": {
+          "sha256": "1899ff67a80be50939cee45075da270de934a78570a834c1702a0e7943f75b16",
+          "path": "editorial/approved-assets/1899ff67a80be50939cee45075da270de934a78570a834c1702a0e7943f75b16.png",
+          "resolution": [
+            192,
+            192
+          ],
+          "priorApproval": "editions/research/mycar-2026-12-04-1800-ready.json",
+          "source": null
+        }
+      }
+    },
+    {
+      "title": "Texas amplía un plan de recarga doméstica para eléctricos",
+      "article": "https://www.prnewswire.com/news-releases/txu-energy-expands-free-ev-miles-plan-to-bmw-honda-and-nissan-offering-texas-drivers-up-to-15-hours-of-free-ev-charging-daily-302954917.html",
+      "resolved": "https://www.prnewswire.com/news-releases/txu-energy-expands-free-ev-miles-plan-to-bmw-honda-and-nissan-offering-texas-drivers-up-to-15-hours-of-free-ev-charging-daily-302954917.html",
+      "httpStatus": 200,
+      "documentTitle": "TXU Energy Expands Free EV Miles Plan to BMW, Honda, and Nissan, Offering Texas Drivers up to 15 Hours of Free EV Charging Daily",
+      "publishedAt": "2026-12-02",
+      "credit": "Calreyn88",
+      "license": "CC BY-SA 4.0",
+      "creditPage": "https://commons.wikimedia.org/wiki/File:2022_Ford_F-150_Lightning.jpg",
+      "caption": "Archivo. Ford F-150 Lightning. Ford es una de las marcas participantes en el plan.",
+      "assets": {
+        "photo": {
+          "sha256": "47d7d7769a1706b8144f3f83277b77c8f6b48be577d9e6ada7e6aea637a00682",
+          "path": "editorial/approved-assets/47d7d7769a1706b8144f3f83277b77c8f6b48be577d9e6ada7e6aea637a00682.jpg",
+          "resolution": [
+            1280,
+            772
+          ],
+          "priorApproval": "editions/research/mycar-2026-12-04-1800-ready.json",
+          "source": "https://commons.wikimedia.org/wiki/File:2022_Ford_F-150_Lightning.jpg"
+        },
+        "logo": {
+          "sha256": "fbc6ec98a1d8aeecb0d390cf9e55d82dda82cedddcbe9dc5d679005e90ae2e48",
+          "path": "editorial/approved-assets/fbc6ec98a1d8aeecb0d390cf9e55d82dda82cedddcbe9dc5d679005e90ae2e48.png",
+          "resolution": [
+            32,
+            32
+          ],
+          "priorApproval": "editions/research/orbiuno-2026-12-02-1800-ready.json",
+          "source": null
+        }
+      }
+    }
+  ],
+  "rejected": [
+    {
+      "url": "https://www.motor1.com/news/817855/best-car-design-2026-renault-twingo/",
+      "stage": "photo",
+      "asset": "https://upload.wikimedia.org/wikipedia/commons/4/43/Renault_Twingo_E-Tech_IMG_8199.jpg",
+      "httpStatus": 403
+    },
+    {
+      "url": "https://insideevs.com/news/817632/hyundai-motor-new-ev-factory-ulsan-korea-output/",
+      "reason": "La planta de Hyundai ya fue noticia el 3 de diciembre."
+    },
+    {
+      "url": "https://www.elcarrocolombiano.com/recomendados/baic-arcfox-colombia-camionetas-hibridas-carros-electricos-premium/",
+      "reason": "Lanzamiento BAIC y Arcfox ya cubierto."
+    }
+  ],
+  "photoReview": "Archivos cotejados con su aprobación anterior, crédito, licencia y hash. Los dos iconos nuevos proceden del HTML del medio.",
+  "tests": "test_bad_sha_blocks (__main__.Tests.test_bad_sha_blocks) ... ok\ntest_before_hour (__main__.Tests.test_before_hour) ... ok\ntest_brand_independent_and_no_unapproved_promotion (__main__.Tests.test_brand_independent_and_no_unapproved_promotion) ... ok\ntest_cross_repo_unknown_never_dispatch (__main__.Tests.test_cross_repo_unknown_never_dispatch) ... ok\ntest_discovery_review_replenishment_and_production (__main__.Tests.test_discovery_review_replenishment_and_production) ... ok\ntest_fallback_handoff_does_not_send (__main__.Tests.test_fallback_handoff_does_not_send) ... ok\ntest_mycar_requires_reader_portal_and_current_feed (__main__.Tests.test_mycar_requires_reader_portal_and_current_feed) ... ok\ntest_no_credentials_no_send (__main__.Tests.test_no_credentials_no_send) ... ok\ntest_publish_gate_and_cap (__main__.Tests.test_publish_gate_and_cap) ... ok\ntest_published_missing_link_no_retry (__main__.Tests.test_published_missing_link_no_retry) ... ok\ntest_reserve_dedupe (__main__.Tests.test_reserve_dedupe) ... ok\ntest_review_handoff_checks_hashes_and_preserves_existing_ready (__main__.Tests.test_review_handoff_checks_hashes_and_preserves_existing_ready) ... ok\ntest_review_handoff_is_actionable_and_independent (__main__.Tests.test_review_handoff_is_actionable_and_independent) ... ok\ntest_schedule (__main__.Tests.test_schedule) ... ok\ntest_source_only_blocks (__main__.Tests.test_source_only_blocks) ... ok\ntest_uncertain_no_retry (__main__.Tests.test_uncertain_no_retry) ... ok\n\n----------------------------------------------------------------------\nRan 16 tests in 0.014s\n\nOK\nCANDIDATE_RATE_LIMITED https://example.com/0\nCANDIDATE_REJECTED https://example.com/0 RuntimeError \nMEDIA_CHECK orbiuno 1 CC0 Test\nMEDIA_CHECK orbiuno 2 CC0 Test\nMEDIA_CHECK orbiuno 3 CC0 Test\nMEDIA_CHECK orbiuno 4 CC0 Test\nMEDIA_CHECK orbiuno 5 CC0 Test\nMEDIA_CHECK orbiuno 6 CC0 Test\n.CANDIDATE_REJECTED https://example.com/0 RuntimeError \nMEDIA_CHECK orbiuno 1 CC0 Test\nMEDIA_CHECK orbiuno 2 CC0 Test\nMEDIA_CHECK orbiuno 3 CC0 Test\nMEDIA_CHECK orbiuno 4 CC0 Test\nMEDIA_CHECK orbiuno 5 CC0 Test\nMEDIA_CHECK orbiuno 6 CC0 Test\n.CANDIDATE_REJECTED https://example.com/0 RuntimeError \n.CANDIDATE_REJECTED https://example.com/0 RuntimeError \nMEDIA_CHECK orbiuno 1 CC0 Test\nMEDIA_CHECK orbiuno 2 CC0 Test\nMEDIA_CHECK orbiuno 3 CC0 Test\nMEDIA_CHECK orbiuno 4 CC0 Test\nMEDIA_CHECK orbiuno 5 CC0 Test\nMEDIA_CHECK orbiuno 6 CC0 Test\n.CANDIDATE_REJECTED https://example.com/0 RuntimeError \nCANDIDATE_REJECTED https://example.com/6 ValueError Artículo no aprobado\nMEDIA_CHECK orbiuno 1 CC0 Test\nMEDIA_CHECK orbiuno 2 CC0 Test\nMEDIA_CHECK orbiuno 3 CC0 Test\nMEDIA_CHECK orbiuno 4 CC0 Test\nMEDIA_CHECK orbiuno 5 CC0 Test\nMEDIA_CHECK orbiuno 6 CC0 Test\n.\n----------------------------------------------------------------------\nRan 5 tests in 0.040s\n\nOK\ntest_audio_rejects_only_failed_story_and_keeps_outage_global (test_editorial_dynamic_recovery.Tests.test_audio_rejects_only_failed_story_and_keeps_outage_global) ... ok\ntest_dynamic_paths (test_editorial_dynamic_recovery.Tests.test_dynamic_paths) ... ok\ntest_exhaustion_blocks (test_editorial_dynamic_recovery.Tests.test_exhaustion_blocks) ... CANDIDATE_REJECTED https://example.org/0 ValueError foto fallida\nok\ntest_mycar_replaces_unrenderable_title_and_missing_logo (test_editorial_dynamic_recovery.Tests.test_mycar_replaces_unrenderable_title_and_missing_logo) ... CANDIDATE_REJECTED https://example.org/0 ValueError Titular imposible\nMEDIA_CHECK mycar 1 CC BY Autor\nCANDIDATE_REJECTED https://example.org/1 RuntimeError \nMEDIA_CHECK mycar 2 CC BY Autor\nMEDIA_CHECK mycar 3 CC BY Autor\nMEDIA_CHECK mycar 4 CC BY Autor\nMEDIA_CHECK mycar 5 CC BY Autor\nok\ntest_reserve_before_render (test_editorial_dynamic_recovery.Tests.test_reserve_before_render) ... CANDIDATE_REJECTED https://example.org/0 ValueError foto fallida\nMEDIA_CHECK orbiuno 1 CC BY Autor\nMEDIA_CHECK orbiuno 2 CC BY Autor\nMEDIA_CHECK orbiuno 3 CC BY Autor\nMEDIA_CHECK orbiuno 4 CC BY Autor\nMEDIA_CHECK orbiuno 5 CC BY Autor\nMEDIA_CHECK orbiuno 6 CC BY Autor\nok\n\n----------------------------------------------------------------------\nRan 5 tests in 0.035s\n\nOK\n",
+  "producer": "willsonballesteros-ui/colombia-al-dia/.github/workflows/editorial-production.yml",
+  "mediaStatus": "PENDING",
+  "purchases": 0
+}
