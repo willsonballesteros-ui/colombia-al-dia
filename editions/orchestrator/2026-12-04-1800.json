@@ -1,60 +1,55 @@
 {
   "date": "2026-12-04",
   "slot": "1800",
-  "observedAt": "2026-12-04T16:11:31.195298-05:00",
+  "observedAt": "2026-12-04T21:06:06.867586-05:00",
   "attempts": {},
   "brands": {
     "orbiuno": {
       "newsCount": 6,
-      "editorial": "READY",
-      "media": "PENDING",
-      "web": "UNCONFIRMED",
-      "instagram": "NOT_SENT",
+      "editorial": "PRODUCED",
+      "media": "APPROVED",
+      "web": "VERIFIED",
+      "instagram": "AUTHORIZED_FALLBACK_REQUIRED",
       "facebook": "UNCONFIRMED",
       "tiktok": "UNCONFIRMED",
-      "reviewedCandidates": 11,
-      "jobId": 145366599171,
-      "reserveCount": 5
+      "sha256": "4e4c0e4a45b97c0b31332db1459f31fa56f3a1a6fdd024e549a9c11a41b0d645",
+      "webProof": {
+        "sha256": "4e4c0e4a45b97c0b31332db1459f31fa56f3a1a6fdd024e549a9c11a41b0d645",
+        "resources": 20,
+        "url": "https://colombia-al-dia.pages.dev/orbiuno-2026-12-04-1800.html",
+        "verifiedAt": "2026-12-04T21:06:09.201827-05:00"
+      }
     },
     "mycar": {
       "newsCount": 5,
-      "editorial": "READY",
-      "media": "PENDING",
+      "editorial": "PRODUCED",
+      "media": "APPROVED",
       "web": "UNCONFIRMED",
-      "instagram": "NOT_SENT",
+      "instagram": "EXTERNAL_SCHEDULE_UNVERIFIED",
       "facebook": "UNCONFIRMED",
       "tiktok": "UNCONFIRMED",
-      "reviewedCandidates": 10,
-      "jobId": 145366598538,
-      "reserveCount": 5,
-      "readerPortalObservation": {
-        "url": "https://busco-autos.pages.dev/noticias/noticias.js?v=20261119v15",
-        "http": 200,
-        "legacyEditionFilter": true,
-        "acceptsNumericSlotIds": false,
-        "linksToEditionPage": false,
-        "repairPath": "willsonballesteros-ui/mycar-al-dia:portal/busco-autos-noticias.patch",
-        "resumeCondition": "Desplegar versión compatible en el portal y verificar la edición vigente con verify_mycar_portal."
-      }
+      "sha256": "871d61bce0f74529f480098026ae4b052e5be293976e266f082de7d79c3c4195",
+      "webError": "RuntimeError: BUSCO_AUTOS_EDITION_NOT_VISIBLE"
     }
   },
   "actions": [],
-  "recoveryRequests": [],
+  "recoveryRequests": [
+    {
+      "brand": "orbiuno",
+      "stage": "PUBLICATION_RECONCILIATION",
+      "state": "OPEN",
+      "reason": "AUTHORIZED_FALLBACK_REQUIRED",
+      "instruction": "Check actual account, receipts, web QA and exclusive reservation; use only authorized publisher; never retry uncertain POST."
+    },
+    {
+      "brand": "mycar",
+      "stage": "PUBLICATION_RECONCILIATION",
+      "state": "OPEN",
+      "reason": "EXTERNAL_SCHEDULE_UNVERIFIED",
+      "instruction": "Check actual account, receipts, web QA and exclusive reservation; use only authorized publisher; never retry uncertain POST."
+    }
+  ],
   "sourceCount": 95,
   "sourcesWithCandidates": 25,
-  "productionRun": {
-    "url": "https://github.com/willsonballesteros-ui/colombia-al-dia/actions/runs/47426015171",
-    "readyCommit": "5163f5150a0f391cedce31612253695e3e32cc9c",
-    "renderNotBefore": "17:00",
-    "deployNotBefore": "17:30",
-    "preflight": "17:45",
-    "releaseNotBefore": "18:00"
-  },
-  "handoff": {
-    "media": "El productor de cada marca continúa con el ready revisado, reutiliza MP4 aprobado y comprueba FFmpeg, SHA y audios.",
-    "web": "A las 17:30 sincronizar y a las 17:45 contrastar recursos y manifiesto públicos.",
-    "social": "Responsable: cierre oficial a partir de las 18:00. Conciliar cuentas y recibos por plataforma. Ningún POST por preparación.",
-    "cost": "Sin compras; uso o facturación de runners y voz sin liquidar.",
-    "editorialScore": null
-  }
+  "deferred": {}
 }
