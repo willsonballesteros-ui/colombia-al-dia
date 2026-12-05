@@ -13,11 +13,15 @@
     "permalink_pending": true
   },
   "facebook": {
-    "state": "publishing",
+    "state": "published",
     "edition": "ORBIUNO-2026-12-04-1800",
     "account_id": "1516359454884058",
     "sha256": "4e4c0e4a45b97c0b31332db1459f31fa56f3a1a6fdd024e549a9c11a41b0d645",
     "provider": "windsor_facebook",
-    "reconciliation": "Facebook read returned previous edition only; web QA verified, no receipt for this edition."
+    "reconciliation": "Facebook read returned previous edition only; web QA verified, no receipt for this edition.",
+    "id": "1516359454884058_122117044197535309",
+    "video_id": "2053407262012287",
+    "permalink": "https://www.facebook.com/1516359454884058/posts/122117044197535309",
+    "confirmation": "Windsor Facebook API confirmed Reel publication"
   }
 }
