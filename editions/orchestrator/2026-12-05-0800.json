@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-05",
+  "slot": "0800",
+  "observedAt": "2026-12-05T06:11:01.306523-05:00",
+  "attempts": {},
+  "brands": {
+    "orbiuno": {
+      "newsCount": 6,
+      "editorial": "READY",
+      "media": "PENDING",
+      "web": "UNCONFIRMED",
+      "instagram": "NOT_SENT",
+      "facebook": "UNCONFIRMED",
+      "tiktok": "UNCONFIRMED",
+      "reviewedCandidates": 11,
+      "jobId": 145652592701,
+      "reserveCount": 5
+    },
+    "mycar": {
+      "newsCount": 5,
+      "editorial": "READY",
+      "media": "PENDING",
+      "web": "UNCONFIRMED",
+      "instagram": "NOT_SENT",
+      "facebook": "UNCONFIRMED",
+      "tiktok": "UNCONFIRMED",
+      "reviewedCandidates": 10,
+      "jobId": 145652592926,
+      "reserveCount": 5,
+      "readerPortalObservation": {
+        "url": "https://busco-autos.pages.dev/noticias/noticias.js?v=20261119v15",
+        "http": 200,
+        "legacyEditionFilter": true,
+        "linksToEditionPage": false,
+        "repair": "willsonballesteros-ui/mycar-al-dia/portal/busco-autos-noticias.patch",
+        "resume": "El operador de Busco Autos despliega el lector corregido; el verificador existente debe comprobar la página de esta edición y los recursos."
+      }
+    }
+  },
+  "actions": [],
+  "recoveryRequests": [],
+  "sourceCount": 95,
+  "sourcesWithCandidates": 25,
+  "producer": {
+    "workflow": "editorial-production.yml",
+    "runId": 47513096404,
+    "url": "https://github.com/willsonballesteros-ui/colombia-al-dia/actions/runs/47513096404",
+    "readyCommit": "e9d2593dc1e2755bbc0d7122521b22abe3105887",
+    "renderFrom": "07:00",
+    "webFrom": "07:30",
+    "preflight": "07:45",
+    "releaseFrom": "08:00",
+    "timezone": "America/Bogota"
+  },
+  "handoff": {
+    "production": "Dos trabajos del productor confirmado. Conservar la ejecución y sustituir solo si falla una noticia.",
+    "web": "Supervisor editorial-orchestrator.yml. A las 07:45 cotejar el hash del video desplegado, los 20 recursos de ORBIUNO y el feed y portal de MyCar.",
+    "instagram": "Cierre oficial desde 08:00 tras web y conciliación de cuenta, reserva y recibo.",
+    "facebook": "Cierre oficial desde 08:00 tras web, conciliación de página y reserva independiente.",
+    "tiktok": "Cierre oficial desde 08:00 tras web y comprobación de conexión de marca y permisos específicos.",
+    "socialPostsByPreparation": 0,
+    "purchases": 0,
+    "finalCosts": null,
+    "editorialScore": null
+  }
+}
