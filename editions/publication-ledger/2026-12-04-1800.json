@@ -1,0 +1,10 @@
+{
+  "orbiuno": {
+    "state": "publishing",
+    "edition": "ORBIUNO-2026-12-04-1800",
+    "sha256": "4e4c0e4a45b97c0b31332db1459f31fa56f3a1a6fdd024e549a9c11a41b0d645",
+    "provider": "windsor_instagram",
+    "account_id": "17841438062554418",
+    "reservation_reason": "Direct publisher failed before send; web verification run 47475736692; previous queue has no edition entry; cached Instagram read returned no edition marker; live refresh unavailable."
+  }
+}
