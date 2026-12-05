@@ -11,5 +11,13 @@
     "confirmation": "Windsor Instagram API confirmed published video post",
     "confirmation_date_colombia": "2026-12-04",
     "permalink_pending": true
+  },
+  "facebook": {
+    "state": "publishing",
+    "edition": "ORBIUNO-2026-12-04-1800",
+    "account_id": "1516359454884058",
+    "sha256": "4e4c0e4a45b97c0b31332db1459f31fa56f3a1a6fdd024e549a9c11a41b0d645",
+    "provider": "windsor_facebook",
+    "reconciliation": "Facebook read returned previous edition only; web QA verified, no receipt for this edition."
   }
 }
