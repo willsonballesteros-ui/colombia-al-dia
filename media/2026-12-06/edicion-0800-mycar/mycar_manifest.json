@@ -1,0 +1,89 @@
+{
+  "brand": "mycar",
+  "edition": "2026-12-06",
+  "slot": "08:00",
+  "newsCount": 5,
+  "video": "MYCAR_2026-12-06_0800_5_NOTICIAS.mp4",
+  "duration": 51.667234,
+  "sha256": "4c71c21aadbaae98ecee31506dec76b666b8af8dca6c07f110dd2f73658c16ae",
+  "photoCredits": [
+    {
+      "file": "foto-01.jpg",
+      "title": "Brad Keselowski, 2012 Kobalt Tools 400.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Brad_Keselowski,_2012_Kobalt_Tools_400.jpg",
+      "license": "CC BY 2.0",
+      "author": "Brian Neudorff",
+      "context": "Archivo: Dodge Charger de NASCAR en 2012, no el nuevo modelo.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Brad_Keselowski%2C_2012_Kobalt_Tools_400.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-02.jpg",
+      "title": "2024 Ford Explorer Premium EV AWD.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:2024_Ford_Explorer_Premium_EV_AWD.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Calreyn88",
+      "context": "Archivo: Ford Explorer eléctrico, con decoración particular; no es el futuro sustituto.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8f/2024_Ford_Explorer_Premium_EV_AWD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-03.jpg",
+      "title": "2023 Audi A4 B9 Avant Allroad - gear selector (automatic transmission).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:2023_Audi_A4_B9_Avant_Allroad_-_gear_selector_(automatic_transmission).jpg",
+      "license": "CC BY 4.0",
+      "author": "Acgskup",
+      "context": "Archivo: selector automático de Audi A4; los controles dependen del modelo.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/67/2023_Audi_A4_B9_Avant_Allroad_-_gear_selector_%28automatic_transmission%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-04.jpg",
+      "title": "Tesla Semi Pepsi 2023-10-31-13-39-37 DSCF2583 dllu.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Tesla_Semi_Pepsi_2023-10-31-13-39-37_DSCF2583_dllu.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Dllu",
+      "context": "Archivo: Tesla Semi de Pepsi en 2023; no corresponde al pedido de Oakland.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Tesla_Semi_Pepsi_2023-10-31-13-39-37_DSCF2583_dllu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-05.jpg",
+      "title": "Hyundai car assembly line.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyundai_car_assembly_line.jpg",
+      "license": "CC BY 2.5",
+      "author": "User: Anonyme",
+      "context": "Archivo industrial de Hyundai en Ulsan. La comparación se refiere a precios en Estados Unidos.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Hyundai_car_assembly_line.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    }
+  ],
+  "voice": "es-CO-SalomeNeural",
+  "voiceSpeed": 1.25,
+  "sourceUrls": [
+    "https://www.carscoops.com/2336915/2027-dodge-charger-srt-nascar-cup-car/",
+    "https://www.motor1.com/news/817853/ford-explorer-ev-capri-replacement",
+    "https://www.carscoops.com/2331704/how-and-when-to-use-low-gear-automatic-car/",
+    "https://electrek.co/2026/12/05/port-of-oakland-gets-a-new-charging-depot-and-300-tesla-semis-to-go-with-it/",
+    "https://electrek.co/2026/12/04/top-10-ev-price-drops-since-tax-credit-ended-hyundai-ioniq-5-leads-7350-in-savings"
+  ],
+  "imagesCount": 5,
+  "logosCount": 5,
+  "sourceLabelsCount": 5,
+  "audioSegments": 6,
+  "openingSpeech": false,
+  "openingCover": false,
+  "fullNewsAudioFiles": 5,
+  "published": false,
+  "qa": "media_licenses_and_render_verified"
+}

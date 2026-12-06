@@ -5,6 +5,82 @@
   "updated_date": "2026-12-06",
   "editions": [
     {
+      "edition_id": "MYCAR-2026-12-06-0800",
+      "date": "2026-12-06",
+      "slot": "08:00",
+      "title": "Dodge presenta su regreso a NASCAR",
+      "video_url": "https://colombia-al-dia.pages.dev/media/2026-12-06/edicion-0800-mycar/MYCAR_2026-12-06_0800_5_NOTICIAS.mp4",
+      "edition_url": "https://colombia-al-dia.pages.dev/mycar-2026-12-06-0800.html",
+      "instagram_url": null,
+      "items": [
+        {
+          "title": "Dodge presenta su regreso a NASCAR",
+          "summary": "Dodge mostró el Charger SRT con el que regresará a la Copa NASCAR en 2027. Su debut competitivo está previsto para febrero en Daytona, después de quince años fuera de la categoría.",
+          "source": "Carscoops",
+          "source_url": "https://www.carscoops.com/2336915/2027-dodge-charger-srt-nascar-cup-car/",
+          "image_file_title": "Brad Keselowski, 2012 Kobalt Tools 400.jpg",
+          "photo_credit": "Brian Neudorff",
+          "photo_license": "CC BY 2.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Brad_Keselowski,_2012_Kobalt_Tools_400.jpg",
+          "photo_context": "Archivo: Dodge Charger de NASCAR en 2012, no el nuevo modelo.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-06/edicion-0800-mycar/mycar-noticia-01.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-06/edicion-0800-mycar/foto-mycar-01.jpg"
+        },
+        {
+          "title": "Ford prepara cambios en su gama europea",
+          "summary": "Ford terminará la fabricación de vehículos en Colonia en 2028. Según Motor1, un nuevo SUV podría ocupar el espacio de los Explorer y Capri eléctricos europeos.",
+          "source": "Motor1",
+          "source_url": "https://www.motor1.com/news/817853/ford-explorer-ev-capri-replacement",
+          "image_file_title": "2024 Ford Explorer Premium EV AWD.jpg",
+          "photo_credit": "Calreyn88",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:2024_Ford_Explorer_Premium_EV_AWD.jpg",
+          "photo_context": "Archivo: Ford Explorer eléctrico, con decoración particular; no es el futuro sustituto.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-06/edicion-0800-mycar/mycar-noticia-02.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-06/edicion-0800-mycar/foto-mycar-02.jpg"
+        },
+        {
+          "title": "Cuándo usar una marcha baja en un automático",
+          "summary": "En descensos prolongados, una relación baja puede ayudar a controlar la velocidad mediante el freno motor y reducir el esfuerzo de los frenos de servicio.",
+          "source": "Carscoops",
+          "source_url": "https://www.carscoops.com/2331704/how-and-when-to-use-low-gear-automatic-car/",
+          "image_file_title": "2023 Audi A4 B9 Avant Allroad - gear selector (automatic transmission).jpg",
+          "photo_credit": "Acgskup",
+          "photo_license": "CC BY 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:2023_Audi_A4_B9_Avant_Allroad_-_gear_selector_(automatic_transmission).jpg",
+          "photo_context": "Archivo: selector automático de Audi A4; los controles dependen del modelo.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-06/edicion-0800-mycar/mycar-noticia-03.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-06/edicion-0800-mycar/foto-mycar-03.jpg"
+        },
+        {
+          "title": "Oakland amplía su red para camiones eléctricos",
+          "summary": "WattEV inauguró un centro de carga para camiones pesados en el puerto de Oakland. Durante la apertura se informó de un pedido de trescientos Tesla Semi.",
+          "source": "Electrek",
+          "source_url": "https://electrek.co/2026/12/05/port-of-oakland-gets-a-new-charging-depot-and-300-tesla-semis-to-go-with-it/",
+          "image_file_title": "Tesla Semi Pepsi 2023-10-31-13-39-37 DSCF2583 dllu.jpg",
+          "photo_credit": "Dllu",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Tesla_Semi_Pepsi_2023-10-31-13-39-37_DSCF2583_dllu.jpg",
+          "photo_context": "Archivo: Tesla Semi de Pepsi en 2023; no corresponde al pedido de Oakland.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-06/edicion-0800-mycar/mycar-noticia-04.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-06/edicion-0800-mycar/foto-mycar-04.jpg"
+        },
+        {
+          "title": "El precio base del Hyundai Ioniq 5 baja en Estados Unidos",
+          "summary": "El precio base anunciado para el Hyundai Ioniq cinco en Estados Unidos bajó siete mil trescientos cincuenta dólares en la comparación que publicó Electrek. El análisis enfrenta la versión de acceso de septiembre de dos mil veinticinco con su equivalente actual.",
+          "source": "Electrek",
+          "source_url": "https://electrek.co/2026/12/04/top-10-ev-price-drops-since-tax-credit-ended-hyundai-ioniq-5-leads-7350-in-savings",
+          "image_file_title": "Hyundai car assembly line.jpg",
+          "photo_credit": "User: Anonyme",
+          "photo_license": "CC BY 2.5",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Hyundai_car_assembly_line.jpg",
+          "photo_context": "Archivo industrial de Hyundai en Ulsan. La comparación se refiere a precios en Estados Unidos.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-06/edicion-0800-mycar/mycar-noticia-05.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-06/edicion-0800-mycar/foto-mycar-05.jpg"
+        }
+      ]
+    },
+    {
       "edition_id": "MYCAR-2026-12-05-0800",
       "date": "2026-12-05",
       "slot": "08:00",
