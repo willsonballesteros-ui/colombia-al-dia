@@ -1,0 +1,184 @@
+{
+  "brand": "MYCAR",
+  "editionDate": "2026-12-06",
+  "editionSlot": "08:00",
+  "status": "PARTIAL_REVIEW_NOT_READY",
+  "sourceCoverage": {
+    "attempted": 95,
+    "withCandidates": 23
+  },
+  "candidatePath": "editions/research/2026-12-06-0800-candidates.json",
+  "recoveredReserves": [
+    {
+      "photoCommonsTitle": "Hyundai car assembly line.jpg",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Hyundai_car_assembly_line.jpg",
+      "photoOriginalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Hyundai_car_assembly_line.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "photoAuthor": "User: Anonyme",
+      "photoLicense": "CC BY 2.5",
+      "title": "El precio base del Hyundai Ioniq 5 baja en Estados Unidos",
+      "source": "Electrek",
+      "publishedAt": "2026-12-04",
+      "category": "Precios internacionales",
+      "url": "https://electrek.co/2026/12/04/top-10-ev-price-drops-since-tax-credit-ended-hyundai-ioniq-5-leads-7350-in-savings",
+      "originalArticleSourceUrls": [
+        "https://electrek.co/2026/12/04/top-10-ev-price-drops-since-tax-credit-ended-hyundai-ioniq-5-leads-7350-in-savings"
+      ],
+      "originalArticleByline": "Redacción MYCAR",
+      "originalArticleReviewed": true,
+      "photoMatchReviewed": true,
+      "photoRightsVerified": true,
+      "logoVerified": true,
+      "photoCaption": "Archivo industrial de Hyundai en Ulsan. La comparación se refiere a precios en Estados Unidos.",
+      "spoken": "El precio base anunciado para el Hyundai Ioniq cinco en Estados Unidos bajó siete mil trescientos cincuenta dólares en la comparación que publicó Electrek. El análisis enfrenta la versión de acceso de septiembre de dos mil veinticinco con su equivalente actual.",
+      "summary": "El precio base anunciado para el Hyundai Ioniq cinco en Estados Unidos bajó siete mil trescientos cincuenta dólares en la comparación que publicó Electrek. El análisis enfrenta la versión de acceso de septiembre de dos mil veinticinco con su equivalente actual.",
+      "originalArticleTextEs": "El precio base anunciado para el Hyundai Ioniq cinco en Estados Unidos bajó siete mil trescientos cincuenta dólares en la comparación que publicó Electrek. El análisis enfrenta la versión de acceso de septiembre de dos mil veinticinco con su equivalente actual.\n\nEl estudio de Rerev recogido por el medio incluye cincuenta y un modelos eléctricos. En el caso del Hyundai de tracción trasera y batería de autonomía estándar, el precio pasó de cuarenta y dos mil seiscientos a treinta y cinco mil doscientos cincuenta dólares. El cambio equivale aproximadamente al diecisiete por ciento. La comparación parte del precio de lista de las versiones y excluye el transporte hasta el concesionario y los impuestos. Es una referencia para el mercado estadounidense; el valor que un comprador pague por un vehículo concreto dependerá de la versión y de las condiciones de la operación.",
+      "assetSha256": {
+        "photo": "99d01a0e935ae50aafa213c21aa13482f291be23b6cfc7623c3cdbeda4ef00fd",
+        "logo": "1899ff67a80be50939cee45075da270de934a78570a834c1702a0e7943f75b16"
+      },
+      "priorPhotoApproval": "editions/research/mycar-2026-12-04-0800-ready.json",
+      "order": 6,
+      "reserveForCategories": [
+        "Precios internacionales"
+      ],
+      "priorApprovalPath": "editions/research/mycar-2026-12-05-0800-ready.json",
+      "articleReopened": true,
+      "assetRevalidationPending": true,
+      "publicationAuthorized": false
+    },
+    {
+      "order": 7,
+      "title": "Euro 7 incorpora requisitos de durabilidad de baterías",
+      "category": "Regulación",
+      "source": "InsideEVs",
+      "publishedAt": "2026-11-30",
+      "url": "https://insideevs.com/news/817194/euro-7-standard-electric-vehicles/",
+      "photoCommonsTitle": "ChargingStation-ElectricCars-Portugal.jpg",
+      "photoCaption": "Estación de carga en Portugal de archivo.",
+      "photoMatchReviewed": true,
+      "summary": "La norma Euro 7 incorpora requisitos de conservación de capacidad de las baterías para nuevos tipos de vehículos en Europa.",
+      "spoken": "La norma Euro 7 incorpora requisitos de conservación de capacidad de las baterías para nuevos tipos de vehículos en Europa.",
+      "originalArticleReviewed": true,
+      "originalArticleTextEs": "InsideEVs explicó que la norma Euro 7 comenzó a aplicarse a los nuevos tipos de turismos y furgonetas ligeras homologados en la Unión Europea el 29 de noviembre. Para los turismos eléctricos e híbridos enchufables establece umbrales de energía útil de la batería del 80% durante cinco años o 100.000 kilómetros y del 72% durante ocho años o 160.000 kilómetros, lo que ocurra primero.\n\nTambién contempla acceso del conductor a información sobre la capacidad disponible de la batería. Esto puede facilitar la comparación de vehículos usados. Las condiciones y plazos difieren para otros tipos de vehículos y para unidades ya homologadas. La medida europea no modifica directamente la reglamentación colombiana.",
+      "originalArticleSourceUrls": [
+        "https://insideevs.com/news/817194/euro-7-standard-electric-vehicles/"
+      ],
+      "photoRightsVerified": true,
+      "photoLicense": "CC BY-SA 4.0",
+      "photoAuthor": "Bextrel",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:ChargingStation-ElectricCars-Portugal.jpg",
+      "photoOriginalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/75/ChargingStation-ElectricCars-Portugal.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "logoVerified": true,
+      "assetSha256": {
+        "photo": "422a88785da901c22b2cbe16114f3bd5924c64ce8433b48a640753e34d56df37",
+        "logo": "3e0e16a76d5508ad5f4da0a73a9acfcf4b2497157c9aa63fb207085c3a5c32a3"
+      },
+      "verifiedPageTitle": "Europe’s New Emissions Rule Has Something To Say About EV Batteries",
+      "originalArticleByline": "Redacción MyCar",
+      "reserveForCategories": [
+        "Regulación"
+      ],
+      "priorApprovalPath": "editions/research/mycar-2026-12-05-0800-ready.json",
+      "articleReopened": true,
+      "assetRevalidationPending": true,
+      "publicationAuthorized": false
+    },
+    {
+      "photoCommonsTitle": "Electrify America DC fast charging station hub.jpg",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Electrify_America_DC_fast_charging_station_hub.jpg",
+      "photoLicense": "CC BY-SA 4.0",
+      "photoOriginalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/93/Electrify_America_DC_fast_charging_station_hub.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "photoAuthor": "Oleg Yunakov",
+      "title": "Electrify America ofrece un reintegro en una sesión de carga",
+      "category": "Servicios",
+      "source": "Electrek",
+      "publishedAt": "2026-12-03",
+      "url": "https://electrek.co/2026/12/03/capital-one-is-offering-25-back-on-an-electrify-america-charge",
+      "originalArticleSourceUrls": [
+        "https://electrek.co/2026/12/03/capital-one-is-offering-25-back-on-an-electrify-america-charge"
+      ],
+      "originalArticleByline": "Redacción MyCar",
+      "originalArticleReviewed": true,
+      "photoMatchReviewed": true,
+      "photoRightsVerified": true,
+      "logoVerified": true,
+      "photoCaption": "Archivo. Estación de la red Electrify America.",
+      "spoken": "Una promoción de Electrify America y Capital One en Estados Unidos ofrece a usuarios elegibles un reintegro del veinticinco por ciento en una sesión de carga. El beneficio exige activar la oferta y pagar con la tarjeta vinculada.",
+      "summary": "Una promoción de Electrify America y Capital One en Estados Unidos ofrece a usuarios elegibles un reintegro del veinticinco por ciento en una sesión de carga. El beneficio exige activar la oferta y pagar con la tarjeta vinculada.",
+      "originalArticleTextEs": "Una promoción de Electrify America y Capital One en Estados Unidos ofrece a usuarios elegibles un reintegro del veinticinco por ciento en una sesión de carga. El beneficio exige activar la oferta y pagar con la tarjeta vinculada.\n\nElectrek explica que la promoción se dirige a clientes que no hayan pagado una carga en esa red con una tarjeta Capital One durante los ciento ochenta días anteriores a la activación. El abono se aplica al estado de cuenta. En una sesión elegible de treinta dólares, por ejemplo, el reintegro sería de siete dólares con cincuenta centavos. La oferta anunciada vence el veintiocho de febrero de dos mil veintisiete. Las cuotas de membresía, los cargos por permanecer en el punto después de cargar y los depósitos en la aplicación quedan fuera.",
+      "assetSha256": {
+        "photo": "de82d3b5962f8f2ed1c7c9342b47dc6746fba088df8020552257b423b4756398",
+        "logo": "1899ff67a80be50939cee45075da270de934a78570a834c1702a0e7943f75b16"
+      },
+      "order": 8,
+      "reserveForCategories": [
+        "Servicios"
+      ],
+      "priorApprovalPath": "editions/research/mycar-2026-12-05-0800-ready.json",
+      "articleReopened": true,
+      "assetRevalidationPending": true,
+      "publicationAuthorized": false
+    }
+  ],
+  "drafts": [
+    {
+      "title": "Dodge presenta su regreso a NASCAR",
+      "url": "https://www.carscoops.com/2336915/2027-dodge-charger-srt-nascar-cup-car/",
+      "publishedAt": "2026-12-04",
+      "source": "Carscoops",
+      "summary": "Dodge mostró el Charger SRT que competirá en la Copa NASCAR en 2027. Su debut competitivo está previsto para febrero en Daytona, después de quince años de ausencia.",
+      "originalArticleTextEs": "La presentación se realizó en Pensacola, Florida, durante el Snowball Derby, con AJ Allmendinger al volante. La marca se incorpora a Chevrolet, Ford y Toyota en la categoría. El vehículo de competición fue desarrollado en ocho meses, según la compañía. La carrocería incorpora elementos visuales del Charger de producción, aunque se trata de un auto construido para las reglas de la serie.",
+      "originalArticleReviewed": true,
+      "photoRightsVerified": false,
+      "logoVerified": false,
+      "publicationAuthorized": false
+    },
+    {
+      "title": "Ford prepara una nueva etapa para sus SUV europeos",
+      "url": "https://www.motor1.com/news/817853/ford-explorer-ev-capri-replacement",
+      "publishedAt": "2026-12-04",
+      "source": "Motor1",
+      "summary": "Ford terminará la fabricación de vehículos en Colonia en 2028. Motor1 informa que una nueva propuesta de la familia Bronco podría ocupar el espacio de los Explorer y Capri eléctricos.",
+      "originalArticleTextEs": "La planta alemana seguirá albergando actividades de desarrollo, administración y producción de componentes. Ford anunció anteriormente un SUV compacto de la familia Bronco con distintas alternativas de propulsión, cuya fabricación está prevista en Valencia, España. El calendario del reemplazo y su configuración definitiva todavía no se han confirmado en detalle.",
+      "originalArticleReviewed": true,
+      "photoRightsVerified": false,
+      "logoVerified": false,
+      "publicationAuthorized": false
+    },
+    {
+      "title": "Cuándo usar una marcha baja en un automático",
+      "url": "https://www.carscoops.com/2331704/how-and-when-to-use-low-gear-automatic-car/",
+      "publishedAt": "2026-12-05",
+      "source": "Carscoops",
+      "summary": "En descensos prolongados, una relación baja puede ayudar a controlar la velocidad mediante el freno motor y reducir la exigencia sobre los frenos de servicio.",
+      "originalArticleTextEs": "La posición D es apropiada para la conducción normal. En pendientes pronunciadas, algunos automáticos permiten seleccionar una relación inferior mediante la palanca o el modo manual. Esta función también puede resultar útil en ascensos con carga y al circular despacio por terreno irregular. Debe utilizarse según el manual del fabricante y sin exceder los límites del motor.",
+      "originalArticleReviewed": true,
+      "photoRightsVerified": false,
+      "logoVerified": false,
+      "publicationAuthorized": false
+    },
+    {
+      "title": "Oakland amplía infraestructura para camiones eléctricos",
+      "url": "https://electrek.co/2026/12/05/port-of-oakland-gets-a-new-charging-depot-and-300-tesla-semis-to-go-with-it/",
+      "publishedAt": "2026-12-05",
+      "source": "Electrek",
+      "summary": "WattEV inauguró un centro de carga para camiones pesados en el puerto de Oakland. Durante la apertura se informó de un pedido de trescientos Tesla Semi.",
+      "originalArticleTextEs": "El proyecto forma parte de una estrategia de electrificación del transporte de mercancías en California. La infraestructura busca facilitar los desplazamientos de camiones entre la bahía de San Francisco y otros corredores logísticos del estado. El puerto se prepara para celebrar su centenario en 2027. El anuncio de los vehículos no significa que ya hayan sido entregados.",
+      "originalArticleReviewed": true,
+      "photoRightsVerified": false,
+      "logoVerified": false,
+      "publicationAuthorized": false
+    }
+  ],
+  "rejected": [
+    {
+      "url": "https://www.carscoops.com/2336471/honda-accord-value-lx-hybrid",
+      "reason": "Mismo evento Honda Accord LX del 4 dic PM"
+    },
+    {
+      "url": "https://insideevs.com/news/817826/electric-sedans-group-range-test",
+      "reason": "Publicado 4 dic PM"
+    }
+  ],
+  "next": "Continuar selección, contraste de originales, comprobación de derechos y logo, deduplicación completa, completar principales y reservas, promover ready solo al superar QA."
+}
