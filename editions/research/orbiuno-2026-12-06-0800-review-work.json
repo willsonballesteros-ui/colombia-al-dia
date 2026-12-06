@@ -110,5 +110,46 @@
       "reason": "Original no accesible mediante consulta web; sustituir, no aprobar RSS"
     }
   ],
-  "next": "Continuar selección, contraste de originales, comprobación de derechos y logo, deduplicación completa, completar principales y reservas, promover ready solo al superar QA."
+  "next": "Continuar selección, contraste de originales, comprobación de derechos y logo, deduplicación completa, completar principales y reservas, promover ready solo al superar QA.",
+  "additionalCandidates": [
+    {
+      "url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
+      "title": "Voluntarios rastrearon Artemis II",
+      "date": "2026-12-04",
+      "photoRightsVerified": false,
+      "editorialApproved": false
+    },
+    {
+      "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
+      "title": "NASA e Italia informarán sobre planes de base lunar",
+      "date": "2026-12-04",
+      "photoRightsVerified": false,
+      "editorialApproved": false
+    },
+    {
+      "url": "https://colombia.un.org/es/327147-mensaje-del-secretario-general-con-motivo-del-d%C3%ADa-internacional-del-voluntariado-para-el",
+      "title": "ONU destaca el voluntariado",
+      "date": "2026-12-05",
+      "photoRightsVerified": false,
+      "editorialApproved": false
+    },
+    {
+      "url": "https://www.officialcharts.com/chart-news/new-music-friday-slayyyter-sienna-spiro-don-toliver-self-esteem-freya-skye-and-more/",
+      "title": "Estrenos musicales de diciembre",
+      "date": "2026-12-04",
+      "photoRightsVerified": false,
+      "editorialApproved": false
+    },
+    {
+      "url": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/planes-en-bogota-sendero-de-monserrate-este-domingo-6-diciembre-2026",
+      "title": "Sendero de Monserrate este domingo",
+      "date": "2026-12-06",
+      "photoRightsVerified": false,
+      "editorialApproved": false
+    }
+  ],
+  "reopenedReserveUrls": [
+    "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/actividades-gratis-navidad-es-cultura-2026-bogota-7-al-23-de-diciembre",
+    "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-bogota-retrospectiva-cinematografica-pedro-almodovar-cinemateca"
+  ]
 }
