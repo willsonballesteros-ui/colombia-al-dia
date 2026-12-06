@@ -1,0 +1,114 @@
+{
+  "brand": "ORBIUNO",
+  "editionDate": "2026-12-06",
+  "editionSlot": "08:00",
+  "status": "PARTIAL_REVIEW_NOT_READY",
+  "sourceCoverage": {
+    "attempted": 95,
+    "withCandidates": 23
+  },
+  "candidatePath": "editions/research/2026-12-06-0800-candidates.json",
+  "recoveredReserves": [
+    {
+      "title": "Bogotá habilitará 91 kilómetros de ciclovía nocturna",
+      "category": "Deportes",
+      "source": "Alcaldía de Bogotá",
+      "url": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/actividades-gratis-navidad-es-cultura-2026-bogota-7-al-23-de-diciembre",
+      "publishedAt": "2026-12-01",
+      "photoCommonsTitle": "Bogotà - skyline.jpg",
+      "photoCaption": "Panorámica de Bogotá de archivo. La imagen identifica la ciudad sede de la ciclovía.",
+      "spoken": "El jueves diez de diciembre Bogotá abrirá noventa y un kilómetros de vías para su ciclovía nocturna. La jornada irá desde las seis de la tarde hasta las once y cincuenta y nueve de la noche. Podrán participar personas en bicicleta, en patines y a pie.",
+      "summary": "El jueves diez de diciembre Bogotá abrirá noventa y un kilómetros de vías para su ciclovía nocturna. La jornada irá desde las seis de la tarde hasta las once y cincuenta y nueve de la noche. Podrán participar personas en bicicleta, en patines y a pie.",
+      "originalArticleTextEs": "El jueves diez de diciembre Bogotá abrirá noventa y un kilómetros de vías para su ciclovía nocturna. La jornada irá desde las seis de la tarde hasta las once y cincuenta y nueve de la noche. Podrán participar personas en bicicleta, en patines y a pie.\n\nLa actividad se llama Una luz en Navidad y forma parte de la programación que el Distrito presentó para diciembre. Los tramos se distribuirán por distintos puntos de la capital y contarán con estaciones recreativas llamadas Guardianes de la Navidad. La agenda también incluye ciclopaseos especiales. Quienes planeen salir en grupo podrán elegir entre hacer el recorrido a su ritmo o consultar esas actividades organizadas. La extensión anunciada suma los tramos habilitados en la ciudad; no corresponde al recorrido obligatorio de una sola salida.",
+      "photoMatchReviewed": true,
+      "originalArticleReviewed": true,
+      "originalArticleSourceUrls": [
+        "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/actividades-gratis-navidad-es-cultura-2026-bogota-7-al-23-de-diciembre"
+      ],
+      "photoRightsVerified": true,
+      "photoLicense": "CC BY-SA 4.0",
+      "photoAuthor": "AlMo18",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Bogot%C3%A0_-_skyline.jpg",
+      "photoOriginalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/Bogot%C3%A0_-_skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "logoVerified": true,
+      "assetSha256": {
+        "photo": "fc24d35fb216ed15f61b5172afcc7945cd4e716be54c5e0a8ff3d8a95fd42e1b",
+        "logo": "a3ba23a114d80dadb73122e3efe1c52112952ba77a4f311a92e7e339e159d3bd"
+      },
+      "verifiedPageTitle": "Más de 800 actividades gratuitas harán de la Navidad 2026 una gran celebración cultural en Bogotá",
+      "originalArticleByline": "Redacción ORBIUNO",
+      "order": 8,
+      "reserveForCategories": [
+        "Deportes"
+      ],
+      "priorApprovalPath": "editions/research/orbiuno-2026-12-05-0800-ready.json",
+      "articleReopened": true,
+      "assetRevalidationPending": true,
+      "publicationAuthorized": false
+    },
+    {
+      "title": "Bogotá dedica una retrospectiva a Pedro Almodóvar",
+      "category": "Cine",
+      "source": "Portal Bogotá",
+      "publishedAt": "2026-12-01",
+      "photoCaption": "Archivo ilustrativo de una sala de cine. La fotografía no muestra la Cinemateca de Bogotá.",
+      "url": "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-bogota-retrospectiva-cinematografica-pedro-almodovar-cinemateca",
+      "originalArticleSourceUrls": [
+        "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-bogota-retrospectiva-cinematografica-pedro-almodovar-cinemateca"
+      ],
+      "originalArticleByline": "Portal Bogotá",
+      "photoMatchReviewed": true,
+      "photoRightsVerified": true,
+      "originalArticleReviewed": true,
+      "logoVerified": true,
+      "assetSha256": {
+        "photo": "d8e977c51f6472eb71bb1e376e9a0ff81e04e9fbf97e93ea51338c3b02dd25c2",
+        "logo": "a3ba23a114d80dadb73122e3efe1c52112952ba77a4f311a92e7e339e159d3bd"
+      },
+      "photoCommonsTitle": "Movie Theater.jpg",
+      "photoAuthor": "LlDayo",
+      "photoLicense": "CC BY-SA 4.0",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Movie_Theater.jpg",
+      "photoOriginalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Movie_Theater.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "spoken": "La Cinemateca de Bogotá dedicará parte de su programación de diciembre al director español Pedro Almodóvar. La retrospectiva irá del nueve al veintitrés y propone mirar cómo han cambiado sus personajes, sus diálogos y la puesta en escena a lo largo de cuatro décadas.",
+      "summary": "La Cinemateca de Bogotá dedicará parte de su programación de diciembre al director español Pedro Almodóvar. La retrospectiva irá del nueve al veintitrés y propone mirar cómo han cambiado sus personajes, sus diálogos y la puesta en escena a lo largo de cuatro décadas.",
+      "originalArticleTextEs": "La Cinemateca de Bogotá dedicará parte de su programación de diciembre al director español Pedro Almodóvar. La retrospectiva irá del nueve al veintitrés y propone mirar cómo han cambiado sus personajes, sus diálogos y la puesta en escena a lo largo de cuatro décadas.\n\nEl Instituto Distrital de las Artes sitúa el comienzo de su trabajo en la España que salía de la dictadura a finales de los años setenta. Desde entonces, sus películas han seguido a personajes femeninos de temperamentos muy distintos en medio de crisis familiares y personales. El recorrido que presenta la Cinemateca permite comparar etapas de esa obra y reconocer cómo el director combina el humor con el melodrama. La página del Distrito reúne el contexto de la muestra y la información para consultar las funciones.",
+      "order": 10,
+      "reserveForCategories": [
+        "Cine"
+      ],
+      "priorApprovalPath": "editions/research/orbiuno-2026-12-05-0800-ready.json",
+      "articleReopened": true,
+      "assetRevalidationPending": true,
+      "publicationAuthorized": false
+    }
+  ],
+  "drafts": [],
+  "rejected": [
+    {
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind",
+      "reason": "Original no accesible mediante consulta web; sustituir, no aprobar RSS"
+    },
+    {
+      "url": "https://www.eltiempo.com/colombia/barranquilla/arranca-construccion-de-la-nueva-subestacion-de-santa-lucia-prometen-mejorar-el-servicio-electrico-para-mas-de-15-000-familias-del-sur-del-atlantico-3607302",
+      "reason": "Original no accesible mediante consulta web; sustituir, no aprobar RSS"
+    },
+    {
+      "url": "https://variety.com/2026/film/festivals/girl-unknown-top-prize-jogja-netpac-asian-film-festival-1236967012",
+      "reason": "Original no accesible mediante consulta web; sustituir, no aprobar RSS"
+    },
+    {
+      "url": "https://www.eltiempo.com/deportes/futbol-colombiano/atletico-nacional-podria-ser-finalista-de-la-liga-este-domingo-si-le-gana-el-clasico-al-medellin-cuentas-hora-y-tv-3607370",
+      "reason": "Original no accesible mediante consulta web; sustituir, no aprobar RSS"
+    },
+    {
+      "url": "https://variety.com/2026/film/global/joy-gharoro-akpojotor-on-landing-12-bifa-nominations-1236965839/",
+      "reason": "Original no accesible mediante consulta web; sustituir, no aprobar RSS"
+    },
+    {
+      "url": "https://variety.com/2026/film/news/ranveer-singh-dhurandhar-duology-marathon-rerelease-1236966492/",
+      "reason": "Original no accesible mediante consulta web; sustituir, no aprobar RSS"
+    }
+  ],
+  "next": "Continuar selección, contraste de originales, comprobación de derechos y logo, deduplicación completa, completar principales y reservas, promover ready solo al superar QA."
+}
