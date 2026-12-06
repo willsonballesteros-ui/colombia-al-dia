@@ -83,7 +83,70 @@
       "publicationAuthorized": false
     }
   ],
-  "drafts": [],
+  "drafts": [
+    {
+      "photoCommonsTitle": "FullMoon2010.jpg",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:FullMoon2010.jpg",
+      "photoOriginalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/FullMoon2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "photoAuthor": "Gregory H. Revera",
+      "photoLicense": "CC BY-SA 3.0",
+      "assetSha256": {
+        "photo": "f7e6a033c5e641a52634d3c703b2c3c8ef6fea80f25ca73988a8031012423fb2",
+        "logo": "07b8c54e54d4cdf149bde62f7a2b58cfad261df17a7441ec01c919bb455de3bc"
+      },
+      "title": "NASA e Italia presentarán avances de la futura base lunar",
+      "category": "Ciencia",
+      "source": "NASA",
+      "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
+      "publishedAt": "2026-12-04",
+      "photoCaption": "Archivo. Fotografía de la Luna llena; no representa infraestructura instalada.",
+      "summary": "La NASA anunció que participará el ocho de diciembre en una jornada espacial organizada por la embajada de Italia en Washington, donde presentará avances de los planes de una presencia humana prolongada en la Luna.",
+      "originalArticleTextEs": "La NASA anunció para el ocho de diciembre una participación en el Día Espacial Italiano en Washington. La delegación estadounidense estará encabezada por Jared Isaacman, administrador de la agencia, y abordará el progreso de sus planes de infraestructura lunar con socios de otros países y empresas.\n\nEl encuentro será presencial y la agencia no anunció una transmisión pública. La iniciativa Moon Base busca facilitar actividades científicas y comerciales de larga duración en la superficie lunar. La NASA considera que la colaboración internacional será necesaria para establecer una presencia sostenible y preparar futuras expediciones humanas hacia otros destinos, entre ellos Marte. El anuncio del encuentro no significa que exista ya una base operativa en la Luna.",
+      "spoken": "La NASA anunció que participará el ocho de diciembre en una jornada espacial organizada por la embajada de Italia en Washington, donde presentará avances de los planes de una presencia humana prolongada en la Luna.",
+      "originalArticleSourceUrls": [
+        "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/"
+      ],
+      "originalArticleByline": "Redacción ORBIUNO",
+      "originalArticleReviewed": true,
+      "photoMatchReviewed": true,
+      "photoRightsVerified": true,
+      "logoVerified": true,
+      "priorPhotoApproval": "editions/research/orbiuno-2026-12-04-0800-ready.json",
+      "assetRevalidationPending": true,
+      "publicationAuthorized": false
+    },
+    {
+      "photoCommonsTitle": "Microphone (Shure SM58) (4900485245).jpg",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Microphone_(Shure_SM58)_(4900485245).jpg",
+      "photoOriginalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Microphone_%28Shure_SM58%29_%284900485245%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "photoAuthor": "Marcel Grieder from Switzerland",
+      "photoLicense": "CC BY 2.0",
+      "assetSha256": {
+        "photo": "16dac057a3a8d782cc58ec5e2cc5722bcf00dc86d16de94d13e7b8c6b5c8cf39",
+        "logo": "27b73b1566ad16e9ceb12ed4a1c1de11daadbdf4ba09e94166115c449ca562e5"
+      },
+      "title": "Sienna Spiro estrena una versión de un clásico para Marvel",
+      "category": "Entretenimiento",
+      "source": "Official Charts",
+      "url": "https://www.officialcharts.com/chart-news/new-music-friday-slayyyter-sienna-spiro-don-toliver-self-esteem-freya-skye-and-more/",
+      "publishedAt": "2026-12-04",
+      "photoCaption": "Archivo ilustrativo de un micrófono. No corresponde a la sesión de grabación.",
+      "summary": "La cantante británica Sienna Spiro presentó su versión de The End of the World, un clásico de Skeeter Davis que grabó para la película Avengers: Doomsday.",
+      "originalArticleTextEs": "La cantante británica Sienna Spiro presentó su versión de The End of the World, canción conocida por la interpretación de Skeeter Davis. Según Official Charts, el nuevo registro se realizó para Avengers: Doomsday y forma parte de los estrenos musicales del viernes cuatro de diciembre.\n\nLa publicación incluye otros lanzamientos de la semana, como Crushed de Freya Skye y una nueva canción de la artista londinense Debbie. También registra propuestas de temporada de Appleton y Alexander Stewart, además de novedades de pop electrónico de Erasure. La aparición de una canción en esta lista de estrenos no significa que haya alcanzado una posición determinada en el listado británico de ventas o reproducciones. La nota plantea precisamente la posibilidad de que Spiro sume otro éxito en las listas.",
+      "spoken": "La cantante británica Sienna Spiro presentó su versión de The End of the World, un clásico de Skeeter Davis que grabó para la película Avengers: Doomsday.",
+      "originalArticleSourceUrls": [
+        "https://www.officialcharts.com/chart-news/new-music-friday-slayyyter-sienna-spiro-don-toliver-self-esteem-freya-skye-and-more/"
+      ],
+      "originalArticleByline": "Redacción ORBIUNO",
+      "originalArticleReviewed": true,
+      "photoMatchReviewed": true,
+      "photoRightsVerified": true,
+      "logoVerified": true,
+      "priorPhotoApproval": "editions/research/orbiuno-2026-12-04-0800-ready.json",
+      "assetRevalidationPending": true,
+      "publicationAuthorized": false
+    }
+  ],
   "rejected": [
     {
       "url": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind",
@@ -108,6 +171,10 @@
     {
       "url": "https://variety.com/2026/film/news/ranveer-singh-dhurandhar-duology-marathon-rerelease-1236966492/",
       "reason": "Original no accesible mediante consulta web; sustituir, no aprobar RSS"
+    },
+    {
+      "url": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/planes-en-bogota-sendero-de-monserrate-este-domingo-6-diciembre-2026",
+      "reason": "Agenda de la mañana vencida o próxima a cerrar; no usar como invitación de la tarde."
     }
   ],
   "next": "Continuar selección, contraste de originales, comprobación de derechos y logo, deduplicación completa, completar principales y reservas, promover ready solo al superar QA.",
@@ -151,5 +218,21 @@
   "reopenedReserveUrls": [
     "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/actividades-gratis-navidad-es-cultura-2026-bogota-7-al-23-de-diciembre",
     "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-bogota-retrospectiva-cinematografica-pedro-almodovar-cinemateca"
+  ],
+  "verifiedTextOnly": [
+    {
+      "title": "Voluntarios rastrearon Artemis II",
+      "url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
+      "publishedAt": "2026-12-04",
+      "fact": "NASA analizó datos de seguimiento voluntario de Orion más allá de la órbita terrestre baja; resultados pueden servir para Artemis IV.",
+      "pending": "Validar fotografía específica y URL de archivo."
+    },
+    {
+      "title": "ONU destaca contribución del voluntariado",
+      "url": "https://colombia.un.org/es/327147-mensaje-del-secretario-general-con-motivo-del-d%C3%ADa-internacional-del-voluntariado-para-el",
+      "publishedAt": "2026-12-05",
+      "fact": "Mensaje del secretario general con motivo de la jornada internacional; programa de voluntarios activo en más de 170 países.",
+      "pending": "Foto y logo con derechos y contexto."
+    }
   ]
 }
