@@ -1,0 +1,90 @@
+{
+  "brand": "mycar",
+  "edition": "2026-12-06",
+  "slot": "18:00",
+  "newsCount": 5,
+  "video": "MYCAR_2026-12-06_1800_5_NOTICIAS.mp4",
+  "duration": 55.817234,
+  "sha256": "4a1129f3cc6b31105a8c62e4d5e497746d8fb5724dc96905e2fecec4f7437b00",
+  "photoCredits": [
+    {
+      "file": "foto-01.jpg",
+      "title": "2024 Tesla Model 3.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:2024_Tesla_Model_3.jpg",
+      "license": "CC BY 4.0",
+      "author": "Lcaa9",
+      "context": "Archivo: Model 3 de 2024 fotografiado en Estados Unidos; no es una unidad del inventario colombiano.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5f/2024_Tesla_Model_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-02.jpg",
+      "title": "Nissan SKYLINE NISMO (5BA-RV37) front.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Nissan_SKYLINE_NISMO_(5BA-RV37)_front.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "context": "Archivo: Nissan Skyline Nismo de 2023, generación anterior; no es el prototipo nuevo.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/15/Nissan_SKYLINE_NISMO_%285BA-RV37%29_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-03.jpg",
+      "title": "Bentley Continental GTC Azure, Auto 2025, Zurich (20251029-P1073708).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bentley_Continental_GTC_Azure,_Auto_2025,_Zurich_(20251029-P1073708).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Matti Blume",
+      "context": "Archivo: Continental GTC Azure presentado en Zúrich en 2025; no pertenece a la colección Barcelona.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/11/Bentley_Continental_GTC_Azure%2C_Auto_2025%2C_Zurich_%2820251029-P1073708%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-04.jpg",
+      "title": "Subaru BRZ ts (2024) (53624216868).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Subaru_BRZ_ts_(2024)_(53624216868).jpg",
+      "license": "CC BY 2.0",
+      "author": "Charles from Port Chester, New York",
+      "context": "Archivo: BRZ tS de 2024; la comparación se refiere a las versiones 2027 en Estados Unidos.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/75/Subaru_BRZ_ts_%282024%29_%2853624216868%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-05.jpg",
+      "title": "2022 Hyundai Staria Premium.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:2022_Hyundai_Staria_Premium.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Chanokchon",
+      "context": "Archivo: Staria Premium de 2022 en Tailandia, no la versión híbrida ensayada en Australia.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b7/2022_Hyundai_Staria_Premium.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    }
+  ],
+  "voice": "es-CO-SalomeNeural",
+  "voiceSpeed": 1.25,
+  "sourceUrls": [
+    "https://www.infobae.com/colombia/2026/12/06/este-es-el-ahorro-que-perdieron-las-primeras-personas-compraron-carros-tesla-en-colombia-esto-es-lo-que-valen-ahora-gracias-a-un-bono/",
+    "https://www.carscoops.com/2337385/nissan-skyline-prototype/",
+    "https://www.carscoops.com/2335817/bentley-continental-gt-barcelona/",
+    "https://www.carscoops.com/2332688/subaru-brz-manual-vs-automatic-pros-cons/",
+    "https://www.carscoops.com/2335791/2027-hyundai-staria-review/"
+  ],
+  "imagesCount": 5,
+  "logosCount": 5,
+  "sourceLabelsCount": 5,
+  "audioSegments": 6,
+  "openingSpeech": false,
+  "openingCover": true,
+  "openingCoverDuration": 1.5,
+  "fullNewsAudioFiles": 5,
+  "published": false,
+  "qa": "media_licenses_and_render_verified"
+}

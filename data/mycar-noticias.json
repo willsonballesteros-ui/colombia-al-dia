@@ -2,8 +2,84 @@
   "schema_version": 1,
   "brand": "MYCAR AL DÍA",
   "website": "https://busco-autos.pages.dev/",
-  "updated_date": "2026-12-06",
+  "updated_date": "2026-12-07",
   "editions": [
+    {
+      "edition_id": "MYCAR-2026-12-06-1800",
+      "date": "2026-12-06",
+      "slot": "18:00",
+      "title": "Tesla ofrece bonos de hasta 15 millones en Colombia",
+      "video_url": "https://colombia-al-dia.pages.dev/media/2026-12-06/edicion-1800-mycar/MYCAR_2026-12-06_1800_5_NOTICIAS.mp4",
+      "edition_url": "https://colombia-al-dia.pages.dev/mycar-2026-12-06-1800.html",
+      "instagram_url": null,
+      "items": [
+        {
+          "title": "Tesla ofrece bonos de hasta 15 millones en Colombia",
+          "summary": "Tesla ofrece en Colombia bonos de hasta quince millones de pesos en determinadas versiones del Model 3 y Model Y. Infobae informó que algunas unidades disponibles para entrega inmediata pueden costar menos de cien millones.",
+          "source": "Infobae Colombia",
+          "source_url": "https://www.infobae.com/colombia/2026/12/06/este-es-el-ahorro-que-perdieron-las-primeras-personas-compraron-carros-tesla-en-colombia-esto-es-lo-que-valen-ahora-gracias-a-un-bono/",
+          "image_file_title": "2024 Tesla Model 3.jpg",
+          "photo_credit": "Lcaa9",
+          "photo_license": "CC BY 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:2024_Tesla_Model_3.jpg",
+          "photo_context": "Archivo: Model 3 de 2024 fotografiado en Estados Unidos; no es una unidad del inventario colombiano.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-06/edicion-1800-mycar/mycar-noticia-01.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-06/edicion-1800-mycar/foto-mycar-01.jpg"
+        },
+        {
+          "title": "Nissan muestra un adelanto del próximo Skyline",
+          "summary": "Nissan sorprendió a los asistentes del festival Nismo en Japón con un prototipo camuflado de la próxima generación del Skyline. El propio director ejecutivo condujo el sedán en el circuito Fuji Speedway.",
+          "source": "Carscoops",
+          "source_url": "https://www.carscoops.com/2337385/nissan-skyline-prototype/",
+          "image_file_title": "Nissan SKYLINE NISMO (5BA-RV37) front.jpg",
+          "photo_credit": "Tokumeigakarinoaoshima",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Nissan_SKYLINE_NISMO_(5BA-RV37)_front.jpg",
+          "photo_context": "Archivo: Nissan Skyline Nismo de 2023, generación anterior; no es el prototipo nuevo.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-06/edicion-1800-mycar/mycar-noticia-02.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-06/edicion-1800-mycar/foto-mycar-02.jpg"
+        },
+        {
+          "title": "Bentley dedica dos Continental a Antoni Gaudí",
+          "summary": "Bentley creó dos vehículos de su familia Continental inspirados en Barcelona y en Antoni Gaudí. La colección combina un tono azul mediterráneo con detalles interiores que evocan los mosaicos del arquitecto.",
+          "source": "Carscoops",
+          "source_url": "https://www.carscoops.com/2335817/bentley-continental-gt-barcelona/",
+          "image_file_title": "Bentley Continental GTC Azure, Auto 2025, Zurich (20251029-P1073708).jpg",
+          "photo_credit": "Matti Blume",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Bentley_Continental_GTC_Azure,_Auto_2025,_Zurich_(20251029-P1073708).jpg",
+          "photo_context": "Archivo: Continental GTC Azure presentado en Zúrich en 2025; no pertenece a la colección Barcelona.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-06/edicion-1800-mycar/mycar-noticia-03.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-06/edicion-1800-mycar/foto-mycar-03.jpg"
+        },
+        {
+          "title": "Subaru BRZ: diferencias entre caja manual y automática",
+          "summary": "La elección entre caja manual y automática del Subaru BRZ cambia más que la manera de conducir. Carscoops compara las versiones de seis marchas del deportivo en el mercado estadounidense.",
+          "source": "Carscoops",
+          "source_url": "https://www.carscoops.com/2332688/subaru-brz-manual-vs-automatic-pros-cons/",
+          "image_file_title": "Subaru BRZ ts (2024) (53624216868).jpg",
+          "photo_credit": "Charles from Port Chester, New York",
+          "photo_license": "CC BY 2.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Subaru_BRZ_ts_(2024)_(53624216868).jpg",
+          "photo_context": "Archivo: BRZ tS de 2024; la comparación se refiere a las versiones 2027 en Estados Unidos.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-06/edicion-1800-mycar/mycar-noticia-04.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-06/edicion-1800-mycar/foto-mycar-04.jpg"
+        },
+        {
+          "title": "Hyundai Staria híbrida apuesta por el espacio familiar",
+          "summary": "Carscoops probó en Australia la Hyundai Staria Lounge Hybrid, una camioneta familiar que combina un sistema híbrido con una cabina amplia y elementos de confort para viajes.",
+          "source": "Carscoops",
+          "source_url": "https://www.carscoops.com/2335791/2027-hyundai-staria-review/",
+          "image_file_title": "2022 Hyundai Staria Premium.jpg",
+          "photo_credit": "Chanokchon",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:2022_Hyundai_Staria_Premium.jpg",
+          "photo_context": "Archivo: Staria Premium de 2022 en Tailandia, no la versión híbrida ensayada en Australia.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-06/edicion-1800-mycar/mycar-noticia-05.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-06/edicion-1800-mycar/foto-mycar-05.jpg"
+        }
+      ]
+    },
     {
       "edition_id": "MYCAR-2026-12-06-0800",
       "date": "2026-12-06",
