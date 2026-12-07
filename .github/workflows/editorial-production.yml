@@ -2,7 +2,7 @@ name: Editorial | Producción diaria por marca
 on:
   push:
     branches: [main]
-    paths: ['editions/research/*-ready.json', 'tools/editorial/produce_20261126_0800.py', 'scripts/generate_voice.py', 'tools/editorial/test_media_recovery.py', '.github/workflows/editorial-production.yml']
+    paths: ['editions/research/*-ready.json', 'tools/editorial/produce_20261126_0800.py', 'tools/editorial/sync_orbiuno_20261126_0800.py', 'scripts/generate_voice.py', 'tools/editorial/test_media_recovery.py', '.github/workflows/editorial-production.yml']
   schedule:
     # Recuperar una edición pendiente durante todo su ciclo, sin regenerar medios aprobados.
     - cron: '0,15,30,45 12,13,14,15,16,17,18,19,20,22,23,0,1,2,3,4 * * *'
