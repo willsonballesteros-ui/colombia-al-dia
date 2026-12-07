@@ -27,7 +27,9 @@ def main():
     assert src["editionDate"]==DAY and src["brand"]=="ORBIUNO"
     assert len(src["news"])==6 and manifest["newsCount"]==6
     assert manifest["audioSegments"]==7 and manifest["fullNewsAudioFiles"]==6
-    assert manifest["openingSpeech"] is False and manifest["openingCover"] is False
+    # V8: accept the approved silent 1.5-second cover; never accept opening narration.
+    assert manifest["openingSpeech"] is False, "La portada no debe narrarse"
+    assert manifest["openingCover"] is True and manifest.get("openingCoverDuration") == 1.5, "Portada V8 ausente o duración incorrecta"
     assert manifest["slot"]==SLOT and manifest["imagesCount"]==6 and manifest["sourceLabelsCount"]==6
     shutil.copyfile(MEDIA/"orbiuno_edition.html",ROOT/PAGE)
 
