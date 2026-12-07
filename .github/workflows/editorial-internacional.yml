@@ -58,3 +58,5 @@ jobs:
 # Recuperación 2026-12-02 AM: activar descubrimiento de la edición vigente.
 
 # Recuperación 2026-12-06 AM: solicitar descubrimiento existente para edición sin candidatos; conservar concurrencia y QA.
+
+# Recuperación 2026-12-07 AM: ejecutar descubrimiento vigente sin duplicar candidatos.
