@@ -1,7 +1,7 @@
 {
   "date": "2026-12-06",
   "slot": "1800",
-  "observedAt": "2026-12-06T20:13:05.650861-05:00",
+  "observedAt": "2026-12-06T21:37:05.542848-05:00",
   "attempts": {
     "discovery": 1
   },
@@ -27,9 +27,7 @@
       "reviewedCandidates": 0
     }
   },
-  "actions": [
-    "discovery"
-  ],
+  "actions": [],
   "recoveryRequests": [
     {
       "brand": "orbiuno",
@@ -52,7 +50,7 @@
       "instruction": "Review original articles and licensed photographs; skip rejected candidates, use other sources; never auto-approve RSS."
     }
   ],
-  "sourceCount": 0,
-  "sourcesWithCandidates": 0,
+  "sourceCount": 95,
+  "sourcesWithCandidates": 23,
   "deferred": {}
 }
