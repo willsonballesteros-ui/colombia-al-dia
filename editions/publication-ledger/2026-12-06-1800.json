@@ -1,0 +1,15 @@
+{
+  "edition": "2026-12-06-1800",
+  "orbiuno": {
+    "state": "publishing",
+    "edition_key": "ORBIUNO-2026-12-06-1800",
+    "sha256": "89ee8e0ec7005c636869cb1fc12bcf5cbfb40adee40944b8c6199c9ac27f1c3d",
+    "publisher": "Windsor Instagram authorized fallback",
+    "account": "17841438062554418",
+    "direct_failure_run": 47742640256,
+    "web_verified_run": 47742545421,
+    "reconciled": "Windsor read returned zero rows, no cache age reported; no direct POST or prior ledger",
+    "reservation": "exclusive before post",
+    "reserved_at": "2026-12-06T23:04:00-05:00"
+  }
+}
