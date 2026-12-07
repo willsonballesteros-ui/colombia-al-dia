@@ -164,6 +164,16 @@ def source_logo(url,directory,idx):
     print("SOURCE_LOGO_UNAVAILABLE",h,flush=True)
     return None
 
+def closing_lines(brand):
+    if brand == "mycar":
+        return ["BUSCA O VENDE TU CARRO","PUBLICA GRATIS","EN BUSCO AUTOS",HANDLES[brand],LINKS[brand].removeprefix("https://")]
+    return ["CONSULTA LAS NOTICIAS","COMPLETAS","EN EL ENLACE DEL PERFIL",HANDLES[brand],LINKS[brand].removeprefix("https://")]
+
+def closing_speech(brand):
+    if brand == "mycar":
+        return "Busca, publica o vende tu carro gratis en Busco Autos, en el enlace de nuestro perfil."
+    return "Consulta las noticias completas en el enlace de nuestro perfil."
+
 def frame(brand,n,credit,logo,number,mode,path,day=DAY,slot=SLOT):
     W,H=1080,1920
     cover=Image.open(path.parent/credit["file"])
@@ -178,7 +188,7 @@ def frame(brand,n,credit,logo,number,mode,path,day=DAY,slot=SLOT):
     d.text((74,401),LABEL,font=font(37),fill="#FFDD85")
     if mode=="outro":
         d.rounded_rectangle((60,610,1030,1370),radius=25,fill=(5,22,45,242))
-        segments=["ESCUCHA LA LECTURA","COMPLETA DE CADA NOTICIA","EN EL ENLACE DEL PERFIL",HANDLES[brand],LINKS[brand].removeprefix("https://")]
+        segments=closing_lines(brand)
         for i,t in enumerate(segments):
             for sz in (48,45,42,39,34,30):
                 try:
@@ -319,8 +329,8 @@ def compile_brand(brand,items,reserves=()):
             raise RuntimeError(f"Reservas verificadas insuficientes para {category or brand}")
     if len(selected)!=n_expected: raise RuntimeError("Reservas verificadas insuficientes")
     items=selected
-    # Sin saludo de ORBIUNO, sin portada resumen; primera lámina es noticia 1.
-    outro="Escucha la lectura completa de cada noticia en el enlace de nuestro perfil."
+    # Portada visual sin locución. Cierre específico de cada marca.
+    outro=closing_speech(brand)
     ids=[f"n{i:02d}" for i in range(1,n_expected+1)]+["despedida"]
     scripts=[(n.get("spoken") or n.get("reelLine") or n["summary"]) for n in items]+[outro]
     voices={"segments":[{"id":sid,"text":text} for sid,text in zip(ids,scripts)]}
@@ -344,6 +354,17 @@ def compile_brand(brand,items,reserves=()):
     scenes=[(n,credit,lo,"story",i) for i,(n,credit,lo) in enumerate(zip(items,creds,logos),1)]
     scenes.append((items[0],creds[0],logos[0],"outro",n_expected+1))
     segments=[]
+    cover_path=folder/"slide-cover.jpg"
+    frame(brand,items[0],creds[0],logos[0],1,"cover",cover_path)
+    cover_part=folder/"part-cover.mp4"
+    # Use the first voice stream for identical audio codec parameters, but mute it.
+    # Keep the first news narration intact in its own subsequent segment.
+    run("ffmpeg","-v","error","-y","-loop","1","-framerate","30","-i",cover_path,
+        "-i",audio/(ids[0]+".mp3"),"-t","1.5","-map","0:v","-map","1:a",
+        "-af","volume=0","-vf","format=yuv420p","-c:v","libx264","-preset","veryfast","-crf","25",
+        "-r","30","-c:a","aac","-b:a","128k","-movflags","+faststart",cover_part)
+    assert 1.4 <= duration(cover_part) <= 1.7
+    segments.append(cover_part)
     for i,(n,credit,lo,mode,number) in enumerate(scenes):
         filename=folder/f"slide-{i:02}.jpg"
         frame(brand,n,credit,lo,number,mode,filename)
@@ -367,7 +388,7 @@ def compile_brand(brand,items,reserves=()):
         f"{n_expected} noticias verificadas con enlaces a las fuentes originales."]
     for i,n in enumerate(items,1):
         caption.append(f"{i}. {n['title']}\n{n['url']}")
-    caption.extend(["",f"Escucha la lectura completa en el enlace del perfil {HANDLES[brand]}:",url,"",
+    caption.extend(["",closing_speech(brand)+" "+HANDLES[brand],url,"",
      "Fotografías de archivo ilustrativas, con autor y licencias identificados.",
      "#ORBIUNO #NoticiasColombia" if brand=="orbiuno" else "#MyCar #AutosColombia",
      f"[{brand.upper()}-{DAY}-{STAMP}]"])
@@ -410,7 +431,7 @@ article img{{width:100%;height:auto;max-height:460px;object-fit:cover;border-rad
        "video":final.name,"duration":sec,"sha256":sha,
        "photoCredits":creds,"voice":"es-CO-SalomeNeural","voiceSpeed":1.25,
        "sourceUrls":[n["url"] for n in items],"imagesCount":len(creds),
-       "logosCount":sum(bool(x) for x in logos),"sourceLabelsCount":n_expected,"audioSegments":n_expected+1,"openingSpeech":False,"openingCover":False,"fullNewsAudioFiles":n_expected,
+       "logosCount":sum(bool(x) for x in logos),"sourceLabelsCount":n_expected,"audioSegments":n_expected+1,"openingSpeech":False,"openingCover":True,"openingCoverDuration":1.5,"fullNewsAudioFiles":n_expected,
        "published":False,"qa":"media_licenses_and_render_verified"}
     (OUT/f"{brand}_manifest.json").write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     (OUT/"selected_news.json").write_text(json.dumps({"editionDate":DAY,"editionSlot":SLOT,"brand":brand.upper(),"news":items},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
