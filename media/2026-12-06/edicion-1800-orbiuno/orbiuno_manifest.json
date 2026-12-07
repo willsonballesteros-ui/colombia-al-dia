@@ -1,0 +1,103 @@
+{
+  "brand": "orbiuno",
+  "edition": "2026-12-06",
+  "slot": "18:00",
+  "newsCount": 6,
+  "video": "ORBIUNO_2026-12-06_1800_6_NOTICIAS.mp4",
+  "duration": 69.53322,
+  "sha256": "89ee8e0ec7005c636869cb1fc12bcf5cbfb40adee40944b8c6199c9ac27f1c3d",
+  "photoCredits": [
+    {
+      "file": "foto-01.jpg",
+      "title": "DiaDeLasVelitas.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:DiaDeLasVelitas.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "CarUno",
+      "context": "Archivo de la celebración del 7 de diciembre de 2021; no corresponde a este año.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/90/DiaDeLasVelitas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-02.jpg",
+      "title": "Bogotà - skyline.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bogot%C3%A0_-_skyline.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "AlMo18",
+      "context": "Panorámica de Bogotá de archivo; no muestra un operativo actual.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/Bogot%C3%A0_-_skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-03.jpg",
+      "title": "FullMoon2010.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:FullMoon2010.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Gregory H. Revera",
+      "context": "Archivo. Fotografía de la Luna llena; no representa infraestructura instalada.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/FullMoon2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-04.jpg",
+      "title": "Bogotà - skyline.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bogot%C3%A0_-_skyline.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "AlMo18",
+      "context": "Panorámica de Bogotá de archivo. La imagen identifica la ciudad sede de la ciclovía.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/Bogot%C3%A0_-_skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-05.jpg",
+      "title": "Microphone (Shure SM58) (4900485245).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Microphone_(Shure_SM58)_(4900485245).jpg",
+      "license": "CC BY 2.0",
+      "author": "Marcel Grieder from Switzerland",
+      "context": "Archivo ilustrativo de un micrófono. No corresponde a la sesión de grabación.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Microphone_%28Shure_SM58%29_%284900485245%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-06.jpg",
+      "title": "Movie Theater.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Movie_Theater.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "LlDayo",
+      "context": "Archivo ilustrativo de una sala de cine; no muestra la ceremonia de los BIFA.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Movie_Theater.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    }
+  ],
+  "voice": "es-CO-SalomeNeural",
+  "voiceSpeed": 1.25,
+  "sourceUrls": [
+    "https://www.canalcapital.gov.co/actualidad/por-que-encendemos-velitas-el-7-de-diciembre-navidad/",
+    "https://bogota.gov.co/mi-ciudad/movilidad/2026-12/pico-y-placa-bogota-dia-de-las-velitas-7-y-8-de-diciembre-de-2026",
+    "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
+    "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/actividades-gratis-navidad-es-cultura-2026-bogota-7-al-23-de-diciembre",
+    "https://www.officialcharts.com/chart-news/new-music-friday-slayyyter-sienna-spiro-don-toliver-self-esteem-freya-skye-and-more/",
+    "https://nextbestpicture.com/the-2026-british-independent-film-awards-bifa-winners/"
+  ],
+  "imagesCount": 6,
+  "logosCount": 6,
+  "sourceLabelsCount": 6,
+  "audioSegments": 7,
+  "openingSpeech": false,
+  "openingCover": true,
+  "openingCoverDuration": 1.5,
+  "fullNewsAudioFiles": 6,
+  "published": false,
+  "qa": "media_licenses_and_render_verified"
+}
