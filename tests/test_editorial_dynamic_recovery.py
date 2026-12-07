@@ -34,6 +34,13 @@ class Tests(unittest.TestCase):
                 if expected is m.StoryAudioFailure:
                     self.assertEqual(caught.exception.urls, {"https://example.org/first"})
 
+    def test_v8_brand_cta(self):
+        self.assertIn("Busco Autos", m.closing_speech("mycar"))
+        self.assertNotIn("escucha", m.closing_speech("mycar").lower())
+        self.assertIn("EN BUSCO AUTOS", m.closing_lines("mycar"))
+        self.assertIn("noticias completas", m.closing_speech("orbiuno"))
+        self.assertNotIn("Busco Autos", m.closing_speech("orbiuno"))
+
     def test_dynamic_paths(self):
         self.assertEqual(m.STAMP,"1800")
         self.assertEqual(m.OUT.name,"edicion-1800-orbiuno")
