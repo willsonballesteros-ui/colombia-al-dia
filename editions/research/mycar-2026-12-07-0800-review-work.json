@@ -1,0 +1,140 @@
+{
+  "brand": "MYCAR",
+  "editionDate": "2026-12-07",
+  "editionSlot": "08:00",
+  "status": "PARTIAL_REVIEW_NOT_READY",
+  "publicationAuthorized": false,
+  "editorialApproved": false,
+  "sourceOnly": false,
+  "candidatePath": "editions/research/2026-12-07-0800-candidates.json",
+  "drafts": [
+    {
+      "title": "Bogotá prepara una plataforma para reportar el mal parqueo",
+      "category": "Movilidad",
+      "source": "El Carro Colombiano",
+      "url": "https://www.elcarrocolombiano.com/noticias/bogota-usara-videos-ciudadanos-para-sancionar-a-conductores-mal-parqueados/",
+      "publishedAt": "2026-12-07",
+      "summary": "El Acuerdo 1089 de 2026 prevé recibir fotografías y videos ciudadanos de posibles infracciones. La herramienta se desarrollará durante 2027; un reporte no equivale a una multa automática.",
+      "originalArticleTextEs": "La norma encomienda a la Secretaría Distrital de Movilidad la creación de un canal tecnológico para recibir evidencia de posibles infracciones. La medida busca complementar los controles existentes y contempla registros de cámaras de instituciones. Las autoridades deberán examinar la evidencia y respetar el debido proceso y la protección de datos. No se ha anunciado una fecha exacta de entrada en servicio; el desarrollo está previsto para 2027.",
+      "originalArticleReviewed": true,
+      "originalArticleSourceUrls": [
+        "https://www.elcarrocolombiano.com/noticias/bogota-usara-videos-ciudadanos-para-sancionar-a-conductores-mal-parqueados/"
+      ],
+      "photoCommonsTitle": "Street in Bogota.jpg",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Street_in_Bogota.jpg",
+      "photoAuthor": "william.neuheisel",
+      "photoLicense": "CC BY 2.0",
+      "photoCaption": "Archivo de Bogotá, no evidencia de una infracción.",
+      "photoMatchReviewed": false,
+      "photoRightsVerified": false,
+      "logoVerified": false,
+      "publicationAuthorized": false,
+      "assetBinaryValidationPending": true
+    },
+    {
+      "title": "BYD prueba la recarga ultrarrápida en frío extremo",
+      "category": "Tecnología",
+      "source": "InsideEVs",
+      "url": "https://insideevs.com/news/817950/byd-flash-charger-freezing-cold-real-world-test/",
+      "publishedAt": "2026-12-07",
+      "summary": "Cuatro vehículos compatibles con baterías Blade de segunda generación llegaron al 97 % en cerca de doce minutos en una demostración en Mohe, China.",
+      "originalArticleTextEs": "La compañía instaló una estación de carga Flash en Mohe y realizó una demostración con vehículos expuestos al frío. Los resultados reportados van de diez minutos y treinta y tres segundos a doce minutos y dos segundos. El ensayo usó cargadores de hasta 1,5 megavatios y vehículos compatibles; no implica que cualquier eléctrico o cargador consiga ese rendimiento. El contexto y las condiciones de la prueba deben acompañar la cifra.",
+      "originalArticleReviewed": true,
+      "originalArticleSourceUrls": [
+        "https://insideevs.com/news/817950/byd-flash-charger-freezing-cold-real-world-test/"
+      ],
+      "photoCommonsTitle": "BYD 1000 kW charging station.png",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:BYD_1000_kW_charging_station.png",
+      "photoAuthor": "iMoD Official",
+      "photoLicense": null,
+      "photoCaption": "Archivo: cargador BYD de 1000 kW exhibido en Shanghái en 2025; no es la estación de Mohe.",
+      "photoMatchReviewed": false,
+      "photoRightsVerified": false,
+      "logoVerified": false,
+      "publicationAuthorized": false,
+      "assetBinaryValidationPending": true
+    },
+    {
+      "title": "Tesla alcanza cinco millones de vehículos fabricados en Shanghái",
+      "category": "Industria",
+      "source": "InsideEVs",
+      "url": "https://insideevs.com/news/817944/tesla-china-5-million-evs/",
+      "publishedAt": "2026-12-07",
+      "summary": "InsideEVs informa que la planta de Shanghái llegó a cinco millones de vehículos desde su apertura en 2019, un millón en los últimos doce meses.",
+      "originalArticleTextEs": "La instalación de Shanghái alcanzó un hito acumulado de producción. Según InsideEVs, se fabricó un millón de unidades adicionales en los últimos doce meses; la fábrica opera desde 2019. El volumen acumulado no debe confundirse con ventas de diciembre ni con entregas exclusivamente en China.",
+      "originalArticleReviewed": true,
+      "originalArticleSourceUrls": [
+        "https://insideevs.com/news/817944/tesla-china-5-million-evs/"
+      ],
+      "photoCommonsTitle": "Tesla Gigafactory Shanghai assembly line 01.png",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Tesla_Gigafactory_Shanghai_assembly_line_01.png",
+      "photoAuthor": "China News Service (中国新闻社)",
+      "photoLicense": "CC BY 3.0",
+      "photoCaption": "Archivo de la línea de ensamblaje de Shanghái, no del vehículo número cinco millones.",
+      "photoMatchReviewed": false,
+      "photoRightsVerified": false,
+      "logoVerified": false,
+      "publicationAuthorized": false,
+      "assetBinaryValidationPending": true
+    },
+    {
+      "title": "Toyota explora una Hilux híbrida más allá del sistema de 48 voltios",
+      "category": "Novedades",
+      "source": "Motor1",
+      "url": "https://www.motor1.com/news/817939/toyota-hilux-hybrid-confirmed-production/",
+      "publishedAt": "2026-12-07",
+      "summary": "Un ejecutivo de Toyota en Sudáfrica indicó que la marca estudia una versión híbrida convencional o enchufable; todavía no hay fecha ni especificaciones.",
+      "originalArticleTextEs": "Motor1 recoge declaraciones del presidente de Toyota South Africa Motors a Cars.co.za. La marca evalúa una solución electrificada adicional para la Hilux, que podría ser híbrida convencional o enchufable. El proyecto depende de la viabilidad industrial y comercial; no se han definido autonomía, potencia, calendario de venta ni llegada a Colombia. Esta noticia es distinta del inicio de fabricación de la nueva generación en Argentina.",
+      "originalArticleReviewed": true,
+      "originalArticleSourceUrls": [
+        "https://www.motor1.com/news/817939/toyota-hilux-hybrid-confirmed-production/"
+      ],
+      "photoCommonsTitle": "2025 Toyota HiLux SR5 Bondi.jpg",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:2025_Toyota_HiLux_SR5_Bondi.jpg",
+      "photoAuthor": "LuvsMG481",
+      "photoLicense": "CC BY-SA 4.0",
+      "photoCaption": "Archivo de una Hilux SR5 de generación anterior, no de la futura híbrida.",
+      "photoMatchReviewed": false,
+      "photoRightsVerified": false,
+      "logoVerified": false,
+      "publicationAuthorized": false,
+      "assetBinaryValidationPending": true
+    },
+    {
+      "title": "Rolls-Royce incorpora artesanía de papel chino a cinco encargos exclusivos",
+      "category": "Diseño",
+      "source": "Motor1",
+      "url": "https://www.motor1.com/news/817948/rolls-royce-chinese-paper-interior/",
+      "publishedAt": "2026-12-07",
+      "summary": "Cinco encargos privados previstos para 2027 incorporarán una recreación moderna del papel artesanal Chengxintang en su acabado interior.",
+      "originalArticleTextEs": "Motor1 informa de una colaboración de varios años entre el equipo Bespoke de Rolls-Royce y artesanos chinos con participación de la fundación Li Keran. El papel Chengxintang se remonta a la corte imperial china de hace aproximadamente un milenio. El anuncio corresponde a cinco encargos privados previstos para comienzos de 2027, no a un acabado de serie de toda la gama.",
+      "originalArticleReviewed": true,
+      "originalArticleSourceUrls": [
+        "https://www.motor1.com/news/817948/rolls-royce-chinese-paper-interior/"
+      ],
+      "photoCommonsTitle": "Phantom VII IR4.jpg",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Phantom_VII_IR4.jpg",
+      "photoAuthor": "Sokrates 399",
+      "photoLicense": "CC BY-SA 4.0",
+      "photoCaption": "Interior de un Phantom VII de archivo; no muestra el nuevo papel artesanal.",
+      "photoMatchReviewed": false,
+      "photoRightsVerified": false,
+      "logoVerified": false,
+      "publicationAuthorized": false,
+      "assetBinaryValidationPending": true
+    }
+  ],
+  "rejected": [
+    {
+      "url": "https://www.elcarrocolombiano.com/noticias/tesla-precios-colombia-menos-100-millones-bono-diciembre-2026/",
+      "reason": "Evento repetido en edición 06/12 PM"
+    }
+  ],
+  "remaining": [
+    "Completar textos propios y revisión de originales, verificar fuentes primarias adicionales donde corresponda",
+    "Validar fotos en binario, licencia y logo",
+    "Revisar mínimo 3 reservas actuales",
+    "No promover hasta QA completa",
+    "Corregir portal Cloudflare sin modificar catálogo"
+  ]
+}
