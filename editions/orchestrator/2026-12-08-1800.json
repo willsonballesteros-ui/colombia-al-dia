@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-08",
+  "slot": "1800",
+  "observedAt": "2026-12-08T17:23:54.248831-05:00",
+  "attempts": {},
+  "brands": {
+    "orbiuno": {
+      "newsCount": 6,
+      "editorial": "REVIEW_REQUIRED_OR_RESERVES_EXHAUSTED",
+      "media": "PENDING",
+      "web": "UNCONFIRMED",
+      "instagram": "NOT_SENT",
+      "facebook": "UNCONFIRMED",
+      "tiktok": "UNCONFIRMED",
+      "reviewedCandidates": 0
+    },
+    "mycar": {
+      "newsCount": 5,
+      "editorial": "REVIEW_REQUIRED_OR_RESERVES_EXHAUSTED",
+      "media": "PENDING",
+      "web": "UNCONFIRMED",
+      "instagram": "EXTERNAL_SCHEDULE_UNVERIFIED",
+      "facebook": "UNCONFIRMED",
+      "tiktok": "UNCONFIRMED",
+      "reviewedCandidates": 0
+    }
+  },
+  "actions": [],
+  "recoveryRequests": [
+    {
+      "brand": "orbiuno",
+      "stage": "EDITORIAL_REVIEW",
+      "state": "OPEN",
+      "candidatePath": "editions/research/2026-12-08-1800-candidates.json",
+      "outputPath": "editions/research/orbiuno-2026-12-08-1800-ready.json",
+      "minimumReviewed": 6,
+      "reserveTarget": 3,
+      "instruction": "Review original articles and licensed photographs; skip rejected candidates, use other sources; never auto-approve RSS."
+    },
+    {
+      "brand": "mycar",
+      "stage": "EDITORIAL_REVIEW",
+      "state": "OPEN",
+      "candidatePath": "editions/research/2026-12-08-1800-candidates.json",
+      "outputPath": "editions/research/mycar-2026-12-08-1800-ready.json",
+      "minimumReviewed": 5,
+      "reserveTarget": 3,
+      "instruction": "Review original articles and licensed photographs; skip rejected candidates, use other sources; never auto-approve RSS."
+    }
+  ],
+  "sourceCount": 95,
+  "sourcesWithCandidates": 24,
+  "deferred": {}
+}
