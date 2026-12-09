@@ -55,9 +55,18 @@ jobs:
           from pathlib import Path
           receipt = json.loads(Path(sys.argv[1]).read_text()).get('orbiuno', {})
           checked = json.loads(Path('/tmp/orbiuno-preflight.json').read_text())
+          direct = str(receipt.get('id', '')).isascii() and str(receipt.get('id', '')).isdigit()
+          # Metricool returns an Instagram permalink, not a numeric Meta media ID.
+          # Do not treat a scheduler ID alone or a pending post as published.
+          metricool = (receipt.get('publisher') == 'Metricool'
+                       and receipt.get('platform') == 'instagram'
+                       and receipt.get('confirmed_by') == 'Metricool auto-publish status PUBLISHED'
+                       and type(receipt.get('metricool_post_id')) is int
+                       and receipt['metricool_post_id'] > 0
+                       and receipt.get('url') == receipt.get('permalink'))
           valid = (receipt.get('state') == 'published'
                    and receipt.get('sha256') == checked['sha256']
-                   and str(receipt.get('id', '')).isdigit()
+                   and (direct or metricool)
                    and re.fullmatch(r'https://www\.instagram\.com/(reel|p)/[\w-]+/', receipt.get('permalink', '')))
           sys.exit(0 if valid else 1)
           PY
