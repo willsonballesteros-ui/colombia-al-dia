@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-09",
+  "slot": "0800",
+  "timezone": "America/Bogota",
+  "cutoff": "2026-12-09T07:30:00-05:00",
+  "observedAt": "2026-12-09T07:39:00-05:00",
+  "publicationAuthorized": false,
+  "decision": "SKIP_EDITION_KEEP_PREVIOUS",
+  "candidateCommit": "4e6d47aade8b1a5d573416c15290e02c3c17bcaf",
+  "brands": {
+    "orbiuno": {
+      "candidateCount": 30,
+      "readyFile": "NOT_FOUND",
+      "qaFile": "NOT_FOUND",
+      "manifest": "NOT_FOUND",
+      "receipt": "NOT_FOUND",
+      "reason": "Sin evidencia de aprobación editorial y audiovisual antes del corte"
+    },
+    "mycar": {
+      "candidateCount": 30,
+      "readyFile": "NOT_FOUND",
+      "qaFile": "NOT_FOUND",
+      "manifest": "NOT_FOUND",
+      "receipt": "NOT_FOUND",
+      "reason": "Sin evidencia de aprobación editorial y audiovisual antes del corte; BUSCO_AUTOS_EDITION_NOT_VISIBLE sigue sin despliegue correctivo confirmado"
+    }
+  },
+  "recoveryOfThisSlotAuthorized": false,
+  "nextSlot": "1800",
+  "driveFolder": "https://drive.google.com/drive/folders/1RxAsV4Z8uarYLXZHh65_jbI4VBX07aAD"
+}
