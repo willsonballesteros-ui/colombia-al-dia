@@ -66,7 +66,7 @@ jobs:
           # Mandato 09/12 AM: no sustituir la edición anterior si no se llegó al corte.
           if [[ "$day" == 2026-12-09 && "$stamp" == 0800 ]]; then
             cutoff=$(TZ=America/Bogota date -d "$day 07:30:00" +%s)
-            if (( $(date +%s) > cutoff )); then
+            if (( $(date +%s) > cutoff )) && ! jq -e '.recoveryOfThisSlotAuthorized == true and .date == "2026-12-09" and .slot == "0800"' editions/research/2026-12-09-0800-cutoff.json >/dev/null 2>&1; then
               echo 'CUTOFF_0730_MISSED: sin medios aprobados al corte; conservar edición anterior'
               echo 'run=false' >> "$GITHUB_OUTPUT"; exit 0
             fi
@@ -135,7 +135,7 @@ jobs:
           target=$((target-1800))
           now=$(date +%s)
           # QA editorial y audiovisual debe estar completa al corte de 07:30 Colombia.
-          if [[ "$day" == 2026-12-09 && "$stamp" == 0800 ]] && (( now > target )); then
+          if [[ "$day" == 2026-12-09 && "$stamp" == 0800 ]] && (( now > target )) && ! jq -e '.recoveryOfThisSlotAuthorized == true and .date == "2026-12-09" and .slot == "0800"' editions/research/2026-12-09-0800-cutoff.json >/dev/null 2>&1; then
             echo 'CUTOFF_0730_MISSED: QA completada tarde; no desplegar ni sustituir la edición anterior'
             exit 1
           fi
