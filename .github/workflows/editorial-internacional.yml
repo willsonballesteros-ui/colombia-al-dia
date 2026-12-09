@@ -8,7 +8,8 @@ on:
       - '.github/workflows/editorial-internacional.yml'
   workflow_dispatch:
   schedule:
-    - cron: '0 11,21 * * *'
+    # Recovery without re-querying an already saved edition.
+    - cron: '0,15,30 11,21 * * *'
 permissions:
   contents: write
 concurrency:
@@ -29,9 +30,8 @@ jobs:
         run: |
           python -m py_compile tools/editorial/global_discovery.py
           python tools/editorial/global_discovery.py --test
-      - name: Consultar catálogo global y sector automotor
-        run: python tools/editorial/global_discovery.py
-      - name: Conservar catálogo consultado y candidatos de la edición
+      - name: Identificar edición y evitar consultas duplicadas
+        id: edition
         shell: bash
         run: |
           set -euo pipefail
@@ -39,8 +39,37 @@ jobs:
           hour=$(TZ=America/Bogota date +%H)
           if (( 10#$hour >= 16 )); then slot=1800; else slot=0800; fi
           target="editions/research/$day-$slot-candidates.json"
+          printf 'target=%s\n' "$target" >> "$GITHUB_OUTPUT"
+          if test -s "$target"; then
+            jq -e '.publicationAuthorized == false and (.orbiuno.candidates | type == "array") and (.mycar.candidates | type == "array")' "$target" >/dev/null
+            echo 'run=false' >> "$GITHUB_OUTPUT"
+          else
+            echo 'run=true' >> "$GITHUB_OUTPUT"
+          fi
+      - name: Consultar catálogo global y sector automotor
+        if: steps.edition.outputs.run == 'true'
+        shell: bash
+        run: |
+          set -euo pipefail
+          rc=0
+          python tools/editorial/global_discovery.py || rc=$?
+          case "$rc" in
+            0) ;;
+            2) echo 'Una marca no alcanzó su mínimo; conservar candidatos reales de ambas para recuperación editorial' ;;
+            *) exit "$rc" ;;
+          esac
+          jq -e '.publicationAuthorized == false and .sourcesAttempted == 95 and (.orbiuno.candidates | type == "array") and (.mycar.candidates | type == "array")' dist/global-candidates.json >/dev/null
+      - name: Conservar catálogo consultado y candidatos de la edición
+        if: steps.edition.outputs.run == 'true'
+        env:
+          EDITION_TARGET: ${{ steps.edition.outputs.target }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          target="$EDITION_TARGET"
           test -s dist/global-candidates.json
           python -m json.tool dist/global-candidates.json >/dev/null
+          mkdir -p "$(dirname "$target")"
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           for attempt in 1 2 3 4 5; do
