@@ -25,7 +25,19 @@
       "reason": "Sin evidencia de aprobación editorial y audiovisual antes del corte; BUSCO_AUTOS_EDITION_NOT_VISIBLE sigue sin despliegue correctivo confirmado"
     }
   },
-  "recoveryOfThisSlotAuthorized": false,
+  "recoveryOfThisSlotAuthorized": true,
   "nextSlot": "1800",
-  "driveFolder": "https://drive.google.com/drive/folders/1RxAsV4Z8uarYLXZHh65_jbI4VBX07aAD"
+  "driveFolder": "https://drive.google.com/drive/folders/1RxAsV4Z8uarYLXZHh65_jbI4VBX07aAD",
+  "recoveryAuthorization": {
+    "source": "Orden directa posterior del propietario de recuperar la ruta probada y publicar",
+    "date": "2026-12-09",
+    "slot": "0800",
+    "conditions": [
+      "Contenido vigente y no sustituido",
+      "Aprobación editorial y audiovisual real",
+      "QA web y conciliación por marca/plataforma",
+      "No duplicados ni publicación anticipada"
+    ],
+    "publicationAuthorized": false
+  }
 }
