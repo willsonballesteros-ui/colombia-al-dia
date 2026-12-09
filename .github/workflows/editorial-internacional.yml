@@ -78,7 +78,7 @@ jobs:
             if test -s "$target"; then exit 0; fi
             cp dist/global-candidates.json "$target"
             git add "$target"
-            git commit -m "Editorial: candidatos $day $slot"
+            git commit -m "Editorial: candidatos ${target##*/}"
             if git push origin HEAD:main; then exit 0; fi
             sleep "$attempt"
           done
