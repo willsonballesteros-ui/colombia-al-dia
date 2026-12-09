@@ -5,6 +5,82 @@
   "updated_date": "2026-12-09",
   "editions": [
     {
+      "edition_id": "MYCAR-2026-12-09-1800",
+      "date": "2026-12-09",
+      "slot": "18:00",
+      "title": "Un Kia EV9 llega a 294.500 kilómetros con su batería original",
+      "video_url": "https://colombia-al-dia.pages.dev/media/2026-12-09/edicion-1800-mycar/MYCAR_2026-12-09_1800_5_NOTICIAS.mp4",
+      "edition_url": "https://colombia-al-dia.pages.dev/mycar-2026-12-09-1800.html",
+      "instagram_url": null,
+      "items": [
+        {
+          "title": "Un Kia EV9 llega a 294.500 kilómetros con su batería original",
+          "summary": "InsideEVs documentó el relato de un dueño de un Kia EV9 Land 2024 que recorrió cerca de doscientos noventa y cuatro mil quinientos kilómetros en dos años y medio. Según él, cargó en estaciones rápidas hasta el cien por ciento y conserva el paquete de batería original.",
+          "source": "InsideEVs",
+          "source_url": "https://insideevs.com/news/818188/kia-ev9-only-charged-to-100-no-services-ownership-review/",
+          "image_file_title": "KIA EV9.jpg",
+          "photo_credit": "KIA Motors Czech",
+          "photo_license": "CC0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:KIA_EV9.jpg",
+          "photo_context": "Kia EV9 de archivo; no corresponde a la unidad del propietario.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-09/edicion-1800-mycar/mycar-noticia-01.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-09/edicion-1800-mycar/foto-mycar-01.jpg"
+        },
+        {
+          "title": "Hyundai renueva el diseño de la Santa Fe",
+          "summary": "Hyundai mostró una actualización de la Santa Fe con nueva iluminación delantera y luces traseras colocadas más arriba. El formato cuadrado de la camioneta se mantiene.",
+          "source": "Electrek",
+          "source_url": "https://electrek.co/2026/12/09/hyundai-santa-fe-sharp-new-look-high-tech-interior-images/",
+          "image_file_title": "HYUNDAI SANTA FE (MX5) China (2).jpg",
+          "photo_credit": "Dinkun Chen",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:HYUNDAI_SANTA_FE_(MX5)_China_(2).jpg",
+          "photo_context": "Santa Fe MX5 de archivo; no es la carrocería renovada ni representa su oferta en Colombia.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-09/edicion-1800-mycar/mycar-noticia-02.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-09/edicion-1800-mycar/foto-mycar-02.jpg"
+        },
+        {
+          "title": "Una Toyota Fortuner toma prestado el frente de la Hilux",
+          "summary": "El taller Autorounders de Mumbai convirtió visualmente una Toyota Fortuner de segunda generación con piezas delanteras de una Hilux Travo. Según Carscoops, cambió capó, guardabarros, luces, parrilla y parachoques.",
+          "source": "Carscoops",
+          "source_url": "https://www.carscoops.com/2336833/toyota-fortuner-kit-hilux-suv/",
+          "image_file_title": "2021 Toyota Fortuner GR Sport 2.8 4WD.jpg",
+          "photo_credit": "Chanokchon",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:2021_Toyota_Fortuner_GR_Sport_2.8_4WD.jpg",
+          "photo_context": "Toyota Fortuner de segunda generación fotografiada en 2021; no es la modificación de Autorounders.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-09/edicion-1800-mycar/mycar-noticia-03.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-09/edicion-1800-mycar/foto-mycar-03.jpg"
+        },
+        {
+          "title": "IONNA activa carga automática para eléctricos de Stellantis",
+          "summary": "La red estadounidense IONNA añadió la función de enchufar y cargar para vehículos eléctricos compatibles de Stellantis. Electrek reporta un descuento base del diez por ciento para clientes elegibles de Jeep, Dodge, Ram y Fiat, y ahorros adicionales sujetos a un plan de suscripción.",
+          "source": "Electrek",
+          "source_url": "https://electrek.co/2026/12/08/ionna-brings-discounted-charging-plug-charge-stellantis-evs/",
+          "image_file_title": "IONNA EV Dispenser.jpg",
+          "photo_credit": "GA Kevin",
+          "photo_license": "CC0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:IONNA_EV_Dispenser.jpg",
+          "photo_context": "Surtidor de carga rápida de IONNA en Valdosta, Estados Unidos; imagen de archivo.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-09/edicion-1800-mycar/mycar-noticia-04.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-09/edicion-1800-mycar/foto-mycar-04.jpg"
+        },
+        {
+          "title": "Tesla prepara su actualización de fin de año",
+          "summary": "Tesla presentó una actualización de software que incluye una distribución más amplia de su sistema de asistencia FSD versión quince y la llegada de Grok a ciertos Model 3 y Model Y con computador de infoentretenimiento Intel. Electrek también recoge cambios en los controles de pantalla.",
+          "source": "Electrek",
+          "source_url": "https://electrek.co/2026/12/08/tesla-2026-holiday-update-fsd-v15-grok-intel/?extended-comments=1",
+          "image_file_title": "Tesla model 3.jpg",
+          "photo_credit": "Darkm123",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Tesla_model_3.jpg",
+          "photo_context": "Tesla Model 3 de archivo; la foto no identifica hardware ni confirma acceso a la actualización.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-09/edicion-1800-mycar/mycar-noticia-05.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-09/edicion-1800-mycar/foto-mycar-05.jpg"
+        }
+      ]
+    },
+    {
       "edition_id": "MYCAR-2026-12-06-1800",
       "date": "2026-12-06",
       "slot": "18:00",
