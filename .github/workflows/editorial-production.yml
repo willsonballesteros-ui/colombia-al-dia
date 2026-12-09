@@ -63,6 +63,14 @@ jobs:
             echo 'LEDGER_EXISTS: no regenerar'; echo 'run=false' >> "$GITHUB_OUTPUT"; exit 0
           fi
           if [ -f "$src/qa.json" ]; then echo 'APPROVED_MEDIA_EXISTS: no regenerar'; echo 'run=false' >> "$GITHUB_OUTPUT"; exit 0; fi
+          # Mandato 09/12 AM: no sustituir la edición anterior si no se llegó al corte.
+          if [[ "$day" == 2026-12-09 && "$stamp" == 0800 ]]; then
+            cutoff=$(TZ=America/Bogota date -d "$day 07:30:00" +%s)
+            if (( $(date +%s) > cutoff )); then
+              echo 'CUTOFF_0730_MISSED: sin medios aprobados al corte; conservar edición anterior'
+              echo 'run=false' >> "$GITHUB_OUTPUT"; exit 0
+            fi
+          fi
           ready="editions/research/$NEWS_BRAND-$day-$stamp-ready.json"
           if [[ ! -f "$ready" ]]; then
             python -c 'from pathlib import Path; from tools.editorial.orchestrator import promote_review; import sys; promote_review(Path.cwd(), *sys.argv[1:])' "$NEWS_BRAND" "$day" "$stamp"
@@ -126,6 +134,11 @@ jobs:
           target=$(TZ=America/Bogota date -d "$day $EDITION_SLOT" +%s)
           target=$((target-1800))
           now=$(date +%s)
+          # QA editorial y audiovisual debe estar completa al corte de 07:30 Colombia.
+          if [[ "$day" == 2026-12-09 && "$stamp" == 0800 ]] && (( now > target )); then
+            echo 'CUTOFF_0730_MISSED: QA completada tarde; no desplegar ni sustituir la edición anterior'
+            exit 1
+          fi
           if (( now < target )); then sleep "$((target-now))"; fi
           src="media/$day/edicion-$stamp-$b"; page="$b-$day-$stamp.html"
           mkdir -p "site/$src"
