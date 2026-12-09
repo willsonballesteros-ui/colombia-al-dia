@@ -1,6 +1,6 @@
 {
   "brand": "ORBIUNO | Colombia al Día",
-  "editionDate": "2026-12-06",
+  "editionDate": "2026-12-09",
   "editedAtBogota": "2026-11-15T10:11:03-05:00",
   "siteVersion": "3.0",
   "disclaimer": "El portal presenta resúmenes originales con enlaces a fuentes públicas. Los hechos se atribuyen a sus emisores; denuncias y hallazgos preliminares no equivalen a condenas.",
@@ -38403,6 +38403,252 @@
       "instagramReelOrder": 6,
       "audioIsFullPublisherArticle": false,
       "audioFullTextEs": "Este domingo se anunciaron los ganadores de los premios británicos de cine independiente. La película I See Buildings Fall Like Lightning, dirigida por Clio Barnard, se destacó en la ceremonia.\n\nEl listado de los British Independent Film Awards incluye a la producción de Barnard entre las grandes protagonistas de la edición. La película fue reconocida en la categoría principal y en dirección, además de recibir distinciones en otros apartados. La ceremonia también reconoció a Jonathan Jules por su interpretación en Florid y a Billy Lumby por su debut como director de esa película. Los premios distinguen el trabajo de producciones independientes y de profesionales de distintas áreas del cine, desde la actuación y la dirección hasta la selección del reparto y los aspectos técnicos. Son galardones propios del cine independiente, distintos de los premios de la Academia de Hollywood."
+    },
+    {
+      "id": "orbiuno-20261209-0800-1",
+      "date": "2026-12-09",
+      "editionSlot": "08:00",
+      "priority": 1,
+      "title": "La inflación anual de Colombia llegó al 6,62 %",
+      "category": "Economía",
+      "level": "Noticia verificada · enfoque constructivo",
+      "sources": [
+        {
+          "name": "DANE",
+          "url": "https://www.dane.gov.co/files/operaciones/IPC/nov2026/bol-IPC-nov2026.pdf"
+        }
+      ],
+      "summary": "El DANE informó que los precios al consumidor aumentaron 0,37 por ciento en noviembre y 6,62 por ciento en doce meses.",
+      "executiveSummary": "El DANE informó que los precios al consumidor aumentaron 0,37 por ciento en noviembre y 6,62 por ciento en doce meses.",
+      "reelLine": "El DANE informó que los precios al consumidor aumentaron 0,37 por ciento en noviembre y 6,62 por ciento en doce meses.",
+      "verification": "editorial_verified",
+      "sourceLanguage": "es",
+      "originalArticleTextEs": "En su boletín del 7 de diciembre, el DANE informó que el IPC de noviembre de 2026 registró un crecimiento mensual del 0,37 %, frente al 0,07 % del mismo mes de 2025. La inflación anual fue del 6,62 %, comparada con el 5,30 % de noviembre de 2025. En los primeros once meses de 2026 el índice aumentó 6,33 %.\n\nLos gastos de vivienda y servicios públicos subieron 0,84 % frente al mes anterior; los restaurantes y hoteles, 0,61 %; y salud, 0,54 %. En cambio, transporte registró una disminución mensual del 0,06 %. El indicador representa una canasta de consumo nacional, no la variación exacta del presupuesto de cada familia. Estos datos corresponden a noviembre y no anticipan por sí solos el resultado de diciembre.",
+      "originalArticleByline": "Redacción ORBIUNO",
+      "originalArticleSourceUrls": [
+        "https://www.dane.gov.co/files/operaciones/IPC/nov2026/bol-IPC-nov2026.pdf"
+      ],
+      "originalArticleReviewed": true,
+      "originalArticleReviewStatus": "aprobada",
+      "originalArticleIsPublisherVerbatim": false,
+      "originalArticleIsOwnWork": true,
+      "imageType": "licensed_archival_photo",
+      "imageRightsVerified": true,
+      "imageUrl": "./media/2026-12-09/edicion-0800-orbiuno/foto-orbiuno-01.jpg",
+      "imageCredit": "Lmalena",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Bogota2Mercado.jpg",
+      "imageCaption": "Archivo de un mercado público en Bogotá en 2018; no muestra precios actuales.",
+      "imageAlt": "Archivo de un mercado público en Bogotá en 2018; no muestra precios actuales.",
+      "photoMatchReviewed": true,
+      "instagramReelOrder": 1,
+      "audioIsFullPublisherArticle": false,
+      "audioFullTextEs": "En su boletín del 7 de diciembre, el DANE informó que el IPC de noviembre de 2026 registró un crecimiento mensual del 0,37 %, frente al 0,07 % del mismo mes de 2025. La inflación anual fue del 6,62 %, comparada con el 5,30 % de noviembre de 2025. En los primeros once meses de 2026 el índice aumentó 6,33 %.\n\nLos gastos de vivienda y servicios públicos subieron 0,84 % frente al mes anterior; los restaurantes y hoteles, 0,61 %; y salud, 0,54 %. En cambio, transporte registró una disminución mensual del 0,06 %. El indicador representa una canasta de consumo nacional, no la variación exacta del presupuesto de cada familia. Estos datos corresponden a noviembre y no anticipan por sí solos el resultado de diciembre."
+    },
+    {
+      "id": "orbiuno-20261209-0800-2",
+      "date": "2026-12-09",
+      "editionSlot": "08:00",
+      "priority": 2,
+      "title": "Docente de Montería, entre las 50 finalistas del Global Teacher Prize",
+      "category": "Educación",
+      "level": "Noticia verificada · enfoque constructivo",
+      "sources": [
+        {
+          "name": "Global Teacher Prize",
+          "url": "https://globalteacherprize.org/news/global-teacher-prize-finalists/2027-finalists-global-teacher-prize/2579/2579-Yanilis-Romero"
+        }
+      ],
+      "summary": "Yanilis Romero, profesora de inglés en Montería, fue incluida en el grupo de cincuenta finalistas del premio internacional de docencia de 2027.",
+      "executiveSummary": "Yanilis Romero, profesora de inglés en Montería, fue incluida en el grupo de cincuenta finalistas del premio internacional de docencia de 2027.",
+      "reelLine": "Yanilis Romero, profesora de inglés en Montería, fue incluida en el grupo de cincuenta finalistas del premio internacional de docencia de 2027.",
+      "verification": "editorial_verified",
+      "sourceLanguage": "es",
+      "originalArticleTextEs": "El perfil publicado por Global Teacher Prize el 7 de diciembre presenta a Yanilis Romero, docente de inglés en el sur de Montería, como finalista de la edición 2027. La institución donde trabaja atiende a cerca de 2.200 estudiantes y afronta limitaciones socioeconómicas. La profesora ha vinculado el aprendizaje del idioma con actividades que benefician a la comunidad.\n\nLa organización destaca la alfabetización de 35 niños migrantes venezolanos, el apoyo a adultos mayores para utilizar WhatsApp y la obtención de 62 cupos en programas de inmersión internacional para estudiantes. También señala que el inglés pasó a ser la asignatura con mejores resultados de la escuela en las pruebas nacionales. Estar en la lista de 50 finalistas no significa haber ganado el premio mundial.",
+      "originalArticleByline": "Redacción ORBIUNO",
+      "originalArticleSourceUrls": [
+        "https://globalteacherprize.org/news/global-teacher-prize-finalists/2027-finalists-global-teacher-prize/2579/2579-Yanilis-Romero"
+      ],
+      "originalArticleReviewed": true,
+      "originalArticleReviewStatus": "aprobada",
+      "originalArticleIsPublisherVerbatim": false,
+      "originalArticleIsOwnWork": true,
+      "imageType": "licensed_archival_photo",
+      "imageRightsVerified": true,
+      "imageUrl": "./media/2026-12-09/edicion-0800-orbiuno/foto-orbiuno-02.jpg",
+      "imageCredit": "MdelPVD",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Escuela_rural.jpg",
+      "imageCaption": "Archivo ilustrativo de una escuela colombiana en 2021; no es la institución de Romero.",
+      "imageAlt": "Archivo ilustrativo de una escuela colombiana en 2021; no es la institución de Romero.",
+      "photoMatchReviewed": true,
+      "instagramReelOrder": 2,
+      "audioIsFullPublisherArticle": false,
+      "audioFullTextEs": "El perfil publicado por Global Teacher Prize el 7 de diciembre presenta a Yanilis Romero, docente de inglés en el sur de Montería, como finalista de la edición 2027. La institución donde trabaja atiende a cerca de 2.200 estudiantes y afronta limitaciones socioeconómicas. La profesora ha vinculado el aprendizaje del idioma con actividades que benefician a la comunidad.\n\nLa organización destaca la alfabetización de 35 niños migrantes venezolanos, el apoyo a adultos mayores para utilizar WhatsApp y la obtención de 62 cupos en programas de inmersión internacional para estudiantes. También señala que el inglés pasó a ser la asignatura con mejores resultados de la escuela en las pruebas nacionales. Estar en la lista de 50 finalistas no significa haber ganado el premio mundial."
+    },
+    {
+      "id": "orbiuno-20261209-0800-3",
+      "date": "2026-12-09",
+      "editionSlot": "08:00",
+      "priority": 3,
+      "title": "Gaia identifica 9.600 posibles planetas fuera del sistema solar",
+      "category": "Ciencia",
+      "level": "Noticia verificada · enfoque constructivo",
+      "sources": [
+        {
+          "name": "NASA",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/"
+        }
+      ],
+      "summary": "La NASA destacó los datos de Gaia: 9.600 posibles planetas detectados durante cinco años y medio de observaciones.",
+      "executiveSummary": "La NASA destacó los datos de Gaia: 9.600 posibles planetas detectados durante cinco años y medio de observaciones.",
+      "reelLine": "La NASA destacó los datos de Gaia: 9.600 posibles planetas detectados durante cinco años y medio de observaciones.",
+      "verification": "editorial_verified",
+      "sourceLanguage": "es",
+      "originalArticleTextEs": "La publicación astronómica de la NASA del 9 de diciembre presenta una visualización de los resultados de Gaia, la misión espacial europea. La secuencia resume cinco años y medio de datos y muestra 9.600 posibles planetas en la Vía Láctea y las Nubes de Magallanes. La mayor parte de las señales procede de mediciones astrométricas, que permiten detectar pequeñas variaciones en la posición de una estrella.\n\nEs importante distinguir una señal candidata de un planeta confirmado: otras observaciones ayudan a establecer si la variación tiene efectivamente origen planetario. El artículo recuerda que desde 1992 se han confirmado alrededor de 6.500 exoplanetas mediante distintos métodos. La nueva muestra amplía las oportunidades de investigación, pero no equivale a 9.600 descubrimientos confirmados.",
+      "originalArticleByline": "Redacción ORBIUNO",
+      "originalArticleSourceUrls": [
+        "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/"
+      ],
+      "originalArticleReviewed": true,
+      "originalArticleReviewStatus": "aprobada",
+      "originalArticleIsPublisherVerbatim": false,
+      "originalArticleIsOwnWork": true,
+      "imageType": "licensed_archival_photo",
+      "imageRightsVerified": true,
+      "imageUrl": "./media/2026-12-09/edicion-0800-orbiuno/foto-orbiuno-03.jpg",
+      "imageCredit": "ESA_events",
+      "imageLicense": "CC BY-SA 2.0",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Gaia_AVM_model_arrives_at_ESOC_(18696767824).jpg",
+      "imageCaption": "Fotografía de archivo de un modelo funcional de la instrumentación de Gaia, tomada en 2015; no muestra los planetas.",
+      "imageAlt": "Fotografía de archivo de un modelo funcional de la instrumentación de Gaia, tomada en 2015; no muestra los planetas.",
+      "photoMatchReviewed": true,
+      "instagramReelOrder": 3,
+      "audioIsFullPublisherArticle": false,
+      "audioFullTextEs": "La publicación astronómica de la NASA del 9 de diciembre presenta una visualización de los resultados de Gaia, la misión espacial europea. La secuencia resume cinco años y medio de datos y muestra 9.600 posibles planetas en la Vía Láctea y las Nubes de Magallanes. La mayor parte de las señales procede de mediciones astrométricas, que permiten detectar pequeñas variaciones en la posición de una estrella.\n\nEs importante distinguir una señal candidata de un planeta confirmado: otras observaciones ayudan a establecer si la variación tiene efectivamente origen planetario. El artículo recuerda que desde 1992 se han confirmado alrededor de 6.500 exoplanetas mediante distintos métodos. La nueva muestra amplía las oportunidades de investigación, pero no equivale a 9.600 descubrimientos confirmados."
+    },
+    {
+      "id": "orbiuno-20261209-0800-4",
+      "date": "2026-12-09",
+      "editionSlot": "08:00",
+      "priority": 4,
+      "title": "Karol G lidera la selección de álbumes latinos de Rolling Stone",
+      "category": "Cultura",
+      "level": "Noticia verificada · enfoque constructivo",
+      "sources": [
+        {
+          "name": "Noticias Caracol",
+          "url": "https://www.noticiascaracol.com/entretenimiento/karol-g-ocupa-el-primer-lugar-entre-los-50-mejores-albumes-latinos-de-2026-segun-rolling-stone-so35"
+        }
+      ],
+      "summary": "El disco No me arrepiento de sentir tanto, de Karol G, obtuvo el primer lugar en la selección anual de cincuenta álbumes latinos de Rolling Stone.",
+      "executiveSummary": "El disco No me arrepiento de sentir tanto, de Karol G, obtuvo el primer lugar en la selección anual de cincuenta álbumes latinos de Rolling Stone.",
+      "reelLine": "El disco No me arrepiento de sentir tanto, de Karol G, obtuvo el primer lugar en la selección anual de cincuenta álbumes latinos de Rolling Stone.",
+      "verification": "editorial_verified",
+      "sourceLanguage": "es",
+      "originalArticleTextEs": "Noticias Caracol informó el 8 de diciembre que la revista estadounidense Rolling Stone situó el álbum No me arrepiento de sentir tanto, de Karol G, en la primera posición de su selección de cincuenta trabajos latinos de 2026. La publicación resalta la dimensión personal del séptimo disco de estudio de la artista colombiana.\n\nEntre las producciones destacadas aparecen Libertad, del grupo puertorriqueño Chuwi, y Omakase, de Álvaro Díaz, en segundo y tercer lugar. El listado abarca estilos musicales variados y artistas de distintos países. Se trata de una valoración editorial de una revista especializada, no de una certificación de ventas o de una clasificación de reproducciones. El reconocimiento representa una nueva distinción para la trayectoria de la cantante de Medellín.",
+      "originalArticleByline": "Redacción ORBIUNO",
+      "originalArticleSourceUrls": [
+        "https://www.noticiascaracol.com/entretenimiento/karol-g-ocupa-el-primer-lugar-entre-los-50-mejores-albumes-latinos-de-2026-segun-rolling-stone-so35"
+      ],
+      "originalArticleReviewed": true,
+      "originalArticleReviewStatus": "aprobada",
+      "originalArticleIsPublisherVerbatim": false,
+      "originalArticleIsOwnWork": true,
+      "imageType": "licensed_archival_photo",
+      "imageRightsVerified": true,
+      "imageUrl": "./media/2026-12-09/edicion-0800-orbiuno/foto-orbiuno-04.jpg",
+      "imageCredit": "WMXPresents",
+      "imageLicense": "CC BY 4.0",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Karol_G,_Colombian_Reggaeton_Artist5.png",
+      "imageCaption": "Retrato de Karol G en 2016; fotografía de archivo, no corresponde al anuncio del ranking.",
+      "imageAlt": "Retrato de Karol G en 2016; fotografía de archivo, no corresponde al anuncio del ranking.",
+      "photoMatchReviewed": true,
+      "instagramReelOrder": 4,
+      "audioIsFullPublisherArticle": false,
+      "audioFullTextEs": "Noticias Caracol informó el 8 de diciembre que la revista estadounidense Rolling Stone situó el álbum No me arrepiento de sentir tanto, de Karol G, en la primera posición de su selección de cincuenta trabajos latinos de 2026. La publicación resalta la dimensión personal del séptimo disco de estudio de la artista colombiana.\n\nEntre las producciones destacadas aparecen Libertad, del grupo puertorriqueño Chuwi, y Omakase, de Álvaro Díaz, en segundo y tercer lugar. El listado abarca estilos musicales variados y artistas de distintos países. Se trata de una valoración editorial de una revista especializada, no de una certificación de ventas o de una clasificación de reproducciones. El reconocimiento representa una nueva distinción para la trayectoria de la cantante de Medellín."
+    },
+    {
+      "id": "orbiuno-20261209-0800-5",
+      "date": "2026-12-09",
+      "editionSlot": "08:00",
+      "priority": 5,
+      "title": "El National Theatre recibe una donación de 50 millones de libras",
+      "category": "Cultura",
+      "level": "Noticia verificada · enfoque constructivo",
+      "sources": [
+        {
+          "name": "ITV News",
+          "url": "https://www.itv.com/news/2026-12-09/national-theatre-receives-historic-50-million-endowment"
+        }
+      ],
+      "summary": "El teatro británico anunció una aportación de cincuenta millones de libras para fortalecer su financiación a largo plazo.",
+      "executiveSummary": "El teatro británico anunció una aportación de cincuenta millones de libras para fortalecer su financiación a largo plazo.",
+      "reelLine": "El teatro británico anunció una aportación de cincuenta millones de libras para fortalecer su financiación a largo plazo.",
+      "verification": "editorial_verified",
+      "sourceLanguage": "es",
+      "originalArticleTextEs": "ITV News informó el 9 de diciembre que el National Theatre de Londres recibió una aportación de 50 millones de libras esterlinas vinculada al empresario Stephen A. Schwarzman. El aporte permitirá constituir un fondo patrimonial destinado a darle mayor estabilidad financiera a la institución. Su objetivo es alcanzar al menos 100 millones de libras en tres años.\n\nLa iniciativa busca sostener la actividad del teatro en el futuro y ampliar oportunidades para artistas y jóvenes. Un fondo patrimonial tiene una lógica distinta a la de un ingreso ordinario por entradas: procura disponer de recursos duraderos para apoyar las actividades de la organización. La cifra inicial corresponde a la aportación anunciada; la meta de duplicarla todavía no representa dinero adicional recibido.",
+      "originalArticleByline": "Redacción ORBIUNO",
+      "originalArticleSourceUrls": [
+        "https://www.itv.com/news/2026-12-09/national-theatre-receives-historic-50-million-endowment"
+      ],
+      "originalArticleReviewed": true,
+      "originalArticleReviewStatus": "aprobada",
+      "originalArticleIsPublisherVerbatim": false,
+      "originalArticleIsOwnWork": true,
+      "imageType": "licensed_archival_photo",
+      "imageRightsVerified": true,
+      "imageUrl": "./media/2026-12-09/edicion-0800-orbiuno/foto-orbiuno-05.jpg",
+      "imageCredit": "Tom Parnell",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:National_Theatre_-_view_of_exterior_terraces.jpg",
+      "imageCaption": "Archivo del exterior del National Theatre de Londres en 2015.",
+      "imageAlt": "Archivo del exterior del National Theatre de Londres en 2015.",
+      "photoMatchReviewed": true,
+      "instagramReelOrder": 5,
+      "audioIsFullPublisherArticle": false,
+      "audioFullTextEs": "ITV News informó el 9 de diciembre que el National Theatre de Londres recibió una aportación de 50 millones de libras esterlinas vinculada al empresario Stephen A. Schwarzman. El aporte permitirá constituir un fondo patrimonial destinado a darle mayor estabilidad financiera a la institución. Su objetivo es alcanzar al menos 100 millones de libras en tres años.\n\nLa iniciativa busca sostener la actividad del teatro en el futuro y ampliar oportunidades para artistas y jóvenes. Un fondo patrimonial tiene una lógica distinta a la de un ingreso ordinario por entradas: procura disponer de recursos duraderos para apoyar las actividades de la organización. La cifra inicial corresponde a la aportación anunciada; la meta de duplicarla todavía no representa dinero adicional recibido."
+    },
+    {
+      "id": "orbiuno-20261209-0800-6",
+      "date": "2026-12-09",
+      "editionSlot": "08:00",
+      "priority": 6,
+      "title": "RSF alerta sobre los riesgos persistentes para la prensa",
+      "category": "Mundo",
+      "level": "Noticia verificada · enfoque constructivo",
+      "sources": [
+        {
+          "name": "RSF",
+          "url": "https://rsf.org/es/menos-periodistas-asesinados-en-2026-un-descenso-enga%C3%B1oso"
+        }
+      ],
+      "summary": "Reporteros Sin Fronteras registró 35 periodistas asesinados por su trabajo en los doce meses hasta el primero de diciembre, pero advierte que los riesgos siguen siendo graves.",
+      "executiveSummary": "Reporteros Sin Fronteras registró 35 periodistas asesinados por su trabajo en los doce meses hasta el primero de diciembre, pero advierte que los riesgos siguen siendo graves.",
+      "reelLine": "Reporteros Sin Fronteras registró 35 periodistas asesinados por su trabajo en los doce meses hasta el primero de diciembre, pero advierte que los riesgos siguen siendo graves.",
+      "verification": "editorial_verified",
+      "sourceLanguage": "es",
+      "originalArticleTextEs": "Reporteros Sin Fronteras presentó su balance anual el 9 de diciembre. La organización contabilizó 35 periodistas asesinados debido a su labor profesional durante el periodo comprendido entre el 1 de diciembre de 2025 y el 1 de diciembre de 2026. Es el menor registro de los veinte años que abarca su serie estadística y representa una reducción del 49 % frente al periodo previo.\n\nLa organización advierte que el descenso no significa que el ejercicio del periodismo sea seguro. Al 1 de diciembre, su registro incluía 474 profesionales encarcelados en 46 países y 141 en paradero desconocido o víctimas de desaparición forzada. Las cifras corresponden a la metodología de RSF, que vincula los casos con la actividad informativa, y subrayan la necesidad de proteger el derecho a informar.",
+      "originalArticleByline": "Redacción ORBIUNO",
+      "originalArticleSourceUrls": [
+        "https://rsf.org/es/menos-periodistas-asesinados-en-2026-un-descenso-enga%C3%B1oso"
+      ],
+      "originalArticleReviewed": true,
+      "originalArticleReviewStatus": "aprobada",
+      "originalArticleIsPublisherVerbatim": false,
+      "originalArticleIsOwnWork": true,
+      "imageType": "licensed_archival_photo",
+      "imageRightsVerified": true,
+      "imageUrl": "./media/2026-12-09/edicion-0800-orbiuno/foto-orbiuno-06.jpg",
+      "imageCredit": "Tony Webster",
+      "imageLicense": "CC BY 2.0",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:News_Microphones_at_Press_Conference.jpg",
+      "imageCaption": "Archivo de micrófonos de prensa en Minnesota, 2019; no corresponde a las víctimas del informe.",
+      "imageAlt": "Archivo de micrófonos de prensa en Minnesota, 2019; no corresponde a las víctimas del informe.",
+      "photoMatchReviewed": true,
+      "instagramReelOrder": 6,
+      "audioIsFullPublisherArticle": false,
+      "audioFullTextEs": "Reporteros Sin Fronteras presentó su balance anual el 9 de diciembre. La organización contabilizó 35 periodistas asesinados debido a su labor profesional durante el periodo comprendido entre el 1 de diciembre de 2025 y el 1 de diciembre de 2026. Es el menor registro de los veinte años que abarca su serie estadística y representa una reducción del 49 % frente al periodo previo.\n\nLa organización advierte que el descenso no significa que el ejercicio del periodismo sea seguro. Al 1 de diciembre, su registro incluía 474 profesionales encarcelados en 46 países y 141 en paradero desconocido o víctimas de desaparición forzada. Las cifras corresponden a la metodología de RSF, que vincula los casos con la actividad informativa, y subrayan la necesidad de proteger el derecho a informar."
     }
   ],
   "autoSyncCheckedAtBogota": "2026-11-23T10:34-05:00",

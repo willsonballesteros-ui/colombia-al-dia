@@ -1,0 +1,103 @@
+{
+  "brand": "orbiuno",
+  "edition": "2026-12-09",
+  "slot": "08:00",
+  "newsCount": 6,
+  "video": "ORBIUNO_2026-12-09_0800_6_NOTICIAS.mp4",
+  "duration": 48.603243,
+  "sha256": "ffcfed0cd81c321f3ff00db5c57646cc58922709a8b52053bd8614f1f555feda",
+  "photoCredits": [
+    {
+      "file": "foto-01.jpg",
+      "title": "Bogota2Mercado.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bogota2Mercado.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Lmalena",
+      "context": "Archivo de un mercado público en Bogotá en 2018; no muestra precios actuales.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/54/Bogota2Mercado.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-02.jpg",
+      "title": "Escuela rural.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Escuela_rural.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MdelPVD",
+      "context": "Archivo ilustrativo de una escuela colombiana en 2021; no es la institución de Romero.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Escuela_rural.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-03.jpg",
+      "title": "Gaia AVM model arrives at ESOC (18696767824).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Gaia_AVM_model_arrives_at_ESOC_(18696767824).jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "ESA_events",
+      "context": "Fotografía de archivo de un modelo funcional de la instrumentación de Gaia, tomada en 2015; no muestra los planetas.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/63/Gaia_AVM_model_arrives_at_ESOC_%2818696767824%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-04.jpg",
+      "title": "Karol G, Colombian Reggaeton Artist5.png",
+      "source": "https://commons.wikimedia.org/wiki/File:Karol_G,_Colombian_Reggaeton_Artist5.png",
+      "license": "CC BY 4.0",
+      "author": "WMXPresents",
+      "context": "Retrato de Karol G en 2016; fotografía de archivo, no corresponde al anuncio del ranking.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Karol_G%2C_Colombian_Reggaeton_Artist5.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-05.jpg",
+      "title": "National Theatre - view of exterior terraces.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:National_Theatre_-_view_of_exterior_terraces.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tom Parnell",
+      "context": "Archivo del exterior del National Theatre de Londres en 2015.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d4/National_Theatre_-_view_of_exterior_terraces.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-06.jpg",
+      "title": "News Microphones at Press Conference.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:News_Microphones_at_Press_Conference.jpg",
+      "license": "CC BY 2.0",
+      "author": "Tony Webster",
+      "context": "Archivo de micrófonos de prensa en Minnesota, 2019; no corresponde a las víctimas del informe.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/37/News_Microphones_at_Press_Conference.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    }
+  ],
+  "voice": "es-CO-SalomeNeural",
+  "voiceSpeed": 1.25,
+  "sourceUrls": [
+    "https://www.dane.gov.co/files/operaciones/IPC/nov2026/bol-IPC-nov2026.pdf",
+    "https://globalteacherprize.org/news/global-teacher-prize-finalists/2027-finalists-global-teacher-prize/2579/2579-Yanilis-Romero",
+    "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/",
+    "https://www.noticiascaracol.com/entretenimiento/karol-g-ocupa-el-primer-lugar-entre-los-50-mejores-albumes-latinos-de-2026-segun-rolling-stone-so35",
+    "https://www.itv.com/news/2026-12-09/national-theatre-receives-historic-50-million-endowment",
+    "https://rsf.org/es/menos-periodistas-asesinados-en-2026-un-descenso-enga%C3%B1oso"
+  ],
+  "imagesCount": 6,
+  "logosCount": 6,
+  "sourceLabelsCount": 6,
+  "audioSegments": 7,
+  "openingSpeech": false,
+  "openingCover": true,
+  "openingCoverDuration": 1.5,
+  "fullNewsAudioFiles": 6,
+  "published": false,
+  "qa": "media_licenses_and_render_verified"
+}
