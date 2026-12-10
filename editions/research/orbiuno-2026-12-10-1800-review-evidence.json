@@ -1,0 +1,971 @@
+{
+  "brand": "ORBIUNO",
+  "editionDate": "2026-12-10",
+  "editionSlot": "18:00",
+  "approved": [
+    {
+      "url": "https://www.noticiascaracol.com/colombia/bogota/que-hacer-en-la-ciclovia-nocturna-de-bogota-hoy-habra-karaoke-bicipaseos-y-juegos-gratuitos-so35",
+      "checkedUrl": "https://www.noticiascaracol.com/colombia/bogota/que-hacer-en-la-ciclovia-nocturna-de-bogota-hoy-habra-karaoke-bicipaseos-y-juegos-gratuitos-so35",
+      "http": 200,
+      "checkedAt": "2026-12-10T21:03:22.216511+00:00",
+      "articleTitle": "¿Qué hacer en la ciclovía nocturna de Bogotá hoy? Habrá karaoke, bicipaseos y juegos gratuitos - NoticiasCaracol",
+      "sourceDate": "2026-12-10T15:15:16-05:00",
+      "photoFileRecord": {
+        "photoCommonsTitle": "File:Ciclovia Bogotana en Avenida Chile.JPG",
+        "photoOriginalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/Ciclovia_Bogotana_en_Avenida_Chile.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "photoSource": "https://commons.wikimedia.org/wiki/File:Ciclovia_Bogotana_en_Avenida_Chile.JPG",
+        "photoAuthor": "Lombana",
+        "photoLicense": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "photoTakenAt": "2016-01-10 13:02:51",
+        "description": "Bogota's Ciclovia at Avenida Chile"
+      },
+      "logoSource": "https://www.noticiascaracol.com/apple-touch-icon.png",
+      "sha256": {
+        "photo": "49abee4cbec3b9bcfd7a98a410f4efecd9aa090b8bd521f4e92703569ec39984",
+        "logo": "5a06bc28ed5f3dfc8587f31afafb2e123db9dbaa720450d8583b893db691da6e"
+      },
+      "dimensions": [
+        1280,
+        853
+      ],
+      "layoutChecked": true
+    },
+    {
+      "url": "https://www.theguardian.com/sport/2026/dec/10/javokhir-sindarov-gukesh-world-chess-championship-game-13-draw",
+      "checkedUrl": "https://www.theguardian.com/sport/2026/dec/10/javokhir-sindarov-gukesh-world-chess-championship-game-13-draw",
+      "http": 200,
+      "checkedAt": "2026-12-10T21:03:21.982489+00:00",
+      "articleTitle": "Javokhir Sindarov dethrones Gukesh Dommaraju to win world chess championship | World Chess Championship 2026 | The Guardian",
+      "sourceDate": "2026-12-10T19:32:35.000Z",
+      "photoFileRecord": {
+        "photoCommonsTitle": "File:Javokhir Sindarov.jpg",
+        "photoOriginalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/39/Javokhir_Sindarov.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "photoSource": "https://commons.wikimedia.org/wiki/File:Javokhir_Sindarov.jpg",
+        "photoAuthor": "MiroJP",
+        "photoLicense": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "photoTakenAt": "2024-09-11 10:43:46",
+        "description": "Javokhir Sindarov, Uzbek Chess player, during the 45th Chess Olympiad in Budapest, Hungary"
+      },
+      "logoSource": "https://assets.guim.co.uk/static/frontend/icons/homescreen/apple-touch-icon-512.png",
+      "sha256": {
+        "photo": "12572854d61b592b4af61e9149e7b851f27bd423be8d7b64b74a24523d8df5ac",
+        "logo": "59d78901412d4ff1e5453c7ec08cc16c4363b2b3985262cb55ebd67f388e307e"
+      },
+      "dimensions": [
+        1280,
+        855
+      ],
+      "layoutChecked": true
+    },
+    {
+      "url": "https://www.parquesnacionales.gov.co/sala-prensa/conservacion-y-clima-usd-13-m-de-gef-biosur-en-tres-regiones",
+      "checkedUrl": "https://www.parquesnacionales.gov.co/sala-prensa/conservacion-y-clima-usd-13-m-de-gef-biosur-en-tres-regiones",
+      "http": 200,
+      "checkedAt": null,
+      "articleTitle": "Conservación y clima: USD 13 M de GEF BioSur en tres regiones",
+      "sourceDate": "2026-12-10T01:12:44+00:00",
+      "photoFileRecord": {
+        "photoCommonsTitle": "File:Laguna de la Cocha 2.JPG",
+        "photoOriginalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Laguna_de_la_Cocha_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "photoSource": "https://commons.wikimedia.org/wiki/File:Laguna_de_la_Cocha_2.JPG",
+        "photoAuthor": "Jualve",
+        "photoLicense": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "photoTakenAt": "2011-01-01 19:34:37",
+        "description": "Laguna de la Cocha."
+      },
+      "logoSource": "https://www.parquesnacionales.gov.co/wp-content/uploads/2021/05/cropped-cropped-logo-parques-principal-1-32x32.png",
+      "sha256": {
+        "photo": "7a1f10f4838f685d7f2d874174c45dd9e1e64bf0097afa1d3bf126bda815d908",
+        "logo": "e22c91c8c7d64b8c505d559f240c77473887aa21f166a22131782961191d81b1"
+      },
+      "dimensions": [
+        1280,
+        960
+      ],
+      "layoutChecked": true
+    },
+    {
+      "url": "https://goldenglobes.com/articles/golden-globes-to-honor-melissa-mccarthy-with-the-2027-carol-burnett-award/",
+      "checkedUrl": "https://goldenglobes.com/articles/golden-globes-to-honor-melissa-mccarthy-with-the-2027-carol-burnett-award/",
+      "http": 200,
+      "checkedAt": "2026-12-10T21:02:20.153347+00:00",
+      "articleTitle": "Golden Globes® to Honor Melissa McCarthy with the 2027 Carol Burnett Award - Golden Globes",
+      "sourceDate": "2026-12-09T16:45:42+00:00",
+      "photoFileRecord": {
+        "photoCommonsTitle": "File:Can You Ever Forgive Me? 01 (44939300051).jpg",
+        "photoOriginalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/80/Can_You_Ever_Forgive_Me%3F_01_%2844939300051%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "photoSource": "https://commons.wikimedia.org/wiki/File:Can_You_Ever_Forgive_Me%3F_01_(44939300051).jpg",
+        "photoAuthor": "GabboT",
+        "photoLicense": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "photoTakenAt": "2018-09-09 15:59",
+        "description": "Melissa McCarthy at the press conference for Can You Ever Forgive Me?, 2018 Toronto Film Festival"
+      },
+      "logoSource": "https://goldenglobes.com/wp-content/uploads/2024/11/default-stacked.webp?w=32",
+      "sha256": {
+        "photo": "ecdbf6f91e2e0da78f1fbbd84826c13b8ad0e598c8aa79b2c92aa23928718cd0",
+        "logo": "07a3fd602bad946cf8f0780da62654488846489a0a1694c9d247dc0a0097ce14"
+      },
+      "dimensions": [
+        914,
+        1280
+      ],
+      "layoutChecked": true
+    },
+    {
+      "url": "https://www.noticiascaracol.com/golcaracol/ciclismo/nairo-quintana-recibio-una-de-las-distinciones-mas-importantes-de-su-carrera-por-su-gran-corazon-cb20",
+      "checkedUrl": "https://www.noticiascaracol.com/golcaracol/ciclismo/nairo-quintana-recibio-una-de-las-distinciones-mas-importantes-de-su-carrera-por-su-gran-corazon-cb20",
+      "http": 200,
+      "checkedAt": "2026-12-10T21:03:23.145878+00:00",
+      "articleTitle": "Nairo Quintana recibió una de las distinciones más importantes de su carrera; por su gran corazón - GolCaracol",
+      "sourceDate": "2026-12-10T15:06:31-05:00",
+      "photoFileRecord": {
+        "photoCommonsTitle": "File:Quintana Route du Sud 2012 étape 4.jpg",
+        "photoOriginalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/43/Quintana_Route_du_Sud_2012_%C3%A9tape_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "photoSource": "https://commons.wikimedia.org/wiki/File:Quintana_Route_du_Sud_2012_%C3%A9tape_4.jpg",
+        "photoAuthor": "Antoine Blondin",
+        "photoLicense": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "photoTakenAt": "2012-06-17",
+        "description": "Nairo Quintana (Movistar) in Saint-Gaudens, all-smile after his victory on the 36th Route du Sud."
+      },
+      "logoSource": "https://www.noticiascaracol.com/apple-touch-icon.png",
+      "sha256": {
+        "photo": "be8b98c3a39b446e9239b08a3af8ec9149fd51bc4c34ae6f51fc974fabac9dd0",
+        "logo": "5a06bc28ed5f3dfc8587f31afafb2e123db9dbaa720450d8583b893db691da6e"
+      },
+      "dimensions": [
+        1143,
+        1280
+      ],
+      "layoutChecked": true
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c65y1z0rmxdgo",
+      "checkedUrl": "https://www.bbc.co.uk/news/articles/c65y1z0rmxdgo?at_medium=RSS&at_campaign=rss",
+      "http": 200,
+      "checkedAt": "2026-12-10T21:03:14.216274+00:00",
+      "articleTitle": "Turner Prize 2027: Simeon Barclay's spoken word poem on M62 becomes first work of performance art to win - BBC News",
+      "sourceDate": "2026-12-10T19:49:57.792Z",
+      "photoFileRecord": {
+        "photoCommonsTitle": "File:M62 Motorway - geograph.org.uk - 4111218.jpg",
+        "photoOriginalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ec/M62_Motorway_-_geograph.org.uk_-_4111218.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "photoSource": "https://commons.wikimedia.org/wiki/File:M62_Motorway_-_geograph.org.uk_-_4111218.jpg",
+        "photoAuthor": "Peter McDermott",
+        "photoLicense": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "photoTakenAt": "2014-08-09",
+        "description": "M62 Motorway"
+      },
+      "logoSource": "https://static.files.bbci.co.uk/core/website/assets/static/icons/touch/news/touch-icon-36.413a37b227.png",
+      "sha256": {
+        "photo": "67737d131a58f82bbd7e6adb579509fc1f05410a8c3a48b298207f052f01ba46",
+        "logo": "3836e1866f85425789bdc2adee940ebb03da6e588e50635ef10e13822650db20"
+      },
+      "dimensions": [
+        1280,
+        809
+      ],
+      "layoutChecked": true
+    },
+    {
+      "url": "https://www.berlinale.de/de/2027/news-pressemitteilungen/279369.html",
+      "checkedUrl": "https://www.berlinale.de/en/programme/berlinale-programme.html",
+      "http": 200,
+      "checkedAt": "2026-12-10T21:02:23.588697+00:00",
+      "articleTitle": "Berlinale Programme | Berlinale",
+      "sourceDate": "2026-12-10",
+      "photoFileRecord": {
+        "photoCommonsTitle": "File:MKr354228 Berlinale Palast.jpg",
+        "photoOriginalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3b/MKr354228_Berlinale_Palast.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "photoSource": "https://commons.wikimedia.org/wiki/File:MKr354228_Berlinale_Palast.jpg",
+        "photoAuthor": "Martin Kraft",
+        "photoLicense": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "photoTakenAt": "2024-02-24",
+        "description": "Berlinale Palast"
+      },
+      "logoSource": "https://www.berlinale.de/media/images/favicon.ico",
+      "sha256": {
+        "photo": "7cb49407aad23f49eb8ed0308c409dd4ca7249f2023d6db08e890bfe3ce3a0cf",
+        "logo": "eefedcbe420cefdf7fde3575aab530c89b0b2250ca667bbb15c0824512b4face"
+      },
+      "dimensions": [
+        854,
+        1280
+      ],
+      "layoutChecked": true
+    },
+    {
+      "url": "https://es.euronews.com/2026/12/10/vestido-venganza-lady-di-museo-chile-subasta-record",
+      "checkedUrl": "https://es.euronews.com/2026/12/10/vestido-venganza-lady-di-museo-chile-subasta-record",
+      "http": 200,
+      "checkedAt": "2026-12-10T21:03:18.794145+00:00",
+      "articleTitle": "Un museo chileno bate récords al comprar el 'vestido de la venganza' de Lady Di | Euronews",
+      "sourceDate": "2026-12-10T22:00:18+01:00",
+      "photoFileRecord": {
+        "photoCommonsTitle": "File:Museo de la Moda - Santiago de Chile 09.jpg",
+        "photoOriginalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Museo_de_la_Moda_-_Santiago_de_Chile_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "photoSource": "https://commons.wikimedia.org/wiki/File:Museo_de_la_Moda_-_Santiago_de_Chile_09.jpg",
+        "photoAuthor": "Jorge Barrios Riquelme",
+        "photoLicense": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "photoTakenAt": "2011-10-14",
+        "description": "La estatua de Juan Yarur en los jardines del Museo de la Moda de Santiago de Chile. Vitacura, 14 de octubre de 2011."
+      },
+      "logoSource": "https://es.euronews.com/apple-touch-icon.png",
+      "sha256": {
+        "photo": "3b713a5bd47853d6754b8cfd1315608374b8633c0cb07450389a6b2850ada32a",
+        "logo": "76a6b344cf1e6cf12ec41b21cd8c7daa1e1c0626b64081d0f2c31fcd2e7a6f13"
+      },
+      "dimensions": [
+        960,
+        1280
+      ],
+      "layoutChecked": true
+    },
+    {
+      "url": "https://variety.com/2026/music/news/randy-newman-taylor-swift-new-song-comeback-concert-largo-1236970641/",
+      "checkedUrl": "https://variety.com/2026/music/news/randy-newman-taylor-swift-new-song-comeback-concert-largo-1236970641",
+      "http": 200,
+      "checkedAt": "2026-12-10T21:22:27.312023+00:00",
+      "articleTitle": "Randy Newman Serenades Taylor Swift With New Song About Her",
+      "sourceDate": "2026-12-09T22:39:17+00:00",
+      "photoFileRecord": {
+        "photoCommonsTitle": "Randy Newman",
+        "photoSource": "https://www.flickr.com/photos/31821378@N00/6191004752",
+        "photoAuthor": "ejmc",
+        "photoLicense": "CC BY 2.0",
+        "photoOriginalUrl": "https://live.staticflickr.com/6135/6191004752_37c4d0efd8_b.jpg",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/deed.en",
+        "photoTakenAt": "2011-09-18 20:35:17",
+        "description": "Randy Newman | Sunday at Austin City Limits Music Festival 2… | Earl McGehee | Flickr"
+      },
+      "logoSource": "editions/research/orbiuno-2026-12-04-0800-reviewed.json",
+      "sha256": {
+        "photo": "771879ea32716461b19b22b0205119aa459ad04deeb0d8c33a4f6fbbdfda5a59",
+        "logo": "fefb66145a82c74b3f516f87db4976d9c8dc7547a8cce54530846276c034f623"
+      },
+      "dimensions": [
+        1024,
+        791
+      ],
+      "layoutChecked": true
+    },
+    {
+      "url": "https://www.eltiempo.com/cultura/gente/ryan-castro-lanzo-el-titi-su-nueva-cancion-para-celebrar-el-dia-de-las-velitas-y-la-navidad-en-colombia-3607926",
+      "checkedUrl": "https://www.eltiempo.com/cultura/gente/ryan-castro-lanzo-el-titi-su-nueva-cancion-para-celebrar-el-dia-de-las-velitas-y-la-navidad-en-colombia-3607926",
+      "http": 200,
+      "checkedAt": "2026-12-10T21:02:43.769111+00:00",
+      "articleTitle": "Ryan Castro lanzó ‘El Titi’, su nueva canción para celebrar el Día de las Velitas y la Navidad en Colombia",
+      "sourceDate": "2026-12-08T19:02:44-05:00",
+      "photoFileRecord": {
+        "photoSource": "https://commons.wikimedia.org/wiki/File:Microphone_(Shure_SM58)_(4900485245).jpg",
+        "photoOriginalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Microphone_%28Shure_SM58%29_%284900485245%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "photoAuthor": "Marcel Grieder from Switzerland",
+        "photoLicense": "CC BY 2.0",
+        "photoCommonsTitle": "Microphone (Shure SM58) (4900485245).jpg",
+        "description": "Micrófono Shure SM58. Archivo aprobado en editions/research/orbiuno-2026-12-05-0800-reviewed.json"
+      },
+      "logoSource": "editions/research/orbiuno-2026-12-05-0800-reviewed.json",
+      "sha256": {
+        "photo": "16dac057a3a8d782cc58ec5e2cc5722bcf00dc86d16de94d13e7b8c6b5c8cf39",
+        "logo": "63152b4f5a335190490b425f0d4325e312ff49d6ffb1d0b52f1710a0b9deb2b3"
+      },
+      "dimensions": [
+        1280,
+        853
+      ],
+      "layoutChecked": true
+    },
+    {
+      "url": "https://www.gov.uk/government/news/uk-suspends-eritrean-visit-visas-in-first-of-its-kind-action",
+      "checkedUrl": "https://www.gov.uk/government/news/uk-suspends-eritrean-visit-visas-in-first-of-its-kind-action",
+      "http": 200,
+      "checkedAt": "2026-12-10T21:02:21.035891+00:00",
+      "articleTitle": "UK suspends Eritrean visit visas in first-of-its-kind action - GOV.UK",
+      "sourceDate": "2026-12-10T11:31:04+00:00",
+      "photoFileRecord": {
+        "photoCommonsTitle": "File:Home Office, 2 Marsham Street, London.jpg",
+        "photoOriginalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Home_Office%2C_2_Marsham_Street%2C_London.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "photoSource": "https://commons.wikimedia.org/wiki/File:Home_Office,_2_Marsham_Street,_London.jpg",
+        "photoAuthor": "Steph Gray",
+        "photoLicense": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "photoTakenAt": "2010-09-03 16:05:27",
+        "description": "2 Marsham Street, Westminster, London."
+      },
+      "logoSource": "https://www.gov.uk/assets/frontend/favicon-24f9fbe064118d58937932e73edafd1d50cb60f7bd84f52308382a309bc2d655.ico",
+      "sha256": {
+        "photo": "61389d88a264f11af9bc1afd0cd82a127574360825c69b532fad49a03b8a2865",
+        "logo": "a671faab7de20a9605edc48aed42620d3e648914e7601d52dbf2822d8fd16abe"
+      },
+      "dimensions": [
+        1280,
+        960
+      ],
+      "layoutChecked": true
+    }
+  ],
+  "articleChecks": [
+    {
+      "url": "https://variety.com/2026/music/news/randy-newman-taylor-swift-new-song-comeback-concert-largo-1236970641",
+      "http": 200,
+      "error": null,
+      "date": [
+        "2026-12-09T22:39:17+00:00"
+      ],
+      "fetched": "2026-12-10T21:22:27.312023+00:00",
+      "pageTitle": "Randy Newman Serenades Taylor Swift With New Song About Her"
+    },
+    {
+      "url": "https://www.parquesnacionales.gov.co/sala-prensa/conservacion-y-clima-usd-13-m-de-gef-biosur-en-tres-regiones",
+      "http": 200,
+      "error": null,
+      "date": [
+        "2026-12-10T01:12:44+00:00"
+      ],
+      "fetched": null,
+      "pageTitle": "Conservación y clima: USD 13 M de GEF BioSur en tres regiones"
+    },
+    {
+      "url": "https://www.noticiascaracol.com/golcaracol/ciclismo/nairo-quintana-recibio-una-de-las-distinciones-mas-importantes-de-su-carrera-por-su-gran-corazon-cb20",
+      "http": 200,
+      "error": null,
+      "date": [
+        "2026-12-10T15:06:31-05:00"
+      ],
+      "fetched": "2026-12-10T21:03:23.145878+00:00",
+      "pageTitle": "Nairo Quintana recibió una de las distinciones más importantes de su carrera; por su gran corazón - GolCaracol"
+    },
+    {
+      "url": "https://www.eltiempo.com/mundo/medio-oriente/el-opositor-gadi-eisenkot-se-convierte-en-nuevo-primer-ministro-de-israel-tras-aprobacion-en-el-parlamento-y-saca-a-benjamin-netanyahu-del-poder-3608455",
+      "http": 200,
+      "error": null,
+      "date": [
+        "2026-12-10T15:23:46-05:00"
+      ],
+      "fetched": "2026-12-10T21:03:22.254165+00:00",
+      "pageTitle": "El opositor Gadi Eisenkot se convierte en el nuevo primer ministro de Israel tras aprobación en el Parlamento y saca a Benjamin Netanyahu del poder"
+    },
+    {
+      "url": "https://www.noticiascaracol.com/colombia/bogota/que-hacer-en-la-ciclovia-nocturna-de-bogota-hoy-habra-karaoke-bicipaseos-y-juegos-gratuitos-so35",
+      "http": 200,
+      "error": null,
+      "date": [
+        "2026-12-10T15:15:16-05:00"
+      ],
+      "fetched": "2026-12-10T21:03:22.216511+00:00",
+      "pageTitle": "¿Qué hacer en la ciclovía nocturna de Bogotá hoy? Habrá karaoke, bicipaseos y juegos gratuitos - NoticiasCaracol"
+    },
+    {
+      "url": "https://www.noticiascaracol.com/politica/marco-rubio-hablo-con-de-la-espriella-tras-intento-de-atentado-en-pasto-y-le-expreso-su-respaldo-cb20",
+      "http": 200,
+      "error": null,
+      "date": [
+        "2026-12-10T14:55:47-05:00"
+      ],
+      "fetched": "2026-12-10T21:03:22.207416+00:00",
+      "pageTitle": "Marco Rubio habló con De la Espriella tras intento de atentado en Pasto - NoticiasCaracol"
+    },
+    {
+      "url": "https://www.noticiascaracol.com/mundo/israel-tiene-nuevo-primer-ministro-gadi-eisenkot-asume-el-cargo-y-pone-fin-al-mandato-de-netanyahu-cb20",
+      "http": 200,
+      "error": null,
+      "date": [
+        "2026-12-10T15:37:55-05:00"
+      ],
+      "fetched": "2026-12-10T21:03:22.197743+00:00",
+      "pageTitle": "Gadi Eisenkot es el nuevo primer ministro de Israel: termina el mandato de Netanyahu - NoticiasCaracol"
+    },
+    {
+      "url": "https://www.theguardian.com/sport/2026/dec/10/javokhir-sindarov-gukesh-world-chess-championship-game-13-draw",
+      "http": 200,
+      "error": null,
+      "date": [
+        "2026-12-10T19:32:35.000Z"
+      ],
+      "fetched": "2026-12-10T21:03:21.982489+00:00",
+      "pageTitle": "Javokhir Sindarov dethrones Gukesh Dommaraju to win world chess championship | World Chess Championship 2026 | The Guardian"
+    },
+    {
+      "url": "https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing",
+      "http": 200,
+      "error": null,
+      "date": [
+        "2026-12-10T15:19:00-05:00"
+      ],
+      "fetched": "2026-12-10T21:03:21.895308+00:00",
+      "pageTitle": "Nvidia says it will overhaul chip sales outside the U.S. : NPR"
+    },
+    {
+      "url": "https://www.france24.com/es/medio-oriente/20261210-gadi-eisenkot-es-elegido-primer-ministro-de-israel-y-acaba-con-la-era-netanyahu",
+      "http": 403,
+      "error": null,
+      "date": [],
+      "fetched": "2026-12-10T21:03:21.599134+00:00",
+      "pageTitle": ""
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
+      "http": 200,
+      "error": null,
+      "date": [
+        "2026-12-10T20:27:58.251Z"
+      ],
+      "fetched": "2026-12-10T21:03:20.751263+00:00",
+      "pageTitle": "Gadi Eisenkot is Israel's new PM – how could it change Israel? - BBC News"
+    },
+    {
+      "url": "https://es.euronews.com/2026/12/10/vestido-venganza-lady-di-museo-chile-subasta-record",
+      "http": 200,
+      "error": null,
+      "date": [
+        "2026-12-10T22:00:18+01:00"
+      ],
+      "fetched": "2026-12-10T21:03:18.794145+00:00",
+      "pageTitle": "Un museo chileno bate récords al comprar el 'vestido de la venganza' de Lady Di | Euronews"
+    },
+    {
+      "url": "https://www.lasillavacia.com/silla-nacional/en-medio-de-ataques-terroristas-el-plan-colombia-2-0-de-abelardo-no-despega",
+      "http": 200,
+      "error": null,
+      "date": [
+        "2026-12-10T20:56:36+00:00"
+      ],
+      "fetched": "2026-12-10T21:03:18.462495+00:00",
+      "pageTitle": "En medio de ataques terroristas, el “Plan Colombia 2.0” de Abelardo no despega - La Silla Vacía"
+    },
+    {
+      "url": "https://www.infobae.com/colombia/2026/12/10/chontico-dia-resultados-de-hoy-jueves-10-de-diciembre-esta-fue-la-jugada-ganadora",
+      "http": 200,
+      "error": null,
+      "date": [
+        "2026-12-10T18:16:20.205Z"
+      ],
+      "fetched": "2026-12-10T21:03:18.354854+00:00",
+      "pageTitle": "Chontico Día resultados de hoy jueves 10 de diciembre, esta fue la jugada ganadora - Infobae"
+    },
+    {
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/10-12-clip-javokhir-sindarov-world-chess-champion?traffic_source=rss",
+      "http": 200,
+      "error": null,
+      "date": [],
+      "fetched": "2026-12-10T21:03:18.268398+00:00",
+      "pageTitle": "Sindarov beats Gukesh to become world chess champion | Arts and Culture | Al Jazeera"
+    },
+    {
+      "url": "https://www.infobae.com/colombia/2026/12/10/asi-fue-la-captura-en-antioquia-de-alias-camilo-o-chimbo-de-oro-cabecilla-financiero-del-clan-del-golfo",
+      "http": 200,
+      "error": null,
+      "date": [
+        "2026-12-10T17:06:05.287Z"
+      ],
+      "fetched": "2026-12-10T21:03:18.207801+00:00",
+      "pageTitle": "Así fue la captura en Antioquia de alias Camilo o “Chimbo de Oro”, cabecilla financiero del Clan del Golfo - Infobae"
+    },
+    {
+      "url": "https://variety.com/2026/biz/news/disney-jennifer-prince-head-of-commercial-partnerships-1236971563",
+      "http": 200,
+      "error": null,
+      "date": [
+        "2026-12-10T21:00:00+00:00"
+      ],
+      "fetched": "2026-12-10T21:03:18.176976+00:00",
+      "pageTitle": "Disney Hires Jennifer Prince as First Head of Commercial Partnerships"
+    },
+    {
+      "url": "https://www.eltiempo.com/datos/cuanto-le-deben-pagar-de-prima-en-diciembre-calcule-aqui-el-valor-que-le-corresponde-3608445",
+      "http": 200,
+      "error": null,
+      "date": [
+        "2026-12-10T15:54:43-05:00"
+      ],
+      "fetched": "2026-12-10T21:03:17.595909+00:00",
+      "pageTitle": "¿Cuánto le deben pagar de prima en diciembre? Calcule aquí el valor que le corresponde"
+    },
+    {
+      "url": "https://www.billboard.com/music/music-news/zendaya-lady-gaga-bad-romance-look-dune-part-3-premiere-1236401974",
+      "http": 403,
+      "error": null,
+      "date": [],
+      "fetched": "2026-12-10T21:03:17.455076+00:00",
+      "pageTitle": ""
+    },
+    {
+      "url": "https://www.billboard.com/culture/product-recommendations/where-to-watch-nbc-100-anniversary-special-2026-free-online-1236401029",
+      "http": 403,
+      "error": null,
+      "date": [],
+      "fetched": "2026-12-10T21:03:17.410879+00:00",
+      "pageTitle": ""
+    },
+    {
+      "url": "https://www.elespectador.com/el-magazin-cultural/nicolas-pernett-habla-de-idolos-de-paja-un-libro-que-recorre-y-cuestiona-la-historia-de-la-izquierda-colombiana",
+      "http": 200,
+      "error": null,
+      "date": [
+        "2026-12-09T00:06:18Z"
+      ],
+      "fetched": "2026-12-10T21:03:15.115871+00:00",
+      "pageTitle": "Nicolás Pernett habla de \"Ídolos de paja\", un libro que recorre y cuestiona la historia de la izquierda colombiana | EL ESPECTADOR"
+    },
+    {
+      "url": "https://www.infobae.com/colombia/2026/12/10/sinuano-dia-resultados-de-hoy-jueves-10-de-diciembre-ganadores-del-ultimo-sorteo",
+      "http": 200,
+      "error": null,
+      "date": [
+        "2026-12-10T19:46:17.655Z"
+      ],
+      "fetched": "2026-12-10T21:03:14.399321+00:00",
+      "pageTitle": "Sinuano Día resultados de hoy jueves 10 de diciembre: ganadores del último sorteo - Infobae"
+    },
+    {
+      "url": "https://www.elespectador.com/deportes/el-premio-que-recibio-hernan-pelaez-por-su-trayectoria-deportiva",
+      "http": 200,
+      "error": null,
+      "date": [
+        "2026-12-10T17:42:48Z"
+      ],
+      "fetched": "2026-12-10T21:03:14.287128+00:00",
+      "pageTitle": "El premio que recibió Hernán Peláez por su trayectoria deportiva | EL ESPECTADOR"
+    },
+    {
+      "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
+      "http": 200,
+      "error": null,
+      "date": [
+        "2026-12-10T21:02:09.000Z"
+      ],
+      "fetched": "2026-12-10T21:03:14.243432+00:00",
+      "pageTitle": "Gadi Eisenkot becomes Israelâs new prime minister, ousting Benjamin Netanyahu after winning key Knesset vote â live | Israel | The Guardian"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c65y1z0rmxdgo?at_medium=RSS&at_campaign=rss",
+      "http": 200,
+      "error": null,
+      "date": [
+        "2026-12-10T19:49:57.792Z"
+      ],
+      "fetched": "2026-12-10T21:03:14.216274+00:00",
+      "pageTitle": "Turner Prize 2027: Simeon Barclay's spoken word poem on M62 becomes first work of performance art to win - BBC News"
+    },
+    {
+      "url": "https://www.eltiempo.com/deportes/ciclismo/tadej-pogacar-fue-coronado-como-el-rey-del-ciclismo-en-2026-en-la-primera-gala-uci-demi-vollering-gano-entre-las-mujeres-3608339",
+      "http": 200,
+      "error": null,
+      "date": [
+        "2026-12-10T09:16:14-05:00"
+      ],
+      "fetched": "2026-12-10T21:03:13.963576+00:00",
+      "pageTitle": "Tadej Pogacar fue coronado como el rey del ciclismo en 2026, en la primera Gala UCI: Demi Vollering ganó entre las mujeres"
+    },
+    {
+      "url": "https://www.pbs.org/newshour/world/eisenkot-sworn-in-as-israels-next-prime-minister-after-winning-vote-in-parliament",
+      "http": 200,
+      "error": null,
+      "date": [
+        "2026-12-10T15:39:48-05:00"
+      ],
+      "fetched": "2026-12-10T21:03:13.952637+00:00",
+      "pageTitle": "Eisenkot sworn in as Israel's next prime minister after winning vote in parliament | PBS News"
+    },
+    {
+      "url": "https://www.noticiascaracol.com/golcaracol/mas-deportes/todos-los-ganadores-de-las-distintas-categorias-en-el-deportista-del-ano-2026-cb20",
+      "http": 200,
+      "error": null,
+      "date": [
+        "2026-12-10T14:53:04-05:00"
+      ],
+      "fetched": "2026-12-10T21:03:13.875932+00:00",
+      "pageTitle": "Todos los ganadores de las distintas categorías en El Deportista del Año 2026 - GolCaracol"
+    },
+    {
+      "url": "https://www.eltiempo.com/economia/sector-financiero/crece-el-peso-de-las-cuotas-de-los-creditos-mientras-el-ahorro-continua-por-debajo-del-nivel-prepandemia-3608366",
+      "http": 200,
+      "error": null,
+      "date": [
+        "2026-12-10T09:50:45-05:00"
+      ],
+      "fetched": "2026-12-10T21:03:09.351722+00:00",
+      "pageTitle": "Crece el peso de las cuotas de los créditos, mientras el ahorro continúa por debajo del nivel prepandemia"
+    },
+    {
+      "url": "https://electrek.co/2026/12/10/byd-launches-controversial-defender-clone-cheaper-price-uk",
+      "http": 200,
+      "error": null,
+      "date": [
+        "2026-12-10T17:36:58+00:00"
+      ],
+      "fetched": "2026-12-10T21:02:59.627202+00:00",
+      "pageTitle": "BYD launches controversial 'Defender clone' at a cheaper price in the UK"
+    },
+    {
+      "url": "https://www.carscoops.com/2342678/bmw-hands-free-highway-driving",
+      "http": 200,
+      "error": null,
+      "date": [
+        "2026-12-10T20:09:34+00:00"
+      ],
+      "fetched": "2026-12-10T21:02:55.221953+00:00",
+      "pageTitle": "BMW Is Now Offering Hands-Free Highway Driving In 21 Countries"
+    },
+    {
+      "url": "https://www.motor1.com/news/818346/1970-corvette-maco-shark-auction",
+      "http": 200,
+      "error": null,
+      "date": [
+        "2026-12-10T20:00:00Z"
+      ],
+      "fetched": "2026-12-10T21:02:55.008109+00:00",
+      "pageTitle": "1970 Corvette Maco Shark Heads To Mecum Auction"
+    },
+    {
+      "url": "https://www.infobae.com/colombia/2026/12/09/clima-en-cartagena-para-hoy-miercoles-9-de-diciembre-de-2026-adios-a-la-incertidumbre-asi-estara-el-clima-en-la-arenosa",
+      "http": 200,
+      "error": null,
+      "date": [
+        "2026-12-09T10:30:00Z"
+      ],
+      "fetched": "2026-12-10T21:02:51.934658+00:00",
+      "pageTitle": "Clima en Cartagena para hoy, miércoles 9 de diciembre de 2026: Adiós a la incertidumbre así estará el clima en la arenosa - Infobae"
+    },
+    {
+      "url": "https://www.eltiempo.com/podcast/el-cafe-de-hoy/resumen-de-noticias-aumenta-la-inflacion-victoria-judicial-de-rafael-correa-y-triunfo-del-bucaramanga-3607975",
+      "http": 200,
+      "error": null,
+      "date": [
+        "2026-12-09T05:17:48-05:00"
+      ],
+      "fetched": "2026-12-10T21:02:50.817950+00:00",
+      "pageTitle": "Resumen de noticias: aumenta la inflación, victoria judicial de Rafael Correa y triunfo del Bucaramanga"
+    },
+    {
+      "url": "https://www.eltiempo.com/unidad-investigativa/el-documento-que-thomas-greg-radico-dentro-de-la-denuncia-contra-el-petrista-luis-guillermo-perez-por-ataques-a-las-elecciones-3607921",
+      "http": 200,
+      "error": null,
+      "date": [
+        "2026-12-09T05:01:00-05:00"
+      ],
+      "fetched": "2026-12-10T21:02:50.813893+00:00",
+      "pageTitle": "El documento que Thomas Greg radicó dentro de la denuncia contra el petrista Luis Guillermo Pérez por ataques a las elecciones"
+    },
+    {
+      "url": "https://www.noticiascaracol.com/entretenimiento/karol-g-ocupa-el-primer-lugar-entre-los-50-mejores-albumes-latinos-de-2026-segun-rolling-stone-so35",
+      "http": 200,
+      "error": null,
+      "date": [
+        "2026-12-08T18:50:55-05:00"
+      ],
+      "fetched": "2026-12-10T21:02:48.707133+00:00",
+      "pageTitle": "Karol G ocupa el primer lugar entre los 50 mejores álbumes latinos de 2026, según Rolling Stone - NoticiasCaracol"
+    },
+    {
+      "url": "https://es.euronews.com/2026/12/09/eurobarometro-los-europeos-reclaman-medidas-contra-la-inflacion",
+      "http": 406,
+      "error": null,
+      "date": [],
+      "fetched": "2026-12-10T21:02:48.108569+00:00",
+      "pageTitle": ""
+    },
+    {
+      "url": "https://www.aljazeera.com/sports/2026/12/9/novak-djokovic-wont-break-all-time-tennis-grand-slam-record-rafael-nadal?traffic_source=rss",
+      "http": 200,
+      "error": null,
+      "date": [
+        "2026-12-09T09:23:38Z"
+      ],
+      "fetched": "2026-12-10T21:02:47.726742+00:00",
+      "pageTitle": "Novak Djokovic won’t break all-time tennis Grand Slam record: Rafael Nadal | Tennis | Al Jazeera"
+    },
+    {
+      "url": "https://www.eltiempo.com/podcast/entre-vivos-y-muertos/video-diciembre-rituales-tradicion-y-el-poder-de-cerrar-ciclos-limpiar-energias-y-sacar-lo-viejo-3607978",
+      "http": 200,
+      "error": null,
+      "date": [
+        "2026-12-09T05:43:48-05:00"
+      ],
+      "fetched": "2026-12-10T21:02:47.619677+00:00",
+      "pageTitle": "Video | Diciembre: rituales, tradición y el poder de cerrar ciclos, limpiar energías y sacar lo viejo"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/9/number-of-journalists-killed-worldwide-falls-but-progress-deceptive-rsf?traffic_source=rss",
+      "http": 200,
+      "error": null,
+      "date": [
+        "2026-12-09T10:49:38Z"
+      ],
+      "fetched": "2026-12-10T21:02:47.537720+00:00",
+      "pageTitle": "RSF warns 20-year low in journalist deaths hides growing global risks | Freedom of the Press News | Al Jazeera"
+    },
+    {
+      "url": "https://www.eltiempo.com/economia/sector-financiero/jose-felix-lafaurie-presento-un-balance-de-sus-22-anos-al-frente-de-fedegan-estos-son-los-logros-que-destaco-3607924",
+      "http": 200,
+      "error": null,
+      "date": [
+        "2026-12-08T18:29:59-05:00"
+      ],
+      "fetched": "2026-12-10T21:02:47.500648+00:00",
+      "pageTitle": "José Félix Lafaurie presentó un balance de sus 22 años al frente de Fedegán: estos son los logros que destacó"
+    },
+    {
+      "url": "https://www.eltiempo.com/vida/educacion/la-historia-de-la-profesora-colombiana-que-ensena-ingles-con-proyectos-comunitarios-y-esta-entre-las-50-mejores-del-mundo-3607932",
+      "http": 200,
+      "error": null,
+      "date": [
+        "2026-12-08T18:39:08-05:00"
+      ],
+      "fetched": "2026-12-10T21:02:47.493140+00:00",
+      "pageTitle": "La historia de la profesora colombiana que enseña inglés con proyectos comunitarios y está entre las 50 mejores del mundo"
+    },
+    {
+      "url": "https://www.scientificamerican.com/podcast/episode/eating-roadkill-why-wildlife-salvage-is-growing-across-the-u-s",
+      "http": 200,
+      "error": null,
+      "date": [
+        "2026-12-09T06:00:00-05:00"
+      ],
+      "fetched": "2026-12-10T21:02:46.687144+00:00",
+      "pageTitle": "Eating roadkill—why wildlife salvage is growing across the U.S. | Scientific American"
+    },
+    {
+      "url": "https://www.elespectador.com/opinion/columnistas/cecilia-orozco-tascon/caso-lafaurie-asi-le-paga-el-diablo-a-quien-bien-le-sirve",
+      "http": 200,
+      "error": null,
+      "date": [
+        "2026-12-09T05:07:00Z"
+      ],
+      "fetched": "2026-12-10T21:02:45.034118+00:00",
+      "pageTitle": "Caso Lafaurie: así le paga el diablo a quien bien le sirve | EL ESPECTADOR"
+    },
+    {
+      "url": "https://www.theguardian.com/world/2026/dec/09/ukrainian-town-facing-freezing-winter-after-repeated-strikes-on-power-plant",
+      "http": 200,
+      "error": null,
+      "date": [
+        "2026-12-09T05:00:04.000Z"
+      ],
+      "fetched": "2026-12-10T21:02:44.719177+00:00",
+      "pageTitle": "The Ukrainian town facing a freezing winter after repeated strikes on its power plant | Ukraine | The Guardian"
+    },
+    {
+      "url": "https://www.theguardian.com/environment/2026/dec/09/carbon-emissions-hit-record-high-2025-coal-gas",
+      "http": 200,
+      "error": null,
+      "date": [
+        "2026-12-09T10:00:38.000Z"
+      ],
+      "fetched": "2026-12-10T21:02:44.622113+00:00",
+      "pageTitle": "Global carbon emissions from fossil fuel companies hit record high last year, data shows | Greenhouse gas emissions | The Guardian"
+    },
+    {
+      "url": "https://www.billboard.com/music/music-news/australian-search-taylor-swift-dolly-parton-2026-1236399975",
+      "http": 403,
+      "error": null,
+      "date": [],
+      "fetched": "2026-12-10T21:02:43.793425+00:00",
+      "pageTitle": ""
+    },
+    {
+      "url": "https://www.eltiempo.com/podcast/sala-de-redaccion-citytv/video-robos-disparados-en-navidad-asi-puede-evitar-los-fleteos-3607979",
+      "http": 200,
+      "error": null,
+      "date": [
+        "2026-12-09T05:54:58-05:00"
+      ],
+      "fetched": "2026-12-10T21:02:43.775260+00:00",
+      "pageTitle": "Video | ¿Robos disparados en navidad? Así puede evitar los fleteos"
+    },
+    {
+      "url": "https://www.eltiempo.com/cultura/gente/ryan-castro-lanzo-el-titi-su-nueva-cancion-para-celebrar-el-dia-de-las-velitas-y-la-navidad-en-colombia-3607926",
+      "http": 200,
+      "error": null,
+      "date": [
+        "2026-12-08T19:02:44-05:00"
+      ],
+      "fetched": "2026-12-10T21:02:43.769111+00:00",
+      "pageTitle": "Ryan Castro lanzó ‘El Titi’, su nueva canción para celebrar el Día de las Velitas y la Navidad en Colombia"
+    },
+    {
+      "url": "https://variety.com/2026/theater/news/national-theatre-65-million-schwarzman-gift-launch-endowment-1236969813",
+      "http": 200,
+      "error": null,
+      "date": [
+        "2026-12-09T08:38:36+00:00"
+      ],
+      "fetched": "2026-12-10T21:02:43.576220+00:00",
+      "pageTitle": "National Theatre Lands $65 Million Schwarzman Gift to Launch Endowment"
+    },
+    {
+      "url": "https://www.infobae.com/colombia/2026/12/09/resultado-sinuano-noche-hoy-8-de-diciembre",
+      "http": 200,
+      "error": null,
+      "date": [
+        "2026-12-09T03:46:39.197Z"
+      ],
+      "fetched": "2026-12-10T21:02:41.199778+00:00",
+      "pageTitle": "Sinuano Noche: Resultado y números ganadores del sorteo de este martes 8 de diciembre de 2026 - Infobae"
+    },
+    {
+      "url": "https://es.euronews.com/2026/12/09/ue-paquete-comercial-china-interruptor-emergencia-coches-conectados",
+      "http": 406,
+      "error": null,
+      "date": [],
+      "fetched": "2026-12-10T21:02:41.098753+00:00",
+      "pageTitle": ""
+    },
+    {
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets",
+      "http": 200,
+      "error": null,
+      "date": [
+        "2026-12-09T00:05:00-05:00"
+      ],
+      "fetched": "2026-12-10T21:02:39.852144+00:00",
+      "pageTitle": "APOD: 2026 December 9 - Gaia Discovers Thousands of Potential Exoplanets - NASA Science"
+    },
+    {
+      "url": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates",
+      "http": 200,
+      "error": null,
+      "date": [
+        "2026-12-09T17:10:54.000Z"
+      ],
+      "fetched": "2026-12-10T21:02:39.753437+00:00",
+      "pageTitle": "Merz denies rebels from his party helped far-right AfD to victory in German state â as it happened | Ukraine | The Guardian"
+    },
+    {
+      "url": "https://www.eltiempo.com/cultura/gente/tios-de-los-ninos-mucutuy-hablaron-sobre-la-fiducia-y-las-ayudas-recibidas-la-gente-cree-que-nos-ganamos-la-loteria-3607958",
+      "http": 200,
+      "error": null,
+      "date": [
+        "2026-12-08T22:27:14-05:00"
+      ],
+      "fetched": "2026-12-10T21:02:39.475896+00:00",
+      "pageTitle": "Tíos de los niños Mucutuy hablaron sobre la fiducia y las ayudas recibidas: ‘La gente cree que nos ganamos la lotería’"
+    },
+    {
+      "url": "https://www.eltiempo.com/mundo/europa/por-que-2026-termina-como-el-peor-ano-para-rusia-en-la-guerra-con-ucrania-poco-avance-en-terreno-y-bajas-en-tropas-analisis-de-mauricio-vargas-3607806",
+      "http": 200,
+      "error": null,
+      "date": [
+        "2026-12-08T22:01:00-05:00"
+      ],
+      "fetched": "2026-12-10T21:02:39.468507+00:00",
+      "pageTitle": "¿Por qué 2026 termina como el peor año para Rusia en la guerra con Ucrania?"
+    },
+    {
+      "url": "https://www.theguardian.com/global-development/2026/dec/09/abdalla-hamdok-sudan-war-failed-state-worse-than-somalia-terrorism-refugees",
+      "http": 200,
+      "error": null,
+      "date": [
+        "2026-12-09T11:00:37.000Z"
+      ],
+      "fetched": "2026-12-10T21:02:39.304986+00:00",
+      "pageTitle": "Former premier calls on world to prevent Sudan becoming failed state âworse than Somaliaâ | Global development | The Guardian"
+    },
+    {
+      "url": "https://variety.com/2026/film/global/judi-dench-emerald-fennell-jordan-firstman-london-awards-1236968826",
+      "http": 200,
+      "error": null,
+      "date": [
+        "2026-12-09T11:05:45+00:00"
+      ],
+      "fetched": "2026-12-10T21:02:37.750011+00:00",
+      "pageTitle": "Judi Dench, Emerald Fennell, Jordan Firstman Honored at London Awards"
+    },
+    {
+      "url": "https://www.motor1.com/news/818147/hyundai-nexo-hydrogen-range-record",
+      "http": 200,
+      "error": null,
+      "date": [
+        "2026-12-09T07:30:00Z"
+      ],
+      "fetched": "2026-12-10T21:02:30.103900+00:00",
+      "pageTitle": "Hyundai Nexo Breaks Guinness Hydrogen Range Record"
+    },
+    {
+      "url": "https://insideevs.com/news/818188/kia-ev9-only-charged-to-100-no-services-ownership-review",
+      "http": 200,
+      "error": null,
+      "date": [
+        "2026-12-09T11:09:07Z"
+      ],
+      "fetched": "2026-12-10T21:02:25.742768+00:00",
+      "pageTitle": "This Kia EV9 Has Had No Repairs In 183,000 Miles. That's Not Even The Most Surprising Part"
+    },
+    {
+      "url": "https://www.motor1.com/news/818179/chevrolet-corvette-z06-gt3r-evo",
+      "http": 200,
+      "error": null,
+      "date": [
+        "2026-12-09T10:45:00Z"
+      ],
+      "fetched": "2026-12-10T21:02:25.069767+00:00",
+      "pageTitle": "Chevrolet Corvette Z06 GT3.R EVO Updates Detailed"
+    },
+    {
+      "url": "https://www.carscoops.com/2338725/lucid-gravity-ev-range-guinness-record",
+      "http": 200,
+      "error": null,
+      "date": [
+        "2026-12-09T10:00:00+00:00"
+      ],
+      "fetched": "2026-12-10T21:02:24.291021+00:00",
+      "pageTitle": "Lucid Gravity Sets New Guinness Record Covering 623 Miles On A Single Charge"
+    },
+    {
+      "url": "https://www.berlinale.de/en/programme/berlinale-programme.html",
+      "http": 200,
+      "error": null,
+      "date": [],
+      "fetched": "2026-12-10T21:02:23.588697+00:00",
+      "pageTitle": "Berlinale Programme | Berlinale"
+    },
+    {
+      "url": "https://www.gov.uk/government/news/uk-suspends-eritrean-visit-visas-in-first-of-its-kind-action",
+      "http": 200,
+      "error": null,
+      "date": [
+        "2026-12-10T11:31:04+00:00"
+      ],
+      "fetched": "2026-12-10T21:02:21.035891+00:00",
+      "pageTitle": "UK suspends Eritrean visit visas in first-of-its-kind action - GOV.UK"
+    },
+    {
+      "url": "https://www.idt.gov.co/index.php/noticias/viaja-por-seis-paises-sin-salir-de-bogota-en-jardines-del-mundo-una-experiencia-unica-en",
+      "http": 200,
+      "error": null,
+      "date": [],
+      "fetched": "2026-12-10T21:02:20.979038+00:00",
+      "pageTitle": "Viaja por seis paÃ­ses sin salir de BogotÃ¡ en âJardines del Mundoâ, una experiencia Ãºnica en el JardÃ­n BotÃ¡nico | Instituto Distrital de Turismo"
+    },
+    {
+      "url": "https://goldenglobes.com/articles/golden-globes-to-honor-melissa-mccarthy-with-the-2027-carol-burnett-award/",
+      "http": 200,
+      "error": null,
+      "date": [
+        "2026-12-09T16:45:42+00:00"
+      ],
+      "fetched": "2026-12-10T21:02:20.153347+00:00",
+      "pageTitle": "Golden Globes® to Honor Melissa McCarthy with the 2027 Carol Burnett Award - Golden Globes"
+    },
+    {
+      "url": "https://www.itv.com/news/2026-12-10/number-of-people-in-hospital-with-flu-at-highest-level-since-pandemic",
+      "http": 503,
+      "error": null,
+      "date": [],
+      "fetched": "2026-12-10T21:02:20.152113+00:00",
+      "pageTitle": ""
+    }
+  ],
+  "driveInitialRead": "HTTP 429",
+  "costs": {
+    "purchases": 0
+  },
+  "tests": "test_bad_sha_blocks (__main__.Tests.test_bad_sha_blocks) ... ok\ntest_before_hour (__main__.Tests.test_before_hour) ... ok\ntest_brand_independent_and_no_unapproved_promotion (__main__.Tests.test_brand_independent_and_no_unapproved_promotion) ... ok\ntest_cross_repo_unknown_never_dispatch (__main__.Tests.test_cross_repo_unknown_never_dispatch) ... ok\ntest_discovery_review_replenishment_and_production (__main__.Tests.test_discovery_review_replenishment_and_production) ... ok\ntest_fallback_handoff_does_not_send (__main__.Tests.test_fallback_handoff_does_not_send) ... ok\ntest_mycar_requires_reader_portal_and_current_feed (__main__.Tests.test_mycar_requires_reader_portal_and_current_feed) ... ok\ntest_no_credentials_no_send (__main__.Tests.test_no_credentials_no_send) ... ok\ntest_publish_gate_and_cap (__main__.Tests.test_publish_gate_and_cap) ... ok\ntest_published_missing_link_no_retry (__main__.Tests.test_published_missing_link_no_retry) ... ok\ntest_reserve_dedupe (__main__.Tests.test_reserve_dedupe) ... ok\ntest_review_handoff_checks_hashes_and_preserves_existing_ready (__main__.Tests.test_review_handoff_checks_hashes_and_preserves_existing_ready) ... ok\ntest_review_handoff_is_actionable_and_independent (__main__.Tests.test_review_handoff_is_actionable_and_independent) ... ok\ntest_schedule (__main__.Tests.test_schedule) ... ok\ntest_source_only_blocks (__main__.Tests.test_source_only_blocks) ... ok\ntest_uncertain_no_retry (__main__.Tests.test_uncertain_no_retry) ... ok\n\n----------------------------------------------------------------------\nRan 16 tests in 0.013s\n\nOK\nCANDIDATE_RATE_LIMITED https://example.com/0\nCANDIDATE_REJECTED https://example.com/0 RuntimeError \nMEDIA_CHECK orbiuno 1 CC0 Test\nMEDIA_CHECK orbiuno 2 CC0 Test\nMEDIA_CHECK orbiuno 3 CC0 Test\nMEDIA_CHECK orbiuno 4 CC0 Test\nMEDIA_CHECK orbiuno 5 CC0 Test\nMEDIA_CHECK orbiuno 6 CC0 Test\n.CANDIDATE_REJECTED https://example.com/0 RuntimeError \nMEDIA_CHECK orbiuno 1 CC0 Test\nMEDIA_CHECK orbiuno 2 CC0 Test\nMEDIA_CHECK orbiuno 3 CC0 Test\nMEDIA_CHECK orbiuno 4 CC0 Test\nMEDIA_CHECK orbiuno 5 CC0 Test\nMEDIA_CHECK orbiuno 6 CC0 Test\n.CANDIDATE_REJECTED https://example.com/0 RuntimeError \n.CANDIDATE_REJECTED https://example.com/0 RuntimeError \nMEDIA_CHECK orbiuno 1 CC0 Test\nMEDIA_CHECK orbiuno 2 CC0 Test\nMEDIA_CHECK orbiuno 3 CC0 Test\nMEDIA_CHECK orbiuno 4 CC0 Test\nMEDIA_CHECK orbiuno 5 CC0 Test\nMEDIA_CHECK orbiuno 6 CC0 Test\n.CANDIDATE_REJECTED https://example.com/0 RuntimeError \nCANDIDATE_REJECTED https://example.com/6 ValueError Artículo no aprobado\nMEDIA_CHECK orbiuno 1 CC0 Test\nMEDIA_CHECK orbiuno 2 CC0 Test\nMEDIA_CHECK orbiuno 3 CC0 Test\nMEDIA_CHECK orbiuno 4 CC0 Test\nMEDIA_CHECK orbiuno 5 CC0 Test\nMEDIA_CHECK orbiuno 6 CC0 Test\n.\n----------------------------------------------------------------------\nRan 5 tests in 0.040s\n\nOK\ntest_audio_rejects_only_failed_story_and_keeps_outage_global (test_editorial_dynamic_recovery.Tests.test_audio_rejects_only_failed_story_and_keeps_outage_global) ... ok\ntest_dynamic_paths (test_editorial_dynamic_recovery.Tests.test_dynamic_paths) ... ok\ntest_exhaustion_blocks (test_editorial_dynamic_recovery.Tests.test_exhaustion_blocks) ... CANDIDATE_REJECTED https://example.org/0 ValueError foto fallida\nok\ntest_mycar_replaces_unrenderable_title_and_missing_logo (test_editorial_dynamic_recovery.Tests.test_mycar_replaces_unrenderable_title_and_missing_logo) ... CANDIDATE_REJECTED https://example.org/0 ValueError Titular imposible\nMEDIA_CHECK mycar 1 CC BY Autor\nCANDIDATE_REJECTED https://example.org/1 RuntimeError \nMEDIA_CHECK mycar 2 CC BY Autor\nMEDIA_CHECK mycar 3 CC BY Autor\nMEDIA_CHECK mycar 4 CC BY Autor\nMEDIA_CHECK mycar 5 CC BY Autor\nok\ntest_reserve_before_render (test_editorial_dynamic_recovery.Tests.test_reserve_before_render) ... CANDIDATE_REJECTED https://example.org/0 ValueError foto fallida\nMEDIA_CHECK orbiuno 1 CC BY Autor\nMEDIA_CHECK orbiuno 2 CC BY Autor\nMEDIA_CHECK orbiuno 3 CC BY Autor\nMEDIA_CHECK orbiuno 4 CC BY Autor\nMEDIA_CHECK orbiuno 5 CC BY Autor\nMEDIA_CHECK orbiuno 6 CC BY Autor\nok\ntest_v8_brand_cta (test_editorial_dynamic_recovery.Tests.test_v8_brand_cta) ... ok\n\n----------------------------------------------------------------------\nRan 6 tests in 0.034s\n\nOK\n",
+  "producer": "editorial-production.yml"
+}
