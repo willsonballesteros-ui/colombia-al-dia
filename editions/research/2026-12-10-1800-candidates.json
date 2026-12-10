@@ -1,0 +1,1501 @@
+{
+  "generatedAt": "2026-12-10T21:01:16.159099+00:00",
+  "method": "Recency and feed position proxy; no measured views or country quota",
+  "publicationAuthorized": false,
+  "sourcesAttempted": 95,
+  "sourcesWithCurrentCandidates": 24,
+  "sourceResults": [
+    {
+      "source": "AP",
+      "count": 0,
+      "errors": [
+        "ValueError"
+      ]
+    },
+    {
+      "source": "Reuters",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "AFP",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "EFE",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "DPA",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Bloomberg",
+      "count": 0,
+      "errors": [
+        "ValueError"
+      ]
+    },
+    {
+      "source": "Xinhua",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "TASS",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "BBC",
+      "count": 29,
+      "errors": []
+    },
+    {
+      "source": "CNN",
+      "count": 0,
+      "errors": [
+        "ValueError",
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "count": 25,
+      "errors": []
+    },
+    {
+      "source": "France 24",
+      "count": 24,
+      "errors": []
+    },
+    {
+      "source": "DW",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "The New York Times",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "The Guardian",
+      "count": 40,
+      "errors": []
+    },
+    {
+      "source": "Financial Times",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "The Wall Street Journal",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "El País",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "El Tiempo",
+      "count": 79,
+      "errors": [
+        "ParseError"
+      ]
+    },
+    {
+      "source": "El Espectador",
+      "count": 10,
+      "errors": []
+    },
+    {
+      "source": "La República",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Portafolio",
+      "count": 0,
+      "errors": [
+        "ParseError"
+      ]
+    },
+    {
+      "source": "Caracol Radio",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Noticias Caracol",
+      "count": 41,
+      "errors": [
+        "ParseError"
+      ]
+    },
+    {
+      "source": "Noticias RCN",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Semana",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "El Colombiano",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "El Heraldo",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Vanguardia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "El País Cali",
+      "count": 0,
+      "errors": [
+        "ValueError"
+      ]
+    },
+    {
+      "source": "El Universal Cartagena",
+      "count": 0,
+      "errors": [
+        "ValueError"
+      ]
+    },
+    {
+      "source": "Cambio Colombia",
+      "count": 19,
+      "errors": []
+    },
+    {
+      "source": "La Silla Vacía",
+      "count": 10,
+      "errors": []
+    },
+    {
+      "source": "Colombiacheck",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Vorágine",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Forbes Colombia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Valora Analitik",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Infobae Colombia",
+      "count": 40,
+      "errors": []
+    },
+    {
+      "source": "Radio Nacional de Colombia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "RTVC Noticias",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Canal Capital",
+      "count": 9,
+      "errors": []
+    },
+    {
+      "source": "DANE",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Banco de la República",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "MinCiencias",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Ministerio de Educación",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Ministerio de Salud",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Ministerio de Ambiente",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "ProColombia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Parques Nacionales",
+      "count": 5,
+      "errors": []
+    },
+    {
+      "source": "IDEAM",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Instituto Humboldt",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "UNGRD",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "NASA",
+      "count": 20,
+      "errors": []
+    },
+    {
+      "source": "Agencia Espacial Europea",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "NOAA",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Noticias ONU",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "OMS",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "UNESCO",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "UNICEF",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "PNUD",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Nature",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Science",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Scientific American",
+      "count": 11,
+      "errors": []
+    },
+    {
+      "source": "National Geographic",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "The Conversation",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "MIT News",
+      "count": 13,
+      "errors": []
+    },
+    {
+      "source": "CSIC",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "World Resources Institute",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "FIFA",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Comité Olímpico Internacional",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Unión Ciclista Internacional",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "ESPN Deportes",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Variety",
+      "count": 20,
+      "errors": []
+    },
+    {
+      "source": "Billboard",
+      "count": 20,
+      "errors": []
+    },
+    {
+      "source": "Euronews",
+      "count": 40,
+      "errors": []
+    },
+    {
+      "source": "NPR",
+      "count": 20,
+      "errors": []
+    },
+    {
+      "source": "PBS News",
+      "count": 20,
+      "errors": []
+    },
+    {
+      "source": "The Economist",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Nikkei Asia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "ABC News Australia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Motor1",
+      "count": 20,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "InsideEVs",
+      "count": 11,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Electrek",
+      "count": 29,
+      "errors": []
+    },
+    {
+      "source": "Autocar",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Car and Driver",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Carscoops",
+      "count": 40,
+      "errors": []
+    },
+    {
+      "source": "Auto Express",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "El Carro Colombiano",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Autocosmos México",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Autocosmos Colombia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Stellantis Media",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Toyota Global",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Nissan Global",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "BMW PressClub",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Hyundai News",
+      "count": 0,
+      "errors": []
+    }
+  ],
+  "orbiuno": {
+    "target": 6,
+    "candidates": [
+      {
+        "title": "Eisenkot sworn in as Israel's next prime minister after winning vote in parliament",
+        "url": "https://www.pbs.org/newshour/world/eisenkot-sworn-in-as-israels-next-prime-minister-after-winning-vote-in-parliament",
+        "source": "PBS News",
+        "publishedAt": "2026-12-10T20:39:48+00:00",
+        "ageHours": 0.36,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 99.18,
+        "rank": 1,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Todos los ganadores de las distintas categorías en El Deportista del Año 2026",
+        "url": "https://www.noticiascaracol.com/golcaracol/mas-deportes/todos-los-ganadores-de-las-distintas-categorias-en-el-deportista-del-ano-2026-cb20",
+        "source": "Noticias Caracol",
+        "publishedAt": "2026-12-10T19:53:04+00:00",
+        "ageHours": 1.14,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 97.45,
+        "rank": 2,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Crece el peso de las cuotas de los créditos, mientras el ahorro continúa por debajo del nivel prepandemia",
+        "url": "https://www.eltiempo.com/economia/sector-financiero/crece-el-peso-de-las-cuotas-de-los-creditos-mientras-el-ahorro-continua-por-debajo-del-nivel-prepandemia-3608366",
+        "source": "El Tiempo",
+        "publishedAt": "2026-12-10T14:50:45+00:00",
+        "ageHours": 6.18,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 87.51,
+        "rank": 3,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Sinuano Día resultados de hoy jueves 10 de diciembre: ganadores del último sorteo",
+        "url": "https://www.infobae.com/colombia/2026/12/10/sinuano-dia-resultados-de-hoy-jueves-10-de-diciembre-ganadores-del-ultimo-sorteo",
+        "source": "Infobae Colombia",
+        "publishedAt": "2026-12-10T19:59:20+00:00",
+        "ageHours": 1.03,
+        "position": 4,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 86.58,
+        "rank": 4,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Tadej Pogacar fue coronado como el rey del ciclismo en 2026, en la primera Gala UCI: Demi Vollering ganó entre las mujeres",
+        "url": "https://www.eltiempo.com/deportes/ciclismo/tadej-pogacar-fue-coronado-como-el-rey-del-ciclismo-en-2026-en-la-primera-gala-uci-demi-vollering-gano-entre-las-mujeres-3608339",
+        "source": "El Tiempo",
+        "publishedAt": "2026-12-10T14:16:14+00:00",
+        "ageHours": 6.75,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 86.52,
+        "rank": 5,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Gadi Eisenkot becomes Israel’s new prime minister, ousting Benjamin Netanyahu after winning key Knesset vote – live",
+        "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
+        "source": "The Guardian",
+        "publishedAt": "2026-12-10T20:45:47+00:00",
+        "ageHours": 0.26,
+        "position": 6,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 85.77,
+        "rank": 6,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Spoken-word ode to M62 becomes first performance artwork to win Turner Prize",
+        "url": "https://www.bbc.co.uk/news/articles/c65y1z0rmxdgo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "publishedAt": "2026-12-10T19:57:46+00:00",
+        "ageHours": 1.06,
+        "position": 5,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 85.12,
+        "rank": 7,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "BYD launches its controversial ‘Defender clone’ in the UK at a cheaper price",
+        "url": "https://electrek.co/2026/12/10/byd-launches-controversial-defender-clone-cheaper-price-uk",
+        "source": "Electrek",
+        "publishedAt": "2026-12-10T17:36:58+00:00",
+        "ageHours": 3.41,
+        "position": 3,
+        "motor": true,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 83.34,
+        "rank": 8,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Comentario en El premio que recibió Hernán Peláez por su trayectoria deportiva por JustoYFranco",
+        "url": "https://www.elespectador.com/deportes/el-premio-que-recibio-hernan-pelaez-por-su-trayectoria-deportiva",
+        "source": "El Espectador",
+        "publishedAt": "2026-12-10T20:32:55+00:00",
+        "ageHours": 0.47,
+        "position": 9,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 82.86,
+        "rank": 9,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Comentario en “Hace falta una izquierda que no le tenga miedo a ser ambidiestra”: Nicolás Pernett por CARLOS",
+        "url": "https://www.elespectador.com/el-magazin-cultural/nicolas-pernett-habla-de-idolos-de-paja-un-libro-que-recorre-y-cuestiona-la-historia-de-la-izquierda-colombiana",
+        "source": "El Espectador",
+        "publishedAt": "2026-12-10T21:00:51+00:00",
+        "ageHours": 0.01,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 79.98,
+        "rank": 10,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Un museo chileno bate récords al comprar el 'vestido de la venganza' de Lady Di",
+        "url": "https://es.euronews.com/2026/12/10/vestido-venganza-lady-di-museo-chile-subasta-record",
+        "source": "Euronews",
+        "publishedAt": "2026-12-10T21:00:18+00:00",
+        "ageHours": 0.02,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 79.95,
+        "rank": 11,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Disney Hires L.A. Rams Exec Jen Prince as Its First Head of Commercial Partnerships",
+        "url": "https://variety.com/2026/biz/news/disney-jennifer-prince-head-of-commercial-partnerships-1236971563",
+        "source": "Variety",
+        "publishedAt": "2026-12-10T21:00:00+00:00",
+        "ageHours": 0.02,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 79.95,
+        "rank": 12,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Where to Watch NBC’s 100th-Anniversary Special Free Online to See RAYE, Lainey Wilson, Reba McEntire & More",
+        "url": "https://www.billboard.com/culture/product-recommendations/where-to-watch-nbc-100-anniversary-special-2026-free-online-1236401029",
+        "source": "Billboard",
+        "publishedAt": "2026-12-10T21:00:00+00:00",
+        "ageHours": 0.02,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 79.95,
+        "rank": 13,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Zendaya Channels Mother Monster in Iconic Throwback Lady Gaga Look at ‘Dune: Part 3’ Premiere",
+        "url": "https://www.billboard.com/music/music-news/zendaya-lady-gaga-bad-romance-look-dune-part-3-premiere-1236401974",
+        "source": "Billboard",
+        "publishedAt": "2026-12-10T18:52:28+00:00",
+        "ageHours": 2.15,
+        "position": 8,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 79.9,
+        "rank": 14,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "En medio de ataques terroristas, el “Plan Colombia 2.0” de Abelardo no despega",
+        "url": "https://www.lasillavacia.com/silla-nacional/en-medio-de-ataques-terroristas-el-plan-colombia-2-0-de-abelardo-no-despega",
+        "source": "La Silla Vacía",
+        "publishedAt": "2026-12-10T20:56:36+00:00",
+        "ageHours": 0.08,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 79.82,
+        "rank": 15,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "¿Cuánto le deben pagar de prima en diciembre? Calcule aquí el valor que le corresponde",
+        "url": "https://www.eltiempo.com/datos/cuanto-le-deben-pagar-de-prima-en-diciembre-calcule-aqui-el-valor-que-le-corresponde-3608445",
+        "source": "El Tiempo",
+        "publishedAt": "2026-12-10T20:54:43+00:00",
+        "ageHours": 0.11,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 79.75,
+        "rank": 16,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Chontico Día resultados de hoy jueves 10 de diciembre, esta fue la jugada ganadora",
+        "url": "https://www.infobae.com/colombia/2026/12/10/chontico-dia-resultados-de-hoy-jueves-10-de-diciembre-esta-fue-la-jugada-ganadora",
+        "source": "Infobae Colombia",
+        "publishedAt": "2026-12-10T19:03:01+00:00",
+        "ageHours": 1.97,
+        "position": 9,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 79.59,
+        "rank": 17,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Sindarov beats Gukesh to become world chess champion",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/10-12-clip-javokhir-sindarov-world-chess-champion?traffic_source=rss",
+        "source": "Al Jazeera",
+        "publishedAt": "2026-12-10T20:42:20+00:00",
+        "ageHours": 0.32,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 79.27,
+        "rank": 18,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Israel tiene nuevo primer ministro: Gadi Eisenkot asume el cargo y pone fin al mandato de Netanyahu",
+        "url": "https://www.noticiascaracol.com/mundo/israel-tiene-nuevo-primer-ministro-gadi-eisenkot-asume-el-cargo-y-pone-fin-al-mandato-de-netanyahu-cb20",
+        "source": "Noticias Caracol",
+        "publishedAt": "2026-12-10T20:37:55+00:00",
+        "ageHours": 0.39,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 79.11,
+        "rank": 19,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Así fue la captura en Antioquia de alias Camilo o “Chimbo de Oro”, cabecilla financiero del Clan del Golfo",
+        "url": "https://www.infobae.com/colombia/2026/12/10/asi-fue-la-captura-en-antioquia-de-alias-camilo-o-chimbo-de-oro-cabecilla-financiero-del-clan-del-golfo",
+        "source": "Infobae Colombia",
+        "publishedAt": "2026-12-10T20:28:40+00:00",
+        "ageHours": 0.54,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 78.78,
+        "rank": 20,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Gadi Eisenkot is Israel's new PM – how could it change Israel?",
+        "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "publishedAt": "2026-12-10T20:27:58+00:00",
+        "ageHours": 0.56,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 78.73,
+        "rank": 21,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Javokhir Sindarov dethrones Gukesh Dommaraju to win world chess championship",
+        "url": "https://www.theguardian.com/sport/2026/dec/10/javokhir-sindarov-gukesh-world-chess-championship-game-13-draw",
+        "source": "The Guardian",
+        "publishedAt": "2026-12-10T19:32:35+00:00",
+        "ageHours": 1.48,
+        "position": 13,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 78.66,
+        "rank": 22,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "El opositor Gadi Eisenkot se convierte en el nuevo primer ministro de Israel tras aprobación en el Parlamento y saca a Benjamin Netanyahu del poder",
+        "url": "https://www.eltiempo.com/mundo/medio-oriente/el-opositor-gadi-eisenkot-se-convierte-en-nuevo-primer-ministro-de-israel-tras-aprobacion-en-el-parlamento-y-saca-a-benjamin-netanyahu-del-poder-3608455",
+        "source": "El Tiempo",
+        "publishedAt": "2026-12-10T20:23:46+00:00",
+        "ageHours": 0.63,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 78.58,
+        "rank": 23,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Gadi Eisenkot es elegido primer ministro de Israel y acaba con la era Netanyahu",
+        "url": "https://www.france24.com/es/medio-oriente/20261210-gadi-eisenkot-es-elegido-primer-ministro-de-israel-y-acaba-con-la-era-netanyahu",
+        "source": "France 24",
+        "publishedAt": "2026-12-10T20:19:39+00:00",
+        "ageHours": 0.69,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 78.44,
+        "rank": 24,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Jensen Huang tells lawmakers Nvidia will overhaul chip sales outside the U.S.",
+        "url": "https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing",
+        "source": "NPR",
+        "publishedAt": "2026-12-10T20:19:00+00:00",
+        "ageHours": 0.7,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 78.42,
+        "rank": 25,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "¿Qué hacer en la ciclovía nocturna de Bogotá hoy? Habrá karaoke, bicipaseos y juegos gratuitos",
+        "url": "https://www.noticiascaracol.com/colombia/bogota/que-hacer-en-la-ciclovia-nocturna-de-bogota-hoy-habra-karaoke-bicipaseos-y-juegos-gratuitos-so35",
+        "source": "Noticias Caracol",
+        "publishedAt": "2026-12-10T20:15:16+00:00",
+        "ageHours": 0.77,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 78.26,
+        "rank": 26,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "BMW Is Now Offering Hands-Free Highway Driving In 21 Countries",
+        "url": "https://www.carscoops.com/2342678/bmw-hands-free-highway-driving",
+        "source": "Carscoops",
+        "publishedAt": "2026-12-10T20:09:34+00:00",
+        "ageHours": 0.86,
+        "position": 0,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 78.06,
+        "rank": 27,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Nairo Quintana recibió una de las distinciones más importantes de su carrera; por su gran corazón",
+        "url": "https://www.noticiascaracol.com/golcaracol/ciclismo/nairo-quintana-recibio-una-de-las-distinciones-mas-importantes-de-su-carrera-por-su-gran-corazon-cb20",
+        "source": "Noticias Caracol",
+        "publishedAt": "2026-12-10T20:06:31+00:00",
+        "ageHours": 0.91,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 77.95,
+        "rank": 28,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "This Forgotten Corvette Is One Of Just Three Left In The World",
+        "url": "https://www.motor1.com/news/818346/1970-corvette-maco-shark-auction",
+        "source": "Motor1",
+        "publishedAt": "2026-12-10T20:00:00+00:00",
+        "ageHours": 1.02,
+        "position": 0,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 77.71,
+        "rank": 29,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Marco Rubio habló con De la Espriella tras intento de atentado en Pasto y le expresó su respaldo",
+        "url": "https://www.noticiascaracol.com/politica/marco-rubio-hablo-con-de-la-espriella-tras-intento-de-atentado-en-pasto-y-le-expreso-su-respaldo-cb20",
+        "source": "Noticias Caracol",
+        "publishedAt": "2026-12-10T19:55:47+00:00",
+        "ageHours": 1.09,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 77.56,
+        "rank": 30,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      }
+    ]
+  },
+  "mycar": {
+    "target": 5,
+    "candidates": [
+      {
+        "title": "BMW Is Now Offering Hands-Free Highway Driving In 21 Countries",
+        "url": "https://www.carscoops.com/2342678/bmw-hands-free-highway-driving",
+        "source": "Carscoops",
+        "publishedAt": "2026-12-10T20:09:34+00:00",
+        "ageHours": 0.86,
+        "position": 0,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 78.06,
+        "rank": 1,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "This Forgotten Corvette Is One Of Just Three Left In The World",
+        "url": "https://www.motor1.com/news/818346/1970-corvette-maco-shark-auction",
+        "source": "Motor1",
+        "publishedAt": "2026-12-10T20:00:00+00:00",
+        "ageHours": 1.02,
+        "position": 0,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 77.71,
+        "rank": 2,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "BMW’s new i3 is getting a wagon sibling — Here’s an early look",
+        "url": "https://electrek.co/2026/12/10/bmws-new-i3-getting-wagon-sibling-early-look",
+        "source": "Electrek",
+        "publishedAt": "2026-12-10T19:33:02+00:00",
+        "ageHours": 1.47,
+        "position": 0,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 76.73,
+        "rank": 3,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Viral Headlight Flashing Arrest Ends With All Charges Dropped",
+        "url": "https://www.carscoops.com/2342604/viral-headlight-flash-arrest-charges-dropped",
+        "source": "Carscoops",
+        "publishedAt": "2026-12-10T19:47:43+00:00",
+        "ageHours": 1.23,
+        "position": 1,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 73.09,
+        "rank": 4,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Banning Chinese EVs won’t save US auto, merely hasten its demise",
+        "url": "https://electrek.co/2026/12/10/house-passes-bill-to-make-cars-more-expensive-hasten-us-autos-demise",
+        "source": "Electrek",
+        "publishedAt": "2026-12-10T19:28:37+00:00",
+        "ageHours": 1.54,
+        "position": 1,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 72.42,
+        "rank": 5,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Tragedia en La Guajira: Mónica Vives falleció en volcamiento de camioneta; hay dos heridos",
+        "url": "https://www.noticiascaracol.com/colombia/tragedia-en-la-guajira-monica-vives-fallecio-en-volcamiento-de-camioneta-hay-dos-heridos-rg10",
+        "source": "Noticias Caracol",
+        "publishedAt": "2026-12-10T16:28:16+00:00",
+        "ageHours": 4.55,
+        "position": 0,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 70.5,
+        "rank": 6,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Mansory Got Its Hands On The Lamborghini Temerario. It's A Lot",
+        "url": "https://www.motor1.com/news/818244/mansory-lamborghini-temerario-tuning",
+        "source": "Motor1",
+        "publishedAt": "2026-12-10T18:30:00+00:00",
+        "ageHours": 2.52,
+        "position": 1,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 70.35,
+        "rank": 7,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "The First Geely Confirmed For Sale In Canada Has Been Announced",
+        "url": "https://www.carscoops.com/2342576/geely-e5-suv-first-canada",
+        "source": "Carscoops",
+        "publishedAt": "2026-12-10T19:32:13+00:00",
+        "ageHours": 1.48,
+        "position": 2,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 69.57,
+        "rank": 8,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Heybike offers up to $858 Christmas e-bike savings + exclusive lows from $799, Anker SoloCam E42 4K solar camera/kits, more",
+        "url": "https://electrek.co/2026/12/10/heybike-christmas-sale-e-bike-anker-solocam-e42-4k-solar-camera-more",
+        "source": "Electrek",
+        "publishedAt": "2026-12-10T19:00:00+00:00",
+        "ageHours": 2.02,
+        "position": 2,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 68.42,
+        "rank": 9,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "BMW M5 E34 Reimagined As A Period-Correct AC Schnitzer Track Weapon",
+        "url": "https://www.carscoops.com/2339467/bmw-m5-e34-ac-schnitzer-track-weapon",
+        "source": "Carscoops",
+        "publishedAt": "2026-12-10T19:00:00+00:00",
+        "ageHours": 2.02,
+        "position": 3,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 66.19,
+        "rank": 10,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "BYD launches its controversial ‘Defender clone’ in the UK at a cheaper price",
+        "url": "https://electrek.co/2026/12/10/byd-launches-controversial-defender-clone-cheaper-price-uk",
+        "source": "Electrek",
+        "publishedAt": "2026-12-10T17:36:58+00:00",
+        "ageHours": 3.41,
+        "position": 3,
+        "motor": true,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 63.34,
+        "rank": 11,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Is This Our First Look At Audi's New Q7 E-Tron?",
+        "url": "https://www.carscoops.com/2342444/audi-q7-etron-prototype-first-spy-shots",
+        "source": "Carscoops",
+        "publishedAt": "2026-12-10T18:25:32+00:00",
+        "ageHours": 2.6,
+        "position": 4,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 63.24,
+        "rank": 12,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Maserati Teases The New Quattroporte, And Yes, It's A Crossover",
+        "url": "https://www.motor1.com/news/818395/2030-maserati-quattroporte-teasers",
+        "source": "Motor1",
+        "publishedAt": "2026-12-10T15:31:39+00:00",
+        "ageHours": 5.49,
+        "position": 2,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 61.61,
+        "rank": 13,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Tesla loses California robotaxi secrecy fight, but the rules don’t even apply to it yet",
+        "url": "https://electrek.co/2026/12/10/tesla-loses-california-robotaxi-secrecy-fight-cpuc",
+        "source": "Electrek",
+        "publishedAt": "2026-12-10T17:24:38+00:00",
+        "ageHours": 3.61,
+        "position": 4,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 61.21,
+        "rank": 14,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Defender-Like BYD Ti7 Finds Market In Mexico After EU And US Bans",
+        "url": "https://www.carscoops.com/2342370/byd-ti7-ev-suv-mexico",
+        "source": "Carscoops",
+        "publishedAt": "2026-12-10T17:43:44+00:00",
+        "ageHours": 3.29,
+        "position": 5,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 60.45,
+        "rank": 15,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Toyota Thought A Hybrid Minivan Was 'Treacherous.' But The Risk Paid Off",
+        "url": "https://www.motor1.com/news/818130/toyota-sienna-hybrid-success",
+        "source": "Motor1",
+        "publishedAt": "2026-12-10T15:00:00+00:00",
+        "ageHours": 6.02,
+        "position": 3,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 58.42,
+        "rank": 16,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Hagerty's 2027 Bull Market List Has Something For Everyone",
+        "url": "https://www.carscoops.com/2342284/hagerty-bull-list-collectible-cars-2027",
+        "source": "Carscoops",
+        "publishedAt": "2026-12-10T17:09:12+00:00",
+        "ageHours": 3.87,
+        "position": 6,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 58.17,
+        "rank": 17,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Canada’s Largest Railway Company Just Got Its First Battery-Powered Locomotive",
+        "url": "https://insideevs.com/news/818314/cn-railway-canada-first-battery-electric-locomotive",
+        "source": "InsideEVs",
+        "publishedAt": "2026-12-10T08:52:01+00:00",
+        "ageHours": 12.15,
+        "position": 0,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 58.15,
+        "rank": 18,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "This luxury brand isn’t giving up on its lower-priced models — they are just going electric",
+        "url": "https://electrek.co/2026/12/10/luxury-brand-isnt-giving-up-on-lower-priced-evs",
+        "source": "Electrek",
+        "publishedAt": "2026-12-10T15:58:10+00:00",
+        "ageHours": 5.05,
+        "position": 5,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 57.06,
+        "rank": 19,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "The Galpin GTR1 Is A Forgotten American Supercar",
+        "url": "https://www.carscoops.com/2342144/galpin-gtr1-ford-gt-supercar",
+        "source": "Carscoops",
+        "publishedAt": "2026-12-10T16:08:09+00:00",
+        "ageHours": 4.89,
+        "position": 7,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 55.28,
+        "rank": 20,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "The Maserati Levante Is Back, And It Looks Great",
+        "url": "https://www.motor1.com/news/818369/new-maserati-levante-2028-first-photos",
+        "source": "Motor1",
+        "publishedAt": "2026-12-10T14:12:01+00:00",
+        "ageHours": 6.82,
+        "position": 4,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 55.28,
+        "rank": 21,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Meet the Geely E5, the first affordable Chinese EV coming to Canada in 2027",
+        "url": "https://electrek.co/2026/12/10/geely-e5-canada-2027-affordable-chinese-ev",
+        "source": "Electrek",
+        "publishedAt": "2026-12-10T15:06:02+00:00",
+        "ageHours": 5.92,
+        "position": 6,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 54.34,
+        "rank": 22,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Maserati's Comeback Plan Includes A V8, New Levante And A Quattroporte Crossover",
+        "url": "https://www.carscoops.com/2342093/maserati-comeback-plan-v8-new-levante-quattroporte-crossover",
+        "source": "Carscoops",
+        "publishedAt": "2026-12-10T15:40:50+00:00",
+        "ageHours": 5.34,
+        "position": 8,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 53.64,
+        "rank": 23,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Maserati Is Bringing Back The V8, And This Concept Previews What's Next",
+        "url": "https://www.motor1.com/news/818223/maserati-tridente-engine-interiors-design",
+        "source": "Motor1",
+        "publishedAt": "2026-12-10T13:55:55+00:00",
+        "ageHours": 7.09,
+        "position": 5,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 53.43,
+        "rank": 24,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Even Elon Musk’s SpaceX wouldn’t pay up for Tesla (TSLA) stock",
+        "url": "https://electrek.co/2026/12/10/elon-musk-spacex-wouldnt-pay-up-tesla-tsla-stock",
+        "source": "Electrek",
+        "publishedAt": "2026-12-10T14:43:33+00:00",
+        "ageHours": 6.3,
+        "position": 7,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 52.72,
+        "rank": 25,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Honda’s New CEO Wants To ‘Dramatically Increase The Speed Of Decision-Making’",
+        "url": "https://insideevs.com/news/818301/honda-new-ceo-mahito-shikama",
+        "source": "InsideEVs",
+        "publishedAt": "2026-12-10T07:47:43+00:00",
+        "ageHours": 13.23,
+        "position": 1,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 52.53,
+        "rank": 26,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Maserati Hits The Reset Button With New Models, V6 Hybrid, And A V8 Comeback",
+        "url": "https://www.motor1.com/news/818359/maserati-future-product-plan",
+        "source": "Motor1",
+        "publishedAt": "2026-12-10T13:19:30+00:00",
+        "ageHours": 7.7,
+        "position": 6,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 51.27,
+        "rank": 27,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Renault to sell Geely, Zeekr, and Lynk & Co cars in Brazil, Korea, Argentina",
+        "url": "https://electrek.co/2026/12/10/renault-geely-zeekr-lynk-co-distribution-brazil-korea-argentina",
+        "source": "Electrek",
+        "publishedAt": "2026-12-10T13:34:52+00:00",
+        "ageHours": 7.44,
+        "position": 8,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 49.95,
+        "rank": 28,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Horror en el norte del Cauca: hallan cuatro cuerpos incinerados dentro de un vehículo en territorio indígena de Caloto",
+        "url": "https://www.eltiempo.com/colombia/cali/horror-en-el-norte-del-cauca-hallan-cuatro-cuerpos-incinerados-dentro-de-un-vehiculo-en-territorio-indigena-de-caloto-3608285",
+        "source": "El Tiempo",
+        "publishedAt": "2026-12-10T02:01:16+00:00",
+        "ageHours": 19,
+        "position": 0,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 49.92,
+        "rank": 29,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Lamborghini Recalls 47 Temerarios Over Potential Fuel Leak Risk",
+        "url": "https://www.motor1.com/news/818353/lamborghini-recalls-47-temerarios-over-potential-fuel-leak-risk",
+        "source": "Motor1",
+        "publishedAt": "2026-12-10T13:00:00+00:00",
+        "ageHours": 8.02,
+        "position": 7,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 49.79,
+        "rank": 30,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      }
+    ]
+  },
+  "editionDate": "2026-12-10",
+  "editionSlot": "18:00"
+}
