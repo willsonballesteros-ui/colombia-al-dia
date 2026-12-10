@@ -5,6 +5,82 @@
   "updated_date": "2026-12-10",
   "editions": [
     {
+      "edition_id": "MYCAR-2026-12-10-0800",
+      "date": "2026-12-10",
+      "slot": "08:00",
+      "title": "Mercedes-AMG fija una marca de su categoría en Nürburgring",
+      "video_url": "https://colombia-al-dia.pages.dev/media/2026-12-10/edicion-0800-mycar/MYCAR_2026-12-10_0800_5_NOTICIAS.mp4",
+      "edition_url": "https://colombia-al-dia.pages.dev/mycar-2026-12-10-0800.html",
+      "instagram_url": null,
+      "items": [
+        {
+          "title": "Mercedes-AMG fija una marca de su categoría en Nürburgring",
+          "summary": "Mercedes-AMG publicó una vuelta de siete minutos y catorce coma seiscientas dieciséis milésimas en la Nordschleife con el CLE seis cuarenta y seis. La marca describe el tiempo como un récord de su categoría y dice que la medición quedó certificada ante notario.",
+          "source": "Mercedes-Benz",
+          "source_url": "https://media.mercedes-benz.be/op-recordjacht-mercedes-amg-cle-646-spezialanfertigung-creeert-nieuwe-maatstaven-op-de-nordschleife/",
+          "image_file_title": "2024 Mercedes-AMG CLE 53 4MATIC+ Coupé.jpg",
+          "photo_credit": "Chanokchon",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:2024_Mercedes-AMG_CLE_53_4MATIC%2B_Coup%C3%A9.jpg",
+          "photo_context": "CLE 53 de archivo; no es el CLE 646 que hizo la vuelta.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-10/edicion-0800-mycar/mycar-noticia-01.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-10/edicion-0800-mycar/foto-mycar-01.jpg"
+        },
+        {
+          "title": "Ford llama Frontline a su futura pickup de trabajo",
+          "summary": "Ford prepara una camioneta de trabajo llamada Frontline que se ubicará por debajo de la Ranger, según Motor1. La compañía apunta a mercados internacionales y prevé su llegada en dos mil veintisiete.",
+          "source": "Motor1",
+          "source_url": "https://www.motor1.com/news/818308/ford-frontline-pickup-overseas-markets/",
+          "image_file_title": "Ford Ranger 4x4 XL 2023 (9).jpg",
+          "photo_credit": "Captainmorlypogi1959",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Ford_Ranger_4x4_XL_2023_(9).jpg",
+          "photo_context": "Ranger de archivo, no corresponde a la nueva Frontline.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-10/edicion-0800-mycar/mycar-noticia-02.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-10/edicion-0800-mycar/foto-mycar-02.jpg"
+        },
+        {
+          "title": "Las ventas mundiales de eléctricos alcanzan su máximo del año",
+          "summary": "Reuters reportó que las ventas globales de eléctricos y de híbridos enchufables llegaron a dos millones doscientas sesenta mil unidades en noviembre, el máximo mensual de dos mil veintiséis hasta ese momento. El recuento de Benchmark Mineral Intelligence señala un aumento cercano al once por ciento frente al mismo mes del año anterior.",
+          "source": "Reuters",
+          "source_url": "https://www.reuters.com/business/autos-transportation/global-ev-sales-hit-2026-high-november-europe-offsets-china-weakness-2026-12-10/",
+          "image_file_title": "VoltEVChargingStation.jpg",
+          "photo_credit": "Open Grid Scheduler / Grid Engine",
+          "photo_license": "CC0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:VoltEVChargingStation.jpg",
+          "photo_context": "Vehículo eléctrico cargando en Canadá, imagen de archivo.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-10/edicion-0800-mycar/mycar-noticia-03.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-10/edicion-0800-mycar/foto-mycar-03.jpg"
+        },
+        {
+          "title": "Rivian presenta con Uber un prototipo para viajes autónomos",
+          "summary": "Rivian mostró el D2, un vehículo de transporte de pasajeros derivado de la plataforma del R2 y anunciado para la red de Uber en dos mil veintiocho. Por separado, presentó un programa temprano de asistencia punto a punto para algunos conductores en mercados seleccionados.",
+          "source": "Rivian",
+          "source_url": "https://rivian.com/stories/rivian-autonomy-and-ai-day-2026",
+          "image_file_title": "Rivian R2.png",
+          "photo_credit": "InsideEVs on YouTube. Edited by Periwinklewrinkles.",
+          "photo_license": "CC BY 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Rivian_R2.png",
+          "photo_context": "Rivian R2 de archivo; no es el prototipo D2.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-10/edicion-0800-mycar/mycar-noticia-04.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-10/edicion-0800-mycar/foto-mycar-04.jpg"
+        },
+        {
+          "title": "Bentley y Picante crean un Continental descapotable único",
+          "summary": "Bentley y la firma londinense Picante presentaron un Continental GT Speed descapotable personalizado. DuPont Registry describe una pintura verde oscuro, ruedas negras de veintidós pulgadas y capota de tela negra.",
+          "source": "duPont Registry",
+          "source_url": "https://news.dupontregistry.com/es/blogs/bentley-news/bentley-and-picante-reveal-a-new-continental-gt-speed-convertible-as-first-collaboration-car",
+          "image_file_title": "2024 Bentley Continental GTC Speed Hybrid Auto 1.jpg",
+          "photo_credit": "Calreyn88",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:2024_Bentley_Continental_GTC_Speed_Hybrid_Auto_1.jpg",
+          "photo_context": "Bentley Continental GTC Speed de archivo; no es el ejemplar de Picante.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-10/edicion-0800-mycar/mycar-noticia-05.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-10/edicion-0800-mycar/foto-mycar-05.jpg"
+        }
+      ]
+    },
+    {
       "edition_id": "MYCAR-2026-12-09-1800",
       "date": "2026-12-09",
       "slot": "18:00",
