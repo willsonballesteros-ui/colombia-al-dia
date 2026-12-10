@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-10",
+  "slot": "1800",
+  "attempts": {},
+  "brands": {
+    "orbiuno": {
+      "newsCount": 6,
+      "editorial": "READY",
+      "reserveCount": 5,
+      "media": "PENDING",
+      "web": "UNCONFIRMED",
+      "instagram": "UNCONFIRMED",
+      "facebook": "UNCONFIRMED",
+      "tiktok": "UNCONFIRMED"
+    },
+    "mycar": {
+      "newsCount": 5,
+      "editorial": "READY",
+      "reserveCount": 5,
+      "media": "PENDING",
+      "web": "UNCONFIRMED",
+      "instagram": "UNCONFIRMED",
+      "facebook": "UNCONFIRMED",
+      "tiktok": "UNCONFIRMED"
+    }
+  },
+  "actions": [],
+  "recoveryRequests": [],
+  "observedAt": "2026-12-10 21:27:25 UTC",
+  "sourceCount": 95,
+  "sourcesWithCandidates": 24,
+  "preparation": {
+    "producerRun": 48651417968,
+    "jobs": [
+      {
+        "id": 149527564442,
+        "name": "producir (orbiuno)",
+        "status": "in_progress",
+        "liveStep": "Run actions/checkout@v4"
+      },
+      {
+        "id": 149527564828,
+        "name": "producir (mycar)",
+        "status": "in_progress",
+        "liveStep": "Run actions/checkout@v4"
+      }
+    ],
+    "selectionCommit": "3dd5a9f6db5f6bda0539cf61680459744e07aeec",
+    "privateMirror": "f2a65819bcab43a3dc2730778ef242276e22137a",
+    "driveRevision": "AHj4eMTI6RbrX4-bCYsXosUYL1DLvMYOzlShigBITTwtQ5FZ3_KlG1KPIAkgoS82PID8kgC0WKsYQgUUEbjN58AzMm44p5VXinFXa3HvzxM",
+    "purchases": 0,
+    "portalScripts": "v20261210-mycar-v39; verified via GET, pending edition-specific QA",
+    "nextChecks": [
+      "17:00 productor existente",
+      "17:30 despliegue",
+      "17:45 preflight",
+      "18:00 cierre oficial y conciliación por canal"
+    ],
+    "auditThreeDays": "pendiente; esta preparación no acredita publicación"
+  }
+}
