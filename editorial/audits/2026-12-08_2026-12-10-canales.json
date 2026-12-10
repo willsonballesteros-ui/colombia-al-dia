@@ -1,0 +1,237 @@
+{
+  "asOf": "2026-12-10 21:28:25 UTC",
+  "period": [
+    "2026-12-08",
+    "2026-12-10"
+  ],
+  "completion": "PENDING",
+  "basis": "Estados y recibos por edición. Los estados nulos o sin recibo quedan pendientes. Confirmed_at identifica la conciliación y puede diferir de la hora de publicación.",
+  "producerRun": 48651417968,
+  "producerJobs": [
+    {
+      "name": "producir (orbiuno)",
+      "status": "in_progress",
+      "conclusion": null,
+      "step": "Elegir franja actual sin duplicar"
+    },
+    {
+      "name": "producir (mycar)",
+      "status": "in_progress",
+      "conclusion": null,
+      "step": "Elegir franja actual sin duplicar"
+    }
+  ],
+  "editions": [
+    {
+      "date": "2026-12-08",
+      "slot": "0800",
+      "source": "editions/orchestrator/2026-12-08-0800.json",
+      "brands": {
+        "orbiuno": {
+          "web": "UNCONFIRMED",
+          "webProof": null,
+          "instagram": "NOT_SENT",
+          "instagramId": null,
+          "instagramUrl": null,
+          "facebook": "UNCONFIRMED",
+          "tiktok": "UNCONFIRMED"
+        },
+        "mycar": {
+          "web": "UNCONFIRMED",
+          "webProof": null,
+          "instagram": "EXTERNAL_SCHEDULE_UNVERIFIED",
+          "instagramId": null,
+          "instagramUrl": null,
+          "facebook": "UNCONFIRMED",
+          "tiktok": "UNCONFIRMED"
+        }
+      },
+      "orbiunoLedgerRead": false,
+      "mycarLedgerRead": false,
+      "additionalReceiptEvidence": {
+        "orbiuno": {},
+        "mycar": {}
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "slot": "1800",
+      "source": "editions/orchestrator/2026-12-08-1800.json",
+      "brands": {
+        "orbiuno": {
+          "web": "UNCONFIRMED",
+          "webProof": null,
+          "instagram": "NOT_SENT",
+          "instagramId": null,
+          "instagramUrl": null,
+          "facebook": "UNCONFIRMED",
+          "tiktok": "UNCONFIRMED"
+        },
+        "mycar": {
+          "web": "UNCONFIRMED",
+          "webProof": null,
+          "instagram": "EXTERNAL_SCHEDULE_UNVERIFIED",
+          "instagramId": null,
+          "instagramUrl": null,
+          "facebook": "UNCONFIRMED",
+          "tiktok": "UNCONFIRMED"
+        }
+      },
+      "orbiunoLedgerRead": false,
+      "mycarLedgerRead": false,
+      "additionalReceiptEvidence": {
+        "orbiuno": {},
+        "mycar": {}
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "slot": "0800",
+      "source": "editions/orchestrator/2026-12-09-0800.json",
+      "brands": {
+        "orbiuno": {
+          "web": null,
+          "webProof": null,
+          "instagram": null,
+          "instagramId": null,
+          "instagramUrl": null,
+          "facebook": null,
+          "tiktok": null
+        },
+        "mycar": {
+          "web": null,
+          "webProof": null,
+          "instagram": null,
+          "instagramId": null,
+          "instagramUrl": null,
+          "facebook": null,
+          "tiktok": null
+        }
+      },
+      "orbiunoLedgerRead": true,
+      "mycarLedgerRead": false,
+      "additionalReceiptEvidence": {
+        "orbiuno": {
+          "state": "published",
+          "permalink": "https://www.instagram.com/reel/DgvrdLOv22n/"
+        },
+        "mycar": {}
+      }
+    },
+    {
+      "date": "2026-12-09",
+      "slot": "1800",
+      "source": "editions/orchestrator/2026-12-09-1800.json",
+      "brands": {
+        "orbiuno": {
+          "web": "UNCONFIRMED",
+          "webProof": null,
+          "instagram": "NOT_SENT",
+          "instagramId": null,
+          "instagramUrl": null,
+          "facebook": "UNCONFIRMED",
+          "tiktok": "UNCONFIRMED"
+        },
+        "mycar": {
+          "web": "UNCONFIRMED",
+          "webProof": null,
+          "instagram": "EXTERNAL_SCHEDULE_UNVERIFIED",
+          "instagramId": null,
+          "instagramUrl": null,
+          "facebook": "UNCONFIRMED",
+          "tiktok": "UNCONFIRMED"
+        }
+      },
+      "orbiunoLedgerRead": false,
+      "mycarLedgerRead": false,
+      "additionalReceiptEvidence": {
+        "orbiuno": {},
+        "mycar": {}
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "slot": "0800",
+      "source": "editions/orchestrator/2026-12-10-0800.json",
+      "brands": {
+        "orbiuno": {
+          "web": "VERIFIED",
+          "webProof": {
+            "sha256": "329ec25ce27f14532ed3533e4c3aa17b3d7100d007acc6172ddd200bdca9feec",
+            "resources": 20,
+            "url": "https://colombia-al-dia.pages.dev/orbiuno-2026-12-10-0800.html",
+            "verifiedAt": "2026-12-10T10:43:27.200663-05:00"
+          },
+          "instagram": "PUBLISHED",
+          "instagramId": "17877719886649657",
+          "instagramUrl": "https://www.instagram.com/reel/DgxVprMhSvv/",
+          "facebook": "UNCONFIRMED",
+          "tiktok": "UNCONFIRMED"
+        },
+        "mycar": {
+          "web": "VERIFIED",
+          "webProof": {
+            "sha256": "5117edbdd7d8e75e138dae873255cd349511426c119cd63f09a7541f2c136b5e",
+            "resources": 17,
+            "url": "https://colombia-al-dia.pages.dev/mycar-2026-12-10-0800.html",
+            "verifiedAt": "2026-12-10T10:43:29.496664-05:00",
+            "readerPortal": "https://busco-autos.pages.dev/noticias/",
+            "feedEditionId": "MYCAR-2026-12-10-0800"
+          },
+          "instagram": "EXTERNAL_SCHEDULE_UNVERIFIED",
+          "instagramId": null,
+          "instagramUrl": null,
+          "facebook": "UNCONFIRMED",
+          "tiktok": "UNCONFIRMED"
+        }
+      },
+      "orbiunoLedgerRead": true,
+      "mycarLedgerRead": true,
+      "additionalReceiptEvidence": {
+        "orbiuno": {
+          "state": "published",
+          "id": "17877719886649657",
+          "permalink": "https://www.instagram.com/reel/DgxVprMhSvv/",
+          "confirmed_at": "2026-12-10T14:11:59.000Z"
+        },
+        "mycar": {
+          "state": "published",
+          "id": "17912664918328811",
+          "permalink": "https://www.instagram.com/reel/DgxVeKQhbkE/",
+          "confirmed_at": "2026-12-10T14:10:55.546175+00:00"
+        }
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "slot": "1800",
+      "source": "editions/orchestrator/2026-12-10-1800.json",
+      "brands": {
+        "orbiuno": {
+          "web": "UNCONFIRMED",
+          "webProof": null,
+          "instagram": "UNCONFIRMED",
+          "instagramId": null,
+          "instagramUrl": null,
+          "facebook": "UNCONFIRMED",
+          "tiktok": "UNCONFIRMED"
+        },
+        "mycar": {
+          "web": "UNCONFIRMED",
+          "webProof": null,
+          "instagram": "UNCONFIRMED",
+          "instagramId": null,
+          "instagramUrl": null,
+          "facebook": "UNCONFIRMED",
+          "tiktok": "UNCONFIRMED"
+        }
+      },
+      "orbiunoLedgerRead": false,
+      "mycarLedgerRead": false,
+      "additionalReceiptEvidence": {
+        "orbiuno": {},
+        "mycar": {}
+      }
+    }
+  ]
+}
