@@ -25,6 +25,7 @@ jobs:
     env:
       REQUESTED_SLOT: ${{ inputs.slot }}
       ORBIUNO_IG_ACCESS_TOKEN: ${{ secrets.ORBIUNO_IG_ACCESS_TOKEN }}
+      ORBIUNO_IG_FALLBACK_ACCESS_TOKEN: ${{ secrets.ORBIUNO_IG_FALLBACK_ACCESS_TOKEN }}
       ORBIUNO_IG_USER_ID: ${{ secrets.ORBIUNO_IG_USER_ID }}
     steps:
       - uses: actions/checkout@v4
@@ -74,7 +75,7 @@ jobs:
           then echo 'Publicación ya confirmada con ID, enlace y SHA de la edición'; exit 0; fi
           # Known missing credentials are handled before any Meta call. A stale
           # reservation still needs reconciliation and never authorizes fallback.
-          if [[ -z "${ORBIUNO_IG_ACCESS_TOKEN:-}" || -z "${ORBIUNO_IG_USER_ID:-}" ]]; then
+          if [[ -z "${ORBIUNO_IG_ACCESS_TOKEN:-}" && -z "${ORBIUNO_IG_FALLBACK_ACCESS_TOKEN:-}" ]]; then
             python - "$ledger" "$day" "$slot" <<'PY'
           import json, os, sys
           from pathlib import Path
@@ -132,7 +133,8 @@ jobs:
             git add "$ledger"
             git commit -m "ORBIUNO: reservar envío $day $slot"
             git push origin HEAD:main
-            python scripts/publish_meta_direct.py --video-url "$video" --caption "$caption" --edition-key "ORBIUNO-$day-$slot" --publish | tee /tmp/orbiuno-meta.json
+            route="$(python -c 'import json; print(json.load(open("/tmp/orbiuno-dry.json"))["credential_route"])')"
+            python scripts/publish_meta_direct.py --video-url "$video" --caption "$caption" --edition-key "ORBIUNO-$day-$slot" --credential-route "$route" --publish | tee /tmp/orbiuno-meta.json
           fi
           for attempt in 1 2 3 4 5; do
             git fetch origin main
@@ -150,7 +152,7 @@ jobs:
           if old.get('state')=='published':
               assert old.get('id')==r['id']
           else:
-              d['orbiuno']={'state':'published','id':r['id'],'url':r['url'],'permalink':r['url'],'confirmed_at':datetime.now(timezone.utc).isoformat(),'sha256':v['sha256'],'publisher_run':int(os.environ['GITHUB_RUN_ID'])}
+              d['orbiuno']={'state':'published','id':r['id'],'url':r['url'],'permalink':r['url'],'confirmed_at':datetime.now(timezone.utc).isoformat(),'sha256':v['sha256'],'publisher_run':int(os.environ['GITHUB_RUN_ID']), 'credential_route':r.get('credential_route')}
               p.write_text(json.dumps(d,indent=2,ensure_ascii=False)+'\n')
           PY
             mkdir -p "$(dirname "$ledger")"
