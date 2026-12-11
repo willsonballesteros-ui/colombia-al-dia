@@ -1,10 +1,15 @@
 {
   "orbiuno": {
-    "state": "publishing",
+    "state": "published",
     "edition_key": "ORBIUNO-2026-12-10-1800",
     "sha256": "fa5e9cae0d880156760df151df35bed3501f133a489cee21c23f09f7d2a94e3a",
     "route": "authorized_instagram_fallback",
     "direct_run": 48663694834,
-    "reserved_at": "2026-12-11T00:05:02.595Z"
+    "reserved_at": "2026-12-11T00:05:02.595Z",
+    "id": "18148573276612658",
+    "permalink": "https://www.instagram.com/reel/DgyZntcgf4u/",
+    "url": "https://www.instagram.com/reel/DgyZntcgf4u/",
+    "confirmed_at": "2026-12-11T00:06:06.415Z",
+    "confirmed_by": "Instagram connector"
   }
 }
