@@ -5,6 +5,82 @@
   "updated_date": "2026-12-11",
   "editions": [
     {
+      "edition_id": "MYCAR-2026-12-11-0800",
+      "date": "2026-12-11",
+      "slot": "08:00",
+      "title": "BYD lleva el Ti 7 de siete puestos al Reino Unido",
+      "video_url": "https://colombia-al-dia.pages.dev/media/2026-12-11/edicion-0800-mycar/MYCAR_2026-12-11_0800_5_NOTICIAS.mp4",
+      "edition_url": "https://colombia-al-dia.pages.dev/mycar-2026-12-11-0800.html",
+      "instagram_url": null,
+      "items": [
+        {
+          "title": "BYD lleva el Ti 7 de siete puestos al Reino Unido",
+          "summary": "BYD presentó en el Reino Unido el Ti siete, un híbrido enchufable de siete puestos con tres motores eléctricos.",
+          "source": "Electrek",
+          "source_url": "https://electrek.co/2026/12/10/byd-launches-controversial-defender-clone-cheaper-price-uk/",
+          "image_file_title": "Fangchengbao Ti7 006.jpg",
+          "photo_credit": "JustAnotherCarDesigner",
+          "photo_license": "CC0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Fangchengbao_Ti7_006.jpg",
+          "photo_context": "Archivo. Fangchengbao Ti7 fotografiado en 2025. La configuración puede variar frente a la británica.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-11/edicion-0800-mycar/mycar-noticia-01.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-11/edicion-0800-mycar/foto-mycar-01.jpg"
+        },
+        {
+          "title": "BMW prueba la versión familiar del i3 eléctrico",
+          "summary": "Un prototipo del BMW i tres Touring apareció en el circuito alemán de Nürburgring con una carrocería familiar.",
+          "source": "Electrek",
+          "source_url": "https://electrek.co/2026/12/10/bmws-new-i3-getting-wagon-sibling-early-look/",
+          "image_file_title": "BMW i3 40L 004.jpg",
+          "photo_credit": "JustAnotherCarDesigner",
+          "photo_license": "CC0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:BMW_i3_40L_004.jpg",
+          "photo_context": "Archivo. BMW i3 40L sedán fotografiado en 2026. La carrocería Touring sigue en pruebas.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-11/edicion-0800-mycar/mycar-noticia-02.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-11/edicion-0800-mycar/foto-mycar-02.jpg"
+        },
+        {
+          "title": "General Motors propone que los carros se muevan para dejar salir a otros",
+          "summary": "General Motors estudia cómo aprovechar mejor un parqueadero permitiendo que unos vehículos bloqueen temporalmente la salida de otros.",
+          "source": "CarScoops",
+          "source_url": "https://www.carscoops.com/2342796/general-motors-autonomous-parking-patent-application/",
+          "image_file_title": "Electrify America DC fast charging station hub.jpg",
+          "photo_credit": "Oleg Yunakov",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Electrify_America_DC_fast_charging_station_hub.jpg",
+          "photo_context": "Archivo. Plazas de estacionamiento y carga en 2026. Imagen de contexto ajena al sistema propuesto por GM.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-11/edicion-0800-mycar/mycar-noticia-03.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-11/edicion-0800-mycar/foto-mycar-03.jpg"
+        },
+        {
+          "title": "Porsche reserva al Boxster eléctrico la entrada a sus deportivos",
+          "summary": "Porsche confirmó que el nuevo Boxster eléctrico será la puerta de entrada a su gama de deportivos de dos puertas.",
+          "source": "Electrek",
+          "source_url": "https://electrek.co/2026/12/10/luxury-brand-isnt-giving-up-on-lower-priced-evs/",
+          "image_file_title": "Porsche Boxster 986.jpg",
+          "photo_credit": "JaayJay",
+          "photo_license": "Public domain",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Porsche_Boxster_986.jpg",
+          "photo_context": "Archivo. Porsche Boxster 986 de archivo, fotografiado en 2004, antecedente de la gama de deportivos abiertos.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-11/edicion-0800-mycar/mycar-noticia-04.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-11/edicion-0800-mycar/foto-mycar-04.jpg"
+        },
+        {
+          "title": "Mercedes prueba en Suecia dos variantes del Clase E eléctrico",
+          "summary": "Dos prototipos del futuro Clase E eléctrico de Mercedes llegaron a las pruebas de invierno en Suecia con una diferencia visible en las puertas.",
+          "source": "CarScoops",
+          "source_url": "https://www.carscoops.com/2341814/mercedes-eclass-electric-prototype-spy-shots-sweden/",
+          "image_file_title": "Mercedes-Benz W214 1X7A1841.jpg",
+          "photo_credit": "Alexander-93",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W214_1X7A1841.jpg",
+          "photo_context": "Archivo. Mercedes-Benz Clase E W214 de archivo, fotografiado en 2024 para comparar la línea de la berlina.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-11/edicion-0800-mycar/mycar-noticia-05.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-11/edicion-0800-mycar/foto-mycar-05.jpg"
+        }
+      ]
+    },
+    {
       "edition_id": "MYCAR-2026-12-10-1800",
       "date": "2026-12-10",
       "slot": "18:00",
