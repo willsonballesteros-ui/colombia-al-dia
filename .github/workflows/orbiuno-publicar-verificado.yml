@@ -26,6 +26,8 @@ jobs:
       REQUESTED_SLOT: ${{ inputs.slot }}
       ORBIUNO_IG_ACCESS_TOKEN: ${{ secrets.ORBIUNO_IG_ACCESS_TOKEN }}
       ORBIUNO_IG_FALLBACK_ACCESS_TOKEN: ${{ secrets.ORBIUNO_IG_FALLBACK_ACCESS_TOKEN }}
+      ORBIUNO_IG_LOGIN_ACCESS_TOKEN: ${{ secrets.ORBIUNO_IG_LOGIN_ACCESS_TOKEN }}
+      ORBIUNO_IG_LOGIN_USER_ID: ${{ vars.ORBIUNO_IG_LOGIN_USER_ID }}
       ORBIUNO_IG_USER_ID: ${{ secrets.ORBIUNO_IG_USER_ID }}
     steps:
       - uses: actions/checkout@v4
@@ -76,7 +78,7 @@ jobs:
           then echo 'Publicación ya confirmada con ID, enlace y SHA de la edición'; exit 0; fi
           # Known missing credentials are handled before any Meta call. A stale
           # reservation still needs reconciliation and never authorizes fallback.
-          if [[ -z "${ORBIUNO_IG_ACCESS_TOKEN:-}" && -z "${ORBIUNO_IG_FALLBACK_ACCESS_TOKEN:-}" ]]; then
+          if [[ -z "${ORBIUNO_IG_ACCESS_TOKEN:-}" && -z "${ORBIUNO_IG_FALLBACK_ACCESS_TOKEN:-}" && -z "${ORBIUNO_IG_LOGIN_ACCESS_TOKEN:-}" ]]; then
             python - "$ledger" "$day" "$slot" <<'PY'
           import json, os, sys
           from pathlib import Path
