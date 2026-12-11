@@ -35,6 +35,7 @@ jobs:
         with:
           python-version: '3.11'
       - name: Confirmar web y publicar sin duplicados
+        id: meta
         shell: bash
         run: |
           set -euo pipefail
@@ -71,6 +72,45 @@ jobs:
           sys.exit(0 if valid else 1)
           PY
           then echo 'Publicación ya confirmada con ID, enlace y SHA de la edición'; exit 0; fi
+          # Known missing credentials are handled before any Meta call. A stale
+          # reservation still needs reconciliation and never authorizes fallback.
+          if [[ -z "${ORBIUNO_IG_ACCESS_TOKEN:-}" || -z "${ORBIUNO_IG_USER_ID:-}" ]]; then
+            python - "$ledger" "$day" "$slot" <<'PY'
+          import json, os, sys
+          from pathlib import Path
+          ledger, day, slot = Path(sys.argv[1]), sys.argv[2], sys.argv[3]
+          receipt = json.loads(ledger.read_text()).get("orbiuno") if ledger.exists() else None
+          proof = json.loads(Path("/tmp/orbiuno-preflight.json").read_text())
+          edition = f"ORBIUNO-{day}-{slot}"
+          if proof.get("state") != "WEB_VERIFIED" or proof.get("edition") != edition:
+              raise SystemExit("No hay prueba web de la edición exacta")
+          # A nonempty receipt that did not pass the published guard is ambiguous.
+          reason = "RECONCILE" if receipt is not None else "AUTHORIZED_FALLBACK_REQUIRED"
+          handoff = {
+              "brand": "ORBIUNO",
+              "edition": edition,
+              "account": "@resumen.noticias",
+              "status": reason,
+              "cause": "NATIVE_CREDENTIAL_NOT_CONFIGURED",
+              "currentRunSentPost": False,
+              "requiresAccountReadback": True,
+              "requiresExclusiveReservation": True,
+              "requiresAuthorizedPublisher": True,
+              "sha256": proof["sha256"],
+              "videoUrl": proof["video_url"],
+              "captionPath": f"media/{day}/edicion-{slot}-orbiuno/orbiuno_caption.txt",
+              "runId": int(os.environ["GITHUB_RUN_ID"]),
+          }
+          Path("orbiuno-publication-handoff.json").write_text(json.dumps(handoff, indent=2) + "\n")
+          with open(os.environ["GITHUB_OUTPUT"], "a") as stream:
+              stream.write(f"handoff=true\nedition={day}-{slot}\n")
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as stream:
+              stream.write(f"ORBIUNO {day} {slot}: **{reason}**. Web y SHA verificados; este intento no envió nada a Meta.\n")
+          print(json.dumps(handoff))
+          PY
+            echo "::warning::Instagram no se publicó en este intento: falta configurar la credencial nativa."
+            exit 0
+          fi
           folder="media/$day/edicion-$slot-orbiuno"
           video="$(python -c 'import json; print(json.load(open("/tmp/orbiuno-preflight.json"))["video_url"])')"
           caption="$(grep -vFx "[ORBIUNO-$day-$slot]" "$folder/orbiuno_caption.txt")"
@@ -121,3 +161,11 @@ jobs:
             sleep "$attempt"
           done
           exit 1
+      - name: Conservar constancia de recuperación sin envío
+        if: steps.meta.outputs.handoff == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: orbiuno-publication-handoff-${{ steps.meta.outputs.edition }}
+          path: orbiuno-publication-handoff.json
+          if-no-files-found: error
+          retention-days: 14
