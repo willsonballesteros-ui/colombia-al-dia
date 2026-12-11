@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""ORBIUNO: publicador directo de un Reel mediante Instagram Login (Meta).
+"""ORBIUNO: publicador directo de un Reel mediante Instagram API con Facebook Login (Meta).
 
 Credenciales únicamente desde GitHub Actions Secrets. Nunca imprime tokens.
 La edición se identifica con edition_key para prevenir publicaciones repetidas.
@@ -19,6 +19,10 @@ import urllib.request
 
 HOST = "https://graph.facebook.com/v27.0"
 EXPECTED_IG_ID = "17841438062554418"
+
+class MetaCredentialRejected(RuntimeError):
+    """Confirmed invalid/expired OAuth credential, not a transport failure."""
+
 
 def api(method, path, token, values=None):
     url = HOST + path
@@ -56,6 +60,8 @@ def api(method, path, token, values=None):
             summary += " subcode=" + str(subcode)
         if message:
             summary += " message=" + message
+        if method == 'GET' and err.code in (400, 401) and code in (102, 190):
+            raise MetaCredentialRejected(summary) from None
         raise RuntimeError(summary) from None
 
 def existing_media(user_id, token, marker):
@@ -71,20 +77,68 @@ def existing_media(user_id, token, marker):
             break
         # Follow paging cursor only through the authorized Instagram host.
         parsed = urllib.parse.urlparse(nxt)
-        if parsed.hostname != "graph.facebook.com":
+        if parsed.scheme != "https" or parsed.hostname != "graph.facebook.com":
             raise RuntimeError("Host de paginacion no permitido")
-        url, query = parsed.path.replace("/v26.0", "", 1), dict(urllib.parse.parse_qsl(parsed.query))
+        next_path = re.sub(r"^/v\d+(?:\.\d+)?(?=/)", "", parsed.path)
+        if next_path != url:
+            raise RuntimeError("Ruta de paginacion no permitida")
+        query = dict(urllib.parse.parse_qsl(parsed.query))
         query.pop("access_token", None)
     return None
 
+def credential(user_id, pinned=None, can_fail_over=False):
+    primary = os.getenv("ORBIUNO_IG_ACCESS_TOKEN")
+    backup = os.getenv("ORBIUNO_IG_FALLBACK_ACCESS_TOKEN")
+    if pinned:
+        token = {"primary": primary, "backup": backup}[pinned]
+        if not token:
+            sys.exit("No hay credencial meta para la ruta verificada")
+        verify_account(token, user_id)
+        return token, pinned
+    if primary:
+        try:
+            verify_account(primary, user_id)
+        except MetaCredentialRejected:
+            if not can_fail_over or not backup:
+                raise
+        else:
+            return primary, "primary"
+    if backup:
+        verify_account(backup, user_id)
+        return backup, "backup"
+    sys.exit("No hay credencial meta primaria ni de reserva para ORBIUNO")
+
+
+def verify_account(token, user_id):
+    if user_id != EXPECTED_IG_ID:
+        sys.exit("La cuenta no coincide con ORBIUNO, se bloquea")
+    profile = api("GET", "/" + user_id, token, {"fields": "id,username"})
+    if profile.get("username", "").lower().lstrip("@") != "resumen.noticias":
+        sys.exit("Cuenta equivocada: se detiene antes de publicar")
+    if str(profile.get("id")) != user_id:
+        sys.exit("ID de cuenta no coincide con el secret: se detiene")
+
+
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--video-url", required=True)
-    parser.add_argument("--caption", required=True)
-    parser.add_argument("--edition-key", required=True)
+    parser.add_argument("--video-url")
+    parser.add_argument("--caption")
+    parser.add_argument("--edition-key")
+    parser.add_argument("--credential-route", choices=["primary", "backup"])
+    parser.add_argument("--check-credential", action="store_true", help="Comprobar cuenta y lectura de medios, nunca publicar")
     parser.add_argument("--publish", action="store_true")
     parser.add_argument("--allow-archive", action="store_true", help="Autorizar expresamente una edicion de hasta 7 dias de antiguedad")
     args = parser.parse_args()
+    user_id = os.getenv("ORBIUNO_IG_USER_ID") or EXPECTED_IG_ID
+    if args.check_credential:
+        if args.publish:
+            parser.error("--check-credential no se puede combinar con --publish")
+        token, route = credential(user_id, args.credential_route, can_fail_over=True)
+        api("GET", "/" + user_id + "/media", token, {"fields": "id", "limit": "1"})
+        print(json.dumps({"state": "ACCOUNT_AND_MEDIA_READ_OK", "route": route, "published": False}))
+        return
+    if args.video_url is None or args.caption is None or args.edition_key is None:
+        parser.error("se requieren --video-url, --caption y --edition-key")
     parsed = urllib.parse.urlparse(args.video_url)
     if parsed.scheme != "https" or not parsed.hostname:
         sys.exit("Se requiere video_url HTTPS publico")
@@ -112,25 +166,15 @@ def main():
         sys.exit("El pie de foto, incluida la marca de edicion, supera 2200 caracteres")
     if len(re.findall(r"(?<!\w)#[\w]+", args.caption)) > 30:
         sys.exit("El pie de foto supera 30 hashtags")
-    token = os.getenv("ORBIUNO_IG_ACCESS_TOKEN")
-    user_id = (os.getenv("ORBIUNO_IG_USER_ID") or EXPECTED_IG_ID)
-    if not token:
-        sys.exit("Falta GitHub Secret ORBIUNO_IG_ACCESS_TOKEN")
-    if user_id != EXPECTED_IG_ID:
-        sys.exit("La cuenta no coincide con ORBIUNO, se bloquea")
-    profile = api("GET", "/" + user_id, token, {"fields": "id,username"})
-    if profile.get("username", "").lower().lstrip("@") != "resumen.noticias":
-        sys.exit("Cuenta equivocada: se detiene antes de publicar")
-    if str(profile.get("id")) != user_id:
-        sys.exit("ID de cuenta no coincide con el secret: se detiene")
+    token, route = credential(user_id, args.credential_route, can_fail_over=not args.publish)
     marker = "[" + args.edition_key + "]"
     caption = args.caption.rstrip() + "\n\n" + marker
     old = existing_media(user_id, token, marker)
     if old:
-        print(json.dumps({"state": "ALREADY_PUBLISHED", "id": old.get("id"), "url": old.get("permalink")}))
+        print(json.dumps({"state": "ALREADY_PUBLISHED", "id": old.get("id"), "url": old.get("permalink"), "credential_route": route}))
         return
     if not args.publish:
-        print(json.dumps({"state": "DRY_RUN_OK", "account": profile.get("username"), "edition": args.edition_key}))
+        print(json.dumps({"state": "DRY_RUN_OK", "account": "resumen.noticias", "edition": args.edition_key, "credential_route": route}))
         return
     container = api("POST", "/" + user_id + "/media", token, {
         "media_type": "REELS", "video_url": args.video_url,
@@ -147,7 +191,7 @@ def main():
         raise RuntimeError("Meta no termino de procesar; revisar contenedor " + container + " ANTES de reintentar")
     created = api("POST", "/" + user_id + "/media_publish", token, {"creation_id": container})
     item = api("GET", "/" + created["id"], token, {"fields": "id,permalink"})
-    print(json.dumps({"state": "PUBLISHED", "id": item.get("id"), "url": item.get("permalink")}))
+    print(json.dumps({"state": "PUBLISHED", "id": item.get("id"), "url": item.get("permalink"), "credential_route": route}))
 
 if __name__ == "__main__":
     main()
