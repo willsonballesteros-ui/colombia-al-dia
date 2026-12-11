@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""ORBIUNO: publicador directo de un Reel mediante las dos rutas oficiales de Meta para Instagram.
+"""ORBIUNO: publicador directo de un Reel mediante rutas oficiales de Meta para Instagram.
 
 Credenciales únicamente desde GitHub Actions Secrets. Nunca imprime tokens.
 La edición se identifica con edition_key para prevenir publicaciones repetidas.
@@ -133,21 +133,40 @@ def verify_instagram_login(token):
     return pinned_id
 
 
-def verify_instagram_limit(token, user_id):
+def verify_unified_login(token):
+    pinned_id = os.getenv("ORBIUNO_IG_UNIFIED_USER_ID", "")
+    if not re.fullmatch(r"[0-9]+", pinned_id):
+        sys.exit("Configure el ID de cuenta autorizado para Unified Login")
+    # /me identifies the business integration system user, not Instagram.
+    profile = api("GET", "/" + pinned_id, token, {"fields": "id,username"}, host=HOST)
+    username = str(profile.get("username") or "").lower().lstrip("@")
+    if username != "resumen.noticias" or str(profile.get("id") or "") != pinned_id:
+        sys.exit("Unified Login no coincide con la identidad autorizada de ORBIUNO")
+    return pinned_id
+
+
+def verify_instagram_limit(token, user_id, *, host=INSTAGRAM_HOST):
     result = api("GET", "/" + user_id + "/content_publishing_limit", token,
-                 {"fields": "quota_usage,config"}, host=INSTAGRAM_HOST)
+                 {"fields": "quota_usage,config"}, host=host)
     entries = result.get("data")
     if not isinstance(entries, list) or len(entries) != 1 or not isinstance(entries[0], dict):
-        sys.exit("Instagram Login no devolvió una cuota de publicación verificable")
+        sys.exit("Meta no devolvió una cuota de publicación verificable")
     info = entries[0]
     config = info.get("config")
     limit = config.get("quota_total") if isinstance(config, dict) else None
     used = info.get("quota_usage")
     if type(used) is not int or type(limit) is not int or not (0 <= used < limit):
-        sys.exit("Instagram Login no tiene cuota de publicación verificable y disponible")
+        sys.exit("Meta no tiene cuota de publicación verificable y disponible")
 
 
 def publication_session(user_id, pinned=None, can_fail_over=False):
+    unified = os.getenv("ORBIUNO_IG_UNIFIED_ACCESS_TOKEN")
+    if pinned == "unified" or (pinned is None and unified):
+        if not unified:
+            sys.exit("No hay credencial para la ruta verificada de Unified Login")
+        # Denied or invalid Unified Login must not switch routes.
+        authorized_id = verify_unified_login(unified)
+        return unified, "unified", HOST, authorized_id
     direct = os.getenv("ORBIUNO_IG_LOGIN_ACCESS_TOKEN")
     if pinned == "instagram_login" or (pinned is None and direct):
         if not direct:
@@ -164,7 +183,7 @@ def main():
     parser.add_argument("--video-url")
     parser.add_argument("--caption")
     parser.add_argument("--edition-key")
-    parser.add_argument("--credential-route", choices=["primary", "backup", "instagram_login"])
+    parser.add_argument("--credential-route", choices=["primary", "backup", "instagram_login", "unified"])
     parser.add_argument("--check-credential", action="store_true", help="Comprobar cuenta y lectura de medios, nunca publicar")
     parser.add_argument("--publish", action="store_true")
     parser.add_argument("--allow-archive", action="store_true", help="Autorizar expresamente una edicion de hasta 7 dias de antiguedad")
@@ -175,10 +194,10 @@ def main():
             parser.error("--check-credential no se puede combinar con --publish")
         token, route, host, user_id = publication_session(user_id, args.credential_route, can_fail_over=True)
         api("GET", "/" + user_id + "/media", token, {"fields": "id", "limit": "1"}, host=host)
-        if route == "instagram_login":
-            verify_instagram_limit(token, user_id)
+        if route in {"instagram_login", "unified"}:
+            verify_instagram_limit(token, user_id, host=host)
         print(json.dumps({"state": "ACCOUNT_AND_MEDIA_READ_OK", "route": route,
-                          "publishing_limit_checked": route == "instagram_login", "published": False}))
+                          "publishing_limit_checked": route in {"instagram_login", "unified"}, "published": False}))
         return
     if args.video_url is None or args.caption is None or args.edition_key is None:
         parser.error("se requieren --video-url, --caption y --edition-key")
@@ -216,8 +235,8 @@ def main():
     if old:
         print(json.dumps({"state": "ALREADY_PUBLISHED", "id": old.get("id"), "url": old.get("permalink"), "credential_route": route}))
         return
-    if route == "instagram_login":
-        verify_instagram_limit(token, user_id)
+    if route in {"instagram_login", "unified"}:
+        verify_instagram_limit(token, user_id, host=host)
     if not args.publish:
         print(json.dumps({"state": "DRY_RUN_OK", "account": "resumen.noticias", "edition": args.edition_key, "credential_route": route}))
         return
