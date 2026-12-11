@@ -5,6 +5,82 @@
   "updated_date": "2026-12-11",
   "editions": [
     {
+      "edition_id": "MYCAR-2026-12-11-1800",
+      "date": "2026-12-11",
+      "slot": "18:00",
+      "title": "Bogotá abre a comentarios las reglas de movilidad eléctrica liviana",
+      "video_url": "https://colombia-al-dia.pages.dev/media/2026-12-11/edicion-1800-mycar/MYCAR_2026-12-11_1800_5_NOTICIAS.mp4",
+      "edition_url": "https://colombia-al-dia.pages.dev/mycar-2026-12-11-1800.html",
+      "instagram_url": null,
+      "items": [
+        {
+          "title": "Bogotá abre a comentarios las reglas de movilidad eléctrica liviana",
+          "summary": "Bogotá puso a consulta un proyecto para definir por dónde podrán circular patinetas, bicicletas eléctricas y otros vehículos livianos.",
+          "source": "Portal Bogotá",
+          "source_url": "https://bogota.gov.co/mi-ciudad/movilidad/2026-12/bogota-nuevas-reglas-para-circulacion-de-vehiculos-electricos",
+          "image_file_title": "Ciclovia Bogotana en Avenida Chile.JPG",
+          "photo_credit": "Lombana",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Ciclovia_Bogotana_en_Avenida_Chile.JPG",
+          "photo_context": "Archivo. Ciclovía de la avenida Chile en Bogotá en 2016. Referencia al espacio ciclista, anterior al proyecto.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-11/edicion-1800-mycar/mycar-noticia-01.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-11/edicion-1800-mycar/foto-mycar-01.jpg"
+        },
+        {
+          "title": "Honda designa a Mahito Shikama para dirigir la compañía",
+          "summary": "Mahito Shikama asumirá la dirección de Honda el primero de abril de 2027, en reemplazo de Toshihiro Mibe.",
+          "source": "CarScoops",
+          "source_url": "https://www.carscoops.com/2343552/new-honda-ceo/",
+          "image_file_title": "2023 Honda Accord EX in Canyon River Blue Metallic, Front Left, 04-07-2023.jpg",
+          "photo_credit": "Elise240SX",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:2023_Honda_Accord_EX_in_Canyon_River_Blue_Metallic,_Front_Left,_04-07-2023.jpg",
+          "photo_context": "Archivo. Honda Accord de archivo de 2023, como referencia a la gama de la compañía.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-11/edicion-1800-mycar/mycar-noticia-02.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-11/edicion-1800-mycar/foto-mycar-02.jpg"
+        },
+        {
+          "title": "Un McLaren de Fórmula 1 se vende antes de disputar la temporada",
+          "summary": "Un comprador pagó nueve millones cinco mil dólares en una subasta por uno de los McLaren que correrán en la Fórmula Uno en 2027.",
+          "source": "CarScoops",
+          "source_url": "https://www.carscoops.com/2343919/mclaren-f1-race-car-auction/",
+          "image_file_title": "Afición en la segunda curva en ricardo tormo.jpg",
+          "photo_credit": "Elmundodelmotor",
+          "photo_license": "CC BY 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Afici%C3%B3n_en_la_segunda_curva_en_ricardo_tormo.jpg",
+          "photo_context": "Archivo. Gradas de un circuito en Valencia en 2023. Contexto de automovilismo, distinto de la subasta en Abu Dabi.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-11/edicion-1800-mycar/mycar-noticia-03.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-11/edicion-1800-mycar/foto-mycar-03.jpg"
+        },
+        {
+          "title": "Maserati acuerda cooperación tecnológica en China",
+          "summary": "Maserati anunció acuerdos con socios chinos para desarrollar futuros eléctricos de batería y modelos con extensor de autonomía.",
+          "source": "CarScoops",
+          "source_url": "https://www.carscoops.com/2343544/maserati-future-ev-chinese-tech/",
+          "image_file_title": "Maserati Quattroporte VI Trofeo 1X7A0312.jpg",
+          "photo_credit": "Alexander Migl",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Maserati_Quattroporte_VI_Trofeo_1X7A0312.jpg",
+          "photo_context": "Archivo. Maserati Quattroporte Trofeo de archivo como referencia a la marca, anterior a los modelos anunciados.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-11/edicion-1800-mycar/mycar-noticia-04.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-11/edicion-1800-mycar/foto-mycar-04.jpg"
+        },
+        {
+          "title": "Nissan anuncia inversión para cinco modelos en Misisipi",
+          "summary": "Nissan anunció una inversión de mil cuatrocientos millones de dólares para fabricar camionetas y vehículos utilitarios en Estados Unidos.",
+          "source": "CarScoops",
+          "source_url": "https://www.carscoops.com/2342753/new-nissan-xterra-frontier-suv-mississippi/",
+          "image_file_title": "Hyundai car assembly line.jpg",
+          "photo_credit": "User: Anonyme",
+          "photo_license": "CC BY 2.5",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Hyundai_car_assembly_line.jpg",
+          "photo_context": "Archivo. Línea de montaje de Hyundai en Ulsan en 2006. Imagen de contexto industrial de otra planta y fabricante.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-11/edicion-1800-mycar/mycar-noticia-05.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-11/edicion-1800-mycar/foto-mycar-05.jpg"
+        }
+      ]
+    },
+    {
       "edition_id": "MYCAR-2026-12-11-0800",
       "date": "2026-12-11",
       "slot": "08:00",

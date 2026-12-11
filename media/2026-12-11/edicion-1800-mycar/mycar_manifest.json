@@ -1,0 +1,90 @@
+{
+  "brand": "mycar",
+  "edition": "2026-12-11",
+  "slot": "18:00",
+  "newsCount": 5,
+  "video": "MYCAR_2026-12-11_1800_5_NOTICIAS.mp4",
+  "duration": 39.868254,
+  "sha256": "f69d529620242c771c73e45ccafd7a0067b55fe8ff9550ed586bb296130418d6",
+  "photoCredits": [
+    {
+      "file": "foto-01.jpg",
+      "title": "Ciclovia Bogotana en Avenida Chile.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Ciclovia_Bogotana_en_Avenida_Chile.JPG",
+      "license": "CC BY-SA 4.0",
+      "author": "Lombana",
+      "context": "Archivo. Ciclovía de la avenida Chile en Bogotá en 2016. Referencia al espacio ciclista, anterior al proyecto.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/Ciclovia_Bogotana_en_Avenida_Chile.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-02.jpg",
+      "title": "2023 Honda Accord EX in Canyon River Blue Metallic, Front Left, 04-07-2023.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:2023_Honda_Accord_EX_in_Canyon_River_Blue_Metallic,_Front_Left,_04-07-2023.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Elise240SX",
+      "context": "Archivo. Honda Accord de archivo de 2023, como referencia a la gama de la compañía.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/02/2023_Honda_Accord_EX_in_Canyon_River_Blue_Metallic%2C_Front_Left%2C_04-07-2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-03.jpg",
+      "title": "Afición en la segunda curva en ricardo tormo.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Afici%C3%B3n_en_la_segunda_curva_en_ricardo_tormo.jpg",
+      "license": "CC BY 4.0",
+      "author": "Elmundodelmotor",
+      "context": "Archivo. Gradas de un circuito en Valencia en 2023. Contexto de automovilismo, distinto de la subasta en Abu Dabi.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Afici%C3%B3n_en_la_segunda_curva_en_ricardo_tormo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-04.jpg",
+      "title": "Maserati Quattroporte VI Trofeo 1X7A0312.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Maserati_Quattroporte_VI_Trofeo_1X7A0312.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "context": "Archivo. Maserati Quattroporte Trofeo de archivo como referencia a la marca, anterior a los modelos anunciados.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/42/Maserati_Quattroporte_VI_Trofeo_1X7A0312.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-05.jpg",
+      "title": "Hyundai car assembly line.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyundai_car_assembly_line.jpg",
+      "license": "CC BY 2.5",
+      "author": "User: Anonyme",
+      "context": "Archivo. Línea de montaje de Hyundai en Ulsan en 2006. Imagen de contexto industrial de otra planta y fabricante.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Hyundai_car_assembly_line.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    }
+  ],
+  "voice": "es-CO-SalomeNeural",
+  "voiceSpeed": 1.25,
+  "sourceUrls": [
+    "https://bogota.gov.co/mi-ciudad/movilidad/2026-12/bogota-nuevas-reglas-para-circulacion-de-vehiculos-electricos",
+    "https://www.carscoops.com/2343552/new-honda-ceo/",
+    "https://www.carscoops.com/2343919/mclaren-f1-race-car-auction/",
+    "https://www.carscoops.com/2343544/maserati-future-ev-chinese-tech/",
+    "https://www.carscoops.com/2342753/new-nissan-xterra-frontier-suv-mississippi/"
+  ],
+  "imagesCount": 5,
+  "logosCount": 5,
+  "sourceLabelsCount": 5,
+  "audioSegments": 6,
+  "openingSpeech": false,
+  "openingCover": true,
+  "openingCoverDuration": 1.5,
+  "fullNewsAudioFiles": 5,
+  "published": false,
+  "qa": "media_licenses_and_render_verified"
+}
