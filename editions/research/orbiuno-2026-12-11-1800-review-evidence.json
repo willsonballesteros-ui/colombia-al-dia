@@ -1,0 +1,144 @@
+{
+  "brand": "ORBIUNO",
+  "editionDate": "2026-12-11",
+  "editionSlot": "18:00",
+  "discoveryRun": 48874643287,
+  "sourcesConsulted": 95,
+  "candidatesPerBrand": 30,
+  "qa": "orbiuno 1778 11\n1 (1024, 693) Public domain\n2 (1280, 1706) CC BY-SA 4.0\n3 (960, 1280) CC BY-SA 3.0\n4 (1280, 853) CC BY 2.0\n5 (854, 1280) CC BY-SA 4.0\n6 (1280, 1706) CC BY-SA 4.0\n7 (1280, 1706) CC BY-SA 4.0\n8 (1280, 720) CC BY-SA 4.0\n9 (1280, 1706) CC BY-SA 4.0\n10 (1280, 853) CC BY 2.0\n11 (1280, 960) CC BY-SA 2.0\nvalidated orbiuno-2026-12-11-1800-ready.json\n",
+  "renderQa": "pending",
+  "articles": [
+    {
+      "title": "Colombia debutará ante Dinamarca en el Mundial femenino",
+      "url": "https://www.noticiascaracol.com/golcaracol/seleccion-colombia/la-seleccion-colombia-femenina-y-el-mundial-2027-rivales-dia-de-los-partidos-y-analisis-de-rivales-rg10",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Linda_Caicedo_with_Usaid.jpg",
+      "photoAuthor": "US Embassy Bogota",
+      "photoLicense": "Public domain",
+      "assetSha256": {
+        "photo": "3cdd606dc7e4963535ec389fc9fae766d72984f6c719059ed3d4ff184535b46f",
+        "logo": "5a06bc28ed5f3dfc8587f31afafb2e123db9dbaa720450d8583b893db691da6e"
+      },
+      "photoCaption": "Archivo. Linda Caicedo en una actividad de la Embajada de Estados Unidos en Bogotá en 2023."
+    },
+    {
+      "title": "La Torre Colpatria abre su helipuerto al patinaje",
+      "url": "https://bogota.gov.co/mi-ciudad/desarrollo-economico/2026-12/planes-en-bogota-en-navidad-patinaje-en-la-torre-colpatria",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Bogot%C3%A0_-_skyline.jpg",
+      "photoAuthor": "AlMo18",
+      "photoLicense": "CC BY-SA 4.0",
+      "assetSha256": {
+        "photo": "fc24d35fb216ed15f61b5172afcc7945cd4e716be54c5e0a8ff3d8a95fd42e1b",
+        "logo": "a3ba23a114d80dadb73122e3efe1c52112952ba77a4f311a92e7e339e159d3bd"
+      },
+      "photoCaption": "Archivo. Panorámica urbana de Bogotá en 2023, ciudad de la actividad."
+    },
+    {
+      "title": "Un museo de Santiago de Chile adquiere el vestido negro de Diana",
+      "url": "https://es.euronews.com/2026/12/10/vestido-venganza-lady-di-museo-chile-subasta-record",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Museo_de_la_Moda_-_Santiago_de_Chile_09.jpg",
+      "photoAuthor": "Jorge Barrios Riquelme",
+      "photoLicense": "CC BY-SA 3.0",
+      "assetSha256": {
+        "photo": "3b713a5bd47853d6754b8cfd1315608374b8633c0cb07450389a6b2850ada32a",
+        "logo": "76a6b344cf1e6cf12ec41b21cd8c7daa1e1c0626b64081d0f2c31fcd2e7a6f13"
+      },
+      "photoCaption": "Archivo. Jardines del Museo de la Moda de Santiago, anterior a la adquisición."
+    },
+    {
+      "title": "Los Mirlos y Los Rolling Ruanas se suman al Gran Baile Mayor",
+      "url": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/gran-baile-mayor-concierto-para-personas-mayores-bogota-diciembre-15",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Microphone_(Shure_SM58)_(4900485245).jpg",
+      "photoAuthor": "Marcel Grieder from Switzerland",
+      "photoLicense": "CC BY 2.0",
+      "assetSha256": {
+        "photo": "16dac057a3a8d782cc58ec5e2cc5722bcf00dc86d16de94d13e7b8c6b5c8cf39",
+        "logo": "a3ba23a114d80dadb73122e3efe1c52112952ba77a4f311a92e7e339e159d3bd"
+      },
+      "photoCaption": "Archivo. Micrófono de escenario de 2010 como referencia a la programación musical."
+    },
+    {
+      "title": "La Berlinale anuncia nuevos estrenos para febrero",
+      "url": "https://www.berlinale.de/de/2027/news-pressemitteilungen/279369.html",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:MKr354228_Berlinale_Palast.jpg",
+      "photoAuthor": "Martin Kraft",
+      "photoLicense": "CC BY-SA 4.0",
+      "assetSha256": {
+        "photo": "7cb49407aad23f49eb8ed0308c409dd4ca7249f2023d6db08e890bfe3ce3a0cf",
+        "logo": "eefedcbe420cefdf7fde3575aab530c89b0b2250ca667bbb15c0824512b4face"
+      },
+      "photoCaption": "Archivo. Berlinale Palast durante una edición anterior del festival."
+    },
+    {
+      "title": "Bogotá reporta más de 840 mil raciones escolares diarias",
+      "url": "https://bogota.gov.co/mi-ciudad/educacion/2026-12/bogota-entrega-840000-raciones-de-alimentacion-escolar-en-colegios",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Bogot%C3%A0_-_skyline.jpg",
+      "photoAuthor": "AlMo18",
+      "photoLicense": "CC BY-SA 4.0",
+      "assetSha256": {
+        "photo": "fc24d35fb216ed15f61b5172afcc7945cd4e716be54c5e0a8ff3d8a95fd42e1b",
+        "logo": "a3ba23a114d80dadb73122e3efe1c52112952ba77a4f311a92e7e339e159d3bd"
+      },
+      "photoCaption": "Archivo. Vista urbana de Bogotá, ciudad donde opera el programa escolar, en 2023."
+    },
+    {
+      "title": "Bomberos de Bogotá destruyen 1.660 kilos de pólvora incautada",
+      "url": "https://bogota.gov.co/mi-ciudad/seguridad/2026-12/bogota-destruye-1660-kilos-de-polvora-incautada-de-manera-segura",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Bogot%C3%A0_-_skyline.jpg",
+      "photoAuthor": "AlMo18",
+      "photoLicense": "CC BY-SA 4.0",
+      "assetSha256": {
+        "photo": "fc24d35fb216ed15f61b5172afcc7945cd4e716be54c5e0a8ff3d8a95fd42e1b",
+        "logo": "a3ba23a114d80dadb73122e3efe1c52112952ba77a4f311a92e7e339e159d3bd"
+      },
+      "photoCaption": "Archivo. Panorámica de Bogotá de 2023, ciudad donde se llevó a cabo el operativo."
+    },
+    {
+      "title": "Veinte papeles para recorrer la carrera de Bill Nighy",
+      "url": "https://www.theguardian.com/film/2026/dec/10/bill-nighy-20-best-performances-ranked",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Movie_Theater.jpg",
+      "photoAuthor": "LlDayo",
+      "photoLicense": "CC BY-SA 4.0",
+      "assetSha256": {
+        "photo": "d8e977c51f6472eb71bb1e376e9a0ff81e04e9fbf97e93ea51338c3b02dd25c2",
+        "logo": "59d78901412d4ff1e5453c7ec08cc16c4363b2b3985262cb55ebd67f388e307e"
+      },
+      "photoCaption": "Archivo. Sala cinematográfica de archivo de 2018, usada para ilustrar el recorrido por la filmografía."
+    },
+    {
+      "title": "Bogotá habilita más de 200 puntos de vacunación infantil",
+      "url": "https://bogota.gov.co/mi-ciudad/salud/2026-12/vacunacion-en-bogota-jornada-para-ninos-y-ninas-este-12-de-diciembre",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Bogot%C3%A0_-_skyline.jpg",
+      "photoAuthor": "AlMo18",
+      "photoLicense": "CC BY-SA 4.0",
+      "assetSha256": {
+        "photo": "fc24d35fb216ed15f61b5172afcc7945cd4e716be54c5e0a8ff3d8a95fd42e1b",
+        "logo": "a3ba23a114d80dadb73122e3efe1c52112952ba77a4f311a92e7e339e159d3bd"
+      },
+      "photoCaption": "Archivo. Bogotá en 2023, ciudad de la jornada distrital."
+    },
+    {
+      "title": "Una grabación de Mahler encabeza la selección clásica de The Guardian",
+      "url": "https://www.theguardian.com/music/2026/dec/10/from-the-sublime-to-the-meticulous-the-year-in-classical-recordings",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Microphone_(Shure_SM58)_(4900485245).jpg",
+      "photoAuthor": "Marcel Grieder from Switzerland",
+      "photoLicense": "CC BY 2.0",
+      "assetSha256": {
+        "photo": "16dac057a3a8d782cc58ec5e2cc5722bcf00dc86d16de94d13e7b8c6b5c8cf39",
+        "logo": "59d78901412d4ff1e5453c7ec08cc16c4363b2b3985262cb55ebd67f388e307e"
+      },
+      "photoCaption": "Archivo. Micrófono fotografiado en 2010 como referencia al sonido grabado, sin relación con las sesiones citadas."
+    },
+    {
+      "title": "Reino Unido suspende la concesión de visas de visita a eritreos",
+      "url": "https://www.gov.uk/government/news/uk-suspends-eritrean-visit-visas-in-first-of-its-kind-action",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Home_Office,_2_Marsham_Street,_London.jpg",
+      "photoAuthor": "Steph Gray",
+      "photoLicense": "CC BY-SA 2.0",
+      "assetSha256": {
+        "photo": "61389d88a264f11af9bc1afd0cd82a127574360825c69b532fad49a03b8a2865",
+        "logo": "a671faab7de20a9605edc48aed42620d3e648914e7601d52dbf2822d8fd16abe"
+      },
+      "photoCaption": "Archivo. Sede del Ministerio del Interior británico en Londres."
+    }
+  ]
+}

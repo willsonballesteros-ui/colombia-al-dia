@@ -1,0 +1,132 @@
+{
+  "brand": "MYCAR",
+  "editionDate": "2026-12-11",
+  "editionSlot": "18:00",
+  "discoveryRun": 48874643287,
+  "sourcesConsulted": 95,
+  "candidatesPerBrand": 30,
+  "qa": "mycar 197 10\n1 (1280, 853) CC BY-SA 4.0\n2 (1280, 573) CC BY-SA 4.0\n3 (1280, 960) CC BY 4.0\n4 (1280, 854) CC BY-SA 4.0\n5 (1280, 964) CC BY 2.5\n6 (1280, 803) CC BY-SA 3.0\n7 (1280, 960) CC BY-SA 4.0\n8 (1280, 960) CC BY 4.0\n9 (1280, 964) CC BY 2.5\n10 (1280, 573) CC BY-SA 4.0\nvalidated mycar-2026-12-11-1800-ready.json\n",
+  "renderQa": "pending",
+  "articles": [
+    {
+      "title": "Bogotá abre a comentarios las reglas de movilidad eléctrica liviana",
+      "url": "https://bogota.gov.co/mi-ciudad/movilidad/2026-12/bogota-nuevas-reglas-para-circulacion-de-vehiculos-electricos",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Ciclovia_Bogotana_en_Avenida_Chile.JPG",
+      "photoAuthor": "Lombana",
+      "photoLicense": "CC BY-SA 4.0",
+      "assetSha256": {
+        "photo": "49abee4cbec3b9bcfd7a98a410f4efecd9aa090b8bd521f4e92703569ec39984",
+        "logo": "a3ba23a114d80dadb73122e3efe1c52112952ba77a4f311a92e7e339e159d3bd"
+      },
+      "photoCaption": "Archivo. Ciclovía de la avenida Chile en Bogotá en 2016. Referencia al espacio ciclista, anterior al proyecto."
+    },
+    {
+      "title": "Honda designa a Mahito Shikama para dirigir la compañía",
+      "url": "https://www.carscoops.com/2343552/new-honda-ceo/",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:2023_Honda_Accord_EX_in_Canyon_River_Blue_Metallic,_Front_Left,_04-07-2023.jpg",
+      "photoAuthor": "Elise240SX",
+      "photoLicense": "CC BY-SA 4.0",
+      "assetSha256": {
+        "photo": "122bf6128eea6877fa8b780aee73e9cff530fdad089c87c7bb485f0fac33beea",
+        "logo": "a9b0603d59a3031eb035c81c11b46913cd1f74f0d3f51d524d6d0e9f3dd4434e"
+      },
+      "photoCaption": "Archivo. Honda Accord de archivo de 2023, como referencia a la gama de la compañía."
+    },
+    {
+      "title": "Un McLaren de Fórmula 1 se vende antes de disputar la temporada",
+      "url": "https://www.carscoops.com/2343919/mclaren-f1-race-car-auction/",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Afici%C3%B3n_en_la_segunda_curva_en_ricardo_tormo.jpg",
+      "photoAuthor": "Elmundodelmotor",
+      "photoLicense": "CC BY 4.0",
+      "assetSha256": {
+        "photo": "495481badd44737a3a794f7cbca0bf9719ebcdba365820da8681c28f45647581",
+        "logo": "a9b0603d59a3031eb035c81c11b46913cd1f74f0d3f51d524d6d0e9f3dd4434e"
+      },
+      "photoCaption": "Archivo. Gradas de un circuito en Valencia en 2023. Contexto de automovilismo, distinto de la subasta en Abu Dabi."
+    },
+    {
+      "title": "Maserati acuerda cooperación tecnológica en China",
+      "url": "https://www.carscoops.com/2343544/maserati-future-ev-chinese-tech/",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Maserati_Quattroporte_VI_Trofeo_1X7A0312.jpg",
+      "photoAuthor": "Alexander Migl",
+      "photoLicense": "CC BY-SA 4.0",
+      "assetSha256": {
+        "photo": "77a1a7057b98e6faaa831f6ecfb1e34d9d04c6360404a79df4d161541289cbb8",
+        "logo": "a9b0603d59a3031eb035c81c11b46913cd1f74f0d3f51d524d6d0e9f3dd4434e"
+      },
+      "photoCaption": "Archivo. Maserati Quattroporte Trofeo de archivo como referencia a la marca, anterior a los modelos anunciados."
+    },
+    {
+      "title": "Nissan anuncia inversión para cinco modelos en Misisipi",
+      "url": "https://www.carscoops.com/2342753/new-nissan-xterra-frontier-suv-mississippi/",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Hyundai_car_assembly_line.jpg",
+      "photoAuthor": "User: Anonyme",
+      "photoLicense": "CC BY 2.5",
+      "assetSha256": {
+        "photo": "99d01a0e935ae50aafa213c21aa13482f291be23b6cfc7623c3cdbeda4ef00fd",
+        "logo": "a9b0603d59a3031eb035c81c11b46913cd1f74f0d3f51d524d6d0e9f3dd4434e"
+      },
+      "photoCaption": "Archivo. Línea de montaje de Hyundai en Ulsan en 2006. Imagen de contexto industrial de otra planta y fabricante."
+    },
+    {
+      "title": "Un prototipo de Audi da pistas sobre el futuro Q7 eléctrico",
+      "url": "https://www.carscoops.com/2342444/audi-q7-etron-prototype-first-spy-shots/",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Audi_q7_front_white.jpg",
+      "photoAuthor": "Alofok",
+      "photoLicense": "CC BY-SA 3.0",
+      "assetSha256": {
+        "photo": "75eca4ce060d878d4e508e0e3805961510fba037a94e2e26d2922726ec9ded67",
+        "logo": "a9b0603d59a3031eb035c81c11b46913cd1f74f0d3f51d524d6d0e9f3dd4434e"
+      },
+      "photoCaption": "Archivo. Audi Q7 de 2010, imagen histórica de la familia para comparar con el desarrollo eléctrico."
+    },
+    {
+      "title": "Nuevas imágenes anticipan cambios en el BYD Dolphin",
+      "url": "https://electrek.co/2026/12/10/byd-overhauling-dolphin-with-cutting-edge-technology/",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Electric_Car_charging.jpg",
+      "photoAuthor": "KEACINADO",
+      "photoLicense": "CC BY-SA 4.0",
+      "assetSha256": {
+        "photo": "a198026069c49678af13df791a10db3053f287ebde9dc43c8efb909d7179840e",
+        "logo": "1899ff67a80be50939cee45075da270de934a78570a834c1702a0e7943f75b16"
+      },
+      "photoCaption": "Archivo. Punto de carga con un automóvil eléctrico en 2019. Ilustra la recarga de baterías y muestra un vehículo distinto del Dolphin."
+    },
+    {
+      "title": "Porsche hace balance de cuatro temporadas en la Fórmula E",
+      "url": "https://newsroom.porsche.com/it_CH/2026/history/porsche-single-seater-history-99x-electric-evo-formula-e-43954.html",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Afici%C3%B3n_en_la_segunda_curva_en_ricardo_tormo.jpg",
+      "photoAuthor": "Elmundodelmotor",
+      "photoLicense": "CC BY 4.0",
+      "assetSha256": {
+        "photo": "495481badd44737a3a794f7cbca0bf9719ebcdba365820da8681c28f45647581",
+        "logo": "4a80877cd8d7840c0fc31cbfa673ae78348559a2aed1d6abfdd7b53e60770604"
+      },
+      "photoCaption": "Archivo. Aficionados en un circuito en 2023 como contexto del automovilismo. Imagen de archivo de otra competición."
+    },
+    {
+      "title": "Stellantis busca un socio para la planta alemana de Opel",
+      "url": "https://www.carscoops.com/2341885/stellantis-china-partner-germany/",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Hyundai_car_assembly_line.jpg",
+      "photoAuthor": "User: Anonyme",
+      "photoLicense": "CC BY 2.5",
+      "assetSha256": {
+        "photo": "99d01a0e935ae50aafa213c21aa13482f291be23b6cfc7623c3cdbeda4ef00fd",
+        "logo": "a9b0603d59a3031eb035c81c11b46913cd1f74f0d3f51d524d6d0e9f3dd4434e"
+      },
+      "photoCaption": "Archivo. Montaje de automóviles en Hyundai, Ulsan, en 2006. Referencia al proceso industrial en una planta distinta de Eisenach."
+    },
+    {
+      "title": "Nissan ensaya años de corrosión en una cámara de Arizona",
+      "url": "https://www.carscoops.com/2339881/nissan-corrosion-chamber-vehicle-testing/",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:2023_Honda_Accord_EX_in_Canyon_River_Blue_Metallic,_Front_Left,_04-07-2023.jpg",
+      "photoAuthor": "Elise240SX",
+      "photoLicense": "CC BY-SA 4.0",
+      "assetSha256": {
+        "photo": "122bf6128eea6877fa8b780aee73e9cff530fdad089c87c7bb485f0fac33beea",
+        "logo": "a9b0603d59a3031eb035c81c11b46913cd1f74f0d3f51d524d6d0e9f3dd4434e"
+      },
+      "photoCaption": "Archivo. Honda Accord de archivo para ilustrar la exposición de la carrocería al ambiente. Vehículo distinto del probado por Nissan."
+    }
+  ]
+}
