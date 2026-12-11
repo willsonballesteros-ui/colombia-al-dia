@@ -11,7 +11,7 @@ import shutil
 import subprocess
 import sys
 from pathlib import Path
-from PIL import Image, ImageOps, ImageDraw, ImageFont
+from PIL import Image, ImageOps, ImageDraw, ImageFont, ImageFilter
 import requests
 
 ROOT=Path(__file__).resolve().parents[2]
@@ -176,9 +176,15 @@ def closing_speech(brand):
 
 def frame(brand,n,credit,logo,number,mode,path,day=DAY,slot=SLOT):
     W,H=1080,1920
-    cover=Image.open(path.parent/credit["file"])
-    img=ImageOps.fit(ImageOps.exif_transpose(cover.convert("RGB")),(W,H),method=Image.Resampling.LANCZOS)
-    cover.close()
+    with Image.open(path.parent / credit["file"]) as cover:
+        photo = ImageOps.exif_transpose(cover).convert("RGB")
+    img = ImageOps.fit(photo, (W, H), method=Image.Resampling.LANCZOS)
+    if mode != "outro" and photo.width > photo.height:
+        # Preserve the entire scene between the date and the source credit.
+        img = img.filter(ImageFilter.GaussianBlur(32))
+        top, bottom = 475, 1292
+        inset = ImageOps.contain(photo, (W, bottom - top), method=Image.Resampling.LANCZOS)
+        img.paste(inset, ((W - inset.width) // 2, (top + bottom - inset.height) // 2))
     d=ImageDraw.Draw(img,"RGBA")
     accent="#51E0D4" if brand=="orbiuno" else "#FFD65B"
     d.rectangle((0,0,W,145),fill=(5,22,45,246))

@@ -1,0 +1,318 @@
+{
+  "editionDate": "2026-12-11",
+  "editionSlot": "08:00",
+  "brand": "MYCAR",
+  "sourceOnly": false,
+  "editorialApproved": true,
+  "photoMatchReviewed": true,
+  "photoRightsVerified": true,
+  "rankingMethod": "Estimación por actualidad, posición editorial, interés para Colombia y diversidad temática. Sin métricas de vistas ni compartidos.",
+  "news": [
+    {
+      "order": 1,
+      "category": "Híbridos",
+      "title": "BYD lleva el Ti 7 de siete puestos al Reino Unido",
+      "source": "Electrek",
+      "url": "https://electrek.co/2026/12/10/byd-launches-controversial-defender-clone-cheaper-price-uk/",
+      "publishedAt": "2026-12-10",
+      "spoken": "BYD presentó en el Reino Unido el Ti siete, un híbrido enchufable de siete puestos con tres motores eléctricos.",
+      "summary": "BYD presentó en el Reino Unido el Ti siete, un híbrido enchufable de siete puestos con tres motores eléctricos.",
+      "originalArticleTextEs": "BYD presentó en el Reino Unido el Ti siete, un híbrido enchufable de siete puestos con tres motores eléctricos.\n\nLa marca ofrece una sola versión para ese mercado, denominada Excellence con tracción integral, a partir de 47.995 libras esterlinas. El sistema combina un motor de gasolina turbo de litro y medio con las tres unidades eléctricas y entrega en conjunto 402 caballos de fuerza, según los datos divulgados por Electrek. La batería Blade tiene 35,6 kilovatios hora de capacidad. La autonomía eléctrica anunciada bajo el ciclo europeo WLTP alcanza 74 millas, unos 119 kilómetros, antes de considerar el aporte de la gasolina. Tanto el precio como la dotación corresponden al lanzamiento británico. La oferta para Colombia requiere confirmación local.",
+      "originalArticleByline": "Redacción MYCAR",
+      "originalArticleSourceUrls": [
+        "https://electrek.co/2026/12/10/byd-launches-controversial-defender-clone-cheaper-price-uk/"
+      ],
+      "originalArticleReviewed": true,
+      "photoCaption": "Archivo. Fangchengbao Ti7 fotografiado en 2025. La configuración puede variar frente a la británica.",
+      "photoMatchReviewed": true,
+      "photoRightsVerified": true,
+      "logoVerified": true,
+      "assetSha256": {
+        "photo": "f810037779af649faaec2ad2dd7576b33712e8a717ca902b3ccdac2b0ca5a6bb",
+        "logo": "1899ff67a80be50939cee45075da270de934a78570a834c1702a0e7943f75b16"
+      },
+      "photoTakenAt": "13 December 2025, 14:31:04",
+      "photoCommonsTitle": "File:Fangchengbao Ti7 006.jpg",
+      "photoAuthor": "JustAnotherCarDesigner",
+      "photoLicense": "CC0",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Fangchengbao_Ti7_006.jpg",
+      "photoOriginalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/04/Fangchengbao_Ti7_006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    {
+      "order": 2,
+      "category": "Eléctricos",
+      "title": "BMW prueba la versión familiar del i3 eléctrico",
+      "source": "Electrek",
+      "url": "https://electrek.co/2026/12/10/bmws-new-i3-getting-wagon-sibling-early-look/",
+      "publishedAt": "2026-12-10",
+      "spoken": "Un prototipo del BMW i tres Touring apareció en el circuito alemán de Nürburgring con una carrocería familiar.",
+      "summary": "Un prototipo del BMW i tres Touring apareció en el circuito alemán de Nürburgring con una carrocería familiar.",
+      "originalArticleTextEs": "Un prototipo del BMW i tres Touring apareció en el circuito alemán de Nürburgring con una carrocería familiar.\n\nBMW ya había anticipado esa variante durante la presentación mundial del sedán. Las imágenes de las pruebas, recogidas por Electrek, dejan ver una parte trasera más larga que amplía el espacio disponible detrás de los pasajeros. El cambio también plantea una pregunta sobre el alcance por carga. El sedán i3 con tracción integral tiene una estimación estadounidense de hasta 468 millas, unos 753 kilómetros, pero la cifra específica del familiar sigue pendiente. La publicación prevé que BMW lo presente antes de mediados de 2027. Será entonces cuando se pueda comparar cuánto espacio adicional ofrece y cómo cambia la autonomía entre las dos carrocerías.",
+      "originalArticleByline": "Redacción MYCAR",
+      "originalArticleSourceUrls": [
+        "https://electrek.co/2026/12/10/bmws-new-i3-getting-wagon-sibling-early-look/"
+      ],
+      "originalArticleReviewed": true,
+      "photoCaption": "Archivo. BMW i3 40L sedán fotografiado en 2026. La carrocería Touring sigue en pruebas.",
+      "photoMatchReviewed": true,
+      "photoRightsVerified": true,
+      "logoVerified": true,
+      "assetSha256": {
+        "photo": "14f34635a45adff40d9f9e108a53dfd5f5d70e28ccefdaecfa22b9dd62d458af",
+        "logo": "1899ff67a80be50939cee45075da270de934a78570a834c1702a0e7943f75b16"
+      },
+      "photoTakenAt": "15 October 2026, 12:46:23",
+      "photoCommonsTitle": "File:BMW i3 40L 004.jpg",
+      "photoAuthor": "JustAnotherCarDesigner",
+      "photoLicense": "CC0",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:BMW_i3_40L_004.jpg",
+      "photoOriginalUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/BMW_i3_40L_004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    {
+      "order": 3,
+      "category": "Tecnología",
+      "title": "General Motors propone que los carros se muevan para dejar salir a otros",
+      "source": "CarScoops",
+      "url": "https://www.carscoops.com/2342796/general-motors-autonomous-parking-patent-application/",
+      "publishedAt": "2026-12-10",
+      "spoken": "General Motors estudia cómo aprovechar mejor un parqueadero permitiendo que unos vehículos bloqueen temporalmente la salida de otros.",
+      "summary": "General Motors estudia cómo aprovechar mejor un parqueadero permitiendo que unos vehículos bloqueen temporalmente la salida de otros.",
+      "originalArticleTextEs": "General Motors estudia cómo aprovechar mejor un parqueadero permitiendo que unos vehículos bloqueen temporalmente la salida de otros.\n\nLa idea aparece en una solicitud de patente presentada en Estados Unidos en mayo de 2025 y publicada en noviembre de 2026. El sistema compartiría las dimensiones de los carros para calcular el espacio disponible y coordinar las maniobras. Cuando un conductor quisiera salir, los vehículos compatibles que obstruyeran su recorrido podrían desplazarse para abrirle paso. El documento también contempla registrar la hora de llegada y preguntar al propietario cuánto tiempo piensa quedarse. Según la revisión de CarScoops, una posible aplicación sería organizar flotas en estacionamientos de alta ocupación. La propuesta sigue en el terreno de las patentes.",
+      "originalArticleByline": "Redacción MYCAR",
+      "originalArticleSourceUrls": [
+        "https://www.carscoops.com/2342796/general-motors-autonomous-parking-patent-application/"
+      ],
+      "originalArticleReviewed": true,
+      "photoCaption": "Archivo. Plazas de estacionamiento y carga en 2026. Imagen de contexto ajena al sistema propuesto por GM.",
+      "photoMatchReviewed": true,
+      "photoRightsVerified": true,
+      "logoVerified": true,
+      "assetSha256": {
+        "photo": "de82d3b5962f8f2ed1c7c9342b47dc6746fba088df8020552257b423b4756398",
+        "logo": "a9b0603d59a3031eb035c81c11b46913cd1f74f0d3f51d524d6d0e9f3dd4434e"
+      },
+      "photoTakenAt": "21 September 2026, 08:50:08",
+      "photoCommonsTitle": "Electrify America DC fast charging station hub.jpg",
+      "photoAuthor": "Oleg Yunakov",
+      "photoLicense": "CC BY-SA 4.0",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Electrify_America_DC_fast_charging_station_hub.jpg",
+      "photoOriginalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/93/Electrify_America_DC_fast_charging_station_hub.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "order": 4,
+      "category": "Deportivos",
+      "title": "Porsche reserva al Boxster eléctrico la entrada a sus deportivos",
+      "source": "Electrek",
+      "url": "https://electrek.co/2026/12/10/luxury-brand-isnt-giving-up-on-lower-priced-evs/",
+      "publishedAt": "2026-12-10",
+      "spoken": "Porsche confirmó que el nuevo Boxster eléctrico será la puerta de entrada a su gama de deportivos de dos puertas.",
+      "summary": "Porsche confirmó que el nuevo Boxster eléctrico será la puerta de entrada a su gama de deportivos de dos puertas.",
+      "originalArticleTextEs": "Porsche confirmó que el nuevo Boxster eléctrico será la puerta de entrada a su gama de deportivos de dos puertas.\n\nLa decisión sobre el futuro de la familia 718 llegó después del fin de la producción de las versiones de gasolina en 2025. Según Electrek, Porsche explicó en su encuentro con inversionistas que la próxima generación de esos modelos será exclusivamente eléctrica. Tim Resch, responsable de la marca en Norteamérica, aclaró que la empresa quiere seguir atendiendo a quienes llegan por primera vez a sus deportivos. Resch dijo que los precios de los modelos de entrada en Estados Unidos se mantendrán para el año modelo 2027. La estrategia comercial combina esa oferta con planes para aumentar el precio medio de los modelos más costosos de la casa. Las tarifas del nuevo 718 se conocerán más cerca de su lanzamiento.",
+      "originalArticleByline": "Redacción MYCAR",
+      "originalArticleSourceUrls": [
+        "https://electrek.co/2026/12/10/luxury-brand-isnt-giving-up-on-lower-priced-evs/"
+      ],
+      "originalArticleReviewed": true,
+      "photoCaption": "Archivo. Porsche Boxster 986 de archivo, fotografiado en 2004, antecedente de la gama de deportivos abiertos.",
+      "photoMatchReviewed": true,
+      "photoRightsVerified": true,
+      "logoVerified": true,
+      "assetSha256": {
+        "photo": "7b41a31c04209284a86b5ef7e41a9db3ab911dd8c87305e5f80e3a18aa274ee1",
+        "logo": "1899ff67a80be50939cee45075da270de934a78570a834c1702a0e7943f75b16"
+      },
+      "photoTakenAt": "25 October 2004",
+      "photoCommonsTitle": "Porsche Boxster 986.jpg",
+      "photoAuthor": "JaayJay",
+      "photoLicense": "Public domain",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Porsche_Boxster_986.jpg",
+      "photoOriginalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Porsche_Boxster_986.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "order": 5,
+      "category": "Eléctricos",
+      "title": "Mercedes prueba en Suecia dos variantes del Clase E eléctrico",
+      "source": "CarScoops",
+      "url": "https://www.carscoops.com/2341814/mercedes-eclass-electric-prototype-spy-shots-sweden/",
+      "publishedAt": "2026-12-10",
+      "spoken": "Dos prototipos del futuro Clase E eléctrico de Mercedes llegaron a las pruebas de invierno en Suecia con una diferencia visible en las puertas.",
+      "summary": "Dos prototipos del futuro Clase E eléctrico de Mercedes llegaron a las pruebas de invierno en Suecia con una diferencia visible en las puertas.",
+      "originalArticleTextEs": "Dos prototipos del futuro Clase E eléctrico de Mercedes llegaron a las pruebas de invierno en Suecia con una diferencia visible en las puertas.\n\nUno lleva manijas que se integran en la carrocería y salen al usarlas. En el otro se distinguen tiradores convencionales. Las fotografías de prueba publicadas por CarScoops dejan abierta la posibilidad de que la marca evalúe ambas soluciones antes de decidir cuáles llegarán a producción. A través del camuflaje también se aprecia un frente más vertical que el del EQE, con una parrilla grande y luces diurnas en forma de estrella. Dos franjas luminosas recorren la parte posterior. Las imágenes permiten comparar estas decisiones de diseño mientras siguen pendientes los detalles técnicos de la versión definitiva.",
+      "originalArticleByline": "Redacción MYCAR",
+      "originalArticleSourceUrls": [
+        "https://www.carscoops.com/2341814/mercedes-eclass-electric-prototype-spy-shots-sweden/"
+      ],
+      "originalArticleReviewed": true,
+      "photoCaption": "Archivo. Mercedes-Benz Clase E W214 de archivo, fotografiado en 2024 para comparar la línea de la berlina.",
+      "photoMatchReviewed": true,
+      "photoRightsVerified": true,
+      "logoVerified": true,
+      "assetSha256": {
+        "photo": "087648841050c8a77df1f4d6495ffdae7b28e81ff8cc9deb484249795b53f6a9",
+        "logo": "a9b0603d59a3031eb035c81c11b46913cd1f74f0d3f51d524d6d0e9f3dd4434e"
+      },
+      "photoTakenAt": "6 January 2024",
+      "photoCommonsTitle": "File:Mercedes-Benz W214 1X7A1841.jpg",
+      "photoAuthor": "Alexander-93",
+      "photoLicense": "CC BY-SA 4.0",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W214_1X7A1841.jpg",
+      "photoOriginalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Mercedes-Benz_W214_1X7A1841.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  ],
+  "reserveNews": [
+    {
+      "order": 6,
+      "category": "Eléctricos",
+      "title": "Un prototipo de Audi da pistas sobre el futuro Q7 eléctrico",
+      "source": "CarScoops",
+      "url": "https://www.carscoops.com/2342444/audi-q7-etron-prototype-first-spy-shots/",
+      "publishedAt": "2026-12-10",
+      "spoken": "CarScoops publicó imágenes de un vehículo camuflado que identifica como posible adelanto del Audi Q siete eléctrico.",
+      "summary": "CarScoops publicó imágenes de un vehículo camuflado que identifica como posible adelanto del Audi Q siete eléctrico.",
+      "originalArticleTextEs": "CarScoops publicó imágenes de un vehículo camuflado que identifica como posible adelanto del Audi Q siete eléctrico.\n\nLa interpretación se basa en varios rasgos del frente. La parrilla parece adoptar una orientación más vertical, parecida a la que Audi mostró en el deportivo Concept C. También se aprecia un conjunto que reúne las luces de circulación diurna y los faros principales. En los Q7 y Q9 de combustión esas funciones se reparten entre dos niveles, con la luz principal más abajo en el parachoques. El medio plantea que este vehículo podría tomar el lugar del Q8 e-tron a finales de 2027. La identificación del modelo y la fecha son estimaciones de la publicación a partir de las fotografías de prueba.",
+      "originalArticleByline": "Redacción MYCAR",
+      "originalArticleSourceUrls": [
+        "https://www.carscoops.com/2342444/audi-q7-etron-prototype-first-spy-shots/"
+      ],
+      "originalArticleReviewed": true,
+      "photoCaption": "Archivo. Audi Q7 de 2010, imagen histórica de la familia para comparar con el desarrollo eléctrico.",
+      "photoMatchReviewed": true,
+      "photoRightsVerified": true,
+      "logoVerified": true,
+      "assetSha256": {
+        "photo": "75eca4ce060d878d4e508e0e3805961510fba037a94e2e26d2922726ec9ded67",
+        "logo": "a9b0603d59a3031eb035c81c11b46913cd1f74f0d3f51d524d6d0e9f3dd4434e"
+      },
+      "photoTakenAt": "2010",
+      "photoCommonsTitle": "File:Audi q7 front white.jpg",
+      "photoAuthor": "Alofok",
+      "photoLicense": "CC BY-SA 3.0",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Audi_q7_front_white.jpg",
+      "photoOriginalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Audi_q7_front_white.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    {
+      "order": 7,
+      "category": "Eléctricos",
+      "title": "Nuevas imágenes anticipan cambios en el BYD Dolphin",
+      "source": "Electrek",
+      "url": "https://electrek.co/2026/12/10/byd-overhauling-dolphin-with-cutting-edge-technology/",
+      "publishedAt": "2026-12-10",
+      "spoken": "Las primeras imágenes de un BYD Dolphin parcialmente cubierto muestran una silueta más baja para el compacto eléctrico.",
+      "summary": "Las primeras imágenes de un BYD Dolphin parcialmente cubierto muestran una silueta más baja para el compacto eléctrico.",
+      "originalArticleTextEs": "Las primeras imágenes de un BYD Dolphin parcialmente cubierto muestran una silueta más baja para el compacto eléctrico.\n\nElectrek analizó fotografías difundidas por el medio chino Autohome y encontró semejanzas con el Seal 06 GT. Entre los cambios que la publicación considera posibles figuran las puertas sin marco y una nueva generación de baterías Blade con carga más rápida. Las especificaciones definitivas aún deben confirmarse. Como referencia, el Dolphin que se vende actualmente en China mide 4,28 metros de largo y tiene 2,70 metros entre los ejes. La ficha de la actualización permitirá saber si esa distancia cambia y qué equipos se ofrecerán de serie. Los detalles del mercado chino requieren confirmación específica para Colombia.",
+      "originalArticleByline": "Redacción MYCAR",
+      "originalArticleSourceUrls": [
+        "https://electrek.co/2026/12/10/byd-overhauling-dolphin-with-cutting-edge-technology/"
+      ],
+      "originalArticleReviewed": true,
+      "photoCaption": "Archivo. Punto de carga con un automóvil eléctrico en 2019. Ilustra la recarga de baterías y muestra un vehículo distinto del Dolphin.",
+      "photoMatchReviewed": true,
+      "photoRightsVerified": true,
+      "logoVerified": true,
+      "assetSha256": {
+        "photo": "a198026069c49678af13df791a10db3053f287ebde9dc43c8efb909d7179840e",
+        "logo": "1899ff67a80be50939cee45075da270de934a78570a834c1702a0e7943f75b16"
+      },
+      "photoTakenAt": "15 July 2019, 15:54:27",
+      "photoCommonsTitle": "File:Electric Car charging.jpg",
+      "photoAuthor": "KEACINADO",
+      "photoLicense": "CC BY-SA 4.0",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Electric_Car_charging.jpg",
+      "photoOriginalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/29/Electric_Car_charging.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "order": 8,
+      "category": "Industria",
+      "title": "Nissan anuncia inversión para cinco modelos en Misisipi",
+      "source": "CarScoops",
+      "url": "https://www.carscoops.com/2342753/new-nissan-xterra-frontier-suv-mississippi/",
+      "publishedAt": "2026-12-11",
+      "spoken": "Nissan anunció una inversión de mil cuatrocientos millones de dólares para fabricar camionetas y vehículos utilitarios en Estados Unidos.",
+      "summary": "Nissan anunció una inversión de mil cuatrocientos millones de dólares para fabricar camionetas y vehículos utilitarios en Estados Unidos.",
+      "originalArticleTextEs": "Nissan anunció una inversión de mil cuatrocientos millones de dólares para fabricar camionetas y vehículos utilitarios en Estados Unidos.\n\nLa planta de Canton, en el estado de Misisipi, reunirá la producción de cinco modelos con carrocería montada sobre un bastidor. Los primeros adelantos incluyen la nueva Frontier y el regreso de la Xterra. A ellas se sumarán un tercer vehículo de Nissan cuyo nombre sigue pendiente y dos utilitarios de Infiniti. Según la información publicada por CarScoops, la familia usará motores de seis cilindros en versiones de gasolina e híbridas. Queda por determinar qué combinaciones tendrá cada modelo. Las imágenes anticipan parte del diseño y el anuncio identifica el lugar de fabricación, mientras los precios y consumos siguen pendientes.",
+      "originalArticleByline": "Redacción MYCAR",
+      "originalArticleSourceUrls": [
+        "https://www.carscoops.com/2342753/new-nissan-xterra-frontier-suv-mississippi/"
+      ],
+      "originalArticleReviewed": true,
+      "photoCaption": "Archivo. Línea de montaje de Hyundai en Ulsan en 2006. Imagen de contexto industrial de otra planta y fabricante.",
+      "photoMatchReviewed": true,
+      "photoRightsVerified": true,
+      "logoVerified": true,
+      "assetSha256": {
+        "photo": "99d01a0e935ae50aafa213c21aa13482f291be23b6cfc7623c3cdbeda4ef00fd",
+        "logo": "a9b0603d59a3031eb035c81c11b46913cd1f74f0d3f51d524d6d0e9f3dd4434e"
+      },
+      "photoTakenAt": "6 July 2006",
+      "photoCommonsTitle": "Hyundai car assembly line.jpg",
+      "photoAuthor": "User: Anonyme",
+      "photoLicense": "CC BY 2.5",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Hyundai_car_assembly_line.jpg",
+      "photoOriginalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Hyundai_car_assembly_line.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "order": 9,
+      "category": "Automovilismo",
+      "title": "Porsche hace balance de cuatro temporadas en la Fórmula E",
+      "source": "Porsche Newsroom",
+      "url": "https://newsroom.porsche.com/it_CH/2026/history/porsche-single-seater-history-99x-electric-evo-formula-e-43954.html",
+      "publishedAt": "2026-12-10",
+      "spoken": "Porsche cerró el ciclo de cuatro temporadas de la tercera generación de la Fórmula E con veintitrés victorias.",
+      "summary": "Porsche cerró el ciclo de cuatro temporadas de la tercera generación de la Fórmula E con veintitrés victorias.",
+      "originalArticleTextEs": "Porsche cerró el ciclo de cuatro temporadas de la tercera generación de la Fórmula E con veintitrés victorias.\n\nEn un recuento publicado el 10 de diciembre, la marca reconstruye la evolución del 99X Electric desde las dificultades de las pruebas previas a la temporada de 2023. Pascal Wehrlein se llevó el campeonato de pilotos en 2024 y volvió a conseguirlo en 2026. En la última definición, una victoria en la primera carrera de Londres lo hizo pasar del tercer puesto al liderato. Incluso después de terminar en el lugar catorce al día siguiente conservó la ventaja necesaria. El balance del fabricante incluye además el título de equipos de 2025 y dos campeonatos de constructores, los de 2025 y 2026.",
+      "originalArticleByline": "Redacción MYCAR",
+      "originalArticleSourceUrls": [
+        "https://newsroom.porsche.com/it_CH/2026/history/porsche-single-seater-history-99x-electric-evo-formula-e-43954.html"
+      ],
+      "originalArticleReviewed": true,
+      "photoCaption": "Archivo. Aficionados en un circuito en 2023 como contexto del automovilismo. Imagen de archivo de otra competición.",
+      "photoMatchReviewed": true,
+      "photoRightsVerified": true,
+      "logoVerified": true,
+      "assetSha256": {
+        "photo": "495481badd44737a3a794f7cbca0bf9719ebcdba365820da8681c28f45647581",
+        "logo": "4a80877cd8d7840c0fc31cbfa673ae78348559a2aed1d6abfdd7b53e60770604"
+      },
+      "photoTakenAt": "26 November 2023, 15:38:59",
+      "photoCommonsTitle": "File:Afición en la segunda curva en ricardo tormo.jpg",
+      "photoAuthor": "Elmundodelmotor",
+      "photoLicense": "CC BY 4.0",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Afici%C3%B3n_en_la_segunda_curva_en_ricardo_tormo.jpg",
+      "photoOriginalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Afici%C3%B3n_en_la_segunda_curva_en_ricardo_tormo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    },
+    {
+      "order": 10,
+      "category": "Industria",
+      "title": "Stellantis busca un socio para la planta alemana de Opel",
+      "source": "CarScoops",
+      "url": "https://www.carscoops.com/2341885/stellantis-china-partner-germany/",
+      "publishedAt": "2026-12-11",
+      "spoken": "Stellantis explora una alianza con un fabricante chino para compartir la actividad de su planta de Opel en Eisenach, Alemania.",
+      "summary": "Stellantis explora una alianza con un fabricante chino para compartir la actividad de su planta de Opel en Eisenach, Alemania.",
+      "originalArticleTextEs": "Stellantis explora una alianza con un fabricante chino para compartir la actividad de su planta de Opel en Eisenach, Alemania.\n\nLa fábrica produce actualmente el Grandland. Según la información recogida por CarScoops, representantes de Guangzhou Automobile Group visitaron las instalaciones en cuatro ocasiones durante una pausa de tres semanas en octubre. El medio también menciona el interés de otras compañías. La posibilidad de compartir la fábrica permitiría distribuir los costos de producción y daría a un socio acceso a instalaciones europeas ya construidas. Stellantis explicó a Reuters que busca ajustar la producción a la demanda de la región. Las visitas forman parte de la exploración de opciones y la elección de un socio sigue abierta.",
+      "originalArticleByline": "Redacción MYCAR",
+      "originalArticleSourceUrls": [
+        "https://www.carscoops.com/2341885/stellantis-china-partner-germany/"
+      ],
+      "originalArticleReviewed": true,
+      "photoCaption": "Archivo. Montaje de automóviles en Hyundai, Ulsan, en 2006. Referencia al proceso industrial en una planta distinta de Eisenach.",
+      "photoMatchReviewed": true,
+      "photoRightsVerified": true,
+      "logoVerified": true,
+      "assetSha256": {
+        "photo": "99d01a0e935ae50aafa213c21aa13482f291be23b6cfc7623c3cdbeda4ef00fd",
+        "logo": "a9b0603d59a3031eb035c81c11b46913cd1f74f0d3f51d524d6d0e9f3dd4434e"
+      },
+      "photoTakenAt": "6 July 2006",
+      "photoCommonsTitle": "Hyundai car assembly line.jpg",
+      "photoAuthor": "User: Anonyme",
+      "photoLicense": "CC BY 2.5",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Hyundai_car_assembly_line.jpg",
+      "photoOriginalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Hyundai_car_assembly_line.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+    }
+  ]
+}

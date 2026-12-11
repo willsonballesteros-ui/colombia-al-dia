@@ -34,6 +34,22 @@ class Tests(unittest.TestCase):
                 if expected is m.StoryAudioFailure:
                     self.assertEqual(caught.exception.urls, {"https://example.org/first"})
 
+    def test_landscape_edges_visible_between_date_and_source(self):
+        from PIL import Image
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            image = Image.new("RGB", (1200, 600), "black")
+            image.paste("red", (0, 0, 100, 600))
+            image.paste("blue", (1100, 0, 1200, 600))
+            image.save(root / "photo.png")
+            slide = root / "slide.jpg"
+            m.frame("orbiuno", story(1), {"file": "photo.png", "author": "Test"},
+                    None, 1, "news", slide)
+            with Image.open(slide) as output:
+                self.assertEqual(output.size, (1080, 1920))
+                self.assertGreater(output.getpixel((30, 880))[0], 220)
+                self.assertGreater(output.getpixel((1050, 880))[2], 220)
+
     def test_v8_brand_cta(self):
         self.assertIn("Busco Autos", m.closing_speech("mycar"))
         self.assertNotIn("escucha", m.closing_speech("mycar").lower())

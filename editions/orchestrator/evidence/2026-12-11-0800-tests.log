@@ -1,0 +1,79 @@
+test_bad_sha_blocks (tools.editorial.orchestrator.Tests.test_bad_sha_blocks) ... ok
+test_before_hour (tools.editorial.orchestrator.Tests.test_before_hour) ... ok
+test_brand_independent_and_no_unapproved_promotion (tools.editorial.orchestrator.Tests.test_brand_independent_and_no_unapproved_promotion) ... ok
+test_cross_repo_unknown_never_dispatch (tools.editorial.orchestrator.Tests.test_cross_repo_unknown_never_dispatch) ... ok
+test_discovery_review_replenishment_and_production (tools.editorial.orchestrator.Tests.test_discovery_review_replenishment_and_production) ... ok
+test_fallback_handoff_does_not_send (tools.editorial.orchestrator.Tests.test_fallback_handoff_does_not_send) ... ok
+test_mycar_requires_reader_portal_and_current_feed (tools.editorial.orchestrator.Tests.test_mycar_requires_reader_portal_and_current_feed) ... ok
+test_no_credentials_no_send (tools.editorial.orchestrator.Tests.test_no_credentials_no_send) ... ok
+test_publish_gate_and_cap (tools.editorial.orchestrator.Tests.test_publish_gate_and_cap) ... ok
+test_published_missing_link_no_retry (tools.editorial.orchestrator.Tests.test_published_missing_link_no_retry) ... ok
+test_reserve_dedupe (tools.editorial.orchestrator.Tests.test_reserve_dedupe) ... ok
+test_review_handoff_checks_hashes_and_preserves_existing_ready (tools.editorial.orchestrator.Tests.test_review_handoff_checks_hashes_and_preserves_existing_ready) ... ok
+test_review_handoff_is_actionable_and_independent (tools.editorial.orchestrator.Tests.test_review_handoff_is_actionable_and_independent) ... ok
+test_schedule (tools.editorial.orchestrator.Tests.test_schedule) ... ok
+test_source_only_blocks (tools.editorial.orchestrator.Tests.test_source_only_blocks) ... ok
+test_uncertain_no_retry (tools.editorial.orchestrator.Tests.test_uncertain_no_retry) ... ok
+test_429_switches_to_valid_other_category (tools.editorial.test_media_recovery.RecoveryTests.test_429_switches_to_valid_other_category) ... CANDIDATE_RATE_LIMITED https://example.com/0
+CANDIDATE_REJECTED https://example.com/0 RuntimeError 
+MEDIA_CHECK orbiuno 1 CC0 Test
+MEDIA_CHECK orbiuno 2 CC0 Test
+MEDIA_CHECK orbiuno 3 CC0 Test
+MEDIA_CHECK orbiuno 4 CC0 Test
+MEDIA_CHECK orbiuno 5 CC0 Test
+MEDIA_CHECK orbiuno 6 CC0 Test
+ok
+test_entertainment_category_does_not_block (tools.editorial.test_media_recovery.RecoveryTests.test_entertainment_category_does_not_block) ... CANDIDATE_REJECTED https://example.com/0 RuntimeError 
+MEDIA_CHECK orbiuno 1 CC0 Test
+MEDIA_CHECK orbiuno 2 CC0 Test
+MEDIA_CHECK orbiuno 3 CC0 Test
+MEDIA_CHECK orbiuno 4 CC0 Test
+MEDIA_CHECK orbiuno 5 CC0 Test
+MEDIA_CHECK orbiuno 6 CC0 Test
+ok
+test_exhausted_reserves_fail_closed (tools.editorial.test_media_recovery.RecoveryTests.test_exhausted_reserves_fail_closed) ... CANDIDATE_REJECTED https://example.com/0 RuntimeError 
+ok
+test_prefer_same_category_and_never_repeat (tools.editorial.test_media_recovery.RecoveryTests.test_prefer_same_category_and_never_repeat) ... CANDIDATE_REJECTED https://example.com/0 RuntimeError 
+ok
+test_unapproved_reserve_never_published (tools.editorial.test_media_recovery.RecoveryTests.test_unapproved_reserve_never_published) ... MEDIA_CHECK orbiuno 1 CC0 Test
+MEDIA_CHECK orbiuno 2 CC0 Test
+MEDIA_CHECK orbiuno 3 CC0 Test
+MEDIA_CHECK orbiuno 4 CC0 Test
+MEDIA_CHECK orbiuno 5 CC0 Test
+MEDIA_CHECK orbiuno 6 CC0 Test
+CANDIDATE_REJECTED https://example.com/0 RuntimeError 
+CANDIDATE_REJECTED https://example.com/6 ValueError Artículo no aprobado
+MEDIA_CHECK orbiuno 1 CC0 Test
+MEDIA_CHECK orbiuno 2 CC0 Test
+MEDIA_CHECK orbiuno 3 CC0 Test
+MEDIA_CHECK orbiuno 4 CC0 Test
+MEDIA_CHECK orbiuno 5 CC0 Test
+MEDIA_CHECK orbiuno 6 CC0 Test
+ok
+test_audio_rejects_only_failed_story_and_keeps_outage_global (tests.test_editorial_dynamic_recovery.Tests.test_audio_rejects_only_failed_story_and_keeps_outage_global) ... ok
+test_dynamic_paths (tests.test_editorial_dynamic_recovery.Tests.test_dynamic_paths) ... ok
+test_exhaustion_blocks (tests.test_editorial_dynamic_recovery.Tests.test_exhaustion_blocks) ... CANDIDATE_REJECTED https://example.org/0 ValueError foto fallida
+ok
+test_landscape_edges_visible_between_date_and_source (tests.test_editorial_dynamic_recovery.Tests.test_landscape_edges_visible_between_date_and_source) ... ok
+test_mycar_replaces_unrenderable_title_and_missing_logo (tests.test_editorial_dynamic_recovery.Tests.test_mycar_replaces_unrenderable_title_and_missing_logo) ... CANDIDATE_REJECTED https://example.org/0 ValueError Titular imposible
+MEDIA_CHECK mycar 1 CC BY Autor
+CANDIDATE_REJECTED https://example.org/1 RuntimeError 
+MEDIA_CHECK mycar 2 CC BY Autor
+MEDIA_CHECK mycar 3 CC BY Autor
+MEDIA_CHECK mycar 4 CC BY Autor
+MEDIA_CHECK mycar 5 CC BY Autor
+ok
+test_reserve_before_render (tests.test_editorial_dynamic_recovery.Tests.test_reserve_before_render) ... CANDIDATE_REJECTED https://example.org/0 ValueError foto fallida
+MEDIA_CHECK orbiuno 1 CC BY Autor
+MEDIA_CHECK orbiuno 2 CC BY Autor
+MEDIA_CHECK orbiuno 3 CC BY Autor
+MEDIA_CHECK orbiuno 4 CC BY Autor
+MEDIA_CHECK orbiuno 5 CC BY Autor
+MEDIA_CHECK orbiuno 6 CC BY Autor
+ok
+test_v8_brand_cta (tests.test_editorial_dynamic_recovery.Tests.test_v8_brand_cta) ... ok
+
+----------------------------------------------------------------------
+Ran 28 tests in 0.226s
+
+OK
