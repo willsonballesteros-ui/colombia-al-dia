@@ -4,6 +4,7 @@ on:
   push:
     branches: [main]
     paths:
+      - 'editions/research/requests/*.json'
       - 'tools/editorial/global_discovery.py'
       - '.github/workflows/editorial-internacional.yml'
   workflow_dispatch:
