@@ -58,7 +58,8 @@ jobs:
           receipt = json.loads(Path(sys.argv[1]).read_text()).get('orbiuno', {})
           checked = json.loads(Path('/tmp/orbiuno-preflight.json').read_text())
           direct = str(receipt.get('id', '')).isascii() and str(receipt.get('id', '')).isdigit()
-          # Metricool returns an Instagram permalink, not a numeric Meta media ID.
+          # Historical Metricool receipts are read-only duplicate evidence.
+          # This job cannot send to Metricool or any provider outside the native Meta API.
           # Do not treat a scheduler ID alone or a pending post as published.
           metricool = (receipt.get('publisher') == 'Metricool'
                        and receipt.get('platform') == 'instagram'
@@ -97,6 +98,9 @@ jobs:
               "requiresAccountReadback": True,
               "requiresExclusiveReservation": True,
               "requiresAuthorizedPublisher": True,
+              "allowedPublisher": "META_INSTAGRAM_NATIVE",
+              "thirdPartyPublishingAllowed": False,
+              "nextAction": ("RECONCILE_IN_META_READ_ONLY" if receipt is not None else "CONFIGURE_AUTHORIZED_NATIVE_META_CREDENTIAL"),
               "sha256": proof["sha256"],
               "videoUrl": proof["video_url"],
               "captionPath": f"media/{day}/edicion-{slot}-orbiuno/orbiuno_caption.txt",
@@ -106,7 +110,7 @@ jobs:
           with open(os.environ["GITHUB_OUTPUT"], "a") as stream:
               stream.write(f"handoff=true\nedition={day}-{slot}\n")
           with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as stream:
-              stream.write(f"ORBIUNO {day} {slot}: **{reason}**. Web y SHA verificados; este intento no envió nada a Meta.\n")
+              stream.write(f"ORBIUNO {day} {slot}: **{reason}**. Web y SHA verificados; este intento no envió nada a Meta. Solo se permite la API nativa de Instagram; no usar servicios externos.\n")
           print(json.dumps(handoff))
           PY
             echo "::warning::Instagram no se publicó en este intento: falta configurar la credencial nativa."
