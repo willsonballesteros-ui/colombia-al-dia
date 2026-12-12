@@ -1,0 +1,68 @@
+{
+  "editionDate": "2026-12-12",
+  "editionSlot": "08:00",
+  "observedAt": "2026-12-12 12:04:21 UTC",
+  "runId": 48967004113,
+  "supervisorRunId": 48967004103,
+  "brands": {
+    "MYCAR": {
+      "jobId": 150608970174,
+      "jobUrl": "https://github.com/willsonballesteros-ui/colombia-al-dia/actions/runs/48967004113/job/150608970174",
+      "steps": [
+        {
+          "name": "Pruebas de lógica de recuperación editorial",
+          "status": "completed",
+          "conclusion": "success",
+          "completed_at": "2026-12-12T11:09:43Z"
+        },
+        {
+          "name": "Generar y comprobar medios",
+          "status": "completed",
+          "conclusion": "success",
+          "completed_at": "2026-12-12T12:01:56Z"
+        },
+        {
+          "name": "Sincronizar medios y web sin sobrescribir otra marca",
+          "status": "in_progress",
+          "conclusion": null,
+          "completed_at": null
+        }
+      ],
+      "web": "Sincronización prevista a las 07:30 por el trabajo en curso; cotejo público pendiente",
+      "instagram": "Cierre oficial a partir de las 08:00 tras QA pública y conciliación de identidad y ledger",
+      "facebook": "Verificar cuenta, permiso, recibos y QA antes del cierre por página",
+      "tiktok": "Verificar conexión y aprobación del proveedor en el cierre; sin comprobante actual",
+      "editorialScore": null
+    },
+    "ORBIUNO": {
+      "jobId": 150608970318,
+      "jobUrl": "https://github.com/willsonballesteros-ui/colombia-al-dia/actions/runs/48967004113/job/150608970318",
+      "steps": [
+        {
+          "name": "Pruebas de lógica de recuperación editorial",
+          "status": "completed",
+          "conclusion": "success",
+          "completed_at": "2026-12-12T11:09:41Z"
+        },
+        {
+          "name": "Generar y comprobar medios",
+          "status": "completed",
+          "conclusion": "success",
+          "completed_at": "2026-12-12T12:01:24Z"
+        },
+        {
+          "name": "Sincronizar medios y web sin sobrescribir otra marca",
+          "status": "in_progress",
+          "conclusion": null,
+          "completed_at": null
+        }
+      ],
+      "web": "Sincronización prevista a las 07:30 por el trabajo en curso; cotejo público pendiente",
+      "instagram": "Cierre oficial a partir de las 08:00 tras QA pública y conciliación de identidad y ledger",
+      "facebook": "Verificar cuenta, permiso, recibos y QA antes del cierre por página",
+      "tiktok": "Verificar conexión y aprobación del proveedor en el cierre; sin comprobante actual",
+      "editorialScore": null
+    }
+  },
+  "purchases": 0
+}
