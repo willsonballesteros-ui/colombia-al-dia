@@ -1,0 +1,76 @@
+{
+  "editionDate": "2026-12-12",
+  "editionSlot": "18:00",
+  "observedAt": "2026-12-12 22:02:18 UTC",
+  "runId": 49026637415,
+  "selectionCommit": "2cdd151578ac41e858320182469f3d0a96b83b7c",
+  "brands": {
+    "mycar": {
+      "jobId": 150800606853,
+      "qaStep": {
+        "name": "Generar y comprobar medios",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 7,
+        "started_at": "2026-12-12T22:00:26Z",
+        "completed_at": "2026-12-12T22:01:49Z"
+      },
+      "fullNewsAudioFiles": 5,
+      "checks": "La etapa completada comprueba manifiesto, voz Salomé 1.25x, fotos, licencias, logos, audios, SHA256 del MP4 y decodificación FFmpeg.",
+      "web": {
+        "status": "Esperando sincronización de las 17:30",
+        "owner": "Productor existente y supervisor cada 15 minutos",
+        "next": "Comparar los recursos desplegados con el manifiesto y verificar el portal público"
+      },
+      "instagram": {
+        "status": "Antes de la hora de publicación",
+        "next": "Conciliar cuenta y ledger después de QA web",
+        "owner": "Publicador oficial Meta"
+      },
+      "facebook": {
+        "status": "Antes de la hora de publicación",
+        "next": "Conciliar página y recibo con QA web",
+        "owner": "Cierre oficial"
+      },
+      "tiktok": {
+        "status": "Antes de la hora de publicación",
+        "next": "Comprobar cuenta y permiso del proveedor con QA web",
+        "owner": "Cierre oficial"
+      }
+    },
+    "orbiuno": {
+      "jobId": 150800607064,
+      "qaStep": {
+        "name": "Generar y comprobar medios",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 7,
+        "started_at": "2026-12-12T22:00:29Z",
+        "completed_at": "2026-12-12T22:01:35Z"
+      },
+      "fullNewsAudioFiles": 6,
+      "checks": "La etapa completada comprueba manifiesto, voz Salomé 1.25x, fotos, licencias, logos, audios, SHA256 del MP4 y decodificación FFmpeg.",
+      "web": {
+        "status": "Esperando sincronización de las 17:30",
+        "owner": "Productor existente y supervisor cada 15 minutos",
+        "next": "Comparar los recursos desplegados con el manifiesto y verificar el portal público"
+      },
+      "instagram": {
+        "status": "Antes de la hora de publicación",
+        "next": "Conciliar cuenta y ledger después de QA web",
+        "owner": "Cierre ORBIUNO"
+      },
+      "facebook": {
+        "status": "Antes de la hora de publicación",
+        "next": "Conciliar página y recibo con QA web",
+        "owner": "Cierre oficial"
+      },
+      "tiktok": {
+        "status": "Antes de la hora de publicación",
+        "next": "Comprobar cuenta y permiso del proveedor con QA web",
+        "owner": "Cierre oficial"
+      }
+    }
+  },
+  "purchases": 0
+}
