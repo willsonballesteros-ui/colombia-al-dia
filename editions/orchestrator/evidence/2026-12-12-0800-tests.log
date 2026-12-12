@@ -1,0 +1,87 @@
+CANDIDATE_RATE_LIMITED https://example.com/0
+CANDIDATE_REJECTED https://example.com/0 RuntimeError 
+MEDIA_CHECK orbiuno 1 CC0 Test
+MEDIA_CHECK orbiuno 2 CC0 Test
+MEDIA_CHECK orbiuno 3 CC0 Test
+MEDIA_CHECK orbiuno 4 CC0 Test
+MEDIA_CHECK orbiuno 5 CC0 Test
+MEDIA_CHECK orbiuno 6 CC0 Test
+.CANDIDATE_REJECTED https://example.com/0 RuntimeError 
+MEDIA_CHECK orbiuno 1 CC0 Test
+MEDIA_CHECK orbiuno 2 CC0 Test
+MEDIA_CHECK orbiuno 3 CC0 Test
+MEDIA_CHECK orbiuno 4 CC0 Test
+MEDIA_CHECK orbiuno 5 CC0 Test
+MEDIA_CHECK orbiuno 6 CC0 Test
+.CANDIDATE_REJECTED https://example.com/0 RuntimeError 
+.CANDIDATE_REJECTED https://example.com/0 RuntimeError 
+MEDIA_CHECK orbiuno 1 CC0 Test
+MEDIA_CHECK orbiuno 2 CC0 Test
+MEDIA_CHECK orbiuno 3 CC0 Test
+MEDIA_CHECK orbiuno 4 CC0 Test
+MEDIA_CHECK orbiuno 5 CC0 Test
+MEDIA_CHECK orbiuno 6 CC0 Test
+.CANDIDATE_REJECTED https://example.com/0 RuntimeError 
+CANDIDATE_REJECTED https://example.com/6 ValueError Artículo no aprobado
+MEDIA_CHECK orbiuno 1 CC0 Test
+MEDIA_CHECK orbiuno 2 CC0 Test
+MEDIA_CHECK orbiuno 3 CC0 Test
+MEDIA_CHECK orbiuno 4 CC0 Test
+MEDIA_CHECK orbiuno 5 CC0 Test
+MEDIA_CHECK orbiuno 6 CC0 Test
+.
+----------------------------------------------------------------------
+Ran 5 tests in 0.035s
+
+OK
+CANDIDATE_RATE_LIMITED https://example.com/0
+CANDIDATE_REJECTED https://example.com/0 RuntimeError 
+MEDIA_CHECK orbiuno 1 CC0 Test
+MEDIA_CHECK orbiuno 2 CC0 Test
+MEDIA_CHECK orbiuno 3 CC0 Test
+MEDIA_CHECK orbiuno 4 CC0 Test
+MEDIA_CHECK orbiuno 5 CC0 Test
+MEDIA_CHECK orbiuno 6 CC0 Test
+.CANDIDATE_REJECTED https://example.com/0 RuntimeError 
+MEDIA_CHECK orbiuno 1 CC0 Test
+MEDIA_CHECK orbiuno 2 CC0 Test
+MEDIA_CHECK orbiuno 3 CC0 Test
+MEDIA_CHECK orbiuno 4 CC0 Test
+MEDIA_CHECK orbiuno 5 CC0 Test
+MEDIA_CHECK orbiuno 6 CC0 Test
+.CANDIDATE_REJECTED https://example.com/0 RuntimeError 
+.CANDIDATE_REJECTED https://example.com/0 RuntimeError 
+MEDIA_CHECK orbiuno 1 CC0 Test
+MEDIA_CHECK orbiuno 2 CC0 Test
+MEDIA_CHECK orbiuno 3 CC0 Test
+MEDIA_CHECK orbiuno 4 CC0 Test
+MEDIA_CHECK orbiuno 5 CC0 Test
+MEDIA_CHECK orbiuno 6 CC0 Test
+.CANDIDATE_REJECTED https://example.com/0 RuntimeError 
+CANDIDATE_REJECTED https://example.com/6 ValueError Artículo no aprobado
+MEDIA_CHECK orbiuno 1 CC0 Test
+MEDIA_CHECK orbiuno 2 CC0 Test
+MEDIA_CHECK orbiuno 3 CC0 Test
+MEDIA_CHECK orbiuno 4 CC0 Test
+MEDIA_CHECK orbiuno 5 CC0 Test
+MEDIA_CHECK orbiuno 6 CC0 Test
+...CANDIDATE_REJECTED https://example.org/0 ValueError foto fallida
+..CANDIDATE_REJECTED https://example.org/0 ValueError Titular imposible
+MEDIA_CHECK mycar 1 CC BY Autor
+CANDIDATE_REJECTED https://example.org/1 RuntimeError 
+MEDIA_CHECK mycar 2 CC BY Autor
+MEDIA_CHECK mycar 3 CC BY Autor
+MEDIA_CHECK mycar 4 CC BY Autor
+MEDIA_CHECK mycar 5 CC BY Autor
+.CANDIDATE_REJECTED https://example.org/0 ValueError foto fallida
+MEDIA_CHECK orbiuno 1 CC BY Autor
+MEDIA_CHECK orbiuno 2 CC BY Autor
+MEDIA_CHECK orbiuno 3 CC BY Autor
+MEDIA_CHECK orbiuno 4 CC BY Autor
+MEDIA_CHECK orbiuno 5 CC BY Autor
+MEDIA_CHECK orbiuno 6 CC BY Autor
+..
+----------------------------------------------------------------------
+Ran 12 tests in 0.216s
+
+OK

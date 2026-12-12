@@ -203,6 +203,15 @@ def frame(brand,n,credit,logo,number,mode,path,day=DAY,slot=SLOT):
             for j,l in enumerate(ll):
                 d.text((88,700+i*126+j*(sz+5)),l,font=font(sz),fill=accent if i in (0,2) else "white")
         img.save(path,quality=90);return
+    context = str(credit.get("context") or "").strip()
+    if "archivo" in context.casefold():
+        try:
+            caption = lines(d, "Foto de archivo · " + context.removeprefix("Archivo. "), 32, 865, 4)
+        except ValueError:
+            caption = ["Foto de archivo"]
+        d.rounded_rectangle((54, 158, 980, 178 + len(caption) * 42), radius=18, fill=(5,22,45,244))
+        for row, label in enumerate(caption):
+            d.text((73, 165 + row * 42), label, font=font(32), fill="white")
     # Logo grande fuera de controles inferiores de IG
     d.rounded_rectangle((54,1292,925,1440),radius=20,fill=(5,22,45,244))
     if logo:

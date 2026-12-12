@@ -1,0 +1,286 @@
+{
+  "editionDate": "2026-12-12",
+  "editionSlot": "08:00",
+  "discoveryRun": 48966182607,
+  "discoveryFile": "editions/research/2026-12-12-0800-candidates.json",
+  "sourcesAttempted": 95,
+  "sourcesWithCurrentCandidates": 24,
+  "brands": {
+    "orbiuno": {
+      "primary": 6,
+      "reserves": 5,
+      "qa": "orbiuno 1778 11\n1 (1280, 853) CC BY-SA 4.0\n2 (1280, 720) CC BY-SA 4.0\n3 (1280, 1706) CC BY-SA 4.0\n4 (1280, 720) CC BY-SA 4.0\n5 (1280, 960) CC BY-SA 2.0\n6 (1280, 853) CC BY 2.0\n7 (1280, 720) CC BY-SA 4.0\n8 (1280, 1706) CC BY-SA 4.0\n9 (1280, 1706) CC BY-SA 4.0\n10 (1280, 853) CC BY 2.0\n11 (1280, 1706) CC BY-SA 4.0\nvalidated orbiuno-2026-12-12-0800-ready.json\n",
+      "originals": [
+        {
+          "title": "La Ciclovía Nocturna registró 1,7 millones de trayectos",
+          "url": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/en-imagenes-edicion-50-de-la-ciclovia-nocturna-diciembre-2026-bogota",
+          "photoSource": "https://commons.wikimedia.org/wiki/File:Ciclovia_Bogotana_en_Avenida_Chile.JPG",
+          "photoAuthor": "Lombana",
+          "photoLicense": "CC BY-SA 4.0",
+          "assetSha256": {
+            "photo": "49abee4cbec3b9bcfd7a98a410f4efecd9aa090b8bd521f4e92703569ec39984",
+            "logo": "a3ba23a114d80dadb73122e3efe1c52112952ba77a4f311a92e7e339e159d3bd"
+          }
+        },
+        {
+          "title": "Echo and the Bunnymen despide el año en Liverpool y Glasgow",
+          "url": "https://www.theguardian.com/culture/2026/dec/12/going-out-staying-in-complete-entertainment-guide-week-ahead-marama-echo-bunnymen",
+          "photoSource": "https://commons.wikimedia.org/wiki/File:Studio_Headphones.jpg",
+          "photoAuthor": "Melissa Ursula Dawn Goldsmith",
+          "photoLicense": "CC BY-SA 4.0",
+          "assetSha256": {
+            "photo": "0b3786ac93bc6c521ec280a4ac614c17223a8266616d2d7d54e2e8d6a002c7ec",
+            "logo": "59d78901412d4ff1e5453c7ec08cc16c4363b2b3985262cb55ebd67f388e307e"
+          }
+        },
+        {
+          "title": "Bomberos de Bogotá destruyen 1.660 kilos de pólvora incautada",
+          "url": "https://bogota.gov.co/mi-ciudad/seguridad/2026-12/bogota-destruye-1660-kilos-de-polvora-incautada-de-manera-segura",
+          "photoSource": "https://commons.wikimedia.org/wiki/File:Bogot%C3%A0_-_skyline.jpg",
+          "photoAuthor": "AlMo18",
+          "photoLicense": "CC BY-SA 4.0",
+          "assetSha256": {
+            "photo": "fc24d35fb216ed15f61b5172afcc7945cd4e716be54c5e0a8ff3d8a95fd42e1b",
+            "logo": "a3ba23a114d80dadb73122e3efe1c52112952ba77a4f311a92e7e339e159d3bd"
+          }
+        },
+        {
+          "title": "Bogotá programa cine con audiodescripción y lengua de señas",
+          "url": "https://bogota.gov.co/mi-ciudad/integracion-social/2026-12/agenda-cultural-de-de-integracion-social-en-diciembre-de-2026",
+          "photoSource": "https://commons.wikimedia.org/wiki/File:Movie_Theater.jpg",
+          "photoAuthor": "LlDayo",
+          "photoLicense": "CC BY-SA 4.0",
+          "assetSha256": {
+            "photo": "d8e977c51f6472eb71bb1e376e9a0ff81e04e9fbf97e93ea51338c3b02dd25c2",
+            "logo": "a3ba23a114d80dadb73122e3efe1c52112952ba77a4f311a92e7e339e159d3bd"
+          }
+        },
+        {
+          "title": "Reino Unido suspende la concesión de visas de visita a eritreos",
+          "url": "https://www.gov.uk/government/news/uk-suspends-eritrean-visit-visas-in-first-of-its-kind-action",
+          "photoSource": "https://commons.wikimedia.org/wiki/File:Home_Office,_2_Marsham_Street,_London.jpg",
+          "photoAuthor": "Steph Gray",
+          "photoLicense": "CC BY-SA 2.0",
+          "assetSha256": {
+            "photo": "61389d88a264f11af9bc1afd0cd82a127574360825c69b532fad49a03b8a2865",
+            "logo": "a671faab7de20a9605edc48aed42620d3e648914e7601d52dbf2822d8fd16abe"
+          }
+        },
+        {
+          "title": "Último día para inscribir bandas en Tunjuelito Territorio Rock",
+          "url": "https://bogota.gov.co/mi-ciudad/gobierno/2026-12/inscribete-al-festival-tunjuelito-rock-hasta-el-12-de-diciembre-2026",
+          "photoSource": "https://commons.wikimedia.org/wiki/File:Microphone_(Shure_SM58)_(4900485245).jpg",
+          "photoAuthor": "Marcel Grieder from Switzerland",
+          "photoLicense": "CC BY 2.0",
+          "assetSha256": {
+            "photo": "16dac057a3a8d782cc58ec5e2cc5722bcf00dc86d16de94d13e7b8c6b5c8cf39",
+            "logo": "a3ba23a114d80dadb73122e3efe1c52112952ba77a4f311a92e7e339e159d3bd"
+          }
+        },
+        {
+          "title": "Veinte papeles para recorrer la carrera de Bill Nighy",
+          "url": "https://www.theguardian.com/film/2026/dec/10/bill-nighy-20-best-performances-ranked",
+          "photoSource": "https://commons.wikimedia.org/wiki/File:Movie_Theater.jpg",
+          "photoAuthor": "LlDayo",
+          "photoLicense": "CC BY-SA 4.0",
+          "assetSha256": {
+            "photo": "d8e977c51f6472eb71bb1e376e9a0ff81e04e9fbf97e93ea51338c3b02dd25c2",
+            "logo": "59d78901412d4ff1e5453c7ec08cc16c4363b2b3985262cb55ebd67f388e307e"
+          }
+        },
+        {
+          "title": "Dónde entregar muebles y escombros este sábado en Bogotá",
+          "url": "https://bogota.gov.co/mi-ciudad/habitat/2026-12/ecopuntos-de-uaesp-conoce-los-puntos-en-bogota-sabado-12-de-diciembre",
+          "photoSource": "https://commons.wikimedia.org/wiki/File:Bogot%C3%A0_-_skyline.jpg",
+          "photoAuthor": "AlMo18",
+          "photoLicense": "CC BY-SA 4.0",
+          "assetSha256": {
+            "photo": "fc24d35fb216ed15f61b5172afcc7945cd4e716be54c5e0a8ff3d8a95fd42e1b",
+            "logo": "a3ba23a114d80dadb73122e3efe1c52112952ba77a4f311a92e7e339e159d3bd"
+          }
+        },
+        {
+          "title": "Tunjuelito abre una jornada para vendedores informales",
+          "url": "https://bogota.gov.co/mi-ciudad/gobierno/2026-12/bogota-capacita-vendedores-informales-para-impulsar-sus-negocios",
+          "photoSource": "https://commons.wikimedia.org/wiki/File:Bogot%C3%A0_-_skyline.jpg",
+          "photoAuthor": "AlMo18",
+          "photoLicense": "CC BY-SA 4.0",
+          "assetSha256": {
+            "photo": "fc24d35fb216ed15f61b5172afcc7945cd4e716be54c5e0a8ff3d8a95fd42e1b",
+            "logo": "a3ba23a114d80dadb73122e3efe1c52112952ba77a4f311a92e7e339e159d3bd"
+          }
+        },
+        {
+          "title": "Una grabación de Mahler encabeza la selección clásica de The Guardian",
+          "url": "https://www.theguardian.com/music/2026/dec/10/from-the-sublime-to-the-meticulous-the-year-in-classical-recordings",
+          "photoSource": "https://commons.wikimedia.org/wiki/File:Microphone_(Shure_SM58)_(4900485245).jpg",
+          "photoAuthor": "Marcel Grieder from Switzerland",
+          "photoLicense": "CC BY 2.0",
+          "assetSha256": {
+            "photo": "16dac057a3a8d782cc58ec5e2cc5722bcf00dc86d16de94d13e7b8c6b5c8cf39",
+            "logo": "59d78901412d4ff1e5453c7ec08cc16c4363b2b3985262cb55ebd67f388e307e"
+          }
+        },
+        {
+          "title": "Bogotá publica los puntos de vacunación de este sábado",
+          "url": "https://bogota.gov.co/mi-ciudad/salud/2026-12/vacunacion-en-bogota-sabado-12-de-diciembre-de-2026-puntos-habilitados",
+          "photoSource": "https://commons.wikimedia.org/wiki/File:Bogot%C3%A0_-_skyline.jpg",
+          "photoAuthor": "AlMo18",
+          "photoLicense": "CC BY-SA 4.0",
+          "assetSha256": {
+            "photo": "fc24d35fb216ed15f61b5172afcc7945cd4e716be54c5e0a8ff3d8a95fd42e1b",
+            "logo": "a3ba23a114d80dadb73122e3efe1c52112952ba77a4f311a92e7e339e159d3bd"
+          }
+        }
+      ]
+    },
+    "mycar": {
+      "primary": 5,
+      "reserves": 5,
+      "qa": "mycar 197 10\n1 (1280, 853) CC BY-SA 4.0\n2 (1280, 964) CC BY 2.5\n3 (1280, 960) CC BY-SA 4.0\n4 (1280, 772) CC BY-SA 4.0\n5 (1280, 964) CC BY 2.5\n6 (1280, 803) CC BY-SA 3.0\n7 (1280, 960) CC BY-SA 4.0\n8 (1280, 960) CC BY 4.0\n9 (1280, 960) CC BY-SA 4.0\n10 (1280, 573) CC BY-SA 4.0\nvalidated mycar-2026-12-12-0800-ready.json\n",
+      "originals": [
+        {
+          "title": "Así circulan particulares, taxis y carga este sábado en Bogotá",
+          "url": "https://bogota.gov.co/mi-ciudad/movilidad/2026-12/medida-de-pico-y-placa-en-bogota-sabado-12-de-diciembre-de-2026",
+          "photoSource": "https://commons.wikimedia.org/wiki/File:Ciclovia_Bogotana_en_Avenida_Chile.JPG",
+          "photoAuthor": "Lombana",
+          "photoLicense": "CC BY-SA 4.0",
+          "assetSha256": {
+            "photo": "49abee4cbec3b9bcfd7a98a410f4efecd9aa090b8bd521f4e92703569ec39984",
+            "logo": "a3ba23a114d80dadb73122e3efe1c52112952ba77a4f311a92e7e339e159d3bd"
+          }
+        },
+        {
+          "title": "Volkswagen ofrece un bono por retiros voluntarios en Alemania",
+          "url": "https://www.carscoops.com/2343144/vw-job-cuts-54000-severance-offer/",
+          "photoSource": "https://commons.wikimedia.org/wiki/File:Hyundai_car_assembly_line.jpg",
+          "photoAuthor": "User: Anonyme",
+          "photoLicense": "CC BY 2.5",
+          "assetSha256": {
+            "photo": "99d01a0e935ae50aafa213c21aa13482f291be23b6cfc7623c3cdbeda4ef00fd",
+            "logo": "a9b0603d59a3031eb035c81c11b46913cd1f74f0d3f51d524d6d0e9f3dd4434e"
+          }
+        },
+        {
+          "title": "Los eléctricos de batería toman la delantera en China",
+          "url": "https://electrek.co/2026/12/11/fully-electric-cars-just-outsold-ice-cars-in-china-over-12-months/",
+          "photoSource": "https://commons.wikimedia.org/wiki/File:Electric_Car_charging.jpg",
+          "photoAuthor": "KEACINADO",
+          "photoLicense": "CC BY-SA 4.0",
+          "assetSha256": {
+            "photo": "a198026069c49678af13df791a10db3053f287ebde9dc43c8efb909d7179840e",
+            "logo": "1899ff67a80be50939cee45075da270de934a78570a834c1702a0e7943f75b16"
+          }
+        },
+        {
+          "title": "Ford anticipa la Frontline, una camioneta para trabajar",
+          "url": "https://www.carscoops.com/2343371/ford-frontline/",
+          "photoSource": "https://commons.wikimedia.org/wiki/File:2022_Ford_F-150_Lightning.jpg",
+          "photoAuthor": "Calreyn88",
+          "photoLicense": "CC BY-SA 4.0",
+          "assetSha256": {
+            "photo": "47d7d7769a1706b8144f3f83277b77c8f6b48be577d9e6ada7e6aea637a00682",
+            "logo": "a9b0603d59a3031eb035c81c11b46913cd1f74f0d3f51d524d6d0e9f3dd4434e"
+          }
+        },
+        {
+          "title": "Stellantis busca un socio para la planta alemana de Opel",
+          "url": "https://www.carscoops.com/2341885/stellantis-china-partner-germany/",
+          "photoSource": "https://commons.wikimedia.org/wiki/File:Hyundai_car_assembly_line.jpg",
+          "photoAuthor": "User: Anonyme",
+          "photoLicense": "CC BY 2.5",
+          "assetSha256": {
+            "photo": "99d01a0e935ae50aafa213c21aa13482f291be23b6cfc7623c3cdbeda4ef00fd",
+            "logo": "a9b0603d59a3031eb035c81c11b46913cd1f74f0d3f51d524d6d0e9f3dd4434e"
+          }
+        },
+        {
+          "title": "Un prototipo de Audi da pistas sobre el futuro Q7 eléctrico",
+          "url": "https://www.carscoops.com/2342444/audi-q7-etron-prototype-first-spy-shots/",
+          "photoSource": "https://commons.wikimedia.org/wiki/File:Audi_q7_front_white.jpg",
+          "photoAuthor": "Alofok",
+          "photoLicense": "CC BY-SA 3.0",
+          "assetSha256": {
+            "photo": "75eca4ce060d878d4e508e0e3805961510fba037a94e2e26d2922726ec9ded67",
+            "logo": "a9b0603d59a3031eb035c81c11b46913cd1f74f0d3f51d524d6d0e9f3dd4434e"
+          }
+        },
+        {
+          "title": "Nuevas imágenes anticipan cambios en el BYD Dolphin",
+          "url": "https://electrek.co/2026/12/10/byd-overhauling-dolphin-with-cutting-edge-technology/",
+          "photoSource": "https://commons.wikimedia.org/wiki/File:Electric_Car_charging.jpg",
+          "photoAuthor": "KEACINADO",
+          "photoLicense": "CC BY-SA 4.0",
+          "assetSha256": {
+            "photo": "a198026069c49678af13df791a10db3053f287ebde9dc43c8efb909d7179840e",
+            "logo": "1899ff67a80be50939cee45075da270de934a78570a834c1702a0e7943f75b16"
+          }
+        },
+        {
+          "title": "Porsche hace balance de cuatro temporadas en la Fórmula E",
+          "url": "https://newsroom.porsche.com/it_CH/2026/history/porsche-single-seater-history-99x-electric-evo-formula-e-43954.html",
+          "photoSource": "https://commons.wikimedia.org/wiki/File:Afici%C3%B3n_en_la_segunda_curva_en_ricardo_tormo.jpg",
+          "photoAuthor": "Elmundodelmotor",
+          "photoLicense": "CC BY 4.0",
+          "assetSha256": {
+            "photo": "495481badd44737a3a794f7cbca0bf9719ebcdba365820da8681c28f45647581",
+            "logo": "4a80877cd8d7840c0fc31cbfa673ae78348559a2aed1d6abfdd7b53e60770604"
+          }
+        },
+        {
+          "title": "Una prueba mide cuánto ayuda precalentar un eléctrico",
+          "url": "https://insideevs.com/news/818570/preheating-ev-winter-adds-range",
+          "photoSource": "https://commons.wikimedia.org/wiki/File:Electric_Car_charging.jpg",
+          "photoAuthor": "KEACINADO",
+          "photoLicense": "CC BY-SA 4.0",
+          "assetSha256": {
+            "photo": "a198026069c49678af13df791a10db3053f287ebde9dc43c8efb909d7179840e",
+            "logo": "3e0e16a76d5508ad5f4da0a73a9acfcf4b2497157c9aa63fb207085c3a5c32a3"
+          }
+        },
+        {
+          "title": "Nissan ensaya años de corrosión en una cámara de Arizona",
+          "url": "https://www.carscoops.com/2339881/nissan-corrosion-chamber-vehicle-testing/",
+          "photoSource": "https://commons.wikimedia.org/wiki/File:2023_Honda_Accord_EX_in_Canyon_River_Blue_Metallic,_Front_Left,_04-07-2023.jpg",
+          "photoAuthor": "Elise240SX",
+          "photoLicense": "CC BY-SA 4.0",
+          "assetSha256": {
+            "photo": "122bf6128eea6877fa8b780aee73e9cff530fdad089c87c7bb485f0fac33beea",
+            "logo": "a9b0603d59a3031eb035c81c11b46913cd1f74f0d3f51d524d6d0e9f3dd4434e"
+          }
+        }
+      ]
+    }
+  },
+  "rejections": [
+    [
+      "orbiuno",
+      "Santa Fe y Bucaramanga",
+      "La URL ya estaba en el historial."
+    ],
+    [
+      "mycar",
+      "Geely E5 para Canadá",
+      "La URL ya estaba en el historial."
+    ],
+    [
+      "mycar",
+      "Galpin GTR1",
+      "Ficha fotográfica no recuperada; se sustituyó por la prueba de precalentamiento de Green NCAP."
+    ],
+    [
+      "orbiuno",
+      "Variety, premios Lumière",
+      "URL del catálogo inaccesible."
+    ],
+    [
+      "orbiuno",
+      "El Tiempo, antecedentes del Mundial femenino",
+      "URL del catálogo inaccesible."
+    ]
+  ],
+  "media": "Pendiente de producción a las 07:00",
+  "web": "Pendiente de cotejo público posterior a las 07:30",
+  "social": "Conciliar por plataforma después de QA. Hora mínima 08:00.",
+  "purchases": 0
+}
