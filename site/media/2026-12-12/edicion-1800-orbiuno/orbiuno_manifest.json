@@ -1,0 +1,103 @@
+{
+  "brand": "orbiuno",
+  "edition": "2026-12-12",
+  "slot": "18:00",
+  "newsCount": 6,
+  "video": "ORBIUNO_2026-12-12_1800_6_NOTICIAS.mp4",
+  "duration": 47.643243,
+  "sha256": "09b037eae8f9c3c948e7e1a0e3850b842ddd6f0ab27d91677c47983e4bb57890",
+  "photoCredits": [
+    {
+      "file": "foto-01.jpg",
+      "title": "Milky Way Arching Over La Silla.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Milky_Way_Arching_Over_La_Silla.jpg",
+      "license": "CC BY 4.0",
+      "author": "P. Horálek/ESO",
+      "context": "Archivo del cielo nocturno sobre La Silla, Chile. La fotografía muestra la Vía Láctea.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/32/Milky_Way_Arching_Over_La_Silla.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-02.jpg",
+      "title": "Bogotà - skyline.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bogot%C3%A0_-_skyline.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "AlMo18",
+      "context": "Archivo de Bogotá en 2023, ciudad del aviso de servicio.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/Bogot%C3%A0_-_skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-03.jpg",
+      "title": "Stretford End, Old Trafford.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Stretford_End,_Old_Trafford.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "HonorTheKing",
+      "context": "Archivo de Old Trafford, otro estadio de la liga inglesa.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Stretford_End%2C_Old_Trafford.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-04.jpg",
+      "title": "Microphone (Shure SM58) (4900485245).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Microphone_(Shure_SM58)_(4900485245).jpg",
+      "license": "CC BY 2.0",
+      "author": "Marcel Grieder from Switzerland",
+      "context": "Micrófono de archivo. La función reúne voces e instrumentos en vivo.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Microphone_%28Shure_SM58%29_%284900485245%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-05.jpg",
+      "title": "Ciclovia Bogotana en Avenida Chile.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Ciclovia_Bogotana_en_Avenida_Chile.JPG",
+      "license": "CC BY-SA 4.0",
+      "author": "Lombana",
+      "context": "Archivo de la Ciclovía en la avenida Chile en 2016.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/Ciclovia_Bogotana_en_Avenida_Chile.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-06.jpg",
+      "title": "Movie Theater.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Movie_Theater.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "LlDayo",
+      "context": "Sala de cine de archivo, ilustración de la exhibición cinematográfica.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Movie_Theater.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    }
+  ],
+  "voice": "es-CO-SalomeNeural",
+  "voiceSpeed": 1.25,
+  "sourceUrls": [
+    "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
+    "https://bogota.gov.co/mi-ciudad/habitat/2026-12/corte-de-agua-en-cuatro-barrios-de-chapinero-domingo-13-de-diciembre",
+    "https://www.theguardian.com/football/live/2026/dec/12/liverpool-v-leeds-ipswich-newcastle-fulham-brentford-football-clockwatch-live-scores-updates",
+    "https://bogota.gov.co/que-hacer/cultura/2026-12/planes-gratis-de-navidad-2026-en-plaza-cultural-la-santama-de-bogota",
+    "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/participa-en-la-ciclovia-de-bogota-este-domingo-13-de-diciembre-2026",
+    "https://www.theguardian.com/film/ng-interactive/2026/dec/12/hit-or-miss-guardian-film-critics-on-this-weeks-uk-cinema-releases"
+  ],
+  "imagesCount": 6,
+  "logosCount": 6,
+  "sourceLabelsCount": 6,
+  "audioSegments": 7,
+  "openingSpeech": false,
+  "openingCover": true,
+  "openingCoverDuration": 1.5,
+  "fullNewsAudioFiles": 6,
+  "published": false,
+  "qa": "media_licenses_and_render_verified"
+}
