@@ -1,0 +1,103 @@
+{
+  "brand": "orbiuno",
+  "edition": "2026-12-12",
+  "slot": "08:00",
+  "newsCount": 6,
+  "video": "ORBIUNO_2026-12-12_0800_6_NOTICIAS.mp4",
+  "duration": 41.102222,
+  "sha256": "9c737adbd15e6e68ad34b07142d3e07b0560e9ada5a851c86fec169429b5a5de",
+  "photoCredits": [
+    {
+      "file": "foto-01.jpg",
+      "title": "Ciclovia Bogotana en Avenida Chile.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Ciclovia_Bogotana_en_Avenida_Chile.JPG",
+      "license": "CC BY-SA 4.0",
+      "author": "Lombana",
+      "context": "Archivo de la Ciclovía en la avenida Chile en 2016, anterior a la jornada nocturna.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/Ciclovia_Bogotana_en_Avenida_Chile.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-02.jpg",
+      "title": "Studio Headphones.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Studio_Headphones.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Melissa Ursula Dawn Goldsmith",
+      "context": "Audífonos de estudio de archivo. La imagen ilustra la escucha de música grabada.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Studio_Headphones.jpg",
+      "modified": true
+    },
+    {
+      "file": "foto-03.jpg",
+      "title": "Bogotà - skyline.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bogot%C3%A0_-_skyline.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "AlMo18",
+      "context": "Archivo. Panorámica de Bogotá de 2023, ciudad donde se llevó a cabo el operativo.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/Bogot%C3%A0_-_skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-04.jpg",
+      "title": "Movie Theater.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Movie_Theater.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "LlDayo",
+      "context": "Archivo de una sala de cine. La imagen ilustra el formato de exhibición.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Movie_Theater.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-05.jpg",
+      "title": "Home Office, 2 Marsham Street, London.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Home_Office,_2_Marsham_Street,_London.jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Steph Gray",
+      "context": "Archivo. Sede del Ministerio del Interior británico en Londres.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Home_Office%2C_2_Marsham_Street%2C_London.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-06.jpg",
+      "title": "Microphone (Shure SM58) (4900485245).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Microphone_(Shure_SM58)_(4900485245).jpg",
+      "license": "CC BY 2.0",
+      "author": "Marcel Grieder from Switzerland",
+      "context": "Micrófono de archivo. La imagen ilustra la interpretación en vivo.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Microphone_%28Shure_SM58%29_%284900485245%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    }
+  ],
+  "voice": "es-CO-SalomeNeural",
+  "voiceSpeed": 1.25,
+  "sourceUrls": [
+    "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/en-imagenes-edicion-50-de-la-ciclovia-nocturna-diciembre-2026-bogota",
+    "https://www.theguardian.com/culture/2026/dec/12/going-out-staying-in-complete-entertainment-guide-week-ahead-marama-echo-bunnymen",
+    "https://bogota.gov.co/mi-ciudad/seguridad/2026-12/bogota-destruye-1660-kilos-de-polvora-incautada-de-manera-segura",
+    "https://bogota.gov.co/mi-ciudad/integracion-social/2026-12/agenda-cultural-de-de-integracion-social-en-diciembre-de-2026",
+    "https://www.gov.uk/government/news/uk-suspends-eritrean-visit-visas-in-first-of-its-kind-action",
+    "https://bogota.gov.co/mi-ciudad/gobierno/2026-12/inscribete-al-festival-tunjuelito-rock-hasta-el-12-de-diciembre-2026"
+  ],
+  "imagesCount": 6,
+  "logosCount": 6,
+  "sourceLabelsCount": 6,
+  "audioSegments": 7,
+  "openingSpeech": false,
+  "openingCover": true,
+  "openingCoverDuration": 1.5,
+  "fullNewsAudioFiles": 6,
+  "published": false,
+  "qa": "media_licenses_and_render_verified"
+}
