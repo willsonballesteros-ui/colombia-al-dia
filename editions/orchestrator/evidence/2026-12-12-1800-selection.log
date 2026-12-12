@@ -1,0 +1,79 @@
+Descubrimiento 49025986465. 95 fuentes consultadas, 24 con candidatos. ORBIUNO 6 principales y 5 reservas. MyCar 5 principales y 5 reservas.
+SHA256 ready ORBIUNO 3bfb0d5d73b33cecce66abae27164f8a7beeb935359924e3f532438f7007ac76
+SHA256 ready MYCAR 9a14a7cd7b08406a4813d174cffe263aad79a8983df377fd3bc4650c7ad37b48
+orbiuno 1778 11
+1 (1280, 564) CC BY 4.0
+2 (1280, 1706) CC BY-SA 4.0
+3 (1280, 720) CC BY-SA 4.0
+4 (1280, 853) CC BY 2.0
+5 (1280, 853) CC BY-SA 4.0
+6 (1280, 720) CC BY-SA 4.0
+7 (1280, 1706) CC BY-SA 4.0
+8 (1280, 1706) CC BY-SA 4.0
+9 (1280, 720) CC BY-SA 4.0
+10 (1280, 720) CC BY-SA 4.0
+11 (1280, 853) CC BY 2.0
+validated orbiuno-2026-12-12-1800-ready.json
+mycar 197 10
+1 (1280, 853) CC BY-SA 4.0
+2 (960, 640) CC BY-SA 4.0
+3 (1280, 960) CC BY-SA 4.0
+4 (1280, 960) Public domain
+5 (1280, 1706) CC BY-SA 4.0
+6 (1280, 803) CC BY-SA 3.0
+7 (1280, 960) CC BY-SA 4.0
+8 (1280, 960) CC BY 4.0
+9 (1280, 960) CC BY-SA 4.0
+10 (1280, 573) CC BY-SA 4.0
+validated mycar-2026-12-12-1800-ready.json
+CANDIDATE_RATE_LIMITED https://example.com/0
+CANDIDATE_REJECTED https://example.com/0 RuntimeError 
+MEDIA_CHECK orbiuno 1 CC0 Test
+MEDIA_CHECK orbiuno 2 CC0 Test
+MEDIA_CHECK orbiuno 3 CC0 Test
+MEDIA_CHECK orbiuno 4 CC0 Test
+MEDIA_CHECK orbiuno 5 CC0 Test
+MEDIA_CHECK orbiuno 6 CC0 Test
+.CANDIDATE_REJECTED https://example.com/0 RuntimeError 
+MEDIA_CHECK orbiuno 1 CC0 Test
+MEDIA_CHECK orbiuno 2 CC0 Test
+MEDIA_CHECK orbiuno 3 CC0 Test
+MEDIA_CHECK orbiuno 4 CC0 Test
+MEDIA_CHECK orbiuno 5 CC0 Test
+MEDIA_CHECK orbiuno 6 CC0 Test
+.CANDIDATE_REJECTED https://example.com/0 RuntimeError 
+.CANDIDATE_REJECTED https://example.com/0 RuntimeError 
+MEDIA_CHECK orbiuno 1 CC0 Test
+MEDIA_CHECK orbiuno 2 CC0 Test
+MEDIA_CHECK orbiuno 3 CC0 Test
+MEDIA_CHECK orbiuno 4 CC0 Test
+MEDIA_CHECK orbiuno 5 CC0 Test
+MEDIA_CHECK orbiuno 6 CC0 Test
+.CANDIDATE_REJECTED https://example.com/0 RuntimeError 
+CANDIDATE_REJECTED https://example.com/6 ValueError Artículo no aprobado
+MEDIA_CHECK orbiuno 1 CC0 Test
+MEDIA_CHECK orbiuno 2 CC0 Test
+MEDIA_CHECK orbiuno 3 CC0 Test
+MEDIA_CHECK orbiuno 4 CC0 Test
+MEDIA_CHECK orbiuno 5 CC0 Test
+MEDIA_CHECK orbiuno 6 CC0 Test
+...CANDIDATE_REJECTED https://example.org/0 ValueError foto fallida
+..CANDIDATE_REJECTED https://example.org/0 ValueError Titular imposible
+MEDIA_CHECK mycar 1 CC BY Autor
+CANDIDATE_REJECTED https://example.org/1 RuntimeError 
+MEDIA_CHECK mycar 2 CC BY Autor
+MEDIA_CHECK mycar 3 CC BY Autor
+MEDIA_CHECK mycar 4 CC BY Autor
+MEDIA_CHECK mycar 5 CC BY Autor
+.CANDIDATE_REJECTED https://example.org/0 ValueError foto fallida
+MEDIA_CHECK orbiuno 1 CC BY Autor
+MEDIA_CHECK orbiuno 2 CC BY Autor
+MEDIA_CHECK orbiuno 3 CC BY Autor
+MEDIA_CHECK orbiuno 4 CC BY Autor
+MEDIA_CHECK orbiuno 5 CC BY Autor
+MEDIA_CHECK orbiuno 6 CC BY Autor
+..
+----------------------------------------------------------------------
+Ran 12 tests in 0.267s
+
+OK
