@@ -1,32 +1,61 @@
 {
   "date": "2026-12-12",
   "slot": "0800",
-  "observedAt": "2026-12-12T06:09:37.398023-05:00",
+  "observedAt": "2026-12-12T14:21:06.983927-05:00",
   "attempts": {},
   "brands": {
     "orbiuno": {
       "newsCount": 6,
-      "editorial": "READY",
-      "media": "PENDING",
-      "web": "UNCONFIRMED",
-      "instagram": "NOT_SENT",
+      "editorial": "PRODUCED",
+      "media": "APPROVED",
+      "web": "VERIFIED",
+      "instagram": "AUTHORIZED_FALLBACK_REQUIRED",
       "facebook": "UNCONFIRMED",
       "tiktok": "UNCONFIRMED",
-      "reviewedCandidates": 11
+      "sha256": "9c737adbd15e6e68ad34b07142d3e07b0560e9ada5a851c86fec169429b5a5de",
+      "webProof": {
+        "sha256": "9c737adbd15e6e68ad34b07142d3e07b0560e9ada5a851c86fec169429b5a5de",
+        "resources": 20,
+        "url": "https://colombia-al-dia.pages.dev/orbiuno-2026-12-12-0800.html",
+        "verifiedAt": "2026-12-12T14:21:08.818869-05:00"
+      }
     },
     "mycar": {
       "newsCount": 5,
-      "editorial": "READY",
-      "media": "PENDING",
-      "web": "UNCONFIRMED",
+      "editorial": "PRODUCED",
+      "media": "APPROVED",
+      "web": "VERIFIED",
       "instagram": "EXTERNAL_SCHEDULE_UNVERIFIED",
       "facebook": "UNCONFIRMED",
       "tiktok": "UNCONFIRMED",
-      "reviewedCandidates": 10
+      "sha256": "98f12613f19f848b27d1d3c17a1ce4dcb7823bd56af75d5def7cb68ddc03f8f1",
+      "webProof": {
+        "sha256": "98f12613f19f848b27d1d3c17a1ce4dcb7823bd56af75d5def7cb68ddc03f8f1",
+        "resources": 17,
+        "url": "https://colombia-al-dia.pages.dev/mycar-2026-12-12-0800.html",
+        "verifiedAt": "2026-12-12T14:21:11.309103-05:00",
+        "readerPortal": "https://busco-autos.pages.dev/noticias/",
+        "feedEditionId": "MYCAR-2026-12-12-0800"
+      }
     }
   },
   "actions": [],
-  "recoveryRequests": [],
+  "recoveryRequests": [
+    {
+      "brand": "orbiuno",
+      "stage": "PUBLICATION_RECONCILIATION",
+      "state": "OPEN",
+      "reason": "AUTHORIZED_FALLBACK_REQUIRED",
+      "instruction": "Check actual account, receipts, web QA and exclusive reservation; use only authorized publisher; never retry uncertain POST."
+    },
+    {
+      "brand": "mycar",
+      "stage": "PUBLICATION_RECONCILIATION",
+      "state": "OPEN",
+      "reason": "EXTERNAL_SCHEDULE_UNVERIFIED",
+      "instruction": "Check actual account, receipts, web QA and exclusive reservation; use only authorized publisher; never retry uncertain POST."
+    }
+  ],
   "sourceCount": 95,
   "sourcesWithCandidates": 24,
   "deferred": {}
