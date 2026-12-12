@@ -5,6 +5,82 @@
   "updated_date": "2026-12-12",
   "editions": [
     {
+      "edition_id": "MYCAR-2026-12-12-1800",
+      "date": "2026-12-12",
+      "slot": "18:00",
+      "title": "La NQS tendrá cierre nocturno por obras de la estación SENA",
+      "video_url": "https://colombia-al-dia.pages.dev/media/2026-12-12/edicion-1800-mycar/MYCAR_2026-12-12_1800_5_NOTICIAS.mp4",
+      "edition_url": "https://colombia-al-dia.pages.dev/mycar-2026-12-12-1800.html",
+      "instagram_url": null,
+      "items": [
+        {
+          "title": "La NQS tendrá cierre nocturno por obras de la estación SENA",
+          "summary": "Este sábado a las diez de la noche comenzará un cierre continuo en la avenida NQS de Bogotá, entre la avenida Primero de Mayo y la calle octava sur.",
+          "source": "Portal Bogotá",
+          "source_url": "https://bogota.gov.co/mi-ciudad/movilidad/2026-12/cierre-total-de-la-av-nqs-entre-av-primero-de-mayo-y-la-calle-8-sur",
+          "image_file_title": "Ciclovia Bogotana en Avenida Chile.JPG",
+          "photo_credit": "Lombana",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Ciclovia_Bogotana_en_Avenida_Chile.JPG",
+          "photo_context": "Archivo de la avenida Chile en Bogotá. La imagen ilustra la red vial y no muestra el cierre.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-12/edicion-1800-mycar/mycar-noticia-01.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-12/edicion-1800-mycar/foto-mycar-01.jpg"
+        },
+        {
+          "title": "Genesis cambia el frente del G90 y alarga la carrocería",
+          "summary": "Genesis mostró la actualización de su sedán G90 con un cambio visible en el frente.",
+          "source": "CarScoops",
+          "source_url": "https://www.carscoops.com/2342493/2028-genesis-g90-refresh/",
+          "image_file_title": "Genesis G70 front-side.jpg",
+          "photo_credit": "Ki hoon",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Genesis_G70_front-side.jpg",
+          "photo_context": "Archivo de un Genesis G70. La fotografía corresponde a otro sedán de la marca.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-12/edicion-1800-mycar/mycar-noticia-02.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-12/edicion-1800-mycar/foto-mycar-02.jpg"
+        },
+        {
+          "title": "El Chevrolet Blazer policial aparece en el mercado de usados",
+          "summary": "Ejemplares del Chevrolet Blazer eléctrico preparado para patrullaje empiezan a aparecer en anuncios de usados en Estados Unidos.",
+          "source": "CarScoops",
+          "source_url": "https://www.carscoops.com/2337706/used-chevy-blazer-ev-police-pursuit-vehicle-cheap-500-hp/",
+          "image_file_title": "Electric Car charging.jpg",
+          "photo_credit": "KEACINADO",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Electric_Car_charging.jpg",
+          "photo_context": "Archivo de un vehículo en un punto de carga. El modelo fotografiado es distinto del Chevrolet.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-12/edicion-1800-mycar/mycar-noticia-03.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-12/edicion-1800-mycar/foto-mycar-03.jpg"
+        },
+        {
+          "title": "El primer Boxster aún abre una puerta al Porsche usado",
+          "summary": "Una revisión del mercado estadounidense de usados identifica al Porsche Boxster de primera generación entre las formas menos costosas de entrar a la marca.",
+          "source": "CarScoops",
+          "source_url": "https://www.carscoops.com/2337682/cheapest-used-porsches-buy-used/",
+          "image_file_title": "Porsche Boxster 986.jpg",
+          "photo_credit": "JaayJay",
+          "photo_license": "Public domain",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Porsche_Boxster_986.jpg",
+          "photo_context": "Archivo de un Porsche Boxster de la generación 986.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-12/edicion-1800-mycar/mycar-noticia-04.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-12/edicion-1800-mycar/foto-mycar-04.jpg"
+        },
+        {
+          "title": "Un reporte de hurto permite recuperar cinco motos en Kennedy",
+          "summary": "La denuncia por el hurto de una motocicleta llevó a recuperar cinco en una bodega del barrio Britalia, en la localidad bogotana de Kennedy.",
+          "source": "Portal Bogotá",
+          "source_url": "https://bogota.gov.co/mi-ciudad/seguridad/2026-12/cinco-motocicletas-recuperadas-en-una-chatarreria-de-kennedy-en-bogota",
+          "image_file_title": "Bogotà - skyline.jpg",
+          "photo_credit": "AlMo18",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Bogot%C3%A0_-_skyline.jpg",
+          "photo_context": "Archivo de Bogotá, ciudad del procedimiento reportado.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-12/edicion-1800-mycar/mycar-noticia-05.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-12/edicion-1800-mycar/foto-mycar-05.jpg"
+        }
+      ]
+    },
+    {
       "edition_id": "MYCAR-2026-12-12-0800",
       "date": "2026-12-12",
       "slot": "08:00",
