@@ -1,0 +1,221 @@
+{
+  "period": [
+    "2026-12-10",
+    "2026-12-12"
+  ],
+  "completion": "PENDING",
+  "observedAt": "2026-12-12 11:09:45 UTC",
+  "editions": [
+    {
+      "date": "2026-12-10",
+      "slot": "0800",
+      "source": "editions/orchestrator/2026-12-10-0800.json",
+      "brands": {
+        "orbiuno": {
+          "web": "VERIFIED",
+          "webProof": {
+            "sha256": "329ec25ce27f14532ed3533e4c3aa17b3d7100d007acc6172ddd200bdca9feec",
+            "resources": 20,
+            "url": "https://colombia-al-dia.pages.dev/orbiuno-2026-12-10-0800.html",
+            "verifiedAt": "2026-12-10T10:43:27.200663-05:00"
+          },
+          "instagram": "PUBLISHED",
+          "instagramId": "17877719886649657",
+          "instagramUrl": "https://www.instagram.com/reel/DgxVprMhSvv/",
+          "facebook": "UNCONFIRMED",
+          "tiktok": "UNCONFIRMED"
+        },
+        "mycar": {
+          "web": "VERIFIED",
+          "webProof": {
+            "sha256": "5117edbdd7d8e75e138dae873255cd349511426c119cd63f09a7541f2c136b5e",
+            "resources": 17,
+            "url": "https://colombia-al-dia.pages.dev/mycar-2026-12-10-0800.html",
+            "verifiedAt": "2026-12-10T10:43:29.496664-05:00",
+            "readerPortal": "https://busco-autos.pages.dev/noticias/",
+            "feedEditionId": "MYCAR-2026-12-10-0800"
+          },
+          "instagram": "EXTERNAL_SCHEDULE_UNVERIFIED",
+          "instagramId": null,
+          "instagramUrl": null,
+          "facebook": "UNCONFIRMED",
+          "tiktok": "UNCONFIRMED"
+        }
+      },
+      "orbiunoLedgerRead": true,
+      "mycarLedgerRead": true,
+      "additionalReceiptEvidence": {
+        "orbiuno": {
+          "state": "published",
+          "id": "17877719886649657",
+          "permalink": "https://www.instagram.com/reel/DgxVprMhSvv/",
+          "confirmed_at": "2026-12-10T14:11:59.000Z"
+        },
+        "mycar": {
+          "state": "published",
+          "id": "17912664918328811",
+          "permalink": "https://www.instagram.com/reel/DgxVeKQhbkE/",
+          "confirmed_at": "2026-12-10T14:10:55.546175+00:00"
+        }
+      }
+    },
+    {
+      "date": "2026-12-10",
+      "slot": "1800",
+      "source": "editions/orchestrator/2026-12-10-1800.json",
+      "brands": {
+        "orbiuno": {
+          "web": "UNCONFIRMED",
+          "webProof": null,
+          "instagram": "UNCONFIRMED",
+          "instagramId": null,
+          "instagramUrl": null,
+          "facebook": "UNCONFIRMED",
+          "tiktok": "UNCONFIRMED"
+        },
+        "mycar": {
+          "web": "UNCONFIRMED",
+          "webProof": null,
+          "instagram": "UNCONFIRMED",
+          "instagramId": null,
+          "instagramUrl": null,
+          "facebook": "UNCONFIRMED",
+          "tiktok": "UNCONFIRMED"
+        }
+      },
+      "orbiunoLedgerRead": false,
+      "mycarLedgerRead": false,
+      "additionalReceiptEvidence": {
+        "orbiuno": {},
+        "mycar": {}
+      }
+    },
+    {
+      "date": "2026-12-11",
+      "slot": "0800",
+      "brands": {
+        "orbiuno": {
+          "newsCount": 6,
+          "editorial": "READY",
+          "media": "PENDING",
+          "web": "UNCONFIRMED",
+          "instagram": "NOT_SENT",
+          "facebook": "UNCONFIRMED",
+          "tiktok": "UNCONFIRMED",
+          "reviewedCandidates": 11
+        },
+        "mycar": {
+          "newsCount": 5,
+          "editorial": "READY",
+          "media": "PENDING",
+          "web": "UNCONFIRMED",
+          "instagram": "CONFIRMED",
+          "facebook": "UNCONFIRMED",
+          "tiktok": "UNCONFIRMED",
+          "reviewedCandidates": 10,
+          "instagramId": "18241332172320059",
+          "instagramUrl": "https://www.instagram.com/reel/Dg0DQzzC0dl/",
+          "instagramPublishedAt": "2026-12-11T10:28:53-05:00"
+        }
+      },
+      "source": "Supervisor AM complementado con recibo oficial MyCar y consulta de Instagram"
+    },
+    {
+      "date": "2026-12-11",
+      "slot": "1800",
+      "source": "editions/orchestrator/2026-12-11-1800.json",
+      "brands": {
+        "orbiuno": {
+          "newsCount": 6,
+          "editorial": "PRODUCED",
+          "media": "APPROVED",
+          "web": "VERIFIED",
+          "instagram": "AUTHORIZED_FALLBACK_REQUIRED",
+          "facebook": "UNCONFIRMED",
+          "tiktok": "UNCONFIRMED",
+          "sha256": "239d4678e1d9ce8e9e5d48a3dd7d1d8c4628264f136ccc8e43c3bca753826e2d",
+          "webProof": {
+            "sha256": "239d4678e1d9ce8e9e5d48a3dd7d1d8c4628264f136ccc8e43c3bca753826e2d",
+            "resources": 20,
+            "url": "https://colombia-al-dia.pages.dev/orbiuno-2026-12-11-1800.html",
+            "verifiedAt": "2026-12-11T22:57:07.343104-05:00"
+          }
+        },
+        "mycar": {
+          "newsCount": 5,
+          "editorial": "PRODUCED",
+          "media": "APPROVED",
+          "web": "VERIFIED",
+          "instagram": "EXTERNAL_SCHEDULE_UNVERIFIED",
+          "facebook": "UNCONFIRMED",
+          "tiktok": "UNCONFIRMED",
+          "sha256": "f69d529620242c771c73e45ccafd7a0067b55fe8ff9550ed586bb296130418d6",
+          "webProof": {
+            "sha256": "f69d529620242c771c73e45ccafd7a0067b55fe8ff9550ed586bb296130418d6",
+            "resources": 17,
+            "url": "https://colombia-al-dia.pages.dev/mycar-2026-12-11-1800.html",
+            "verifiedAt": "2026-12-11T22:57:11.409527-05:00",
+            "readerPortal": "https://busco-autos.pages.dev/noticias/",
+            "feedEditionId": "MYCAR-2026-12-11-1800"
+          }
+        }
+      },
+      "instagramReadback": "La consulta de Instagram del 11 al 12 no devolvió una publicación identificada como 11/12 PM; resultado inconcluso. No reenviar sin reconciliación."
+    },
+    {
+      "date": "2026-12-12",
+      "slot": "0800",
+      "observedAt": "2026-12-12 11:09:45 UTC",
+      "selectionCommit": "03c84ac1e41685137f3d1164f14a53c8aed71d25",
+      "mycarMirror": "8cdf380ebe40f4a254b47d33175a883a6d652ce9",
+      "discovery": 48966182607,
+      "production": {
+        "id": 48967004113,
+        "url": "https://github.com/willsonballesteros-ui/colombia-al-dia/actions/runs/48967004113",
+        "status": "in_progress",
+        "jobs": [
+          {
+            "id": 150608970174,
+            "name": "producir (mycar)",
+            "status": "in_progress",
+            "step": "Elegir franja actual sin duplicar"
+          },
+          {
+            "id": 150608970318,
+            "name": "producir (orbiuno)",
+            "status": "in_progress",
+            "step": "Elegir franja actual sin duplicar"
+          }
+        ]
+      },
+      "supervisor": 48967004103,
+      "brands": {
+        "orbiuno": {
+          "editionDate": "2026-12-12",
+          "editionSlot": "08:00",
+          "news": 6,
+          "reserves": 5,
+          "editorial": "READY",
+          "media": "En espera del productor de las 07:00",
+          "web": "Pendiente de comparación pública de manifiesto y despliegue desde 07:30",
+          "instagram": "Pendiente de QA web y conciliación del publicador oficial a partir de 08:00",
+          "facebook": "Pendiente de QA web y reconciliación independiente con la página a partir de 08:00",
+          "tiktok": "Pendiente de cuenta y autorización del proveedor. Revalidar en el cierre."
+        },
+        "mycar": {
+          "editionDate": "2026-12-12",
+          "editionSlot": "08:00",
+          "news": 5,
+          "reserves": 5,
+          "editorial": "READY",
+          "media": "En espera del productor de las 07:00",
+          "web": "Pendiente de comparación pública de manifiesto y despliegue desde 07:30",
+          "instagram": "Pendiente de QA web y conciliación del publicador oficial a partir de 08:00",
+          "facebook": "Pendiente de QA web y reconciliación independiente con la página a partir de 08:00",
+          "tiktok": "Pendiente de cuenta y autorización del proveedor. Revalidar en el cierre."
+        }
+      },
+      "purchases": 0
+    }
+  ]
+}
