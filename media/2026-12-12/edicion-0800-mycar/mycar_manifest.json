@@ -1,0 +1,90 @@
+{
+  "brand": "mycar",
+  "edition": "2026-12-12",
+  "slot": "08:00",
+  "newsCount": 5,
+  "video": "MYCAR_2026-12-12_0800_5_NOTICIAS.mp4",
+  "duration": 41.207256,
+  "sha256": "98f12613f19f848b27d1d3c17a1ce4dcb7823bd56af75d5def7cb68ddc03f8f1",
+  "photoCredits": [
+    {
+      "file": "foto-01.jpg",
+      "title": "Ciclovia Bogotana en Avenida Chile.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Ciclovia_Bogotana_en_Avenida_Chile.JPG",
+      "license": "CC BY-SA 4.0",
+      "author": "Lombana",
+      "context": "Archivo de la avenida Chile en Bogotá. La imagen ilustra una vía de la ciudad.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/Ciclovia_Bogotana_en_Avenida_Chile.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-02.jpg",
+      "title": "Hyundai car assembly line.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyundai_car_assembly_line.jpg",
+      "license": "CC BY 2.5",
+      "author": "User: Anonyme",
+      "context": "Archivo de una planta de Hyundai en Ulsan. Referencia al sector automotor, fuera de las instalaciones de Volkswagen.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Hyundai_car_assembly_line.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-03.jpg",
+      "title": "Electric Car charging.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Electric_Car_charging.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "KEACINADO",
+      "context": "Archivo de un automóvil eléctrico conectado a un cargador. Imagen ilustrativa de la tecnología.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/29/Electric_Car_charging.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-04.jpg",
+      "title": "2022 Ford F-150 Lightning.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:2022_Ford_F-150_Lightning.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Calreyn88",
+      "context": "Archivo de una Ford F-150 Lightning. Es otro modelo de la gama de camionetas de Ford.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/2022_Ford_F-150_Lightning.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-05.jpg",
+      "title": "Hyundai car assembly line.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyundai_car_assembly_line.jpg",
+      "license": "CC BY 2.5",
+      "author": "User: Anonyme",
+      "context": "Archivo. Montaje de automóviles en Hyundai, Ulsan, en 2006. Referencia al proceso industrial en una planta distinta de Eisenach.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Hyundai_car_assembly_line.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    }
+  ],
+  "voice": "es-CO-SalomeNeural",
+  "voiceSpeed": 1.25,
+  "sourceUrls": [
+    "https://bogota.gov.co/mi-ciudad/movilidad/2026-12/medida-de-pico-y-placa-en-bogota-sabado-12-de-diciembre-de-2026",
+    "https://www.carscoops.com/2343144/vw-job-cuts-54000-severance-offer/",
+    "https://electrek.co/2026/12/11/fully-electric-cars-just-outsold-ice-cars-in-china-over-12-months/",
+    "https://www.carscoops.com/2343371/ford-frontline/",
+    "https://www.carscoops.com/2341885/stellantis-china-partner-germany/"
+  ],
+  "imagesCount": 5,
+  "logosCount": 5,
+  "sourceLabelsCount": 5,
+  "audioSegments": 6,
+  "openingSpeech": false,
+  "openingCover": true,
+  "openingCoverDuration": 1.5,
+  "fullNewsAudioFiles": 5,
+  "published": false,
+  "qa": "media_licenses_and_render_verified"
+}

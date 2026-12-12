@@ -5,6 +5,82 @@
   "updated_date": "2026-12-12",
   "editions": [
     {
+      "edition_id": "MYCAR-2026-12-12-0800",
+      "date": "2026-12-12",
+      "slot": "08:00",
+      "title": "Así circulan particulares, taxis y carga este sábado en Bogotá",
+      "video_url": "https://colombia-al-dia.pages.dev/media/2026-12-12/edicion-0800-mycar/MYCAR_2026-12-12_0800_5_NOTICIAS.mp4",
+      "edition_url": "https://colombia-al-dia.pages.dev/mycar-2026-12-12-0800.html",
+      "instagram_url": null,
+      "items": [
+        {
+          "title": "Así circulan particulares, taxis y carga este sábado en Bogotá",
+          "summary": "Los carros particulares pueden circular este sábado 12 de diciembre en Bogotá sin la restricción ordinaria de pico y placa.",
+          "source": "Portal Bogotá",
+          "source_url": "https://bogota.gov.co/mi-ciudad/movilidad/2026-12/medida-de-pico-y-placa-en-bogota-sabado-12-de-diciembre-de-2026",
+          "image_file_title": "Ciclovia Bogotana en Avenida Chile.JPG",
+          "photo_credit": "Lombana",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Ciclovia_Bogotana_en_Avenida_Chile.JPG",
+          "photo_context": "Archivo de la avenida Chile en Bogotá. La imagen ilustra una vía de la ciudad.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-12/edicion-0800-mycar/mycar-noticia-01.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-12/edicion-0800-mycar/foto-mycar-01.jpg"
+        },
+        {
+          "title": "Volkswagen ofrece un bono por retiros voluntarios en Alemania",
+          "summary": "Volkswagen ofrece en Alemania un incentivo adicional a la indemnización para empleados que acepten retirarse voluntariamente.",
+          "source": "CarScoops",
+          "source_url": "https://www.carscoops.com/2343144/vw-job-cuts-54000-severance-offer/",
+          "image_file_title": "Hyundai car assembly line.jpg",
+          "photo_credit": "User: Anonyme",
+          "photo_license": "CC BY 2.5",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Hyundai_car_assembly_line.jpg",
+          "photo_context": "Archivo de una planta de Hyundai en Ulsan. Referencia al sector automotor, fuera de las instalaciones de Volkswagen.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-12/edicion-0800-mycar/mycar-noticia-02.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-12/edicion-0800-mycar/foto-mycar-02.jpg"
+        },
+        {
+          "title": "Los eléctricos de batería toman la delantera en China",
+          "summary": "Por primera vez, los eléctricos de batería superaron en China a los carros de gasolina, diésel e híbridos convencionales sumados en un periodo de doce meses.",
+          "source": "Electrek",
+          "source_url": "https://electrek.co/2026/12/11/fully-electric-cars-just-outsold-ice-cars-in-china-over-12-months/",
+          "image_file_title": "Electric Car charging.jpg",
+          "photo_credit": "KEACINADO",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Electric_Car_charging.jpg",
+          "photo_context": "Archivo de un automóvil eléctrico conectado a un cargador. Imagen ilustrativa de la tecnología.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-12/edicion-0800-mycar/mycar-noticia-03.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-12/edicion-0800-mycar/foto-mycar-03.jpg"
+        },
+        {
+          "title": "Ford anticipa la Frontline, una camioneta para trabajar",
+          "summary": "Ford adelantó el nombre y una primera imagen de la Frontline, una camioneta concebida para labores de trabajo que la marca presentará en 2027.",
+          "source": "CarScoops",
+          "source_url": "https://www.carscoops.com/2343371/ford-frontline/",
+          "image_file_title": "2022 Ford F-150 Lightning.jpg",
+          "photo_credit": "Calreyn88",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:2022_Ford_F-150_Lightning.jpg",
+          "photo_context": "Archivo de una Ford F-150 Lightning. Es otro modelo de la gama de camionetas de Ford.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-12/edicion-0800-mycar/mycar-noticia-04.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-12/edicion-0800-mycar/foto-mycar-04.jpg"
+        },
+        {
+          "title": "Stellantis busca un socio para la planta alemana de Opel",
+          "summary": "Stellantis explora una alianza con un fabricante chino para compartir la actividad de su planta de Opel en Eisenach, Alemania.",
+          "source": "CarScoops",
+          "source_url": "https://www.carscoops.com/2341885/stellantis-china-partner-germany/",
+          "image_file_title": "Hyundai car assembly line.jpg",
+          "photo_credit": "User: Anonyme",
+          "photo_license": "CC BY 2.5",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Hyundai_car_assembly_line.jpg",
+          "photo_context": "Archivo. Montaje de automóviles en Hyundai, Ulsan, en 2006. Referencia al proceso industrial en una planta distinta de Eisenach.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-12/edicion-0800-mycar/mycar-noticia-05.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-12/edicion-0800-mycar/foto-mycar-05.jpg"
+        }
+      ]
+    },
+    {
       "edition_id": "MYCAR-2026-12-11-1800",
       "date": "2026-12-11",
       "slot": "18:00",
