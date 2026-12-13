@@ -1,0 +1,267 @@
+{
+  "period": [
+    "2026-12-11",
+    "2026-12-13"
+  ],
+  "completion": "PENDING",
+  "observedAt": "2026-12-13 11:10:04 UTC",
+  "editions": [
+    {
+      "date": "2026-12-11",
+      "slot": "0800",
+      "brands": {
+        "orbiuno": {
+          "newsCount": 6,
+          "editorial": "READY",
+          "media": "PENDING",
+          "web": "UNCONFIRMED",
+          "instagram": "NOT_SENT",
+          "facebook": "UNCONFIRMED",
+          "tiktok": "UNCONFIRMED",
+          "reviewedCandidates": 11
+        },
+        "mycar": {
+          "newsCount": 5,
+          "editorial": "READY",
+          "media": "PENDING",
+          "web": "UNCONFIRMED",
+          "instagram": "CONFIRMED",
+          "facebook": "UNCONFIRMED",
+          "tiktok": "UNCONFIRMED",
+          "reviewedCandidates": 10,
+          "instagramId": "18241332172320059",
+          "instagramUrl": "https://www.instagram.com/reel/Dg0DQzzC0dl/",
+          "instagramPublishedAt": "2026-12-11T10:28:53-05:00"
+        }
+      },
+      "source": "Supervisor AM complementado con recibo oficial MyCar y consulta de Instagram"
+    },
+    {
+      "date": "2026-12-11",
+      "slot": "1800",
+      "source": "editions/orchestrator/2026-12-11-1800.json",
+      "brands": {
+        "orbiuno": {
+          "newsCount": 6,
+          "editorial": "PRODUCED",
+          "media": "APPROVED",
+          "web": "VERIFIED",
+          "instagram": "AUTHORIZED_FALLBACK_REQUIRED",
+          "facebook": "UNCONFIRMED",
+          "tiktok": "UNCONFIRMED",
+          "sha256": "239d4678e1d9ce8e9e5d48a3dd7d1d8c4628264f136ccc8e43c3bca753826e2d",
+          "webProof": {
+            "sha256": "239d4678e1d9ce8e9e5d48a3dd7d1d8c4628264f136ccc8e43c3bca753826e2d",
+            "resources": 20,
+            "url": "https://colombia-al-dia.pages.dev/orbiuno-2026-12-11-1800.html",
+            "verifiedAt": "2026-12-11T22:57:07.343104-05:00"
+          }
+        },
+        "mycar": {
+          "newsCount": 5,
+          "editorial": "PRODUCED",
+          "media": "APPROVED",
+          "web": "VERIFIED",
+          "instagram": "EXTERNAL_SCHEDULE_UNVERIFIED",
+          "facebook": "UNCONFIRMED",
+          "tiktok": "UNCONFIRMED",
+          "sha256": "f69d529620242c771c73e45ccafd7a0067b55fe8ff9550ed586bb296130418d6",
+          "webProof": {
+            "sha256": "f69d529620242c771c73e45ccafd7a0067b55fe8ff9550ed586bb296130418d6",
+            "resources": 17,
+            "url": "https://colombia-al-dia.pages.dev/mycar-2026-12-11-1800.html",
+            "verifiedAt": "2026-12-11T22:57:11.409527-05:00",
+            "readerPortal": "https://busco-autos.pages.dev/noticias/",
+            "feedEditionId": "MYCAR-2026-12-11-1800"
+          }
+        }
+      },
+      "instagramReadback": "La consulta de Instagram del 11 al 12 no devolvió una publicación identificada como 11/12 PM; resultado inconcluso. No reenviar sin reconciliación."
+    },
+    {
+      "date": "2026-12-12",
+      "slot": "0800",
+      "observedAt": "2026-12-12T16:10:23-05:00",
+      "selectionCommit": "03c84ac1e41685137f3d1164f14a53c8aed71d25",
+      "mycarMirror": "8cdf380ebe40f4a254b47d33175a883a6d652ce9",
+      "discovery": 48966182607,
+      "production": {
+        "id": 48967004113,
+        "url": "https://github.com/willsonballesteros-ui/colombia-al-dia/actions/runs/48967004113",
+        "status": "in_progress",
+        "jobs": [
+          {
+            "id": 150608970174,
+            "name": "producir (mycar)",
+            "status": "in_progress",
+            "step": "Elegir franja actual sin duplicar"
+          },
+          {
+            "id": 150608970318,
+            "name": "producir (orbiuno)",
+            "status": "in_progress",
+            "step": "Elegir franja actual sin duplicar"
+          }
+        ]
+      },
+      "supervisor": 48967004103,
+      "brands": {
+        "orbiuno": {
+          "editionDate": "2026-12-12",
+          "editionSlot": "08:00",
+          "news": 6,
+          "reserves": 5,
+          "editorial": "PRODUCED",
+          "media": "APPROVED",
+          "web": "VERIFIED",
+          "instagram": "AUTHORIZED_FALLBACK_REQUIRED",
+          "facebook": "UNCONFIRMED",
+          "tiktok": "UNCONFIRMED",
+          "newsCount": 6,
+          "sha256": "9c737adbd15e6e68ad34b07142d3e07b0560e9ada5a851c86fec169429b5a5de",
+          "webProof": {
+            "sha256": "9c737adbd15e6e68ad34b07142d3e07b0560e9ada5a851c86fec169429b5a5de",
+            "resources": 20,
+            "url": "https://colombia-al-dia.pages.dev/orbiuno-2026-12-12-0800.html",
+            "verifiedAt": "2026-12-12T14:21:08.818869-05:00"
+          },
+          "instagramReconciliation": "Windsor devolvió una fila sin publicación identificable. El cierre requiere conciliar la cuenta y cualquier envío previo antes de tomar la reserva."
+        },
+        "mycar": {
+          "editionDate": "2026-12-12",
+          "editionSlot": "08:00",
+          "news": 5,
+          "reserves": 5,
+          "editorial": "PRODUCED",
+          "media": "APPROVED",
+          "web": "VERIFIED",
+          "instagram": {
+            "status": "PUBLISHED",
+            "id": "18135887410789586",
+            "permalink": "https://www.instagram.com/reel/Dg2oW-Xh8Vj/",
+            "publishedAt": "2026-12-12T10:31:53-05:00",
+            "receiptAt": "2026-12-12T10:32:02-05:00"
+          },
+          "facebook": "UNCONFIRMED",
+          "tiktok": "UNCONFIRMED",
+          "newsCount": 5,
+          "sha256": "98f12613f19f848b27d1d3c17a1ce4dcb7823bd56af75d5def7cb68ddc03f8f1",
+          "webProof": {
+            "sha256": "98f12613f19f848b27d1d3c17a1ce4dcb7823bd56af75d5def7cb68ddc03f8f1",
+            "resources": 17,
+            "url": "https://colombia-al-dia.pages.dev/mycar-2026-12-12-0800.html",
+            "verifiedAt": "2026-12-12T14:21:11.309103-05:00",
+            "readerPortal": "https://busco-autos.pages.dev/noticias/",
+            "feedEditionId": "MYCAR-2026-12-12-0800"
+          }
+        }
+      },
+      "purchases": 0
+    },
+    {
+      "date": "2026-12-12",
+      "slot": "1800",
+      "observedAt": "2026-12-12T16:10:23-05:00",
+      "selectionCommit": "2cdd151578ac41e858320182469f3d0a96b83b7c",
+      "mycarMirror": "f5f3f2f0ba469e3221e710696c7d49e21c438f82",
+      "discovery": 49025986465,
+      "production": {
+        "id": 49026637415,
+        "status": "in_progress",
+        "mycarJob": 150800606853,
+        "orbiunoJob": 150800607064
+      },
+      "brands": {
+        "orbiuno": {
+          "editorial": "READY",
+          "news": 6,
+          "reserves": 5,
+          "media": "Verificación audiovisual superada. Run 49026637415",
+          "web": {
+            "status": "VERIFIED",
+            "verifiedAt": "2026-12-12T17:32:35-05:00",
+            "resources": 20,
+            "sha256": "09b037eae8f9c3c948e7e1a0e3850b842ddd6f0ab27d91677c47983e4bb57890",
+            "job": 150800607064
+          },
+          "instagram": "Sin recibo confirmado. Lectura por Windsor suspendida por límite de cuentas del plan (5 conectadas, 1 incluida). Reconciliar antes de enviar. Revalidar vigencia.",
+          "facebook": "Sin recibo comprobado. Cierre oficial debe conciliar página y vigencia antes de cualquier envío.",
+          "tiktok": "Sin recibo comprobado. Cierre oficial debe comprobar identidad, permiso y vigencia."
+        },
+        "mycar": {
+          "editorial": "READY",
+          "news": 5,
+          "reserves": 5,
+          "media": "Verificación audiovisual superada. Run 49026637415",
+          "web": {
+            "status": "VERIFIED",
+            "evidence": "MYCAR_WEB_AND_APPROVED_VIDEO_VERIFIED",
+            "verifiedAt": "2026-12-12T23:54:44-05:00",
+            "job": 150937677887
+          },
+          "instagram": {
+            "edition": "MYCAR-2026-12-12-1800",
+            "container": "17956187490123671",
+            "state": "published",
+            "sha256": "b135ddf085a3d6a39912dfeee09fc46a8a58ffa87d24276674296dd6ba74dc6c",
+            "id": "18021432314751305",
+            "url": "https://www.instagram.com/reel/Dg4EWr8h2gd/",
+            "permalink": "https://www.instagram.com/reel/Dg4EWr8h2gd/",
+            "confirmed_at": "2026-12-13T04:55:42.307468+00:00",
+            "confirmed_by": "Official Meta Graph API"
+          },
+          "facebook": "Sin recibo comprobado. Cierre oficial debe conciliar página y vigencia antes de cualquier envío.",
+          "tiktok": "Sin recibo comprobado. Cierre oficial debe comprobar identidad, permiso y vigencia."
+        }
+      },
+      "purchases": 0
+    },
+    {
+      "date": "2026-12-13",
+      "slot": "0800",
+      "observedAt": "2026-12-13 11:10:04 UTC",
+      "discovery": 49101534896,
+      "selectionCommit": "1b3c50eb6858b74c871dfb4a67dea4e53b15f3a7",
+      "mycarMirror": "6192c41e98591b4662196a224d916a908c1c1a2f",
+      "production": {
+        "id": 49102083131,
+        "jobs": [
+          {
+            "id": 151042300479,
+            "name": "producir (mycar)",
+            "status": "in_progress"
+          },
+          {
+            "id": 151042300690,
+            "name": "producir (orbiuno)",
+            "status": "in_progress"
+          }
+        ],
+        "status": "in_progress"
+      },
+      "brands": {
+        "orbiuno": {
+          "news": 6,
+          "reserves": 5,
+          "editorial": "READY",
+          "media": "Productor activo con espera hasta 07:00. Supervisor central activo.",
+          "web": "Pendiente de sincronización 07:30 y QA público",
+          "instagram": "Cierre oficial desde las 08:00 tras conciliación de identidad, SHA, reserva y recibo",
+          "facebook": "Cierre oficial desde las 08:00 tras verificar página, QA y recibo independiente",
+          "tiktok": "Cierre oficial desde las 08:00 sujeto a cuenta, permiso y QA"
+        },
+        "mycar": {
+          "news": 5,
+          "reserves": 5,
+          "editorial": "READY",
+          "media": "Productor activo con espera hasta 07:00. Supervisor central activo.",
+          "web": "Pendiente de sincronización 07:30 y QA público",
+          "instagram": "Cierre oficial desde las 08:00 tras conciliación de identidad, SHA, reserva y recibo",
+          "facebook": "Cierre oficial desde las 08:00 tras verificar página, QA y recibo independiente",
+          "tiktok": "Cierre oficial desde las 08:00 sujeto a cuenta, permiso y QA"
+        }
+      },
+      "purchases": 0
+    }
+  ]
+}
