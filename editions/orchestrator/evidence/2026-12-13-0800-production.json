@@ -1,0 +1,45 @@
+{
+  "editionDate": "2026-12-13",
+  "editionSlot": "08:00",
+  "observedAt": "2026-12-13 12:04:45 UTC",
+  "runId": 49102083131,
+  "selectionCommit": "1b3c50eb6858b74c871dfb4a67dea4e53b15f3a7",
+  "brands": {
+    "mycar": {
+      "jobId": 151042300479,
+      "qaStep": {
+        "name": "Generar y comprobar medios",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 7,
+        "started_at": "2026-12-13T12:00:22Z",
+        "completed_at": "2026-12-13T12:01:32Z"
+      },
+      "fullNewsAudioFiles": 5,
+      "currentStep": "Sincronizar medios y web sin sobrescribir otra marca",
+      "web": "El productor espera la sincronización a las 07:30. El preflight de las 07:45 contrasta los archivos públicos con el manifiesto.",
+      "instagram": "Pendiente de QA web, conciliación y cierre oficial a partir de las 08:00.",
+      "facebook": "Cierre oficial desde las 08:00 tras verificar página, reserva y recibo.",
+      "tiktok": "Cierre oficial desde las 08:00 con identidad, permiso y recibo del proveedor."
+    },
+    "orbiuno": {
+      "jobId": 151042300690,
+      "qaStep": {
+        "name": "Generar y comprobar medios",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 7,
+        "started_at": "2026-12-13T12:00:34Z",
+        "completed_at": "2026-12-13T12:02:09Z"
+      },
+      "fullNewsAudioFiles": 6,
+      "currentStep": "Sincronizar medios y web sin sobrescribir otra marca",
+      "web": "El productor espera la sincronización a las 07:30. El preflight de las 07:45 contrasta los archivos públicos con el manifiesto.",
+      "instagram": "Pendiente de QA web, conciliación y cierre oficial a partir de las 08:00.",
+      "facebook": "Cierre oficial desde las 08:00 tras verificar página, reserva y recibo.",
+      "tiktok": "Cierre oficial desde las 08:00 con identidad, permiso y recibo del proveedor."
+    }
+  },
+  "supervisor": "editorial-orchestrator.yml activo cada 15 minutos",
+  "purchases": 0
+}
