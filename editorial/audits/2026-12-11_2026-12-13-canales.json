@@ -4,7 +4,7 @@
     "2026-12-13"
   ],
   "completion": "PENDING",
-  "observedAt": "2026-12-13 11:10:04 UTC",
+  "observedAt": "2026-12-13 21:47:27 UTC",
   "editions": [
     {
       "date": "2026-12-11",
@@ -219,7 +219,7 @@
     {
       "date": "2026-12-13",
       "slot": "0800",
-      "observedAt": "2026-12-13 11:10:04 UTC",
+      "observedAt": "2026-12-13 21:47:27 UTC",
       "discovery": 49101534896,
       "selectionCommit": "1b3c50eb6858b74c871dfb4a67dea4e53b15f3a7",
       "mycarMirror": "6192c41e98591b4662196a224d916a908c1c1a2f",
@@ -244,21 +244,86 @@
           "news": 6,
           "reserves": 5,
           "editorial": "READY",
-          "media": "Productor activo con espera hasta 07:00. Supervisor central activo.",
-          "web": "Pendiente de sincronización 07:30 y QA público",
-          "instagram": "Cierre oficial desde las 08:00 tras conciliación de identidad, SHA, reserva y recibo",
-          "facebook": "Cierre oficial desde las 08:00 tras verificar página, QA y recibo independiente",
-          "tiktok": "Cierre oficial desde las 08:00 sujeto a cuenta, permiso y QA"
+          "media": "QA audiovisual completado",
+          "web": {
+            "state": "VERIFIED",
+            "resources": 20,
+            "job": 151195032499,
+            "at": "2026-12-13T13:59:14-05:00"
+          },
+          "instagram": "Sin recibo central. Windsor pausó lecturas por límite de cuentas. Conciliar identidad, publicaciones y vigencia antes de nuevo envío.",
+          "facebook": "Cierre debe conciliar página y recibo",
+          "tiktok": "Cierre debe verificar autorización de cuenta y recibo"
         },
         "mycar": {
           "news": 5,
           "reserves": 5,
           "editorial": "READY",
-          "media": "Productor activo con espera hasta 07:00. Supervisor central activo.",
-          "web": "Pendiente de sincronización 07:30 y QA público",
-          "instagram": "Cierre oficial desde las 08:00 tras conciliación de identidad, SHA, reserva y recibo",
-          "facebook": "Cierre oficial desde las 08:00 tras verificar página, QA y recibo independiente",
-          "tiktok": "Cierre oficial desde las 08:00 sujeto a cuenta, permiso y QA"
+          "media": "QA audiovisual completado",
+          "web": {
+            "state": "VERIFIED",
+            "job": 151101282361,
+            "at": "2026-12-13T09:20:40-05:00"
+          },
+          "instagram": {
+            "edition": "MYCAR-2026-12-13-0800",
+            "container": "17956272828123671",
+            "state": "published",
+            "sha256": "485b9a0596fc68141291b0ef084df218a2e6ddff7c0ed08b682c37ab5961fd16",
+            "id": "17926411467526875",
+            "url": "https://www.instagram.com/reel/Dg5FH7vvBTy/",
+            "permalink": "https://www.instagram.com/reel/Dg5FH7vvBTy/",
+            "confirmed_at": "2026-12-13T14:21:40.603981+00:00",
+            "confirmed_by": "Official Meta Graph API"
+          },
+          "facebook": "Cierre debe conciliar página y recibo",
+          "tiktok": "Cierre debe verificar autorización de cuenta y recibo"
+        }
+      },
+      "purchases": 0
+    },
+    {
+      "date": "2026-12-13",
+      "slot": "1800",
+      "observedAt": "2026-12-13 21:47:27 UTC",
+      "discovery": 49163425795,
+      "selectionCommit": "b41a9bebe121ccc92962ce3dab75d07dcf5456bd",
+      "mycarMirror": "814fcf3ff74eb19645db022e86d659d7c022ed82",
+      "production": {
+        "id": 49168122262,
+        "jobs": [
+          [
+            151252317138,
+            "producir (mycar)",
+            "in_progress"
+          ],
+          [
+            151252317454,
+            "producir (orbiuno)",
+            "queued"
+          ]
+        ]
+      },
+      "brands": {
+        "orbiuno": {
+          "news": 6,
+          "reserves": 5,
+          "editorial": "READY",
+          "media": "Productor activo, render desde 17:00",
+          "web": "Sincronización 17:30, revisión pública 17:45",
+          "instagram": "Cierre oficial desde las 18:00 tras QA y conciliación",
+          "facebook": "Cierre oficial tras QA y conciliación de página desde las 18:00",
+          "tiktok": "Cierre oficial desde las 18:00 con cuenta y permiso del proveedor"
+        },
+        "mycar": {
+          "news": 5,
+          "reserves": 5,
+          "editorial": "READY",
+          "media": "Productor activo, render desde 17:00",
+          "web": "Sincronización 17:30, revisión pública 17:45",
+          "instagram": "Cierre oficial desde las 18:00 tras QA y conciliación",
+          "facebook": "Cierre oficial tras QA y conciliación de página desde las 18:00",
+          "tiktok": "Cierre oficial desde las 18:00 con cuenta y permiso del proveedor"
         }
       },
       "purchases": 0
