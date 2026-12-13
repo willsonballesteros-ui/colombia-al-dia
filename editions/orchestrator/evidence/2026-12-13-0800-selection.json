@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-13",
+  "slot": "08:00",
+  "sourcesAttempted": 95,
+  "sourcesContributing": 25,
+  "discovery": 49101534896,
+  "candidatesPerBrand": 30,
+  "reservesPerBrand": 5,
+  "historicalManifestsChecked": 63,
+  "rejections": [
+    {
+      "brand": "orbiuno",
+      "url": "https://www.elespectador.com/opinion/editorial/hablemos-mejor-de-para-que-sirven-contraloria-y-procuraduria",
+      "reason": "Comentario de lector",
+      "stage": "selección"
+    },
+    {
+      "brand": "orbiuno",
+      "url": "https://www.billboard.com/culture/tv-film/slayyyter-snl-debut-brand-new-chanels-crank-video-1236404837",
+      "reason": "Original inaccesible",
+      "stage": "selección"
+    },
+    {
+      "brand": "orbiuno",
+      "url": "https://www.eltiempo.com/cultura/cine-y-tv/robert-downey-jr-habla-en-el-tiempo-regresar-como-el-antagonista-es-un-riesgo-creativo-meditado-en-avengers-doomsday-3608417",
+      "reason": "Original inaccesible",
+      "stage": "selección"
+    },
+    {
+      "brand": "orbiuno",
+      "url": "https://www.bbc.co.uk/news/articles/ck8dvnnr6dmro?at_medium=RSS&at_campaign=rss",
+      "reason": "Original inaccesible",
+      "stage": "selección"
+    },
+    {
+      "brand": "orbiuno",
+      "url": "https://www.eltiempo.com/deportes/ciclo-olimpico/yeison-lopez-rey-de-los-85-kilogramos-impuso-un-nuevo-record-mundial-en-levantamiento-de-pesas-y-fue-oro-en-el-clasificatorio-en-catar-3608923",
+      "reason": "Original inaccesible",
+      "stage": "selección"
+    },
+    {
+      "brand": "mycar",
+      "url": "https://www.eltiempo.com/economia/tesla-trae-su-sistema-de-conduccion-asistida-fsd-a-latinoamerica-colombia-chile-uruguay-y-argentina-son-los-paises-a-donde-llegara-3608912",
+      "reason": "Original inaccesible",
+      "stage": "selección"
+    },
+    {
+      "brand": "mycar",
+      "url": "https://www.carscoops.com/2342493/2028-genesis-g90-refresh",
+      "reason": "Evento repetido",
+      "stage": "selección"
+    },
+    {
+      "brand": "mycar",
+      "url": "https://www.carscoops.com/2337706/used-chevy-blazer-ev-police-pursuit-vehicle-cheap-500-hp",
+      "reason": "Evento repetido",
+      "stage": "selección"
+    },
+    {
+      "brand": "mycar",
+      "url": "https://www.carscoops.com/2337682/cheapest-used-porsches-buy-used",
+      "reason": "Evento repetido",
+      "stage": "selección"
+    },
+    {
+      "brand": "mycar",
+      "url": "https://electrek.co/2026/12/11/fully-electric-cars-just-outsold-ice-cars-in-china-over-12-months",
+      "reason": "Evento repetido",
+      "stage": "selección"
+    }
+  ],
+  "purchases": 0
+}
