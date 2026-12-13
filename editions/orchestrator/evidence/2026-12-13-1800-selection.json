@@ -1,0 +1,51 @@
+{
+  "editionDate": "2026-12-13",
+  "editionSlot": "18:00",
+  "discoveryRun": 49163425795,
+  "sourcesAttempted": 95,
+  "sourcesContributing": 23,
+  "candidates": {
+    "orbiuno": 30,
+    "mycar": 30
+  },
+  "rejects": [
+    {
+      "brand": "orbiuno",
+      "url": "https://variety.com/2026/film/news/robert-pattinson-james-bond-christina-ricci-misogynistic-1236973531",
+      "stage": "original",
+      "reason": "No se recuperó el artículo original en la consulta"
+    },
+    {
+      "brand": "orbiuno",
+      "url": "https://variety.com/2026/music/news/new-holiday-singles-christmas-album-olivia-rodrigo-ejae-1236973554",
+      "stage": "original",
+      "reason": "No se recuperó el artículo original en la consulta"
+    },
+    {
+      "brand": "orbiuno",
+      "url": "https://www.noticiascaracol.com/golcaracol/italia-campeon-del-mundial-sub-17-tras-vencer-3-1-a-espana-en-catar-2026-rg10",
+      "stage": "original",
+      "reason": "No se recuperó el artículo original en la consulta"
+    },
+    {
+      "brand": "orbiuno",
+      "url": "https://www.noticiascaracol.com/golcaracol/colombianos-en-el-exterior/luis-diaz-y-una-accion-desafortunada-cometio-penalti-en-hoffenheim-vs-bayern-munich-rg10",
+      "stage": "original",
+      "reason": "No se recuperó el artículo original en la consulta"
+    },
+    {
+      "brand": "mycar",
+      "url": "https://insideevs.com/news/818617/subaru-trailseeker-range-test-70mph",
+      "stage": "original",
+      "reason": "No se recuperó el artículo original en la consulta"
+    },
+    {
+      "brand": "mycar",
+      "url": "https://www.eltiempo.com/economia/tesla-trae-su-sistema-de-conduccion-asistida-fsd-a-latinoamerica-colombia-chile-uruguay-y-argentina-son-los-paises-a-donde-llegara-3608912",
+      "stage": "original",
+      "reason": "No se recuperó el artículo original en la consulta"
+    }
+  ],
+  "assets": "Validación local de selección, SHA-256, decodificación de fotos y logos y diseño de titulares. Pendiente QA de video y audios.",
+  "purchases": 0
+}
