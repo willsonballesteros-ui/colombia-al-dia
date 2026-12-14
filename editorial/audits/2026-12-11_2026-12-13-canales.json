@@ -13,18 +13,25 @@
         "orbiuno": {
           "newsCount": 6,
           "editorial": "READY",
-          "media": "PENDING",
-          "web": "UNCONFIRMED",
-          "instagram": "NOT_SENT",
+          "media": "APPROVED",
+          "web": "VERIFIED",
+          "instagram": "AUTHORIZED_FALLBACK_REQUIRED",
           "facebook": "UNCONFIRMED",
           "tiktok": "UNCONFIRMED",
-          "reviewedCandidates": 11
+          "reviewedCandidates": 11,
+          "webProof": {
+            "resources": 20,
+            "sha256": "b14596e6ce485b3be2fab1ec38e8b82df436babd34fb30951544d9a662c46054",
+            "verifiedAt": "2026-12-11T07:33:22-05:00",
+            "job": 149977212409,
+            "recheckJob": 149977630487
+          }
         },
         "mycar": {
           "newsCount": 5,
           "editorial": "READY",
-          "media": "PENDING",
-          "web": "UNCONFIRMED",
+          "media": "APPROVED",
+          "web": "VERIFIED",
           "instagram": {
             "edition": "MYCAR-2026-12-11-0800",
             "container": "17955901278123671",
@@ -42,7 +49,14 @@
           "instagramId": "18241332172320059",
           "instagramUrl": "https://www.instagram.com/reel/Dg0DQzzC0dl/",
           "instagramPublishedAt": "2026-12-11T10:28:53-05:00",
-          "instagramLedger": "https://github.com/willsonballesteros-ui/mycar-al-dia/blob/main/publication-ledger/MYCAR-2026-12-11-0800.json"
+          "instagramLedger": "https://github.com/willsonballesteros-ui/mycar-al-dia/blob/main/publication-ledger/MYCAR-2026-12-11-0800.json",
+          "webProof": {
+            "evidence": "MYCAR_WEB_AND_APPROVED_VIDEO_VERIFIED",
+            "verifiedAt": "2026-12-11T10:28:11-05:00",
+            "job": 150083988654,
+            "recheckJob": 150116972565
+          },
+          "instagramPublishedLogAt": "2026-12-11T10:28:59-05:00"
         }
       },
       "source": "Supervisor AM complementado con recibo oficial MyCar y consulta de Instagram"
@@ -379,11 +393,11 @@
   ],
   "summary": {
     "checks": 48,
-    "webVerified": 10,
+    "webVerified": 12,
     "instagramReceipts": 5,
     "facebookReceipts": 0,
     "tiktokReceipts": 0,
-    "unconfirmed": 33,
+    "unconfirmed": 31,
     "completion": "PENDING",
     "pendingAction": "El cierre oficial debe conciliar los recibos pendientes por cuenta, fecha y franja. Revisar registros históricos sin reenviar ediciones sustituidas."
   }
