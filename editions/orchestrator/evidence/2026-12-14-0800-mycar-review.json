@@ -1,0 +1,61 @@
+{
+  "brand": "MYCAR",
+  "editionDate": "2026-12-14",
+  "editionSlot": "08:00",
+  "reviewedPoolCount": 10,
+  "assetReferencesCheckedByShaAndImageDecoder": 20,
+  "approvedSelectionCommit": "97d8ab8ce48266073d5877504028a8ef392d361c",
+  "rejections": [
+    {
+      "url": "https://insideevs.com/news/818715/tuv-report-2027-tesla-bottom-list",
+      "stage": "original",
+      "reason": "La apertura del artículo devolvió Internal Error / URL is not accessible; se continuó con otros originales."
+    },
+    {
+      "url": "https://www.carscoops.com/2344696/2027-nissan-skyline",
+      "stage": "original",
+      "reason": "La apertura del artículo devolvió Internal Error / URL is not accessible; se continuó con otros originales."
+    },
+    {
+      "url": "https://www.motor1.com/news/818696/volkswagen-in-house-chip-design",
+      "stage": "original",
+      "reason": "La apertura del artículo devolvió Internal Error / URL is not accessible; se continuó con otros originales."
+    },
+    {
+      "url": "https://insideevs.com/news/818686/lucid-air-airbag-recall",
+      "stage": "original",
+      "reason": "La apertura del artículo devolvió Internal Error / URL is not accessible; se continuó con otros originales."
+    },
+    {
+      "url": "https://www.aljazeera.com/sports/2026/12/14/aston-martin-ends-f1-deal-with-ondas-us-drone-maker-with-links-to-israel?traffic_source=rss",
+      "stage": "original",
+      "reason": "La apertura del artículo devolvió Internal Error / URL is not accessible; se continuó con otros originales."
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o?at_medium=RSS&at_campaign=rss",
+      "stage": "original",
+      "reason": "La apertura del artículo devolvió Internal Error / URL is not accessible; se continuó con otros originales."
+    },
+    {
+      "url": "https://www.motor1.com/news/818677/2027-nissan-skyline-details-photos",
+      "stage": "original",
+      "reason": "La apertura del artículo devolvió Internal Error / URL is not accessible; se continuó con otros originales."
+    },
+    {
+      "url": "https://www.eltiempo.com/economia/tesla-trae-su-sistema-de-conduccion-asistida-fsd-a-latinoamerica-colombia-chile-uruguay-y-argentina-son-los-paises-a-donde-llegara-3608912",
+      "stage": "original",
+      "reason": "La apertura del artículo devolvió Internal Error / URL is not accessible; se continuó con otros originales."
+    },
+    {
+      "url": "https://www.carscoops.com/2342208/bronco-vs-ranger-2-3-liter-ecoboost-differences",
+      "stage": "history",
+      "reason": "Ya se publicó la comparación Bronco y Ranger en la edición anterior."
+    },
+    {
+      "url": "https://www.carscoops.com/2339881/nissan-corrosion-chamber-vehicle-testing/",
+      "stage": "photo",
+      "reason": "El archivo disponible retrata un Honda Accord y no ilustra de manera específica el ensayo de corrosión de Nissan."
+    }
+  ],
+  "pending": "QA del productor, sincronización y preflight web; los recibos sociales corresponden al cierre."
+}
