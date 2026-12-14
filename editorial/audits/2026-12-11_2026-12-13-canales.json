@@ -4,7 +4,7 @@
     "2026-12-13"
   ],
   "completion": "PENDING",
-  "observedAt": "2026-12-13 21:47:27 UTC",
+  "observedAt": "2026-12-14 11:03:53 UTC",
   "editions": [
     {
       "date": "2026-12-11",
@@ -25,13 +25,24 @@
           "editorial": "READY",
           "media": "PENDING",
           "web": "UNCONFIRMED",
-          "instagram": "CONFIRMED",
+          "instagram": {
+            "edition": "MYCAR-2026-12-11-0800",
+            "container": "17955901278123671",
+            "state": "published",
+            "sha256": "fe09a1ea703be9e4829999e3770fd8dad02c51522343800f001ddb1b14cc016c",
+            "id": "18241332172320059",
+            "url": "https://www.instagram.com/reel/Dg0DQzzC0dl/",
+            "permalink": "https://www.instagram.com/reel/Dg0DQzzC0dl/",
+            "confirmed_at": "2026-12-11T15:28:59.623024+00:00",
+            "confirmed_by": "Official Meta Graph API"
+          },
           "facebook": "UNCONFIRMED",
           "tiktok": "UNCONFIRMED",
           "reviewedCandidates": 10,
           "instagramId": "18241332172320059",
           "instagramUrl": "https://www.instagram.com/reel/Dg0DQzzC0dl/",
-          "instagramPublishedAt": "2026-12-11T10:28:53-05:00"
+          "instagramPublishedAt": "2026-12-11T10:28:53-05:00",
+          "instagramLedger": "https://github.com/willsonballesteros-ui/mycar-al-dia/blob/main/publication-ledger/MYCAR-2026-12-11-0800.json"
         }
       },
       "source": "Supervisor AM complementado con recibo oficial MyCar y consulta de Instagram"
@@ -136,11 +147,15 @@
           "media": "APPROVED",
           "web": "VERIFIED",
           "instagram": {
-            "status": "PUBLISHED",
+            "edition": "MYCAR-2026-12-12-0800",
+            "container": "17956090581123671",
+            "state": "published",
+            "sha256": "98f12613f19f848b27d1d3c17a1ce4dcb7823bd56af75d5def7cb68ddc03f8f1",
             "id": "18135887410789586",
+            "url": "https://www.instagram.com/reel/Dg2oW-Xh8Vj/",
             "permalink": "https://www.instagram.com/reel/Dg2oW-Xh8Vj/",
-            "publishedAt": "2026-12-12T10:31:53-05:00",
-            "receiptAt": "2026-12-12T10:32:02-05:00"
+            "confirmed_at": "2026-12-12T15:32:02.138671+00:00",
+            "confirmed_by": "Official Meta Graph API"
           },
           "facebook": "UNCONFIRMED",
           "tiktok": "UNCONFIRMED",
@@ -153,7 +168,8 @@
             "verifiedAt": "2026-12-12T14:21:11.309103-05:00",
             "readerPortal": "https://busco-autos.pages.dev/noticias/",
             "feedEditionId": "MYCAR-2026-12-12-0800"
-          }
+          },
+          "instagramLedger": "https://github.com/willsonballesteros-ui/mycar-al-dia/blob/main/publication-ledger/MYCAR-2026-12-12-0800.json"
         }
       },
       "purchases": 0
@@ -211,7 +227,8 @@
             "confirmed_by": "Official Meta Graph API"
           },
           "facebook": "Sin recibo comprobado. Cierre oficial debe conciliar página y vigencia antes de cualquier envío.",
-          "tiktok": "Sin recibo comprobado. Cierre oficial debe comprobar identidad, permiso y vigencia."
+          "tiktok": "Sin recibo comprobado. Cierre oficial debe comprobar identidad, permiso y vigencia.",
+          "instagramLedger": "https://github.com/willsonballesteros-ui/mycar-al-dia/blob/main/publication-ledger/MYCAR-2026-12-12-1800.json"
         }
       },
       "purchases": 0
@@ -277,7 +294,8 @@
             "confirmed_by": "Official Meta Graph API"
           },
           "facebook": "Cierre debe conciliar página y recibo",
-          "tiktok": "Cierre debe verificar autorización de cuenta y recibo"
+          "tiktok": "Cierre debe verificar autorización de cuenta y recibo",
+          "instagramLedger": "https://github.com/willsonballesteros-ui/mycar-al-dia/blob/main/publication-ledger/MYCAR-2026-12-13-0800.json"
         }
       },
       "purchases": 0
@@ -308,25 +326,65 @@
         "orbiuno": {
           "news": 6,
           "reserves": 5,
-          "editorial": "READY",
-          "media": "Productor activo, render desde 17:00",
-          "web": "Sincronización 17:30, revisión pública 17:45",
-          "instagram": "Cierre oficial desde las 18:00 tras QA y conciliación",
-          "facebook": "Cierre oficial tras QA y conciliación de página desde las 18:00",
-          "tiktok": "Cierre oficial desde las 18:00 con cuenta y permiso del proveedor"
+          "editorial": "PRODUCED",
+          "media": "APPROVED",
+          "web": "VERIFIED",
+          "instagram": "AUTHORIZED_FALLBACK_REQUIRED",
+          "facebook": "UNCONFIRMED",
+          "tiktok": "UNCONFIRMED",
+          "newsCount": 6,
+          "sha256": "3cec759e6ea161af0fc3f08e48d5ac66e40607caa09aee131a6b391fe166e8c2",
+          "webProof": {
+            "sha256": "3cec759e6ea161af0fc3f08e48d5ac66e40607caa09aee131a6b391fe166e8c2",
+            "resources": 20,
+            "url": "https://colombia-al-dia.pages.dev/orbiuno-2026-12-13-1800.html",
+            "verifiedAt": "2026-12-13T21:20:12.008105-05:00"
+          }
         },
         "mycar": {
           "news": 5,
           "reserves": 5,
-          "editorial": "READY",
-          "media": "Productor activo, render desde 17:00",
-          "web": "Sincronización 17:30, revisión pública 17:45",
-          "instagram": "Cierre oficial desde las 18:00 tras QA y conciliación",
-          "facebook": "Cierre oficial tras QA y conciliación de página desde las 18:00",
-          "tiktok": "Cierre oficial desde las 18:00 con cuenta y permiso del proveedor"
+          "editorial": "PRODUCED",
+          "media": "APPROVED",
+          "web": "VERIFIED",
+          "instagram": {
+            "edition": "MYCAR-2026-12-13-1800",
+            "container": "17956385676123671",
+            "state": "published",
+            "sha256": "1a019f661356dcdd13967073252b612f64330f16250be238a9e4e1b73c7f2e4e",
+            "id": "17983270796918162",
+            "url": "https://www.instagram.com/reel/Dg6i0tFoM49/",
+            "permalink": "https://www.instagram.com/reel/Dg6i0tFoM49/",
+            "confirmed_at": "2026-12-14T04:00:13.438502+00:00",
+            "confirmed_by": "Official Meta Graph API"
+          },
+          "facebook": "UNCONFIRMED",
+          "tiktok": "UNCONFIRMED",
+          "instagramLedger": "https://github.com/willsonballesteros-ui/mycar-al-dia/blob/main/publication-ledger/MYCAR-2026-12-13-1800.json",
+          "newsCount": 5,
+          "sha256": "1a019f661356dcdd13967073252b612f64330f16250be238a9e4e1b73c7f2e4e",
+          "webProof": {
+            "sha256": "1a019f661356dcdd13967073252b612f64330f16250be238a9e4e1b73c7f2e4e",
+            "resources": 17,
+            "url": "https://colombia-al-dia.pages.dev/mycar-2026-12-13-1800.html",
+            "verifiedAt": "2026-12-13T21:20:16.445771-05:00",
+            "readerPortal": "https://busco-autos.pages.dev/noticias/",
+            "feedEditionId": "MYCAR-2026-12-13-1800"
+          }
         }
       },
-      "purchases": 0
+      "purchases": 0,
+      "source": "editions/orchestrator/2026-12-13-1800.json"
     }
-  ]
+  ],
+  "summary": {
+    "checks": 48,
+    "webVerified": 10,
+    "instagramReceipts": 5,
+    "facebookReceipts": 0,
+    "tiktokReceipts": 0,
+    "unconfirmed": 33,
+    "completion": "PENDING",
+    "pendingAction": "El cierre oficial debe conciliar los recibos pendientes por cuenta, fecha y franja. Revisar registros históricos sin reenviar ediciones sustituidas."
+  }
 }
