@@ -1,0 +1,90 @@
+{
+  "brand": "mycar",
+  "edition": "2026-12-14",
+  "slot": "08:00",
+  "newsCount": 5,
+  "video": "MYCAR_2026-12-14_0800_5_NOTICIAS.mp4",
+  "duration": 41.108254,
+  "sha256": "6275ec2beab50d3af2ed3064b52f797d3157693e3785017983f2f65f6014d88e",
+  "photoCredits": [
+    {
+      "file": "foto-01.jpg",
+      "title": "Afición en la segunda curva en ricardo tormo.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Afici%C3%B3n_en_la_segunda_curva_en_ricardo_tormo.jpg",
+      "license": "CC BY 4.0",
+      "author": "Elmundodelmotor",
+      "context": "Aficionados en el circuito Ricardo Tormo en 2023. Imagen de archivo del automovilismo, tomada en otra competición.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Afici%C3%B3n_en_la_segunda_curva_en_ricardo_tormo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-02.jpg",
+      "title": "Bogotà - skyline.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bogot%C3%A0_-_skyline.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "AlMo18",
+      "context": "Bogotá en una fotografía de archivo, ciudad de las jornadas de convivencia.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/Bogot%C3%A0_-_skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-03.jpg",
+      "title": "Audi q7 front white.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Audi_q7_front_white.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Alofok",
+      "context": "Archivo. Audi Q7 de 2010, imagen histórica de la familia para comparar con el desarrollo eléctrico.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Audi_q7_front_white.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-04.jpg",
+      "title": "Electric Car charging.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Electric_Car_charging.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "KEACINADO",
+      "context": "Vehículo eléctrico conectado a un punto de recarga en 2019. Imagen de archivo que ilustra la tecnología, ajena a los vehículos del reportaje.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/29/Electric_Car_charging.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-05.jpg",
+      "title": "Electric Car charging.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Electric_Car_charging.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "KEACINADO",
+      "context": "Vehículo eléctrico conectado a un punto de recarga en 2019. Imagen de archivo que ilustra la tecnología, ajena a los vehículos del reportaje.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/29/Electric_Car_charging.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    }
+  ],
+  "voice": "es-CO-SalomeNeural",
+  "voiceSpeed": 1.25,
+  "sourceUrls": [
+    "https://www.theguardian.com/sport/2026/dec/14/ferrari-team-principal-fred-vasseur-steps-down",
+    "https://bogota.gov.co/mi-ciudad/movilidad/2026-12/buses-de-transmilenio-en-bogota-intervenidos-en-lo-corrido-de-2026",
+    "https://www.carscoops.com/2342444/audi-q7-etron-prototype-first-spy-shots/",
+    "https://insideevs.com/news/818617/subaru-trailseeker-range-test-70mph/",
+    "https://insideevs.com/news/818457/skoda-kodiaq-plug-in-hybrid-most-powerful"
+  ],
+  "imagesCount": 5,
+  "logosCount": 5,
+  "sourceLabelsCount": 5,
+  "audioSegments": 6,
+  "openingSpeech": false,
+  "openingCover": true,
+  "openingCoverDuration": 1.5,
+  "fullNewsAudioFiles": 5,
+  "published": false,
+  "qa": "media_licenses_and_render_verified"
+}

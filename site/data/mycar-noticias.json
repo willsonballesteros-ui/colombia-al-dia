@@ -5,6 +5,82 @@
   "updated_date": "2026-12-14",
   "editions": [
     {
+      "edition_id": "MYCAR-2026-12-14-0800",
+      "date": "2026-12-14",
+      "slot": "08:00",
+      "title": "Ferrari cambia de jefe tras cuatro temporadas con Vasseur",
+      "video_url": "https://colombia-al-dia.pages.dev/media/2026-12-14/edicion-0800-mycar/MYCAR_2026-12-14_0800_5_NOTICIAS.mp4",
+      "edition_url": "https://colombia-al-dia.pages.dev/mycar-2026-12-14-0800.html",
+      "instagram_url": null,
+      "items": [
+        {
+          "title": "Ferrari cambia de jefe tras cuatro temporadas con Vasseur",
+          "summary": "Ferrari aceptó la renuncia de Frédéric Vasseur y dejó la escudería de Fórmula Uno bajo la dirección interina de Benedetto Vigna, presidente ejecutivo de la compañía.",
+          "source": "The Guardian",
+          "source_url": "https://www.theguardian.com/sport/2026/dec/14/ferrari-team-principal-fred-vasseur-steps-down",
+          "image_file_title": "Afición en la segunda curva en ricardo tormo.jpg",
+          "photo_credit": "Elmundodelmotor",
+          "photo_license": "CC BY 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Afici%C3%B3n_en_la_segunda_curva_en_ricardo_tormo.jpg",
+          "photo_context": "Aficionados en el circuito Ricardo Tormo en 2023. Imagen de archivo del automovilismo, tomada en otra competición.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-14/edicion-0800-mycar/mycar-noticia-01.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-14/edicion-0800-mycar/foto-mycar-01.jpg"
+        },
+        {
+          "title": "TransMilenio reporta jornadas de convivencia en 1.183 buses",
+          "summary": "TransMilenio publicó un balance de las intervenciones realizadas este año en Bogotá para mejorar la convivencia en el transporte público.",
+          "source": "Portal Bogotá",
+          "source_url": "https://bogota.gov.co/mi-ciudad/movilidad/2026-12/buses-de-transmilenio-en-bogota-intervenidos-en-lo-corrido-de-2026",
+          "image_file_title": "Bogotà - skyline.jpg",
+          "photo_credit": "AlMo18",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Bogot%C3%A0_-_skyline.jpg",
+          "photo_context": "Bogotá en una fotografía de archivo, ciudad de las jornadas de convivencia.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-14/edicion-0800-mycar/mycar-noticia-02.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-14/edicion-0800-mycar/foto-mycar-02.jpg"
+        },
+        {
+          "title": "Un prototipo de Audi da pistas sobre el futuro Q7 eléctrico",
+          "summary": "CarScoops publicó imágenes de un vehículo camuflado que identifica como posible adelanto del Audi Q siete eléctrico.",
+          "source": "CarScoops",
+          "source_url": "https://www.carscoops.com/2342444/audi-q7-etron-prototype-first-spy-shots/",
+          "image_file_title": "Audi q7 front white.jpg",
+          "photo_credit": "Alofok",
+          "photo_license": "CC BY-SA 3.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Audi_q7_front_white.jpg",
+          "photo_context": "Archivo. Audi Q7 de 2010, imagen histórica de la familia para comparar con el desarrollo eléctrico.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-14/edicion-0800-mycar/mycar-noticia-03.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-14/edicion-0800-mycar/foto-mycar-03.jpg"
+        },
+        {
+          "title": "El Subaru Trailseeker recorrió 418 kilómetros en una prueba de autopista",
+          "summary": "En una autopista de Nueva Jersey, Tom Moloughney mantuvo el Subaru Trailseeker Touring a unos 113 kilómetros por hora.",
+          "source": "InsideEVs",
+          "source_url": "https://insideevs.com/news/818617/subaru-trailseeker-range-test-70mph/",
+          "image_file_title": "Electric Car charging.jpg",
+          "photo_credit": "KEACINADO",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Electric_Car_charging.jpg",
+          "photo_context": "Vehículo eléctrico conectado a un punto de recarga en 2019. Imagen de archivo que ilustra la tecnología, ajena a los vehículos del reportaje.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-14/edicion-0800-mycar/mycar-noticia-04.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-14/edicion-0800-mycar/foto-mycar-04.jpg"
+        },
+        {
+          "title": "El Kodiaq híbrido enchufable admite carga rápida de 50 kilovatios",
+          "summary": "El nuevo Kodiaq híbrido enchufable combina un motor de gasolina de 1,5 litros con uno eléctrico integrado antes de la caja automática de seis marchas.",
+          "source": "InsideEVs",
+          "source_url": "https://insideevs.com/news/818457/skoda-kodiaq-plug-in-hybrid-most-powerful",
+          "image_file_title": "Electric Car charging.jpg",
+          "photo_credit": "KEACINADO",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Electric_Car_charging.jpg",
+          "photo_context": "Vehículo eléctrico conectado a un punto de recarga en 2019. Imagen de archivo que ilustra la tecnología, ajena a los vehículos del reportaje.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-14/edicion-0800-mycar/mycar-noticia-05.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-14/edicion-0800-mycar/foto-mycar-05.jpg"
+        }
+      ]
+    },
+    {
       "edition_id": "MYCAR-2026-12-13-1800",
       "date": "2026-12-13",
       "slot": "18:00",
