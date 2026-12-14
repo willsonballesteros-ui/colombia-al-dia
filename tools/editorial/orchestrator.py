@@ -244,15 +244,29 @@ def plan(root, now, previous, mycar_receipt=(None,False), direct=False, cross=Fa
         return None
     day, slot, elapsed = current
     attempts = dict(previous.get("attempts", {}))
+    last_attempts = dict(previous.get("lastAttempts", {}))
     result = {"date":day,"slot":slot,"observedAt":now.isoformat(),"attempts":attempts,
-              "brands":{},"actions":[],"recoveryRequests":[],"sourceCount":0,"sourcesWithCandidates":0}
+              "brands":{},"actions":[],"recoveryRequests":[],"sourceCount":0,"sourcesWithCandidates":0,
+              "lastAttempts":last_attempts,"retryCooldown":{}}
     candidates = read(root/"editions"/"research"/f"{day}-{slot}-candidates.json")
     if isinstance(candidates, dict):
         result["sourceCount"] = candidates.get("sourcesAttempted",0)
         result["sourcesWithCandidates"] = candidates.get("sourcesWithCurrentCandidates",0)
     def request(stage):
-        if stage not in result["actions"] and attempts.get(stage,0) < LIMITS[stage]:
-            result["actions"].append(stage)
+        if stage in result["actions"]:
+            return
+        if attempts.get(stage,0) >= LIMITS[stage]:
+            try:
+                last = datetime.fromisoformat(last_attempts.get(stage, ""))
+                cooled = now - last >= timedelta(hours=1)
+            except (ValueError, TypeError):
+                cooled = False
+                last_attempts[stage] = now.isoformat()
+            if not cooled:
+                result["retryCooldown"][stage] = "RECHECK_AFTER_60_MINUTES"
+                return
+            attempts[stage] = 0
+        result["actions"].append(stage)
     if not candidates:
         request("discovery")
     for brand,n in BRANDS.items():
@@ -274,8 +288,10 @@ def plan(root, now, previous, mycar_receipt=(None,False), direct=False, cross=Fa
                     b["instagramId"]=str(receipt["id"])
                     b["instagramUrl"]=receipt.get("permalink") or receipt.get("url")
                 if state=="NOT_SENT" and brand=="orbiuno" and b["web"]=="VERIFIED":
-                    if direct:
+                    if direct and elapsed >= 120:
                         request("instagram-orbiuno")
+                    elif direct:
+                        b["instagram"]="WAITING_PUBLICATION_HOUR"
                     else:
                         b["instagram"]="AUTHORIZED_FALLBACK_REQUIRED"
                 if state=="NOT_SENT" and elapsed >= 120 and brand=="mycar" and b["web"]=="VERIFIED":
@@ -409,6 +425,7 @@ def prepare(root, now):
             continue
         report["actions"].append(stage)
         report["attempts"][stage]=report["attempts"].get(stage,0)+1
+        report["lastAttempts"][stage]=now.isoformat()
     save(path,report)
     print(json.dumps(report,ensure_ascii=False))
     return path
@@ -424,7 +441,7 @@ def dispatch(path, now):
     for stage in report["actions"]:
         repo,name=WORKFLOWS[stage]
         try:
-            if stage=="instagram-mycar" and current[2]<120:
+            if stage in {"instagram-mycar","instagram-orbiuno"} and current[2]<120:
                 raise RuntimeError("BEFORE_PUBLICATION")
             if active_or_recent(stage,now):
                 print("SKIP_ACTIVE",stage)
@@ -543,13 +560,21 @@ class Tests(unittest.TestCase):
         self.assertNotIn("instagram-orbiuno",r["actions"])
         self.assertIn("verify",r["actions"])
         proofs={"orbiuno":{"sha256":sha,"resources":20}}
-        self.assertIn("instagram-orbiuno",plan(self.root,self.at(6,15),{},direct=True,web_proofs=proofs)["actions"])
+        self.assertNotIn("instagram-orbiuno",plan(self.root,self.at(6,15),{},direct=True,web_proofs=proofs)["actions"])
     def test_publish_gate_and_cap(self):
         sha=self.media("orbiuno")
         proofs={"orbiuno":{"sha256":sha,"resources":20}}
         self.assertNotIn("instagram-orbiuno",plan(self.root,self.at(8),{},direct=True)["actions"])
         self.assertIn("instagram-orbiuno",plan(self.root,self.at(8),{},direct=True,web_proofs=proofs)["actions"])
         self.assertNotIn("instagram-orbiuno",plan(self.root,self.at(8),{"attempts":{"instagram-orbiuno":3}},direct=True,web_proofs=proofs)["actions"])
+    def test_cooldown_reopens_safe_stage_only(self):
+        sha=self.media("orbiuno")
+        proofs={"orbiuno":{"sha256":sha,"resources":20}}
+        old={"attempts":{"instagram-orbiuno":3},"lastAttempts":{"instagram-orbiuno":self.at(8).isoformat()}}
+        self.assertNotIn("instagram-orbiuno",plan(self.root,self.at(8,59),old,direct=True,web_proofs=proofs)["actions"])
+        self.assertIn("instagram-orbiuno",plan(self.root,self.at(9),old,direct=True,web_proofs=proofs)["actions"])
+        save(self.root/"editions/publication-ledger"/f"{self.day}-0800.json",{"orbiuno":{"state":"publishing"}})
+        self.assertNotIn("instagram-orbiuno",plan(self.root,self.at(9),old,direct=True,web_proofs=proofs)["actions"])
     def test_published_missing_link_no_retry(self):
         sha=self.media("orbiuno")
         save(self.root/"editions/publication-ledger"/f"{self.day}-0800.json",{"orbiuno":{"state":"published","id":"123","sha256":sha}})
