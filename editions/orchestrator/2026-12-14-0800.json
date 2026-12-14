@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-14",
+  "slot": "0800",
+  "observedAt": "2026-12-14T09:32:17.839954-05:00",
+  "attempts": {},
+  "brands": {
+    "orbiuno": {
+      "newsCount": 6,
+      "editorial": "PRODUCED",
+      "media": "APPROVED",
+      "web": "VERIFIED",
+      "instagram": "AUTHORIZED_FALLBACK_REQUIRED",
+      "facebook": "UNCONFIRMED",
+      "tiktok": "UNCONFIRMED",
+      "sha256": "fe80b5b5d7503ddb182411243f5f29b10128ef96a6bb922a0bf832df356b7258",
+      "webProof": {
+        "sha256": "fe80b5b5d7503ddb182411243f5f29b10128ef96a6bb922a0bf832df356b7258",
+        "resources": 20,
+        "url": "https://colombia-al-dia.pages.dev/orbiuno-2026-12-14-0800.html",
+        "verifiedAt": "2026-12-14T09:32:19.785094-05:00"
+      }
+    },
+    "mycar": {
+      "newsCount": 5,
+      "editorial": "PRODUCED",
+      "media": "APPROVED",
+      "web": "VERIFIED",
+      "instagram": "EXTERNAL_SCHEDULE_UNVERIFIED",
+      "facebook": "UNCONFIRMED",
+      "tiktok": "UNCONFIRMED",
+      "sha256": "6275ec2beab50d3af2ed3064b52f797d3157693e3785017983f2f65f6014d88e",
+      "webProof": {
+        "sha256": "6275ec2beab50d3af2ed3064b52f797d3157693e3785017983f2f65f6014d88e",
+        "resources": 17,
+        "url": "https://colombia-al-dia.pages.dev/mycar-2026-12-14-0800.html",
+        "verifiedAt": "2026-12-14T09:32:22.374808-05:00",
+        "readerPortal": "https://busco-autos.pages.dev/noticias/",
+        "feedEditionId": "MYCAR-2026-12-14-0800"
+      }
+    }
+  },
+  "actions": [],
+  "recoveryRequests": [
+    {
+      "brand": "orbiuno",
+      "stage": "PUBLICATION_RECONCILIATION",
+      "state": "OPEN",
+      "reason": "AUTHORIZED_FALLBACK_REQUIRED",
+      "instruction": "Check actual account, receipts, web QA and exclusive reservation; use only authorized publisher; never retry uncertain POST."
+    },
+    {
+      "brand": "mycar",
+      "stage": "PUBLICATION_RECONCILIATION",
+      "state": "OPEN",
+      "reason": "EXTERNAL_SCHEDULE_UNVERIFIED",
+      "instruction": "Check actual account, receipts, web QA and exclusive reservation; use only authorized publisher; never retry uncertain POST."
+    }
+  ],
+  "sourceCount": 95,
+  "sourcesWithCandidates": 23,
+  "lastAttempts": {},
+  "retryCooldown": {},
+  "deferred": {}
+}
