@@ -1,0 +1,103 @@
+{
+  "brand": "orbiuno",
+  "edition": "2026-12-14",
+  "slot": "08:00",
+  "newsCount": 6,
+  "video": "ORBIUNO_2026-12-14_0800_6_NOTICIAS.mp4",
+  "duration": 42.101247,
+  "sha256": "fe80b5b5d7503ddb182411243f5f29b10128ef96a6bb922a0bf832df356b7258",
+  "photoCredits": [
+    {
+      "file": "foto-01.jpg",
+      "title": "Bogotà - skyline.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bogot%C3%A0_-_skyline.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "AlMo18",
+      "context": "Bogotá en febrero de 2023. Panorámica de archivo de la ciudad a la que se refiere la noticia.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/Bogot%C3%A0_-_skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-02.jpg",
+      "title": "Stretford End, Old Trafford.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Stretford_End,_Old_Trafford.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "HonorTheKing",
+      "context": "Imagen de archivo de una grada del fútbol inglés. El partido se disputó en Coventry.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Stretford_End%2C_Old_Trafford.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-03.jpg",
+      "title": "Bogotà - skyline.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bogot%C3%A0_-_skyline.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "AlMo18",
+      "context": "Panorámica de archivo de Bogotá, ciudad que presidirá la red en 2027.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/Bogot%C3%A0_-_skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-04.jpg",
+      "title": "Movie Theater.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Movie_Theater.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "LlDayo",
+      "context": "Archivo. Sala cinematográfica de archivo de 2018, usada para ilustrar el recorrido por la filmografía.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Movie_Theater.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-05.jpg",
+      "title": "Bogotà - skyline.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bogot%C3%A0_-_skyline.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "AlMo18",
+      "context": "Bogotá en febrero de 2023. Panorámica de archivo de la ciudad a la que se refiere la noticia.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/Bogot%C3%A0_-_skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-06.jpg",
+      "title": "Bogotà - skyline.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bogot%C3%A0_-_skyline.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "AlMo18",
+      "context": "Bogotá en febrero de 2023. Panorámica de archivo de la ciudad a la que se refiere la noticia.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/Bogot%C3%A0_-_skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    }
+  ],
+  "voice": "es-CO-SalomeNeural",
+  "voiceSpeed": 1.25,
+  "sourceUrls": [
+    "https://bogota.gov.co/mi-ciudad/habitat/2026-12/barrios-de-bogota-con-cortes-de-agua-este-lunes-14-de-diciembre-2026",
+    "https://www.theguardian.com/football/2026/dec/13/coventry-aston-villa-premier-league-match-report",
+    "https://bogota.gov.co/mi-ciudad/ambiente/2026-12/bogota-fue-ratificada-en-presidencia-de-la-red-domestica-para-2027",
+    "https://www.theguardian.com/film/2026/dec/10/bill-nighy-20-best-performances-ranked",
+    "https://bogota.gov.co/mi-ciudad/movilidad/2026-12/ruta-hm83-agrega-parada-estacion-santa-lucia-temporada-navidad-bogota",
+    "https://bogota.gov.co/mi-ciudad/ambiente/2026-12/consulta-detalles-del-clima-en-bogota-del-lunes-14-de-diciembre-2026"
+  ],
+  "imagesCount": 6,
+  "logosCount": 6,
+  "sourceLabelsCount": 6,
+  "audioSegments": 7,
+  "openingSpeech": false,
+  "openingCover": true,
+  "openingCoverDuration": 1.5,
+  "fullNewsAudioFiles": 6,
+  "published": false,
+  "qa": "media_licenses_and_render_verified"
+}
