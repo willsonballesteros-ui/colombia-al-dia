@@ -1,0 +1,31 @@
+{
+  "edition": "2026-12-14-0800",
+  "observedAt": "2026-12-14T14:27:49Z",
+  "orbiuno": {
+    "web": "VERIFIED_BY_GITHUB_ACTIONS",
+    "resources": 20,
+    "videoSha256": "fe80b5b5d7503ddb182411243f5f29b10128ef96a6bb922a0bf832df356b7258",
+    "runId": 49287460090,
+    "instagram": "BLOCKED_NATIVE_CREDENTIAL_NOT_CONFIGURED",
+    "runSentPost": false,
+    "ledger": "not_found",
+    "nextAction": "Configure authorized native Meta credential, diagnose and reconcile before any send."
+  },
+  "mycar": {
+    "productionRunId": 49271644713,
+    "media": "APPROVED_BY_PRODUCER",
+    "videoSha256": "6275ec2beab50d3af2ed3064b52f797d3157693e3785017983f2f65f6014d88e",
+    "publicationRunId": 49070349727,
+    "attempt": 2,
+    "jobId": 151721510058,
+    "action": "Reactivated existing native publisher; checked it is in progress at web QA. It checks current Colombia date and slot, checks out main, verifies web and reconciles before POST.",
+    "instagram": "UNCONFIRMED",
+    "portal": "UNCONFIRMED",
+    "ledger": "not_found",
+    "nextAction": "Read attempt result and current ledger; no concurrent rerun."
+  },
+  "facebook": "UNCONFIRMED_BOTH",
+  "tiktok": "ORBIUNO_UNCONFIRMED; MYCAR_DEFERRED_BY_OWNER",
+  "cost": "No paid service purchased or used for publishing",
+  "note": "No new social receipt inferred from workflow success. Public URLs not accessible by this chat web reader. No catalog or code changed."
+}
