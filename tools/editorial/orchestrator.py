@@ -326,12 +326,20 @@ def plan(root, now, previous, mycar_receipt=(None,False), direct=False, cross=Fa
                 "minimumReviewed":BRANDS[brand],"reserveTarget":3,
                 "instruction":"Review original articles and licensed photographs; skip rejected candidates, use other sources; never auto-approve RSS."
             })
+        if b["instagram"] == "PUBLISHED_LINK_PENDING":
+            result["recoveryRequests"].append({
+                "brand":brand,"stage":"INSTAGRAM_PERMALINK_LOOKUP","state":"OPEN",
+                "reason":b["instagram"],"instagramId":b["instagramId"],
+                "instruction":"Use the authorized read-only lookup for this Instagram ID. Verify account and edition, then save the official permalink in the existing receipt. Never send another POST."
+            })
         if b["instagram"] in {"AUTHORIZED_FALLBACK_REQUIRED","RECONCILE","EXTERNAL_SCHEDULE_UNVERIFIED"} and (brand=="orbiuno" or elapsed>=120) and not review:
             result["recoveryRequests"].append({
                 "brand":brand,"stage":"PUBLICATION_RECONCILIATION","state":"OPEN",
                 "reason":b["instagram"],
                 "instruction":"Check actual account, receipts, web QA and exclusive reservation; use only authorized publisher; never retry uncertain POST."
             })
+        b["instagramClosed"] = b["instagram"] == "PUBLISHED"
+    result["instagramClosed"] = all(b["instagramClosed"] for b in result["brands"].values())
     return result
 
 def promote_review(root, brand, day, slot):
@@ -581,6 +589,24 @@ class Tests(unittest.TestCase):
         r=plan(self.root,self.at(8),{},direct=True)
         self.assertEqual(r["brands"]["orbiuno"]["instagram"],"PUBLISHED_LINK_PENDING")
         self.assertNotIn("instagram-orbiuno",r["actions"])
+        self.assertFalse(r["brands"]["orbiuno"]["instagramClosed"])
+        self.assertFalse(r["instagramClosed"])
+        self.assertTrue(any(q["stage"]=="INSTAGRAM_PERMALINK_LOOKUP" and q["instagramId"]=="123"
+                            for q in r["recoveryRequests"]))
+    def test_instagram_close_requires_both_receipts_with_links(self):
+        sha_o, sha_m = self.media("orbiuno"), self.media("mycar")
+        o_path = self.root/"editions/publication-ledger"/f"{self.day}-0800.json"
+        o = {"state":"published","id":"123","sha256":sha_o,"permalink":"https://www.instagram.com/reel/abc/"}
+        m = {"state":"published","id":"456","sha256":sha_m}
+        save(o_path,{"orbiuno":o})
+        r=plan(self.root,self.at(8),{},mycar_receipt=(m,True))
+        self.assertTrue(r["brands"]["orbiuno"]["instagramClosed"])
+        self.assertFalse(r["instagramClosed"])
+        self.assertFalse(any(a.startswith("instagram-") for a in r["actions"]))
+        m["permalink"]="https://www.instagram.com/reel/def/"
+        r=plan(self.root,self.at(8),r,mycar_receipt=(m,True))
+        self.assertTrue(r["instagramClosed"])
+        self.assertFalse(any(q["stage"]=="INSTAGRAM_PERMALINK_LOOKUP" for q in r["recoveryRequests"]))
     def test_uncertain_no_retry(self):
         self.media("orbiuno")
         save(self.root/"editions/publication-ledger"/f"{self.day}-0800.json",{"orbiuno":{"state":"publishing"}})

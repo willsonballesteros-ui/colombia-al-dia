@@ -1,0 +1,22 @@
+name: Editorial | Pruebas del supervisor
+on:
+  pull_request:
+    paths:
+      - 'tools/editorial/orchestrator.py'
+      - '.github/workflows/editorial-supervisor-ci.yml'
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          python -m py_compile tools/editorial/orchestrator.py
+          python tools/editorial/orchestrator.py --test
