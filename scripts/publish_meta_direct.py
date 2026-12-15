@@ -69,11 +69,11 @@ def api(method, path, token, values=None, *, host=HOST):
 
 def existing_media(user_id, token, marker, *, host=HOST):
     url = "/" + user_id + "/media"
-    query = {"fields": "id,caption,permalink", "limit": "100"}
+    query = {"fields": "id,caption,permalink,media_product_type", "limit": "100"}
     for _ in range(5):
         result = api("GET", url, token, query, host=host)
         for item in result.get("data", []):
-            if marker in (item.get("caption") or ""):
+            if marker in (item.get("caption") or "").splitlines():
                 return item
         nxt = result.get("paging", {}).get("next")
         if not nxt:
@@ -87,6 +87,8 @@ def existing_media(user_id, token, marker, *, host=HOST):
             raise RuntimeError("Ruta de paginacion no permitida")
         query = dict(urllib.parse.parse_qsl(parsed.query))
         query.pop("access_token", None)
+    else:
+        raise RuntimeError("No se pudo terminar de revisar la cuenta antes del envío")
     return None
 
 def credential(user_id, pinned=None, can_fail_over=False):
@@ -178,6 +180,17 @@ def publication_session(user_id, pinned=None, can_fail_over=False):
     return token, route, HOST, user_id
 
 
+def media_receipt(item, route, state):
+    media_id = str(item.get("id") or "")
+    if not re.fullmatch(r"[0-9]+", media_id):
+        raise RuntimeError("Meta no devolvió un ID de medio válido")
+    url = item.get("permalink") or ""
+    if (item.get("media_product_type") != "REELS"
+            or not re.fullmatch(r"https://www\.instagram\.com/(?:reel|p)/[\w-]+/?", url)):
+        state, url = "LINK_PENDING", None
+    return {"state": state, "id": media_id, "url": url, "credential_route": route}
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--video-url")
@@ -185,7 +198,9 @@ def main():
     parser.add_argument("--edition-key")
     parser.add_argument("--credential-route", choices=["primary", "backup", "instagram_login", "unified"])
     parser.add_argument("--check-credential", action="store_true", help="Comprobar cuenta y lectura de medios, nunca publicar")
-    parser.add_argument("--publish", action="store_true")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--publish", action="store_true")
+    mode.add_argument("--reconcile-only", action="store_true")
     parser.add_argument("--allow-archive", action="store_true", help="Autorizar expresamente una edicion de hasta 7 dias de antiguedad")
     args = parser.parse_args()
     user_id = os.getenv("ORBIUNO_IG_USER_ID") or EXPECTED_IG_ID
@@ -207,11 +222,14 @@ def main():
     match = re.fullmatch(r"ORBIUNO-(\d{4}-\d{2}-\d{2})-(0800|1200|1800|1900|2100|2200)", args.edition_key)
     if not match:
         sys.exit("edition_key invalida: ORBIUNO-AAAA-MM-DD-HHMM")
-    today = datetime.now(ZoneInfo("America/Bogota")).date()
+    now = datetime.now(ZoneInfo("America/Bogota"))
+    today = now.date()
     edition_day = date.fromisoformat(match.group(1))
     age = (today - edition_day).days
     if age < 0:
         sys.exit("Se bloquea una edicion futura")
+    if args.publish and age == 0 and (now.hour, now.minute) < (int(match[2][:2]), 0):
+        sys.exit("La edición todavía no llegó a su hora de publicación")
     if age > 0 and (not args.allow_archive or age > 7):
         sys.exit("Edicion anterior: requiere --allow-archive y antiguedad maxima de 7 dias")
     # Fail closed: a generated video with source-only news is not editorially approved.
@@ -233,10 +251,12 @@ def main():
     caption = args.caption.rstrip() + "\n\n" + marker
     old = existing_media(user_id, token, marker, host=host)
     if old:
-        print(json.dumps({"state": "ALREADY_PUBLISHED", "id": old.get("id"), "url": old.get("permalink"), "credential_route": route}))
+        print(json.dumps(media_receipt(old, route, "ALREADY_PUBLISHED")))
         return
-    if route in {"instagram_login", "unified"}:
-        verify_instagram_limit(token, user_id, host=host)
+    if args.reconcile_only:
+        print(json.dumps({"state": "NOT_FOUND", "credential_route": route}))
+        return
+    verify_instagram_limit(token, user_id, host=host)
     if not args.publish:
         print(json.dumps({"state": "DRY_RUN_OK", "account": "resumen.noticias", "edition": args.edition_key, "credential_route": route}))
         return
@@ -254,8 +274,16 @@ def main():
     else:
         raise RuntimeError("Meta no termino de procesar; revisar contenedor " + container + " ANTES de reintentar")
     created = api("POST", "/" + user_id + "/media_publish", token, {"creation_id": container}, host=host)
-    item = api("GET", "/" + created["id"], token, {"fields": "id,permalink"}, host=host)
-    print(json.dumps({"state": "PUBLISHED", "id": item.get("id"), "url": item.get("permalink"), "credential_route": route}))
+    media_id = str(created.get("id") or "")
+    if not re.fullmatch(r"[0-9]+", media_id):
+        raise RuntimeError("Meta no devolvió un ID de medio válido tras publicar")
+    try:
+        item = api("GET", "/" + media_id, token, {"fields": "id,permalink,caption,media_product_type"}, host=host)
+    except (RuntimeError, OSError, ValueError):
+        item = {}
+    if str(item.get("id")) != media_id or marker not in (item.get("caption") or "").splitlines():
+        item = {"id": media_id}
+    print(json.dumps(media_receipt(item, route, "PUBLISHED")))
 
 if __name__ == "__main__":
     main()
