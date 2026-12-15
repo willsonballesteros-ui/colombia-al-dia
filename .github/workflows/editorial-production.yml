@@ -7,6 +7,15 @@ on:
     # Recuperar una edición pendiente durante todo su ciclo, sin regenerar medios aprobados.
     - cron: '0,15,30,45 12,13,14,15,16,17,18,19,20,22,23,0,1,2,3,4 * * *'
   workflow_dispatch:
+    inputs:
+      orbiuno_archive_date:
+        description: 'Fecha de ORBIUNO para recuperar una edición anterior (AAAA-MM-DD)'
+        type: string
+      orbiuno_archive_slot:
+        description: 'Franja de ORBIUNO para la fecha anterior'
+        type: choice
+        options: ['0800', '1800']
+        default: '1800'
 permissions:
   contents: write
 jobs:
@@ -22,6 +31,8 @@ jobs:
     timeout-minutes: 120
     env:
       NEWS_BRAND: ${{ matrix.brand }}
+      ORBIUNO_ARCHIVE_DAY: ${{ inputs.orbiuno_archive_date }}
+      ORBIUNO_ARCHIVE_SLOT: ${{ inputs.orbiuno_archive_slot }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -39,6 +50,19 @@ jobs:
           set -euo pipefail
           day=$(TZ=America/Bogota date +%F)
           hour=$(TZ=America/Bogota date +%H)
+          if [[ -n "$ORBIUNO_ARCHIVE_DAY" ]]; then
+            if [[ "$NEWS_BRAND" != orbiuno ]]; then
+              echo 'run=false' >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            oldest=$(TZ=America/Bogota date -d '7 days ago' +%F)
+            [[ "$GITHUB_EVENT_NAME" == workflow_dispatch && "$ORBIUNO_ARCHIVE_DAY" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]]
+            [[ "$(date -d "$ORBIUNO_ARCHIVE_DAY" +%F)" == "$ORBIUNO_ARCHIVE_DAY" && "$ORBIUNO_ARCHIVE_DAY" < "$day" && ! "$ORBIUNO_ARCHIVE_DAY" < "$oldest" ]]
+            day="$ORBIUNO_ARCHIVE_DAY"
+            stamp="$ORBIUNO_ARCHIVE_SLOT"
+            [[ "$stamp" == 0800 || "$stamp" == 1800 ]]
+            slot="${stamp:0:2}:00"
+          else
           if [[ "$GITHUB_EVENT_NAME" == push && ( "$hour" == 06 || "$hour" == 16 ) ]]; then
             if [[ "$hour" == 06 ]]; then pending=0800; start=07:00; else pending=1800; start=17:00; fi
             file="editions/research/$NEWS_BRAND-$day-$pending-ready.json"
@@ -56,6 +80,7 @@ jobs:
           if (( 10#$hour >= 17 )); then stamp=1800; slot=18:00
           elif (( 10#$hour >= 7 && 10#$hour < 16 )); then stamp=0800; slot=08:00
           else echo 'run=false' >> "$GITHUB_OUTPUT"; exit 0; fi
+          fi
           printf 'EDITION_DAY=%s\nEDITION_SLOT=%s\nSTAMP=%s\n' "$day" "$slot" "$stamp" >> "$GITHUB_ENV"
           src="media/$day/edicion-$stamp-$NEWS_BRAND"
           ledger="editions/publication-ledger/$day-$stamp.json"
@@ -143,7 +168,10 @@ jobs:
           src="media/$day/edicion-$stamp-$b"; page="$b-$day-$stamp.html"
           mkdir -p "site/$src"
           cp -a "$src/." "site/$src/"
-          if [ "$b" = orbiuno ]; then
+          if [[ "$b" == orbiuno && -n "$ORBIUNO_ARCHIVE_DAY" ]]; then
+            cp "$src/orbiuno_edition.html" "$page"
+            cp "$page" site/
+          elif [ "$b" = orbiuno ]; then
             PYTHONPATH=. python tools/editorial/sync_orbiuno_20261126_0800.py
             python scripts/build_feed.py
             mkdir -p site/media/web-voice
