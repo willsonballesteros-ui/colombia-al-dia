@@ -456,7 +456,11 @@ article img{{width:100%;height:auto;max-height:460px;object-fit:cover;border-rad
 def main():
     from datetime import datetime
     from zoneinfo import ZoneInfo
-    assert datetime.now(ZoneInfo("America/Bogota")).date().isoformat()==DAY
+    today = datetime.now(ZoneInfo("America/Bogota")).date()
+    age = (today - date.fromisoformat(DAY)).days
+    if age != 0 and not (BRAND == "orbiuno" and 1 <= age <= 7
+                         and os.getenv("ORBIUNO_ARCHIVE_DAY") == DAY):
+        raise ValueError("La fecha de producción no está autorizada")
     data=json.loads(RESEARCH.read_text(encoding="utf-8"))
     assert data["editionDate"]==DAY and data["editionSlot"]==SLOT
     assert data["brand"]==BRAND.upper() and data["editorialApproved"] is True
