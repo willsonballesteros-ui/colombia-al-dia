@@ -1,0 +1,45 @@
+{
+  "editionDate": "2026-12-16",
+  "editionSlot": "18:00",
+  "evidence": [
+    {
+      "brand": "orbiuno",
+      "run": 49915741318,
+      "job": 153840791019,
+      "checks": [
+        {
+          "name": "Generar y comprobar medios",
+          "status": "completed",
+          "conclusion": "success",
+          "completed_at": "2026-12-16T22:03:27Z"
+        },
+        {
+          "name": "Sincronizar medios y web sin sobrescribir otra marca",
+          "status": "in_progress",
+          "conclusion": null,
+          "completed_at": null
+        }
+      ]
+    },
+    {
+      "brand": "mycar",
+      "run": 49915478956,
+      "job": 153839898408,
+      "checks": [
+        {
+          "name": "Generar y comprobar medios",
+          "status": "completed",
+          "conclusion": "success",
+          "completed_at": "2026-12-16T22:02:35Z"
+        },
+        {
+          "name": "Sincronizar medios y web sin sobrescribir otra marca",
+          "status": "in_progress",
+          "conclusion": null,
+          "completed_at": null
+        }
+      ]
+    }
+  ],
+  "publicVerification": "Pendiente de sincronización de las 17:30, preflight y cierre. Ver el punto de continuación de las 17:02 para los ocho controles."
+}
