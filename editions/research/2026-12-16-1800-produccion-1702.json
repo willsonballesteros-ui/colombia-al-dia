@@ -1,0 +1,36 @@
+{
+  "editionDate": "2026-12-16",
+  "editionSlot": "18:00",
+  "checkedAt": "2026-12-16T17:02:07-05:00",
+  "phase": "producción",
+  "ORBIUNO": {
+    "primary": 6,
+    "reserves": 5,
+    "readyCommit": "a236a910f8364ceda0bfc27fddf982823b38c1a2",
+    "run": 49915741318,
+    "observed": "Dependencias y pruebas"
+  },
+  "MYCAR": {
+    "primary": 5,
+    "reserves": 3,
+    "readyCommit": "08f74d1cbdd673eded18e90a94058d05430790a5",
+    "run": 49915478956,
+    "observed": "Generar y comprobar medios"
+  },
+  "continuation": "Supervisor editorial cada 15 minutos. Comprobar MEDIA_QA_PASS, manifiestos y hash por marca. Verificar web desde las 17:30, preflight a las 17:45 y conciliar recibos por plataforma en el cierre de las 18:00.",
+  "controls": {
+    "ORBIUNO": {
+      "web": "Pendiente de despliegue y QA público",
+      "instagram": "Pendiente de cierre autorizado y conciliación por cuenta",
+      "facebook": "Pendiente de cierre autorizado y conciliación de página",
+      "tiktok": "Pendiente de cierre y autorización del proveedor"
+    },
+    "MYCAR": {
+      "web": "Pendiente de despliegue y QA público",
+      "instagram": "Pendiente de cierre autorizado y conciliación por cuenta",
+      "facebook": "Pendiente de cierre autorizado y conciliación de página",
+      "tiktok": "Pendiente de cierre y autorización del proveedor"
+    }
+  },
+  "cost": "Sin compras en esta activación"
+}
