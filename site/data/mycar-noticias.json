@@ -5,6 +5,82 @@
   "updated_date": "2026-12-16",
   "editions": [
     {
+      "edition_id": "MYCAR-2026-12-16-1800",
+      "date": "2026-12-16",
+      "slot": "18:00",
+      "title": "Rivian abre los pedidos del R2 de un solo motor",
+      "video_url": "https://colombia-al-dia.pages.dev/media/2026-12-16/edicion-1800-mycar/MYCAR_2026-12-16_1800_5_NOTICIAS.mp4",
+      "edition_url": "https://colombia-al-dia.pages.dev/mycar-2026-12-16-1800.html",
+      "instagram_url": null,
+      "items": [
+        {
+          "title": "Rivian abre los pedidos del R2 de un solo motor",
+          "summary": "Los primeros compradores que reservaron el Rivian R2 Premium en Estados Unidos empezaron a recibir invitaciones para configurar su vehículo.",
+          "source": "InsideEVs",
+          "source_url": "https://insideevs.com/news/818952/rivian-r2-premium-trim-avaialble",
+          "image_file_title": "Electric Car charging.jpg",
+          "photo_credit": "KEACINADO",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Electric_Car_charging.jpg",
+          "photo_context": "Vehículo eléctrico en un punto de carga en 2019. Fotografía de archivo de la tecnología de recarga; el vehículo ilustrado es distinto del mencionado.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-16/edicion-1800-mycar/mycar-noticia-01.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-16/edicion-1800-mycar/foto-mycar-01.jpg"
+        },
+        {
+          "title": "El Corvette de resistencia estrena mejoras para Daytona",
+          "summary": "Chevrolet llevará la evolución de su Corvette Z06 GT3.R a las 24 Horas de Daytona en enero de 2027.",
+          "source": "CarScoops",
+          "source_url": "https://www.carscoops.com/2345498/2027-chevrolet-corvette-zo6-gt3r-evo",
+          "image_file_title": "Afición en la segunda curva en ricardo tormo.jpg",
+          "photo_credit": "Elmundodelmotor",
+          "photo_license": "CC BY 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Afici%C3%B3n_en_la_segunda_curva_en_ricardo_tormo.jpg",
+          "photo_context": "Archivo de las gradas del circuito Ricardo Tormo en 2023. La imagen ilustra el ambiente de competición y corresponde a una carrera distinta de Daytona.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-16/edicion-1800-mycar/mycar-noticia-02.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-16/edicion-1800-mycar/foto-mycar-02.jpg"
+        },
+        {
+          "title": "Micro presenta un cuadriciclo que puede convertirse en camioneta",
+          "summary": "El fabricante del Microlino propone que un mismo vehículo pequeño pueda cambiar de oficio.",
+          "source": "Electrek",
+          "source_url": "https://electrek.co/2026/12/15/this-adorable-new-16k-electric-mini-pickup-truck-is-actually-street-legal",
+          "image_file_title": "Electric Car charging.jpg",
+          "photo_credit": "KEACINADO",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Electric_Car_charging.jpg",
+          "photo_context": "Vehículo eléctrico en un punto de carga en 2019. Fotografía de archivo de la tecnología de recarga; el vehículo ilustrado es distinto del mencionado.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-16/edicion-1800-mycar/mycar-noticia-03.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-16/edicion-1800-mycar/foto-mycar-03.jpg"
+        },
+        {
+          "title": "Mercedes-AMG combina dos motores y dos marchas en el GLC eléctrico",
+          "summary": "El GLC 53 eléctrico de Mercedes-AMG reparte la tracción entre ambos ejes y añade una caja de dos velocidades al motor trasero.",
+          "source": "Electrek",
+          "source_url": "https://electrek.co/2026/12/15/mercedes-amgs-new-electric-suv-images",
+          "image_file_title": "Electric Car charging.jpg",
+          "photo_credit": "KEACINADO",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Electric_Car_charging.jpg",
+          "photo_context": "Vehículo eléctrico en un punto de carga en 2019. Fotografía de archivo de la tecnología de recarga; el vehículo ilustrado es distinto del mencionado.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-16/edicion-1800-mycar/mycar-noticia-04.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-16/edicion-1800-mycar/foto-mycar-04.jpg"
+        },
+        {
+          "title": "Una patente anticipa la silueta familiar del BMW i3",
+          "summary": "Unas imágenes de diseño publicadas por la autoridad china de propiedad intelectual muestran cómo podría lucir el BMW i3 Touring.",
+          "source": "Electrek",
+          "source_url": "https://electrek.co/2026/12/15/bmws-new-i3-touring-leaks-patent-filing",
+          "image_file_title": "Electric Car charging.jpg",
+          "photo_credit": "KEACINADO",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Electric_Car_charging.jpg",
+          "photo_context": "Vehículo eléctrico en un punto de carga en 2019. Fotografía de archivo de la tecnología de recarga; el vehículo ilustrado es distinto del mencionado.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-16/edicion-1800-mycar/mycar-noticia-05.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-16/edicion-1800-mycar/foto-mycar-05.jpg"
+        }
+      ]
+    },
+    {
       "edition_id": "MYCAR-2026-12-14-0800",
       "date": "2026-12-14",
       "slot": "08:00",
