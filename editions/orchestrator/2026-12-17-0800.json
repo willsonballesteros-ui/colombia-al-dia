@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-17",
+  "slot": "0800",
+  "observedAt": "2026-12-17T12:10:54.101798-05:00",
+  "attempts": {
+    "production": 1
+  },
+  "brands": {
+    "orbiuno": {
+      "newsCount": 6,
+      "editorial": "READY",
+      "media": "PENDING",
+      "web": "UNCONFIRMED",
+      "instagram": "NOT_SENT",
+      "facebook": "UNCONFIRMED",
+      "tiktok": "UNCONFIRMED",
+      "reviewedCandidates": 9,
+      "instagramClosed": false
+    },
+    "mycar": {
+      "newsCount": 5,
+      "editorial": "REVIEW_REQUIRED_OR_RESERVES_EXHAUSTED",
+      "media": "PENDING",
+      "web": "UNCONFIRMED",
+      "instagram": "EXTERNAL_SCHEDULE_UNVERIFIED",
+      "facebook": "UNCONFIRMED",
+      "tiktok": "UNCONFIRMED",
+      "reviewedCandidates": 0,
+      "instagramClosed": false
+    }
+  },
+  "actions": [
+    "production"
+  ],
+  "recoveryRequests": [
+    {
+      "brand": "mycar",
+      "stage": "EDITORIAL_REVIEW",
+      "state": "OPEN",
+      "candidatePath": "editions/research/2026-12-17-0800-candidates.json",
+      "outputPath": "editions/research/mycar-2026-12-17-0800-ready.json",
+      "minimumReviewed": 5,
+      "reserveTarget": 3,
+      "instruction": "Review original articles and licensed photographs; skip rejected candidates, use other sources; never auto-approve RSS."
+    }
+  ],
+  "sourceCount": 95,
+  "sourcesWithCandidates": 22,
+  "lastAttempts": {
+    "production": "2026-12-17T12:10:54.101798-05:00"
+  },
+  "retryCooldown": {},
+  "instagramClosed": false,
+  "reviewPromotion": {
+    "orbiuno": {
+      "readyPath": "editions/research/orbiuno-2026-12-17-0800-ready.json"
+    }
+  },
+  "deferred": {}
+}
