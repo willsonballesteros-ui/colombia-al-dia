@@ -1,0 +1,90 @@
+{
+  "brand": "mycar",
+  "edition": "2026-12-19",
+  "slot": "18:00",
+  "newsCount": 5,
+  "video": "MYCAR_2026-12-19_1800_5_NOTICIAS.mp4",
+  "duration": 40.649229,
+  "sha256": "1ad49c85bfcb0640cb29b700aca1513e05541dedd96be5a8c6af205b4e56d561",
+  "photoCredits": [
+    {
+      "file": "foto-01.jpg",
+      "title": "Bogotà - skyline.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bogot%C3%A0_-_skyline.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "AlMo18",
+      "context": "Panorámica de archivo de Bogotá, ciudad de destino del retorno. El reversible se realizará en la vía entre Apulo y Mosquera.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/Bogot%C3%A0_-_skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-02.jpg",
+      "title": "Electric Car charging.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Electric_Car_charging.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "KEACINADO",
+      "context": "Vehículo eléctrico en un punto de carga en 2019. Fotografía de archivo de la tecnología de recarga; el vehículo ilustrado es distinto del mencionado.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/29/Electric_Car_charging.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-03.jpg",
+      "title": "Electric Car charging.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Electric_Car_charging.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "KEACINADO",
+      "context": "Vehículo eléctrico en un punto de carga en 2019. Fotografía de archivo de la tecnología de recarga; el vehículo ilustrado es distinto del mencionado.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/29/Electric_Car_charging.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-04.jpg",
+      "title": "Electric Car charging.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Electric_Car_charging.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "KEACINADO",
+      "context": "Vehículo eléctrico en un punto de carga en 2019. Fotografía de archivo de la tecnología de recarga; el vehículo ilustrado es distinto del mencionado.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/29/Electric_Car_charging.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-05.jpg",
+      "title": "Electric Car charging.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Electric_Car_charging.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "KEACINADO",
+      "context": "Vehículo eléctrico en un punto de carga en 2019. Fotografía de archivo de la tecnología de recarga; el vehículo ilustrado es distinto del mencionado.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/29/Electric_Car_charging.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    }
+  ],
+  "voice": "es-CO-SalomeNeural",
+  "voiceSpeed": 1.25,
+  "sourceUrls": [
+    "https://bogota.gov.co/cundinamarca/2026-12/medidas-de-movilidad-que-tendra-cundinamarca-en-navidad-y-fin-de-ano",
+    "https://electrek.co/2026/12/18/connecticut-just-turned-its-lampposts-into-ev-chargers/",
+    "https://electrek.co/2026/12/18/rivian-r2-canada-mid-2027-price-tariff/",
+    "https://electrek.co/2026/12/18/evs-could-cost-2900-less-than-gas-cars-without-tax-credits",
+    "https://insideevs.com/news/819410/colorad-introduces-new-ev-incentive"
+  ],
+  "imagesCount": 5,
+  "logosCount": 5,
+  "sourceLabelsCount": 5,
+  "audioSegments": 6,
+  "openingSpeech": false,
+  "openingCover": true,
+  "openingCoverDuration": 1.5,
+  "fullNewsAudioFiles": 5,
+  "published": false,
+  "qa": "media_licenses_and_render_verified"
+}
