@@ -1,0 +1,46 @@
+{
+  "editionDate": "2026-12-19",
+  "editionSlot": "18:00",
+  "evidence": [
+    {
+      "brand": "ORBIUNO",
+      "run": 50545438600,
+      "job": 155962454498,
+      "steps": [
+        {
+          "name": "Generar y comprobar medios",
+          "status": "completed",
+          "conclusion": "success",
+          "completed_at": "2026-12-19T22:05:40Z"
+        },
+        {
+          "name": "Sincronizar medios y web sin sobrescribir otra marca",
+          "status": "in_progress",
+          "conclusion": null,
+          "completed_at": null
+        }
+      ]
+    },
+    {
+      "brand": "MYCAR",
+      "run": 50545547246,
+      "job": 155962792441,
+      "steps": [
+        {
+          "name": "Generar y comprobar medios",
+          "status": "completed",
+          "conclusion": "success",
+          "completed_at": "2026-12-19T22:06:56Z"
+        },
+        {
+          "name": "Sincronizar medios y web sin sobrescribir otra marca",
+          "status": "in_progress",
+          "conclusion": null,
+          "completed_at": null
+        }
+      ]
+    }
+  ],
+  "editorialEvidence": "718741128557b98b6f2367ea11f9d9ae913c307f",
+  "webAndSocial": "Pendientes de las ventanas de verificación y publicación. Reanudar en los jobs identificados. ORBIUNO solo Meta nativo."
+}
