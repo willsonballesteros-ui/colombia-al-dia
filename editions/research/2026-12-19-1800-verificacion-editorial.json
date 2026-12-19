@@ -1,0 +1,164 @@
+{
+  "editionDate": "2026-12-19",
+  "editionSlot": "18:00",
+  "sources": {
+    "attempted": 95,
+    "withCurrentCandidates": 23,
+    "withReportedErrors": 27,
+    "byBrand": [
+      30,
+      30
+    ],
+    "discovery": "https://github.com/willsonballesteros-ui/colombia-al-dia/actions/runs/50545017034"
+  },
+  "ORBIUNO": {
+    "reviewed": 10,
+    "primary": 6,
+    "reserves": 4,
+    "ready": "8ad3722fef62b2c66930a7bfd408142543bb51ec",
+    "historyUrls": 1820,
+    "assetHashAndDecodeChecks": 20,
+    "producer": "https://github.com/willsonballesteros-ui/colombia-al-dia/actions/runs/50545438600/job/155962454498",
+    "instagramRoute": "Exclusivamente credenciales nativas de Meta."
+  },
+  "MYCAR": {
+    "reviewed": 8,
+    "primary": 5,
+    "reserves": 3,
+    "ready": "42ec1fd51144217e7241b2028bbb4925929ee774",
+    "historyUrls": 232,
+    "assetHashAndDecodeChecks": 16,
+    "producer": "https://github.com/willsonballesteros-ui/colombia-al-dia/actions/runs/50545547246/job/155962792441",
+    "instagramRoute": "Publicador Meta oficial MyCar"
+  },
+  "rejections": [
+    {
+      "url": "https://www.noticiascaracol.com/golcaracol/ciclismo/tadej-pogacar-batio-su-record-personal-en-exigente-puerto-de-montana-en-espana-rg10",
+      "stage": "original",
+      "cause": "La consulta directa del original no devolvió el artículo; sustituido."
+    },
+    {
+      "url": "https://www.eltiempo.com/bogota/policia-descubre-60-kilos-de-polvora-ocultos-en-una-pinateria-de-san-victorino-en-pleno-centro-de-bogota-3610608",
+      "stage": "original",
+      "cause": "La consulta directa del original no devolvió el artículo; sustituido."
+    },
+    {
+      "url": "https://www.noticiascaracol.com/golcaracol/ciclismo/mathieu-van-der-poel-sigue-agigantando-su-leyenda-impuso-impresionante-registro-cb20",
+      "stage": "original",
+      "cause": "La consulta directa del original no devolvió el artículo; sustituido."
+    },
+    {
+      "url": "https://variety.com/2026/film/box-office/box-office-avengers-doomsday-breaks-opening-day-record-1236979886",
+      "stage": "original",
+      "cause": "La consulta directa del original no devolvió el artículo; sustituido."
+    },
+    {
+      "url": "https://electrek.co/2026/12/19/cincinnati-ohio-deploys-its-first-ever-battery-electric-transit-bus",
+      "stage": "original",
+      "cause": "La consulta directa del original no devolvió el artículo; sustituido."
+    },
+    {
+      "url": "https://insideevs.com/news/819453/why-rivian-r2-d2-robotaxi-keeps-steering-wheel",
+      "stage": "original",
+      "cause": "La consulta directa del original no devolvió el artículo; sustituido."
+    },
+    {
+      "url": "https://insideevs.com/news/819201/telo-trucks-m1-wiring-semi-zonal-architecture",
+      "stage": "original",
+      "cause": "La consulta directa del original no devolvió el artículo; sustituido."
+    },
+    {
+      "url": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/caravanas-navidenas-acueducto-de-bogota-partir-del-15-de-diciembre",
+      "stage": "canonical history",
+      "cause": "URL canónica ya presente en noticias.json. Se sustituyó por el concurso Bogotá Connects."
+    }
+  ],
+  "tests": {
+    "supervisor": 18,
+    "mediaRecovery": 5,
+    "dynamicRecovery": 7,
+    "localEnvironment": "La primera ejecución de la suite dinámica no importó requests. Se repitió con /usr/bin/python3 y finalizaron sus siete pruebas."
+  },
+  "ledgerAudit": [
+    {
+      "id": "17-0800",
+      "supervisor": {
+        "orbiuno": {
+          "web": "UNCONFIRMED"
+        },
+        "mycar": {
+          "web": "UNCONFIRMED"
+        }
+      },
+      "central": "GitHub API error 404",
+      "mycar": "GitHub API error 404"
+    },
+    {
+      "id": "17-1800",
+      "supervisor": {
+        "orbiuno": {
+          "web": "UNCONFIRMED"
+        },
+        "mycar": {
+          "web": "UNCONFIRMED"
+        }
+      },
+      "central": "GitHub API error 404",
+      "mycar": "GitHub API error 404"
+    },
+    {
+      "id": "18-0800",
+      "supervisor": {
+        "orbiuno": {
+          "web": "UNCONFIRMED"
+        },
+        "mycar": {
+          "web": "UNCONFIRMED"
+        }
+      },
+      "central": "GitHub API error 404",
+      "mycar": "GitHub API error 404"
+    },
+    {
+      "id": "18-1800",
+      "supervisor": {
+        "orbiuno": {
+          "web": "UNCONFIRMED"
+        },
+        "mycar": {
+          "web": "UNCONFIRMED"
+        }
+      },
+      "central": "GitHub API error 404",
+      "mycar": "GitHub API error 404"
+    },
+    {
+      "id": "19-0800",
+      "supervisor": {
+        "orbiuno": {
+          "web": "UNCONFIRMED"
+        },
+        "mycar": {
+          "web": "UNCONFIRMED"
+        }
+      },
+      "central": "GitHub API error 404",
+      "mycar": "GitHub API error 404"
+    },
+    {
+      "id": "19-1800",
+      "supervisor": "GitHub API error 404",
+      "central": "GitHub API error 404",
+      "mycar": "GitHub API error 404"
+    }
+  ],
+  "auditLimit": "Revisión de estados y ledgers. Las ausencias de recibo no demuestran que una cuenta no haya publicado.",
+  "cost": "Sin compras",
+  "continuation": {
+    "web": "Productores existentes sincronizan desde las 17:30. Verificar los 20 recursos ORBIUNO y feed/portal MyCar. Prueba pública pendiente.",
+    "instagram": "Cierre 18:00 o posterior con conciliación por identidad, reserva y hash. Solo Meta nativo para ORBIUNO.",
+    "facebook": "Cierre oficial por página y recibo independiente después de QA web.",
+    "tiktok": "Cierre solo con cuenta autorizada y aprobación del proveedor. Comprobar recibo.",
+    "supervisor": "Flujo existente editorial-orchestrator.yml, minutos 03/18/33/48 de las ventanas operativas."
+  }
+}
