@@ -1,0 +1,88 @@
+{
+  "editionDate": "2026-12-20",
+  "editionSlot": "08:00",
+  "sourcesAttempted": 95,
+  "sourcesWithCandidates": 21,
+  "discoveryRun": 50616791379,
+  "ORBIUNO": {
+    "news": 6,
+    "reserves": 3,
+    "candidates": 30,
+    "ready": "7142f9fb4e5c90e2c2e18f8793cb44d84a14de72",
+    "assetChecks": 18,
+    "rejections": [
+      {
+        "url": "https://www.eltiempo.com/lecturas-dominicales/cual-fue-el-mejor-libro-que-leyeron-en-2026-los-escritores-siri-hustvedt-piedad-bonnett-richard-ford-y-leila-guerriero-3610436",
+        "reason": "Original inaccesible en revisión directa. Sustituido."
+      },
+      {
+        "url": "https://www.eltiempo.com/cultura/gastronomia/lo-mejor-de-la-buena-mesa-de-bogota-en-3610452",
+        "reason": "Original inaccesible en revisión directa. Sustituido."
+      },
+      {
+        "url": "https://www.eltiempo.com/deportes/otros-deportes/el-gimnasta-colombiano-angel-barajas-gano-22-medallas-en-una-temporada-inolvidable-3610650",
+        "reason": "Original inaccesible en revisión directa. Sustituido."
+      }
+    ],
+    "route": "Meta nativo exclusivamente"
+  },
+  "MYCAR": {
+    "news": 5,
+    "reserves": 5,
+    "candidates": 30,
+    "ready": "fdd434db45213673fa246bc5c96c9eeab5fb7fcc",
+    "assetChecks": 20,
+    "route": "Meta oficial"
+  },
+  "production": [
+    [
+      50616928944,
+      [
+        [
+          "producir (orbiuno)",
+          "in_progress",
+          "Elegir franja actual sin duplicar"
+        ],
+        [
+          "producir (mycar)",
+          "completed",
+          null
+        ]
+      ]
+    ],
+    [
+      50616964169,
+      [
+        [
+          "producir (orbiuno)",
+          "pending",
+          null
+        ],
+        [
+          "producir (mycar)",
+          "in_progress",
+          "Run actions/checkout@v4"
+        ]
+      ]
+    ]
+  ],
+  "controls": {
+    "web": "Ambas marcas pendientes del render de las 07:00, sincronización de las 07:30 y preflight de las 07:45.",
+    "instagram": "Por marca, cierre desde 08:00, cotejar SHA y reserva con recibo real.",
+    "facebook": "Por página, conciliar estado y verificar ID tras QA y hora de cierre.",
+    "tiktok": "Por cuenta, verificar autorización y recibo desde las 08:00."
+  },
+  "previousMyCarReceipt": {
+    "edition": "MYCAR-2026-12-19-1800",
+    "container": "17957505186123671",
+    "state": "published",
+    "sha256": "1ad49c85bfcb0640cb29b700aca1513e05541dedd96be5a8c6af205b4e56d561",
+    "id": "18138006331684508",
+    "url": "https://www.instagram.com/reel/DhJgqmmx-s6/",
+    "permalink": "https://www.instagram.com/reel/DhJgqmmx-s6/",
+    "confirmed_at": "2026-12-19T23:29:57.744254+00:00",
+    "confirmed_by": "Official Meta Graph API"
+  },
+  "previousOrbiuno": "El job 155962454498 falló durante la sincronización al faltar spoken. El script vigente en main ya aplica la misma cadena alternativa que el productor. Sin recibo en el ledger central consultado.",
+  "cost": "Sin compras"
+}
