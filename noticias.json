@@ -1,6 +1,6 @@
 {
   "brand": "ORBIUNO | Colombia al Día",
-  "editionDate": "2026-12-16",
+  "editionDate": "2026-12-19",
   "editedAtBogota": "2026-11-15T10:11:03-05:00",
   "siteVersion": "3.0",
   "disclaimer": "El portal presenta resúmenes originales con enlaces a fuentes públicas. Los hechos se atribuyen a sus emisores; denuncias y hallazgos preliminares no equivalen a condenas.",
@@ -41109,6 +41109,252 @@
       "instagramReelOrder": 6,
       "audioIsFullPublisherArticle": false,
       "audioFullTextEs": "En Give Me Some Sugah, Taraji P. Henson interpreta a Lenore Lindsey, una contadora que decide convertir su afición por la repostería en un negocio propio. La película de Netflix parte de la historia de una panadería del sur de Chicago. Antes de abrir el local, Lindsey preparaba recetas de su madre para reuniones de trabajo y encuentros en la iglesia de su esposo. La ficción la sigue cuando, a los cincuenta años y después de que se le escapara un ascenso, tiene que pasar de cocinar para conocidos a pagar las cuentas de un establecimiento. En su reseña, Andrew Lawrence destaca el trabajo de Henson y el encuentro de su personaje con un cliente que acaba ayudándola en la cocina."
+    },
+    {
+      "id": "orbiuno-20261219-1800-1",
+      "date": "2026-12-19",
+      "editionSlot": "18:00",
+      "priority": 1,
+      "title": "Cuatro mercados campesinos abren este domingo en Bogotá",
+      "category": "Colombia",
+      "level": "Noticia verificada · enfoque constructivo",
+      "sources": [
+        {
+          "name": "Portal Bogotá",
+          "url": "https://bogota.gov.co/mi-ciudad/desarrollo-economico/2026-12/planes-en-bogota-ferias-y-mercados-campesinos-en-bogota"
+        }
+      ],
+      "summary": "Este domingo 20 de diciembre habrá mercados campesinos en Ciudadela Colsubsidio, el parque Salitre III Sector, el parque de la urbanización Pasadena y la plazoleta El Lugar de Su Presencia.",
+      "executiveSummary": "Este domingo 20 de diciembre habrá mercados campesinos en Ciudadela Colsubsidio, el parque Salitre III Sector, el parque de la urbanización Pasadena y la plazoleta El Lugar de Su Presencia.",
+      "reelLine": "Este domingo 20 de diciembre habrá mercados campesinos en Ciudadela Colsubsidio, el parque Salitre III Sector, el parque de la urbanización Pasadena y la plazoleta El Lugar de Su Presencia.",
+      "verification": "editorial_verified",
+      "sourceLanguage": "es",
+      "originalArticleTextEs": "Este domingo 20 de diciembre habrá mercados campesinos en Ciudadela Colsubsidio, el parque Salitre III Sector, el parque de la urbanización Pasadena y la plazoleta El Lugar de Su Presencia. La programación del Distrito permite comprar frutas, hortalizas y alimentos transformados directamente a los productores. Quien busque comida preparada también tendrá opciones en dos parques de la ciudad. En Timiza, en la localidad de Kennedy, cuarenta emprendimientos de cocina callejera participan en el encuentro Populares con Caché. En el parque Simón Bolívar, la feria Navidad en cada bocado reúne treinta negocios gastronómicos, incluidos emprendimientos de población migrante venezolana. Son tres maneras de apoyar a productores y cocineros locales durante el mismo fin de semana.",
+      "originalArticleByline": "Redacción ORBIUNO",
+      "originalArticleSourceUrls": [
+        "https://bogota.gov.co/mi-ciudad/desarrollo-economico/2026-12/planes-en-bogota-ferias-y-mercados-campesinos-en-bogota"
+      ],
+      "originalArticleReviewed": true,
+      "originalArticleReviewStatus": "aprobada",
+      "originalArticleIsPublisherVerbatim": false,
+      "originalArticleIsOwnWork": true,
+      "imageType": "licensed_archival_photo",
+      "imageRightsVerified": true,
+      "imageUrl": "./media/2026-12-19/edicion-1800-orbiuno/foto-orbiuno-01.jpg",
+      "imageCredit": "AlMo18",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Bogot%C3%A0_-_skyline.jpg",
+      "imageCaption": "Bogotá en febrero de 2023. Panorámica de archivo de la ciudad a la que se refiere la noticia.",
+      "imageAlt": "Bogotá en febrero de 2023. Panorámica de archivo de la ciudad a la que se refiere la noticia.",
+      "photoMatchReviewed": true,
+      "instagramReelOrder": 1,
+      "audioIsFullPublisherArticle": false,
+      "audioFullTextEs": "Este domingo 20 de diciembre habrá mercados campesinos en Ciudadela Colsubsidio, el parque Salitre III Sector, el parque de la urbanización Pasadena y la plazoleta El Lugar de Su Presencia. La programación del Distrito permite comprar frutas, hortalizas y alimentos transformados directamente a los productores. Quien busque comida preparada también tendrá opciones en dos parques de la ciudad. En Timiza, en la localidad de Kennedy, cuarenta emprendimientos de cocina callejera participan en el encuentro Populares con Caché. En el parque Simón Bolívar, la feria Navidad en cada bocado reúne treinta negocios gastronómicos, incluidos emprendimientos de población migrante venezolana. Son tres maneras de apoyar a productores y cocineros locales durante el mismo fin de semana."
+    },
+    {
+      "id": "orbiuno-20261219-1800-2",
+      "date": "2026-12-19",
+      "editionSlot": "18:00",
+      "priority": 2,
+      "title": "Dos goles de Gakpo llevan al Liverpool al tercer puesto",
+      "category": "Deporte",
+      "level": "Noticia verificada · enfoque constructivo",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/dec/19/liverpool-tottenham-premier-league-match-report"
+        }
+      ],
+      "summary": "Liverpool venció dos a uno al Tottenham este sábado en Anfield con dos goles de Cody Gakpo.",
+      "executiveSummary": "Liverpool venció dos a uno al Tottenham este sábado en Anfield con dos goles de Cody Gakpo.",
+      "reelLine": "Liverpool venció dos a uno al Tottenham este sábado en Anfield con dos goles de Cody Gakpo.",
+      "verification": "editorial_verified",
+      "sourceLanguage": "es",
+      "originalArticleTextEs": "Liverpool venció dos a uno al Tottenham este sábado en Anfield con dos goles de Cody Gakpo. El delantero neerlandés resolvió un partido que había vuelto a abrirse en la segunda mitad, cuando James Maddison consiguió el empate visitante. En el minuto ochenta y tres, Gakpo volvió a marcar, esta vez de cabeza, y dejó los tres puntos en casa. El resultado sitúa al equipo de Andoni Iraola en la tercera posición de la liga inglesa, según la crónica de The Guardian. Para el Tottenham fue una oportunidad perdida después de su reacción tras el descanso. Dominic Solanke contó con ocasiones al comienzo y al final del encuentro. Gakpo ya había marcado frente al mismo rival en la Copa de la Liga en septiembre.",
+      "originalArticleByline": "Redacción ORBIUNO",
+      "originalArticleSourceUrls": [
+        "https://www.theguardian.com/football/2026/dec/19/liverpool-tottenham-premier-league-match-report"
+      ],
+      "originalArticleReviewed": true,
+      "originalArticleReviewStatus": "aprobada",
+      "originalArticleIsPublisherVerbatim": false,
+      "originalArticleIsOwnWork": true,
+      "imageType": "licensed_archival_photo",
+      "imageRightsVerified": true,
+      "imageUrl": "./media/2026-12-19/edicion-1800-orbiuno/foto-orbiuno-02.jpg",
+      "imageCredit": "HonorTheKing",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Stretford_End,_Old_Trafford.jpg",
+      "imageCaption": "Archivo del fútbol inglés. La fotografía muestra Old Trafford en Manchester. El partido se jugó en Anfield, Liverpool.",
+      "imageAlt": "Archivo del fútbol inglés. La fotografía muestra Old Trafford en Manchester. El partido se jugó en Anfield, Liverpool.",
+      "photoMatchReviewed": true,
+      "instagramReelOrder": 2,
+      "audioIsFullPublisherArticle": false,
+      "audioFullTextEs": "Liverpool venció dos a uno al Tottenham este sábado en Anfield con dos goles de Cody Gakpo. El delantero neerlandés resolvió un partido que había vuelto a abrirse en la segunda mitad, cuando James Maddison consiguió el empate visitante. En el minuto ochenta y tres, Gakpo volvió a marcar, esta vez de cabeza, y dejó los tres puntos en casa. El resultado sitúa al equipo de Andoni Iraola en la tercera posición de la liga inglesa, según la crónica de The Guardian. Para el Tottenham fue una oportunidad perdida después de su reacción tras el descanso. Dominic Solanke contó con ocasiones al comienzo y al final del encuentro. Gakpo ya había marcado frente al mismo rival en la Copa de la Liga en septiembre."
+    },
+    {
+      "id": "orbiuno-20261219-1800-3",
+      "date": "2026-12-19",
+      "editionSlot": "18:00",
+      "priority": 3,
+      "title": "Ecopetrol presenta su estrategia hasta 2030",
+      "category": "Economía",
+      "level": "Noticia verificada · enfoque constructivo",
+      "sources": [
+        {
+          "name": "Ecopetrol",
+          "url": "https://www.ecopetrol.com.co/wps/portal/Home/es/noticias/detalle/el-grupo-ecopetrol-presenta-su-nueva-estrategia-el-renacer-la-nueva-era-de-ecopetrol-2027-2030-con-vision-al-2040"
+        }
+      ],
+      "summary": "Ecopetrol anunció metas de producción e inversión para el próximo cuatrienio, con énfasis en petróleo y gas.",
+      "executiveSummary": "Ecopetrol anunció metas de producción e inversión para el próximo cuatrienio, con énfasis en petróleo y gas.",
+      "reelLine": "Ecopetrol anunció metas de producción e inversión para el próximo cuatrienio, con énfasis en petróleo y gas.",
+      "verification": "editorial_verified",
+      "sourceLanguage": "es",
+      "originalArticleTextEs": "Ecopetrol presentó El Renacer, su estrategia para el periodo 2027–2030. El grupo plantea alcanzar en 2030 una producción de entre novecientos mil y un millón de barriles equivalentes de petróleo diarios. Es una meta de la compañía, no un volumen de extracción que se haya alcanzado con el anuncio.\n\nEl plan busca reponer reservas, mejorar el aprovechamiento de los campos que ya están en operación y desarrollar oportunidades de petróleo y gas dentro y fuera de Colombia. La empresa proyecta destinar a esas actividades entre 5.800 y 10.000 millones de dólares al año durante el periodo.\n\nLa hoja de ruta sitúa esa etapa dentro de un horizonte que se extiende hasta 2040. Los negocios que se materialicen serán los que pasen las decisiones de inversión y, cuando corresponda, los trámites de cada proyecto. Conviene distinguir la estrategia anunciada de la ejecución efectiva de sus metas.",
+      "originalArticleByline": "Redacción ORBIUNO",
+      "originalArticleSourceUrls": [
+        "https://www.ecopetrol.com.co/wps/portal/Home/es/noticias/detalle/el-grupo-ecopetrol-presenta-su-nueva-estrategia-el-renacer-la-nueva-era-de-ecopetrol-2027-2030-con-vision-al-2040"
+      ],
+      "originalArticleReviewed": true,
+      "originalArticleReviewStatus": "aprobada",
+      "originalArticleIsPublisherVerbatim": false,
+      "originalArticleIsOwnWork": true,
+      "imageType": "licensed_archival_photo",
+      "imageRightsVerified": true,
+      "imageUrl": "./media/2026-12-19/edicion-1800-orbiuno/foto-orbiuno-03.jpg",
+      "imageCredit": "Felipe Restrepo Acosta",
+      "imageLicense": "CC BY-SA 3.0",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Bogot%C3%A1_edificio_de_Ecopetrol.JPG",
+      "imageCaption": "Archivo de la sede de Ecopetrol en Bogotá.",
+      "imageAlt": "Archivo de la sede de Ecopetrol en Bogotá.",
+      "photoMatchReviewed": true,
+      "instagramReelOrder": 3,
+      "audioIsFullPublisherArticle": false,
+      "audioFullTextEs": "Ecopetrol presentó El Renacer, su estrategia para el periodo 2027–2030. El grupo plantea alcanzar en 2030 una producción de entre novecientos mil y un millón de barriles equivalentes de petróleo diarios. Es una meta de la compañía, no un volumen de extracción que se haya alcanzado con el anuncio.\n\nEl plan busca reponer reservas, mejorar el aprovechamiento de los campos que ya están en operación y desarrollar oportunidades de petróleo y gas dentro y fuera de Colombia. La empresa proyecta destinar a esas actividades entre 5.800 y 10.000 millones de dólares al año durante el periodo.\n\nLa hoja de ruta sitúa esa etapa dentro de un horizonte que se extiende hasta 2040. Los negocios que se materialicen serán los que pasen las decisiones de inversión y, cuando corresponda, los trámites de cada proyecto. Conviene distinguir la estrategia anunciada de la ejecución efectiva de sus metas."
+    },
+    {
+      "id": "orbiuno-20261219-1800-4",
+      "date": "2026-12-19",
+      "editionSlot": "18:00",
+      "priority": 4,
+      "title": "Makoto Shinkai anuncia película para 2027",
+      "category": "Cultura",
+      "level": "Noticia verificada · enfoque constructivo",
+      "sources": [
+        {
+          "name": "CoMix Wave Films",
+          "url": "https://www.cwfilms.jp/en/news/article/makoto_shinkais_new_film_window_between_us_is_coming_to_theaters_in_2027.html"
+        }
+      ],
+      "summary": "El director de Suzume anunció Window Between Us, una nueva película animada prevista para estrenarse en Japón en 2027.",
+      "executiveSummary": "El director de Suzume anunció Window Between Us, una nueva película animada prevista para estrenarse en Japón en 2027.",
+      "reelLine": "El director de Suzume anunció Window Between Us, una nueva película animada prevista para estrenarse en Japón en 2027.",
+      "verification": "editorial_verified",
+      "sourceLanguage": "es",
+      "originalArticleTextEs": "El director japonés Makoto Shinkai anunció que su próxima película animada se titula Window Between Us. La productora CoMix Wave Films informó que llegará a los cines de Japón en 2027. Ese anuncio no fija por sí solo la fecha de estreno en Colombia ni confirma una ventana de distribución para América Latina.\n\nLa historia tiene como protagonista a Inaho, cuya voz hará Kurumi Inagaki. La sinopsis inicial describe a una joven que perdió a su madre durante la niñez y vive con su padre lejos de su hogar. La presentación dio a conocer la premisa y detalles iniciales del reparto, sin contar el desarrollo completo del relato.\n\nSerá un nuevo largometraje del realizador de Your Name y Suzume. Para el público fuera de Japón, queda por conocer cuándo llegará a otras salas y qué distribuidoras se encargarán de cada territorio. Por ahora, el año anunciado para Japón es el dato confirmado.",
+      "originalArticleByline": "Redacción ORBIUNO",
+      "originalArticleSourceUrls": [
+        "https://www.cwfilms.jp/en/news/article/makoto_shinkais_new_film_window_between_us_is_coming_to_theaters_in_2027.html"
+      ],
+      "originalArticleReviewed": true,
+      "originalArticleReviewStatus": "aprobada",
+      "originalArticleIsPublisherVerbatim": false,
+      "originalArticleIsOwnWork": true,
+      "imageType": "licensed_archival_photo",
+      "imageRightsVerified": true,
+      "imageUrl": "./media/2026-12-19/edicion-1800-orbiuno/foto-orbiuno-04.jpg",
+      "imageCredit": "Martin Kraft",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:MKr26312_Makoto_Shinkai_%28Suzume%2C_Berlinale_2023%29.jpg",
+      "imageCaption": "Archivo del director en la Berlinale de 2023, no de la nueva película.",
+      "imageAlt": "Archivo del director en la Berlinale de 2023, no de la nueva película.",
+      "photoMatchReviewed": true,
+      "instagramReelOrder": 4,
+      "audioIsFullPublisherArticle": false,
+      "audioFullTextEs": "El director japonés Makoto Shinkai anunció que su próxima película animada se titula Window Between Us. La productora CoMix Wave Films informó que llegará a los cines de Japón en 2027. Ese anuncio no fija por sí solo la fecha de estreno en Colombia ni confirma una ventana de distribución para América Latina.\n\nLa historia tiene como protagonista a Inaho, cuya voz hará Kurumi Inagaki. La sinopsis inicial describe a una joven que perdió a su madre durante la niñez y vive con su padre lejos de su hogar. La presentación dio a conocer la premisa y detalles iniciales del reparto, sin contar el desarrollo completo del relato.\n\nSerá un nuevo largometraje del realizador de Your Name y Suzume. Para el público fuera de Japón, queda por conocer cuándo llegará a otras salas y qué distribuidoras se encargarán de cada territorio. Por ahora, el año anunciado para Japón es el dato confirmado."
+    },
+    {
+      "id": "orbiuno-20261219-1800-5",
+      "date": "2026-12-19",
+      "editionSlot": "18:00",
+      "priority": 5,
+      "title": "Bogotá abre concurso para el espacio público de tres estaciones del Metro",
+      "category": "Colombia",
+      "level": "Noticia verificada · enfoque constructivo",
+      "sources": [
+        {
+          "name": "Portal Bogotá",
+          "url": "https://bogota.gov.co/mi-ciudad/habitat/2026-12/bogota-busca-propuestas-para-renovar-parques-y-calles-cerca-del-metro"
+        }
+      ],
+      "summary": "Bogotá abrió un concurso de ideas para las calles, plazas y parques que rodearán tres estaciones de la primera línea del Metro.",
+      "executiveSummary": "Bogotá abrió un concurso de ideas para las calles, plazas y parques que rodearán tres estaciones de la primera línea del Metro.",
+      "reelLine": "Bogotá abrió un concurso de ideas para las calles, plazas y parques que rodearán tres estaciones de la primera línea del Metro.",
+      "verification": "editorial_verified",
+      "sourceLanguage": "es",
+      "originalArticleTextEs": "Bogotá abrió un concurso de ideas para las calles, plazas y parques que rodearán tres estaciones de la primera línea del Metro. Las propuestas se recibirán hasta el 5 de abril de 2027. La convocatoria abarca 2,7 kilómetros de la avenida Caracas y se concentra en las estaciones de las calles 45, 63 y 72. Quienes participen tendrán que pensar en los recorridos que hace una persona antes de subir al tren o después de bajar de él, incluidas las conexiones con buses y ciclorrutas. El Distrito estima para las tres estaciones cerca de 190.700 entradas y salidas diarias. La Secretaría del Hábitat coordina la iniciativa Bogotá Connects con RenoBo, la Empresa Metro y la red de ciudades C40. El concurso se encuentra en la etapa de recepción de ideas.",
+      "originalArticleByline": "Redacción ORBIUNO",
+      "originalArticleSourceUrls": [
+        "https://bogota.gov.co/mi-ciudad/habitat/2026-12/bogota-busca-propuestas-para-renovar-parques-y-calles-cerca-del-metro"
+      ],
+      "originalArticleReviewed": true,
+      "originalArticleReviewStatus": "aprobada",
+      "originalArticleIsPublisherVerbatim": false,
+      "originalArticleIsOwnWork": true,
+      "imageType": "licensed_archival_photo",
+      "imageRightsVerified": true,
+      "imageUrl": "./media/2026-12-19/edicion-1800-orbiuno/foto-orbiuno-05.jpg",
+      "imageCredit": "AlMo18",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Bogot%C3%A0_-_skyline.jpg",
+      "imageCaption": "Bogotá en febrero de 2023. Panorámica de archivo de la ciudad a la que se refiere la noticia.",
+      "imageAlt": "Bogotá en febrero de 2023. Panorámica de archivo de la ciudad a la que se refiere la noticia.",
+      "photoMatchReviewed": true,
+      "instagramReelOrder": 5,
+      "audioIsFullPublisherArticle": false,
+      "audioFullTextEs": "Bogotá abrió un concurso de ideas para las calles, plazas y parques que rodearán tres estaciones de la primera línea del Metro. Las propuestas se recibirán hasta el 5 de abril de 2027. La convocatoria abarca 2,7 kilómetros de la avenida Caracas y se concentra en las estaciones de las calles 45, 63 y 72. Quienes participen tendrán que pensar en los recorridos que hace una persona antes de subir al tren o después de bajar de él, incluidas las conexiones con buses y ciclorrutas. El Distrito estima para las tres estaciones cerca de 190.700 entradas y salidas diarias. La Secretaría del Hábitat coordina la iniciativa Bogotá Connects con RenoBo, la Empresa Metro y la red de ciudades C40. El concurso se encuentra en la etapa de recepción de ideas."
+    },
+    {
+      "id": "orbiuno-20261219-1800-6",
+      "date": "2026-12-19",
+      "editionSlot": "18:00",
+      "priority": 6,
+      "title": "Las Gemínidas en una imagen de la NASA",
+      "category": "Ciencia",
+      "level": "Noticia verificada · enfoque constructivo",
+      "sources": [
+        {
+          "name": "NASA",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees"
+        }
+      ],
+      "summary": "La NASA destacó una imagen de las Gemínidas, una lluvia de meteoros que se observa cada diciembre.",
+      "executiveSummary": "La NASA destacó una imagen de las Gemínidas, una lluvia de meteoros que se observa cada diciembre.",
+      "reelLine": "La NASA destacó una imagen de las Gemínidas, una lluvia de meteoros que se observa cada diciembre.",
+      "verification": "editorial_verified",
+      "sourceLanguage": "es",
+      "originalArticleTextEs": "El programa Astronomy Picture of the Day destacó este jueves una fotografía de las Gemínidas entre nogales en invierno. La imagen forma parte del archivo diario de astronomía difundido por la NASA. Está acreditada al fotógrafo Eder Galway. La imagen que acompaña esta edición es otra: un registro de archivo de un meteoro de las Gemínidas.\n\nLa lluvia se produce cuando la Tierra cruza el material que va dejando el asteroide 3200 Faetón. Las partículas entran en la atmósfera y forman los destellos que se observan a simple vista. El nombre de la lluvia se debe a que, vistas desde la superficie, sus trayectorias parecen provenir de Géminis.\n\nEl máximo de actividad suele llegar a mediados de diciembre. Una imagen destacada después del pico no significa que esa noche haya otro máximo ni que todos los lugares tengan la misma visibilidad. La observación depende de las nubes, la iluminación artificial y la hora local.",
+      "originalArticleByline": "Redacción ORBIUNO",
+      "originalArticleSourceUrls": [
+        "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees"
+      ],
+      "originalArticleReviewed": true,
+      "originalArticleReviewStatus": "aprobada",
+      "originalArticleIsPublisherVerbatim": false,
+      "originalArticleIsOwnWork": true,
+      "imageType": "licensed_archival_photo",
+      "imageRightsVerified": true,
+      "imageUrl": "./media/2026-12-19/edicion-1800-orbiuno/foto-orbiuno-06.jpg",
+      "imageCredit": "NASA",
+      "imageLicense": "Dominio público (NASA)",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Meteor_falling_courtesy_NASA.gif",
+      "imageCaption": "Registro de archivo de un meteoro de las Gemínidas. No es la foto de Galway.",
+      "imageAlt": "Registro de archivo de un meteoro de las Gemínidas. No es la foto de Galway.",
+      "photoMatchReviewed": true,
+      "instagramReelOrder": 6,
+      "audioIsFullPublisherArticle": false,
+      "audioFullTextEs": "El programa Astronomy Picture of the Day destacó este jueves una fotografía de las Gemínidas entre nogales en invierno. La imagen forma parte del archivo diario de astronomía difundido por la NASA. Está acreditada al fotógrafo Eder Galway. La imagen que acompaña esta edición es otra: un registro de archivo de un meteoro de las Gemínidas.\n\nLa lluvia se produce cuando la Tierra cruza el material que va dejando el asteroide 3200 Faetón. Las partículas entran en la atmósfera y forman los destellos que se observan a simple vista. El nombre de la lluvia se debe a que, vistas desde la superficie, sus trayectorias parecen provenir de Géminis.\n\nEl máximo de actividad suele llegar a mediados de diciembre. Una imagen destacada después del pico no significa que esa noche haya otro máximo ni que todos los lugares tengan la misma visibilidad. La observación depende de las nubes, la iluminación artificial y la hora local."
     }
   ],
   "autoSyncCheckedAtBogota": "2026-11-23T10:34-05:00",

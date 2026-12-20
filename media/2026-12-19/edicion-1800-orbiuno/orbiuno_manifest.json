@@ -1,0 +1,103 @@
+{
+  "brand": "orbiuno",
+  "edition": "2026-12-19",
+  "slot": "18:00",
+  "newsCount": 6,
+  "video": "ORBIUNO_2026-12-19_1800_6_NOTICIAS.mp4",
+  "duration": 44.094875,
+  "sha256": "3bab547531d84bb4f7a29552704857ba4d2cd12add8d7ff22d768a5a9f9a61c5",
+  "photoCredits": [
+    {
+      "file": "foto-01.jpg",
+      "title": "Bogotà - skyline.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bogot%C3%A0_-_skyline.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "AlMo18",
+      "context": "Bogotá en febrero de 2023. Panorámica de archivo de la ciudad a la que se refiere la noticia.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/Bogot%C3%A0_-_skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-02.jpg",
+      "title": "Stretford End, Old Trafford.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Stretford_End,_Old_Trafford.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "HonorTheKing",
+      "context": "Archivo del fútbol inglés. La fotografía muestra Old Trafford en Manchester. El partido se jugó en Anfield, Liverpool.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Stretford_End%2C_Old_Trafford.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-03.jpg",
+      "title": "Bogotá edificio de Ecopetrol.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Bogot%C3%A1_edificio_de_Ecopetrol.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Felipe Restrepo Acosta",
+      "context": "Archivo de la sede de Ecopetrol en Bogotá.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/78/Bogot%C3%A1_edificio_de_Ecopetrol.JPG",
+      "modified": true
+    },
+    {
+      "file": "foto-04.jpg",
+      "title": "MKr26312 Makoto Shinkai (Suzume, Berlinale 2023).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:MKr26312_Makoto_Shinkai_%28Suzume%2C_Berlinale_2023%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Martin Kraft",
+      "context": "Archivo del director en la Berlinale de 2023, no de la nueva película.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0c/MKr26312_Makoto_Shinkai_%28Suzume%2C_Berlinale_2023%29.jpg",
+      "modified": true
+    },
+    {
+      "file": "foto-05.jpg",
+      "title": "Bogotà - skyline.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bogot%C3%A0_-_skyline.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "AlMo18",
+      "context": "Bogotá en febrero de 2023. Panorámica de archivo de la ciudad a la que se refiere la noticia.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/Bogot%C3%A0_-_skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-06.jpg",
+      "title": "Meteor falling courtesy NASA.gif",
+      "source": "https://commons.wikimedia.org/wiki/File:Meteor_falling_courtesy_NASA.gif",
+      "license": "Dominio público (NASA)",
+      "author": "NASA",
+      "context": "Registro de archivo de un meteoro de las Gemínidas. No es la foto de Galway.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Meteor_falling_courtesy_NASA.gif",
+      "modified": true
+    }
+  ],
+  "voice": "es-CO-SalomeNeural",
+  "voiceSpeed": 1.25,
+  "sourceUrls": [
+    "https://bogota.gov.co/mi-ciudad/desarrollo-economico/2026-12/planes-en-bogota-ferias-y-mercados-campesinos-en-bogota",
+    "https://www.theguardian.com/football/2026/dec/19/liverpool-tottenham-premier-league-match-report",
+    "https://www.ecopetrol.com.co/wps/portal/Home/es/noticias/detalle/el-grupo-ecopetrol-presenta-su-nueva-estrategia-el-renacer-la-nueva-era-de-ecopetrol-2027-2030-con-vision-al-2040",
+    "https://www.cwfilms.jp/en/news/article/makoto_shinkais_new_film_window_between_us_is_coming_to_theaters_in_2027.html",
+    "https://bogota.gov.co/mi-ciudad/habitat/2026-12/bogota-busca-propuestas-para-renovar-parques-y-calles-cerca-del-metro",
+    "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees"
+  ],
+  "imagesCount": 6,
+  "logosCount": 6,
+  "sourceLabelsCount": 6,
+  "audioSegments": 7,
+  "openingSpeech": false,
+  "openingCover": true,
+  "openingCoverDuration": 1.5,
+  "fullNewsAudioFiles": 6,
+  "published": false,
+  "qa": "media_licenses_and_render_verified"
+}
