@@ -1,8 +1,10 @@
 {
   "date": "2026-12-19",
   "slot": "1800",
-  "observedAt": "2026-12-19T17:29:28.439588-05:00",
-  "attempts": {},
+  "observedAt": "2026-12-19T20:22:31.581897-05:00",
+  "attempts": {
+    "production": 1
+  },
   "brands": {
     "orbiuno": {
       "newsCount": 6,
@@ -17,24 +19,42 @@
     },
     "mycar": {
       "newsCount": 5,
-      "editorial": "READY",
-      "media": "PENDING",
-      "web": "UNCONFIRMED",
+      "editorial": "PRODUCED",
+      "media": "APPROVED",
+      "web": "VERIFIED",
       "instagram": "EXTERNAL_SCHEDULE_UNVERIFIED",
       "facebook": "UNCONFIRMED",
       "tiktok": "UNCONFIRMED",
-      "reviewedCandidates": 8,
+      "sha256": "1ad49c85bfcb0640cb29b700aca1513e05541dedd96be5a8c6af205b4e56d561",
+      "webProof": {
+        "sha256": "1ad49c85bfcb0640cb29b700aca1513e05541dedd96be5a8c6af205b4e56d561",
+        "resources": 17,
+        "url": "https://colombia-al-dia.pages.dev/mycar-2026-12-19-1800.html",
+        "verifiedAt": "2026-12-19T20:22:32.952245-05:00",
+        "readerPortal": "https://busco-autos.pages.dev/noticias/",
+        "feedEditionId": "MYCAR-2026-12-19-1800"
+      },
       "instagramClosed": false
     }
   },
-  "actions": [],
-  "recoveryRequests": [],
+  "actions": [
+    "production"
+  ],
+  "recoveryRequests": [
+    {
+      "brand": "mycar",
+      "stage": "PUBLICATION_RECONCILIATION",
+      "state": "OPEN",
+      "reason": "EXTERNAL_SCHEDULE_UNVERIFIED",
+      "instruction": "Check actual account, receipts, web QA and exclusive reservation; use only authorized publisher; never retry uncertain POST."
+    }
+  ],
   "sourceCount": 95,
   "sourcesWithCandidates": 23,
-  "lastAttempts": {},
+  "lastAttempts": {
+    "production": "2026-12-19T20:22:31.581897-05:00"
+  },
   "retryCooldown": {},
   "instagramClosed": false,
-  "deferred": {
-    "production": "ACTIVE_OR_RECENT"
-  }
+  "deferred": {}
 }
