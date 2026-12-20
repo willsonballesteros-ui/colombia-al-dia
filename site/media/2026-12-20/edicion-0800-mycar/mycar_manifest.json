@@ -1,0 +1,90 @@
+{
+  "brand": "mycar",
+  "edition": "2026-12-20",
+  "slot": "08:00",
+  "newsCount": 5,
+  "video": "MYCAR_2026-12-20_0800_5_NOTICIAS.mp4",
+  "duration": 40.346236,
+  "sha256": "21e956fb6cad9ef949d59b2141995d3a3f7bcb4a70266c5ad65dc2d652e71645",
+  "photoCredits": [
+    {
+      "file": "foto-01.jpg",
+      "title": "Bogotà - skyline.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bogot%C3%A0_-_skyline.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "AlMo18",
+      "context": "Panorámica de archivo de Bogotá, ciudad donde se interviene el cruce.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/Bogot%C3%A0_-_skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-02.jpg",
+      "title": "Afición en la segunda curva en ricardo tormo.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Afici%C3%B3n_en_la_segunda_curva_en_ricardo_tormo.jpg",
+      "license": "CC BY 4.0",
+      "author": "Elmundodelmotor",
+      "context": "Archivo de aficionados en el circuito Ricardo Tormo, España. La vuelta del Denza se realizó en Alemania.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Afici%C3%B3n_en_la_segunda_curva_en_ricardo_tormo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-03.jpg",
+      "title": "Electric Car charging.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Electric_Car_charging.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "KEACINADO",
+      "context": "Automóvil conectado a un cargador en 2019. Archivo ilustrativo de la recarga pública, distinto de la red anunciada.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/29/Electric_Car_charging.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-04.jpg",
+      "title": "Audi q7 front white.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Audi_q7_front_white.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Alofok",
+      "context": "Audi Q7 de archivo. Ilustra la trayectoria de la marca en el segmento SUV y es un modelo distinto del proyecto.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Audi_q7_front_white.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-05.jpg",
+      "title": "Ciclovia Bogotana en Avenida Chile.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Ciclovia_Bogotana_en_Avenida_Chile.JPG",
+      "license": "CC BY-SA 4.0",
+      "author": "Lombana",
+      "context": "Ciclovía bogotana sobre la avenida Chile. Fotografía de archivo de una jornada anterior.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/Ciclovia_Bogotana_en_Avenida_Chile.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    }
+  ],
+  "voice": "es-CO-SalomeNeural",
+  "voiceSpeed": 1.25,
+  "sourceUrls": [
+    "https://bogota.gov.co/mi-ciudad/movilidad/2026-12/cierre-por-obras-metro-bogota-en-av-guayacanes-con-av-villavicencio",
+    "https://insideevs.com/news/819329/denza-byd-nurburgring-lap-record/",
+    "https://insideevs.com/news/819330/tesla-supercharger-europe-charge-myhyundai/",
+    "https://insideevs.com/news/819255/scout-does-audi-factory-expansion",
+    "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/participa-en-la-ciclovia-de-bogota-este-domingo-20-de-diciembre-2026"
+  ],
+  "imagesCount": 5,
+  "logosCount": 5,
+  "sourceLabelsCount": 5,
+  "audioSegments": 6,
+  "openingSpeech": false,
+  "openingCover": true,
+  "openingCoverDuration": 1.5,
+  "fullNewsAudioFiles": 5,
+  "published": false,
+  "qa": "media_licenses_and_render_verified"
+}

@@ -5,6 +5,82 @@
   "updated_date": "2026-12-20",
   "editions": [
     {
+      "edition_id": "MYCAR-2026-12-20-0800",
+      "date": "2026-12-20",
+      "slot": "08:00",
+      "title": "Dos carriles mantienen el paso por Guayacanes durante las obras del Metro",
+      "video_url": "https://colombia-al-dia.pages.dev/media/2026-12-20/edicion-0800-mycar/MYCAR_2026-12-20_0800_5_NOTICIAS.mp4",
+      "edition_url": "https://colombia-al-dia.pages.dev/mycar-2026-12-20-0800.html",
+      "instagram_url": null,
+      "items": [
+        {
+          "title": "Dos carriles mantienen el paso por Guayacanes durante las obras del Metro",
+          "summary": "La construcción de redes para los semáforos de la primera línea del Metro cambia el paso por la avenida Guayacanes a la altura de Ciudad de Villavicencio, en Kennedy.",
+          "source": "Portal Bogotá",
+          "source_url": "https://bogota.gov.co/mi-ciudad/movilidad/2026-12/cierre-por-obras-metro-bogota-en-av-guayacanes-con-av-villavicencio",
+          "image_file_title": "Bogotà - skyline.jpg",
+          "photo_credit": "AlMo18",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Bogot%C3%A0_-_skyline.jpg",
+          "photo_context": "Panorámica de archivo de Bogotá, ciudad donde se interviene el cruce.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-20/edicion-0800-mycar/mycar-noticia-01.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-20/edicion-0800-mycar/foto-mycar-01.jpg"
+        },
+        {
+          "title": "Denza supera la referencia eléctrica del Taycan en Nürburgring",
+          "summary": "El circuito de Nürburgring divulgó el giro con el que el Denza Z Racing fijó una nueva referencia para eléctricos de producción en el trazado largo alemán.",
+          "source": "InsideEVs",
+          "source_url": "https://insideevs.com/news/819329/denza-byd-nurburgring-lap-record/",
+          "image_file_title": "Afición en la segunda curva en ricardo tormo.jpg",
+          "photo_credit": "Elmundodelmotor",
+          "photo_license": "CC BY 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Afici%C3%B3n_en_la_segunda_curva_en_ricardo_tormo.jpg",
+          "photo_context": "Archivo de aficionados en el circuito Ricardo Tormo, España. La vuelta del Denza se realizó en Alemania.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-20/edicion-0800-mycar/mycar-noticia-02.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-20/edicion-0800-mycar/foto-mycar-02.jpg"
+        },
+        {
+          "title": "Hyundai integra veinte mil cargadores de Tesla a su servicio europeo",
+          "summary": "Los conductores de eléctricos Hyundai podrán usar su cuenta habitual de recarga en más de veinte mil supercargadores de Tesla en Europa.",
+          "source": "InsideEVs",
+          "source_url": "https://insideevs.com/news/819330/tesla-supercharger-europe-charge-myhyundai/",
+          "image_file_title": "Electric Car charging.jpg",
+          "photo_credit": "KEACINADO",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Electric_Car_charging.jpg",
+          "photo_context": "Automóvil conectado a un cargador en 2019. Archivo ilustrativo de la recarga pública, distinto de la red anunciada.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-20/edicion-0800-mycar/mycar-noticia-03.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-20/edicion-0800-mycar/foto-mycar-03.jpg"
+        },
+        {
+          "title": "Audi prepara un todoterreno estadounidense sobre la plataforma de Scout",
+          "summary": "Audi y Scout preparan un todoterreno destinado al mercado estadounidense que compartirá plataforma y fábrica con los modelos de Scout.",
+          "source": "InsideEVs",
+          "source_url": "https://insideevs.com/news/819255/scout-does-audi-factory-expansion",
+          "image_file_title": "Audi q7 front white.jpg",
+          "photo_credit": "Alofok",
+          "photo_license": "CC BY-SA 3.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Audi_q7_front_white.jpg",
+          "photo_context": "Audi Q7 de archivo. Ilustra la trayectoria de la marca en el segmento SUV y es un modelo distinto del proyecto.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-20/edicion-0800-mycar/mycar-noticia-04.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-20/edicion-0800-mycar/foto-mycar-04.jpg"
+        },
+        {
+          "title": "Bogotá abre 141 kilómetros de Ciclovía este domingo",
+          "summary": "La Ciclovía de Bogotá funcionará este domingo 20 de diciembre desde las siete de la mañana hasta las dos de la tarde.",
+          "source": "Portal Bogotá",
+          "source_url": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/participa-en-la-ciclovia-de-bogota-este-domingo-20-de-diciembre-2026",
+          "image_file_title": "Ciclovia Bogotana en Avenida Chile.JPG",
+          "photo_credit": "Lombana",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Ciclovia_Bogotana_en_Avenida_Chile.JPG",
+          "photo_context": "Ciclovía bogotana sobre la avenida Chile. Fotografía de archivo de una jornada anterior.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-20/edicion-0800-mycar/mycar-noticia-05.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-20/edicion-0800-mycar/foto-mycar-05.jpg"
+        }
+      ]
+    },
+    {
       "edition_id": "MYCAR-2026-12-19-1800",
       "date": "2026-12-19",
       "slot": "18:00",
