@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-20",
+  "slot": "0800",
+  "observedAt": "2026-12-20T11:03:17.654153-05:00",
+  "attempts": {},
+  "brands": {
+    "orbiuno": {
+      "newsCount": 6,
+      "editorial": "PRODUCED",
+      "media": "APPROVED",
+      "web": "VERIFIED",
+      "instagram": "AUTHORIZED_FALLBACK_REQUIRED",
+      "facebook": "UNCONFIRMED",
+      "tiktok": "UNCONFIRMED",
+      "sha256": "411ac8e2a7f318871e1e3cfcbe618f2a119a9318a30b9ef78ddfa55bd308ac01",
+      "webProof": {
+        "sha256": "411ac8e2a7f318871e1e3cfcbe618f2a119a9318a30b9ef78ddfa55bd308ac01",
+        "resources": 20,
+        "url": "https://colombia-al-dia.pages.dev/orbiuno-2026-12-20-0800.html",
+        "verifiedAt": "2026-12-20T11:03:20.597161-05:00"
+      },
+      "instagramClosed": false
+    },
+    "mycar": {
+      "newsCount": 5,
+      "editorial": "PRODUCED",
+      "media": "APPROVED",
+      "web": "VERIFIED",
+      "instagram": "EXTERNAL_SCHEDULE_UNVERIFIED",
+      "facebook": "UNCONFIRMED",
+      "tiktok": "UNCONFIRMED",
+      "sha256": "21e956fb6cad9ef949d59b2141995d3a3f7bcb4a70266c5ad65dc2d652e71645",
+      "webProof": {
+        "sha256": "21e956fb6cad9ef949d59b2141995d3a3f7bcb4a70266c5ad65dc2d652e71645",
+        "resources": 17,
+        "url": "https://colombia-al-dia.pages.dev/mycar-2026-12-20-0800.html",
+        "verifiedAt": "2026-12-20T11:03:24.523058-05:00",
+        "readerPortal": "https://busco-autos.pages.dev/noticias/",
+        "feedEditionId": "MYCAR-2026-12-20-0800"
+      },
+      "instagramClosed": false
+    }
+  },
+  "actions": [],
+  "recoveryRequests": [
+    {
+      "brand": "orbiuno",
+      "stage": "PUBLICATION_RECONCILIATION",
+      "state": "OPEN",
+      "reason": "AUTHORIZED_FALLBACK_REQUIRED",
+      "instruction": "Check actual account, receipts, web QA and exclusive reservation; use only authorized publisher; never retry uncertain POST."
+    },
+    {
+      "brand": "mycar",
+      "stage": "PUBLICATION_RECONCILIATION",
+      "state": "OPEN",
+      "reason": "EXTERNAL_SCHEDULE_UNVERIFIED",
+      "instruction": "Check actual account, receipts, web QA and exclusive reservation; use only authorized publisher; never retry uncertain POST."
+    }
+  ],
+  "sourceCount": 95,
+  "sourcesWithCandidates": 21,
+  "lastAttempts": {},
+  "retryCooldown": {},
+  "instagramClosed": false,
+  "deferred": {}
+}
