@@ -1,0 +1,103 @@
+{
+  "brand": "orbiuno",
+  "edition": "2026-12-20",
+  "slot": "08:00",
+  "newsCount": 6,
+  "video": "ORBIUNO_2026-12-20_0800_6_NOTICIAS.mp4",
+  "duration": 39.239229,
+  "sha256": "411ac8e2a7f318871e1e3cfcbe618f2a119a9318a30b9ef78ddfa55bd308ac01",
+  "photoCredits": [
+    {
+      "file": "foto-01.jpg",
+      "title": "Bogotà - skyline.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bogot%C3%A0_-_skyline.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "AlMo18",
+      "context": "Bogotá en febrero de 2023. Panorámica de archivo de la ciudad a la que se refiere la noticia.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/Bogot%C3%A0_-_skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-02.jpg",
+      "title": "Stretford End, Old Trafford.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Stretford_End,_Old_Trafford.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "HonorTheKing",
+      "context": "Archivo del fútbol inglés. La imagen muestra Old Trafford, en Manchester, un estadio distinto de la sede del encuentro.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Stretford_End%2C_Old_Trafford.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-03.jpg",
+      "title": "Studio Headphones.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Studio_Headphones.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Melissa Ursula Dawn Goldsmith",
+      "context": "Archivo. Audífonos de estudio como ilustración musical del festival.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Studio_Headphones.jpg",
+      "modified": true
+    },
+    {
+      "file": "foto-04.jpg",
+      "title": "Bogotà - skyline.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bogot%C3%A0_-_skyline.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "AlMo18",
+      "context": "Bogotá en febrero de 2023. Panorámica de archivo de la ciudad a la que se refiere la noticia.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/Bogot%C3%A0_-_skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-05.jpg",
+      "title": "Bogotà - skyline.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bogot%C3%A0_-_skyline.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "AlMo18",
+      "context": "Bogotá en febrero de 2023. Panorámica de archivo de la ciudad a la que se refiere la noticia.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/Bogot%C3%A0_-_skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-06.jpg",
+      "title": "Defense.gov photo essay 070119-F-0193C-004.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Defense.gov_photo_essay_070119-F-0193C-004.jpg",
+      "license": "Dominio público (Gobierno de EE. UU.)",
+      "author": "D. Myles Cullen, U.S. Air Force",
+      "context": "Banderas de ambos países en Bogotá. Fotografía de archivo de 2007.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Defense.gov_photo_essay_070119-F-0193C-004.jpg",
+      "modified": true
+    }
+  ],
+  "voice": "es-CO-SalomeNeural",
+  "voiceSpeed": 1.25,
+  "sourceUrls": [
+    "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/participa-en-la-ciclovia-de-bogota-este-domingo-20-de-diciembre-2026",
+    "https://www.theguardian.com/football/2026/dec/19/leeds-fulham-premier-league-match-report",
+    "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/planes-en-bogota-artistas-festival-centro-del-11-al-14-de-febrero-2027",
+    "https://bogota.gov.co/mi-ciudad/movilidad/2026-12/transmilenio-calle-80-en-bogota-nueva-ruta-d80-m80-directa-con-chico",
+    "https://bogota.gov.co/mi-ciudad/ambiente/2026-12/planes-en-bogota-actividades-del-jardin-botanico-en-diciembre-de-2026",
+    "https://www.ustr.gov/about/policy-offices/press-office/fact-sheets/2026/december/fact-sheet-united-states-and-colombia-reach-framework-agreement-reciprocal-trade"
+  ],
+  "imagesCount": 6,
+  "logosCount": 6,
+  "sourceLabelsCount": 6,
+  "audioSegments": 7,
+  "openingSpeech": false,
+  "openingCover": true,
+  "openingCoverDuration": 1.5,
+  "fullNewsAudioFiles": 6,
+  "published": false,
+  "qa": "media_licenses_and_render_verified"
+}
