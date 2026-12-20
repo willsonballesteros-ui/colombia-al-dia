@@ -1,0 +1,39 @@
+{
+  "editionDate": "2026-12-20",
+  "editionSlot": "08:00",
+  "brand": "MYCAR",
+  "sourcesAttempted": 95,
+  "candidates": 30,
+  "rejections": [
+    {
+      "url": "https://www.eltiempo.com/lecturas-dominicales/cual-fue-el-mejor-libro-que-leyeron-en-2026-los-escritores-siri-hustvedt-piedad-bonnett-richard-ford-y-leila-guerriero-3610436",
+      "title": "¿Cuál fue el mejor libro que leyeron en 2026 los escritores Siri Hustvedt, Piedad Bonnett, Richard Ford y Leila Guerriero?",
+      "reason": "La pieza principal trata de literatura."
+    },
+    {
+      "url": "https://electrek.co/2026/12/19/i-turned-a-shipping-container-into-an-off-grid-solar-powered-shed-heres-how-easy-it-was",
+      "title": "I turned a shipping container into an off-grid solar-powered shed. Here’s how easy it was",
+      "reason": "Artículo sobre una instalación solar fija."
+    },
+    {
+      "url": "https://www.eltiempo.com/unidad-investigativa/este-es-el-senalado-traficante-de-armas-baleado-por-sicarios-en-camioneta-de-alta-gama-en-barranquilla-3610336",
+      "title": "Este es el señalado traficante de armas baleado por sicarios en camioneta de alta gama en Barranquilla",
+      "reason": "Suceso policial sin novedad automotriz."
+    },
+    {
+      "url": "https://insideevs.com/news/819410/colorad-introduces-new-ev-incentive",
+      "title": "Colorado Boosts EV Purchase Incentives To Up To $7,500—If You're Lucky",
+      "reason": "Incentivo de Colorado ya desarrollado en la edición del 19 a las 18:00."
+    },
+    {
+      "url": "https://electrek.co/2026/12/18/evs-could-cost-2900-less-than-gas-cars-without-tax-credits",
+      "title": "EVs could cost $2,900 less than gas cars – without tax credits",
+      "reason": "Proyección de precios ya desarrollada en la edición del 19 a las 18:00."
+    }
+  ],
+  "selectionCommit": "fdd434db45213673fa246bc5c96c9eeab5fb7fcc",
+  "selectionMethod": "Búsqueda directa en originales mientras se ejecutaba el descubrimiento y conciliación de la lista de candidatos con el historial. Tres reservas de la edición anterior reabiertas.",
+  "reviewedPool": 10,
+  "assetSha256ReferencesVerified": 20,
+  "qaScope": "Selección, decodificación de fotos y logos y comparación SHA. QA de video y publicaciones a cargo del productor y del cierre."
+}
