@@ -31,6 +31,9 @@ def main():
     assert manifest["openingSpeech"] is False, "La portada no debe narrarse"
     assert manifest["openingCover"] is True and manifest.get("openingCoverDuration") == 1.5, "Portada V8 ausente o duración incorrecta"
     assert manifest["slot"]==SLOT and manifest["imagesCount"]==6 and manifest["sourceLabelsCount"]==6
+    # Use exactly the narration fallback used by the renderer.
+    narration = [(n.get("spoken") or n.get("reelLine") or n["summary"]) for n in src["news"]]
+    assert all(isinstance(text, str) and text.strip() for text in narration), "Narración vacía o inválida"
     shutil.copyfile(MEDIA/"orbiuno_edition.html",ROOT/PAGE)
 
     dbpath=ROOT/"noticias.json"
@@ -48,7 +51,7 @@ def main():
             "level":"Noticia verificada · enfoque constructivo",
             "sources":[{"name":n["source"],"url":n["url"]}],
             "summary":n["summary"],"executiveSummary":n["summary"],
-            "reelLine":n["spoken"],"verification":"editorial_verified",
+            "reelLine":narration[i-1],"verification":"editorial_verified",
             "sourceLanguage":"es",
             "originalArticleTextEs":n["originalArticleTextEs"],
             "originalArticleByline":"Redacción ORBIUNO",
