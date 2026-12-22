@@ -1,0 +1,17 @@
+{
+  "sourceBlob": "fe08e2147b58640a030d9e47f886a35b1872a36b",
+  "sourceMain": "cf6c937c5473f8983ef19e8ef50c46a7959fc04a",
+  "originalFull": "AssertionError: Artículo ORBIUNO insuficiente",
+  "originalLatestSix": "Artículo ORBIUNO insuficiente",
+  "changesInTrial": {
+    "oneParagraph": 54,
+    "twoParagraphs": 116,
+    "scope": "Separación en finales de oración. Secuencia de palabras idéntica; narración equivalente sincronizada."
+  },
+  "trialFull": "JSON válido, 1795 entradas",
+  "trialLatestSix": "EDICION_VERIFICADA 2026-12-20 08:00 6",
+  "trialCurrentSix": "Seis noticias de la edición actual obligatorias: falla para 2026-12-22 08:00",
+  "trialFileSHA256": "2de4c84b136cb0badcd408ec60f651d1f6280d0eb8fa7d061981f1747c9fb608",
+  "tests": "12 pruebas disponibles en la copia local superadas con /usr/bin/python3 -m unittest discover -s tests -p 'test_*.py'. No se acredita toda la suite de main.",
+  "published": false
+}
