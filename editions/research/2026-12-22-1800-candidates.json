@@ -1,0 +1,1512 @@
+{
+  "generatedAt": "2026-12-22T22:05:58.272638+00:00",
+  "method": "Recency and feed position proxy; no measured views or country quota",
+  "publicationAuthorized": false,
+  "sourcesAttempted": 95,
+  "sourcesWithCurrentCandidates": 21,
+  "sourceResults": [
+    {
+      "source": "AP",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Reuters",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "AFP",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "EFE",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "DPA",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Bloomberg",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Xinhua",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "TASS",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "BBC",
+      "count": 36,
+      "errors": []
+    },
+    {
+      "source": "CNN",
+      "count": 0,
+      "errors": [
+        "ValueError",
+        "URLError"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "count": 25,
+      "errors": []
+    },
+    {
+      "source": "France 24",
+      "count": 24,
+      "errors": []
+    },
+    {
+      "source": "DW",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "The New York Times",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "The Guardian",
+      "count": 40,
+      "errors": []
+    },
+    {
+      "source": "Financial Times",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "The Wall Street Journal",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "El País",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "El Tiempo",
+      "count": 77,
+      "errors": [
+        "ParseError"
+      ]
+    },
+    {
+      "source": "El Espectador",
+      "count": 0,
+      "errors": [
+        "TimeoutError"
+      ]
+    },
+    {
+      "source": "La República",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Portafolio",
+      "count": 0,
+      "errors": [
+        "ParseError"
+      ]
+    },
+    {
+      "source": "Caracol Radio",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Noticias Caracol",
+      "count": 43,
+      "errors": [
+        "ParseError"
+      ]
+    },
+    {
+      "source": "Noticias RCN",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Semana",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "El Colombiano",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "El Heraldo",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Vanguardia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "El País Cali",
+      "count": 0,
+      "errors": [
+        "ValueError"
+      ]
+    },
+    {
+      "source": "El Universal Cartagena",
+      "count": 0,
+      "errors": [
+        "ValueError"
+      ]
+    },
+    {
+      "source": "Cambio Colombia",
+      "count": 20,
+      "errors": []
+    },
+    {
+      "source": "La Silla Vacía",
+      "count": 10,
+      "errors": []
+    },
+    {
+      "source": "Colombiacheck",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Vorágine",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Forbes Colombia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Valora Analitik",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Infobae Colombia",
+      "count": 40,
+      "errors": []
+    },
+    {
+      "source": "Radio Nacional de Colombia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "RTVC Noticias",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Canal Capital",
+      "count": 7,
+      "errors": []
+    },
+    {
+      "source": "DANE",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Banco de la República",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "MinCiencias",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Ministerio de Educación",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Ministerio de Salud",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Ministerio de Ambiente",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "ProColombia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Parques Nacionales",
+      "count": 1,
+      "errors": []
+    },
+    {
+      "source": "IDEAM",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Instituto Humboldt",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "UNGRD",
+      "count": 0,
+      "errors": [
+        "TimeoutError"
+      ]
+    },
+    {
+      "source": "NASA",
+      "count": 20,
+      "errors": []
+    },
+    {
+      "source": "Agencia Espacial Europea",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "NOAA",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Noticias ONU",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "OMS",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "UNESCO",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "UNICEF",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "PNUD",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Nature",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Science",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Scientific American",
+      "count": 16,
+      "errors": []
+    },
+    {
+      "source": "National Geographic",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "The Conversation",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "MIT News",
+      "count": 10,
+      "errors": []
+    },
+    {
+      "source": "CSIC",
+      "count": 0,
+      "errors": [
+        "URLError"
+      ]
+    },
+    {
+      "source": "World Resources Institute",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "FIFA",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Comité Olímpico Internacional",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Unión Ciclista Internacional",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "ESPN Deportes",
+      "count": 0,
+      "errors": [
+        "ValueError"
+      ]
+    },
+    {
+      "source": "Variety",
+      "count": 20,
+      "errors": []
+    },
+    {
+      "source": "Billboard",
+      "count": 20,
+      "errors": []
+    },
+    {
+      "source": "Euronews",
+      "count": 40,
+      "errors": []
+    },
+    {
+      "source": "NPR",
+      "count": 20,
+      "errors": []
+    },
+    {
+      "source": "PBS News",
+      "count": 20,
+      "errors": []
+    },
+    {
+      "source": "The Economist",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Nikkei Asia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "ABC News Australia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Motor1",
+      "count": 0,
+      "errors": [
+        "HTTPError",
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "InsideEVs",
+      "count": 0,
+      "errors": [
+        "HTTPError",
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Electrek",
+      "count": 24,
+      "errors": []
+    },
+    {
+      "source": "Autocar",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Car and Driver",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Carscoops",
+      "count": 37,
+      "errors": []
+    },
+    {
+      "source": "Auto Express",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "El Carro Colombiano",
+      "count": 0,
+      "errors": [
+        "TimeoutError",
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Autocosmos México",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Autocosmos Colombia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Stellantis Media",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Toyota Global",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Nissan Global",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "BMW PressClub",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Hyundai News",
+      "count": 0,
+      "errors": []
+    }
+  ],
+  "orbiuno": {
+    "target": 6,
+    "candidates": [
+      {
+        "title": "EE.UU. realiza maniobras militares cerca de Cuba en medio de las crecientes tensiones con La Habana",
+        "url": "https://es.euronews.com/2026/12/22/eeuu-realiza-maniobras-militares-cerca-de-cuba",
+        "source": "Euronews",
+        "publishedAt": "2026-12-22T21:00:44+00:00",
+        "ageHours": 1.09,
+        "position": 1,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 93.39,
+        "rank": 1,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Man's trial gives rare glimpse into Andrew Mountbatten-Windsor's world",
+        "url": "https://www.bbc.co.uk/news/articles/cqrkkd74gl1yo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "publishedAt": "2026-12-22T21:55:49+00:00",
+        "ageHours": 0.17,
+        "position": 2,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 92.47,
+        "rank": 2,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Taylor Sheridan Refuses to Attend Premieres in Los Angeles Because of Hollywood’s ‘Corrupting, Superficial Nature’",
+        "url": "https://variety.com/2026/tv/news/taylor-sheridan-refuses-la-premieres-hollywood-1236983078",
+        "source": "Variety",
+        "publishedAt": "2026-12-22T20:11:21+00:00",
+        "ageHours": 1.91,
+        "position": 2,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 88.65,
+        "rank": 3,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "EcoFlow expanded 10kWh TITAN Classic power station $1,834 off at new low, Velotric Discover M mid-drive e-bike low, more",
+        "url": "https://electrek.co/2026/12/22/ecoflow-10kwh-titan-classic-power-station",
+        "source": "Electrek",
+        "publishedAt": "2026-12-22T19:00:00+00:00",
+        "ageHours": 3.1,
+        "position": 2,
+        "motor": true,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 86.19,
+        "rank": 4,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Sanción récord en el tenis mundial: figura fue suspendido durante 7 años por dopaje e información falsa",
+        "url": "https://www.eltiempo.com/deportes/tenis/sancion-record-en-el-tenis-mundial-figura-fue-suspendido-durante-7-anos-por-dopaje-e-informacion-falsa-3611176",
+        "source": "El Tiempo",
+        "publishedAt": "2026-12-22T14:52:12+00:00",
+        "ageHours": 7.23,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 85.69,
+        "rank": 5,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Hayder Rodríguez, el joven de 22 años de Villavicencio que entrenaba de noche para lograr su sueño y destacó entre 2.000 alumnos del Ejército Nacional",
+        "url": "https://www.eltiempo.com/colombia/otras-ciudades/hayder-rodriguez-el-joven-de-22-anos-de-villavicencio-que-entrenaba-de-noche-para-lograr-su-sueno-y-destaco-entre-2-000-alumnos-del-ejercito-nacional-3611145",
+        "source": "El Tiempo",
+        "publishedAt": "2026-12-22T13:25:03+00:00",
+        "ageHours": 8.68,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 83.31,
+        "rank": 6,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Números ganadores de Diomedes Díaz para jugar en la lotería y el chance: combinaciones populares en el aniversario de su muerte",
+        "url": "https://www.eltiempo.com/cultura/gente/13-anos-del-fallecimiento-de-diomedes-diaz-estos-son-los-numeros-del-chance-y-la-loteria-que-han-caido-con-sus-fechas-3611142",
+        "source": "El Tiempo",
+        "publishedAt": "2026-12-22T12:44:04+00:00",
+        "ageHours": 9.37,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 82.22,
+        "rank": 7,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Detector: sí cantaron “Olé Petro” en discurso de Abelardo en Barranquilla",
+        "url": "https://www.lasillavacia.com/detector-de-mentiras/cierto-pero/detector-si-cantaron-ole-petro-en-discurso-de-abelardo-en-barranquilla",
+        "source": "La Silla Vacía",
+        "publishedAt": "2026-12-22T22:04:03+00:00",
+        "ageHours": 0.03,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 79.93,
+        "rank": 8,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Los contratos de Foncolombia que llevaron a Abelardo de la Espriella a presentar una denuncia penal: estos son los detalles",
+        "url": "https://www.infobae.com/colombia/2026/12/22/los-contratos-de-foncolombia-que-llevaron-a-abelardo-de-la-espriella-a-presentar-una-denuncia-penal-estos-son-los-detalles",
+        "source": "Infobae Colombia",
+        "publishedAt": "2026-12-22T22:00:45+00:00",
+        "ageHours": 0.09,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 79.79,
+        "rank": 9,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "El calendario de la reforma tributaria: ¿desde cuándo y cuánto habrá que pagar por los nuevos impuestos?",
+        "url": "https://www.eltiempo.com/economia/sectores/el-calendario-de-la-reforma-tributaria-desde-cuando-y-cuanto-habra-que-pagar-por-los-nuevos-impuestos-3611025",
+        "source": "El Tiempo",
+        "publishedAt": "2026-12-22T21:58:22+00:00",
+        "ageHours": 0.13,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 79.7,
+        "rank": 10,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+        "url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module",
+        "source": "NASA",
+        "publishedAt": "2026-12-22T21:57:06+00:00",
+        "ageHours": 0.15,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 79.66,
+        "rank": 11,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Jamaica nears a milestone as homicides on pace to fall below 500 for 1st time since 1989",
+        "url": "https://www.pbs.org/newshour/world/jamaica-nears-a-milestone-as-homicides-on-pace-to-fall-below-500-for-1st-time-since-1989",
+        "source": "PBS News",
+        "publishedAt": "2026-12-22T21:55:42+00:00",
+        "ageHours": 0.17,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 79.61,
+        "rank": 12,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "A 22 años del ataque, Luis Fernando Montoya denuncia el silencio del Once Caldas: 'Nadie me pasa al teléfono'",
+        "url": "https://www.eltiempo.com/deportes/futbol-colombiano/a-22-anos-del-ataque-luis-fernando-montoya-denuncia-el-silencio-del-once-caldas-nadie-me-pasa-al-telefono-3611313",
+        "source": "El Tiempo",
+        "publishedAt": "2026-12-22T21:39:10+00:00",
+        "ageHours": 0.45,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 78.98,
+        "rank": 13,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "MCU Will ‘Simplify Down to a Singular Universe’ After ‘Avengers: Secret Wars’ Reset, Vows Marvel Boss Kevin Feige",
+        "url": "https://variety.com/2026/film/news/mcu-simplify-one-universe-avengers-secret-wars-reset-kevin-feige-1236983205",
+        "source": "Variety",
+        "publishedAt": "2026-12-22T21:38:16+00:00",
+        "ageHours": 0.46,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 78.96,
+        "rank": 14,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Maradona’s medical team sentenced over football legend’s death",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/maradonas-medical-team-sentenced-over-football-legends-death?traffic_source=rss",
+        "source": "Al Jazeera",
+        "publishedAt": "2026-12-22T21:34:26+00:00",
+        "ageHours": 0.53,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 78.8,
+        "rank": 15,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "The top 10 MIT discoveries of 2026",
+        "url": "https://news.mit.edu/2026/mit-top-research-stories-1222",
+        "source": "MIT News",
+        "publishedAt": "2026-12-22T15:00:00+00:00",
+        "ageHours": 7.1,
+        "position": 2,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 78.77,
+        "rank": 16,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "En directo: Gadi Eisenkot vive su primer cara a cara con Donald Trump; Irán será el tema central",
+        "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261222-en-directo-gadi-eisenkot-vive-su-primer-cara-a-cara-con-donald-trump-ir%C3%A1n-ser%C3%A1-el-tema-central",
+        "source": "France 24",
+        "publishedAt": "2026-12-22T21:28:42+00:00",
+        "ageHours": 0.62,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 78.6,
+        "rank": 17,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Murió Azul, una de las hijas gemelas de Lucas Arnau: 'Acaba de fallecer nuestra chiquita'",
+        "url": "https://www.eltiempo.com/cultura/gente/murio-azul-una-de-las-hijas-gemelas-de-lucas-arnau-acaba-de-fallecer-nuestra-chiquita-3611305",
+        "source": "El Tiempo",
+        "publishedAt": "2026-12-22T21:13:15+00:00",
+        "ageHours": 0.88,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 78.02,
+        "rank": 18,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Frustran presunto atentado en un corredor vial de Cumbal, Nariño",
+        "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/frustran-presunto-atentado-en-un-corredor-vial-de-cumbal-narino-3611306",
+        "source": "El Tiempo",
+        "publishedAt": "2026-12-22T21:13:27+00:00",
+        "ageHours": 0.88,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 78.02,
+        "rank": 19,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Álvaro De Luna, Prayers, JavyDade, Luisa Almaguer & More Emerging Latin Artists on Our Radar",
+        "url": "https://www.billboard.com/music/latin/on-the-radar-latin-emerging-artists-december-2026-1236411962",
+        "source": "Billboard",
+        "publishedAt": "2026-12-22T21:11:46+00:00",
+        "ageHours": 0.9,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 77.98,
+        "rank": 20,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Anderson celebrates birthday with win over Smith",
+        "url": "https://www.bbc.co.uk/sport/darts/articles/cr1553wlkpgdo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "publishedAt": "2026-12-22T21:55:19+00:00",
+        "ageHours": 0.18,
+        "position": 32,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 77.97,
+        "rank": 21,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Registraduría entregó a Fiscalía informe sobre ataques cibernéticos que sufrió durante el 2026: fueron más de 374 millones, según la entidad",
+        "url": "https://www.eltiempo.com/politica/partidos-politicos/registraduria-entrego-a-fiscalia-informe-sobre-ataques-ciberneticos-que-recibio-la-entidad-en-2026-fueron-mas-de-374-millones-segun-la-entidad-3611303",
+        "source": "El Tiempo",
+        "publishedAt": "2026-12-22T21:10:56+00:00",
+        "ageHours": 0.92,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 77.93,
+        "rank": 22,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Egipto anuncia el hallazgo de 2 tumbas vinculadas al hijo y a una esposa del faraón Ramsés II en Saqqara",
+        "url": "https://es.euronews.com/2026/12/22/egipto-anuncia-hallazgo-2-tumbas-vinculadas-hijo-una-esposa-del-faraon-ramses-ii-saqqara",
+        "source": "Euronews",
+        "publishedAt": "2026-12-22T21:10:02+00:00",
+        "ageHours": 0.93,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 77.91,
+        "rank": 23,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Dimayor revela el fixture completo de la Liga Betplay I 2027: conozca los partidos jornada a jornada",
+        "url": "https://www.eltiempo.com/deportes/futbol-colombiano/dimayor-revela-el-fixture-completo-de-la-liga-betplay-i-2027-conozca-los-partidos-jornada-a-jornada-3611304",
+        "source": "El Tiempo",
+        "publishedAt": "2026-12-22T21:09:58+00:00",
+        "ageHours": 0.93,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 77.91,
+        "rank": 24,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Genesis GV90 draws 1,500 orders in 20 days, half want the $140K coach door version",
+        "url": "https://electrek.co/2026/12/22/genesis-gv90-draws-1500-orders-in-20-days-half-want-140k-coach-door-version",
+        "source": "Electrek",
+        "publishedAt": "2026-12-22T21:02:47+00:00",
+        "ageHours": 1.05,
+        "position": 0,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 77.65,
+        "rank": 25,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Jensen Stops Making Restomods, But The Wild Interceptor GTX Lives On",
+        "url": "https://www.carscoops.com/2349060/jensen-interceptor-liquidation",
+        "source": "Carscoops",
+        "publishedAt": "2026-12-22T21:00:00+00:00",
+        "ageHours": 1.1,
+        "position": 0,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 77.54,
+        "rank": 26,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Buque de la Armada de Estados Unidos hace escala en Florida antes de partir a misión de dos meses por Colombia y otros países; ¿de qué se trata?",
+        "url": "https://www.eltiempo.com/mundo/eeuu-y-canada/buque-de-la-armada-de-estados-unidos-hace-escala-en-florida-antes-de-partir-a-mision-de-dos-meses-por-colombia-y-otros-paises-de-que-se-trata-3611295",
+        "source": "El Tiempo",
+        "publishedAt": "2026-12-22T20:48:41+00:00",
+        "ageHours": 1.29,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 77.12,
+        "rank": 27,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Jake Fraser-McGurk smashes BBL record with 32-ball century as Renegades beat Sixers",
+        "url": "https://www.theguardian.com/sport/2026/dec/23/jake-fraser-mcgurk-bbl-record-century-32-balls-melbourne-renegades-sydney-sixers",
+        "source": "The Guardian",
+        "publishedAt": "2026-12-22T21:46:44+00:00",
+        "ageHours": 0.32,
+        "position": 39,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 77.11,
+        "rank": 28,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "¡Un ejemplo de superación! Joven adapta su silla de ruedas para trabajar como repartidor en México",
+        "url": "https://www.eltiempo.com/mundo/mexico/un-ejemplo-de-superacion-joven-adapta-su-silla-de-ruedas-para-trabajar-como-repartidor-en-mexico-3611291",
+        "source": "El Tiempo",
+        "publishedAt": "2026-12-22T20:46:28+00:00",
+        "ageHours": 1.33,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 77.03,
+        "rank": 29,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "De la Espriella no irá a reunión del Escudo de las Américas y designó al vicepresidente en su lugar",
+        "url": "https://www.noticiascaracol.com/politica/de-la-espriella-no-ira-a-reunion-del-escudo-de-las-americas-y-designo-al-vicepresidente-en-su-lugar-so35",
+        "source": "Noticias Caracol",
+        "publishedAt": "2026-12-22T20:41:39+00:00",
+        "ageHours": 1.41,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 76.86,
+        "rank": 30,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      }
+    ]
+  },
+  "mycar": {
+    "target": 5,
+    "candidates": [
+      {
+        "title": "Genesis GV90 draws 1,500 orders in 20 days, half want the $140K coach door version",
+        "url": "https://electrek.co/2026/12/22/genesis-gv90-draws-1500-orders-in-20-days-half-want-140k-coach-door-version",
+        "source": "Electrek",
+        "publishedAt": "2026-12-22T21:02:47+00:00",
+        "ageHours": 1.05,
+        "position": 0,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 77.65,
+        "rank": 1,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Jensen Stops Making Restomods, But The Wild Interceptor GTX Lives On",
+        "url": "https://www.carscoops.com/2349060/jensen-interceptor-liquidation",
+        "source": "Carscoops",
+        "publishedAt": "2026-12-22T21:00:00+00:00",
+        "ageHours": 1.1,
+        "position": 0,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 77.54,
+        "rank": 2,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "BMW drops another EV, but you’ll like what’s taking its place even better",
+        "url": "https://electrek.co/2026/12/22/bmw-drops-another-ev-but-youll-like-its-replacement-even-more",
+        "source": "Electrek",
+        "publishedAt": "2026-12-22T19:04:34+00:00",
+        "ageHours": 3.02,
+        "position": 1,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 69.33,
+        "rank": 3,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Maserati's MCPura Could Ditch The V6 And Get The New V8 It's Always Needed",
+        "url": "https://www.carscoops.com/2349057/maserati-mcpura-v8",
+        "source": "Carscoops",
+        "publishedAt": "2026-12-22T19:00:00+00:00",
+        "ageHours": 3.1,
+        "position": 1,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 69.17,
+        "rank": 4,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "EcoFlow expanded 10kWh TITAN Classic power station $1,834 off at new low, Velotric Discover M mid-drive e-bike low, more",
+        "url": "https://electrek.co/2026/12/22/ecoflow-10kwh-titan-classic-power-station",
+        "source": "Electrek",
+        "publishedAt": "2026-12-22T19:00:00+00:00",
+        "ageHours": 3.1,
+        "position": 2,
+        "motor": true,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 66.19,
+        "rank": 5,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "The Bugatti Tourbillon Uses Its Body Panels To Shape Its Sound Profile, Inside And Out",
+        "url": "https://www.carscoops.com/2354334/bugatti-tourbillon-speakers-body-panels",
+        "source": "Carscoops",
+        "publishedAt": "2026-12-22T18:13:53+00:00",
+        "ageHours": 3.87,
+        "position": 2,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 64.67,
+        "rank": 6,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Geely is shipping 1,000 E5 electric SUVs to Canada without a price",
+        "url": "https://electrek.co/2026/12/22/geely-e5-canada-1000-shipment-price",
+        "source": "Electrek",
+        "publishedAt": "2026-12-22T17:35:47+00:00",
+        "ageHours": 4.5,
+        "position": 3,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 61.22,
+        "rank": 7,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Pair jailed for stealing cars worth £2.6m to ship to UAE",
+        "url": "https://www.bbc.co.uk/news/articles/c61wr0jjdzp7o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "publishedAt": "2026-12-22T17:41:51+00:00",
+        "ageHours": 4.4,
+        "position": 4,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 59.68,
+        "rank": 8,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Subaru Is Gearing Up To Release Its First Wilderness EV",
+        "url": "https://www.carscoops.com/2354160/subaru-wilderness-ev-teaser",
+        "source": "Carscoops",
+        "publishedAt": "2026-12-22T16:38:11+00:00",
+        "ageHours": 5.46,
+        "position": 3,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 59.43,
+        "rank": 9,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Toyota says its all-solid-state EV batteries are coming in 2027 or 2028",
+        "url": "https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028",
+        "source": "Electrek",
+        "publishedAt": "2026-12-22T17:29:44+00:00",
+        "ageHours": 4.6,
+        "position": 4,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 59.3,
+        "rank": 10,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "At least 23 killed after a landslide in Peru sweeps vehicles into a river",
+        "url": "https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river?traffic_source=rss",
+        "source": "Al Jazeera",
+        "publishedAt": "2026-12-22T19:57:51+00:00",
+        "ageHours": 2.14,
+        "position": 10,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 58.64,
+        "rank": 11,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Powerful bike review: The 60 MPH Valtinsu EM-5 Ultra Storm e-moto packs serious punch",
+        "url": "https://electrek.co/2026/12/22/powerful-bike-review-the-60-mph-valtinsu-em-5-ultra-storm-e-moto-packs-serious-power",
+        "source": "Electrek",
+        "publishedAt": "2026-12-22T16:47:39+00:00",
+        "ageHours": 5.31,
+        "position": 5,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 56.58,
+        "rank": 12,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "The Electric BMW M3 Is Quicker Around A Racetrack Than An M4 GT4",
+        "url": "https://www.carscoops.com/2354084/bmw-m3-electric-vs-m4-gt4-test",
+        "source": "Carscoops",
+        "publishedAt": "2026-12-22T16:00:53+00:00",
+        "ageHours": 6.08,
+        "position": 4,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 56.58,
+        "rank": 13,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "2026 in EVs: the year the US gave up while the world went electric",
+        "url": "https://electrek.co/2026/12/22/2026-ev-year-us-gave-up",
+        "source": "Electrek",
+        "publishedAt": "2026-12-22T16:35:41+00:00",
+        "ageHours": 5.5,
+        "position": 6,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 55.1,
+        "rank": 14,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Aston Martin's Insane Dreadnought Dakar Car Uses A Twin-Turbo V6",
+        "url": "https://www.carscoops.com/2354067/aston-martin-dreadnought-dakar",
+        "source": "Carscoops",
+        "publishedAt": "2026-12-22T15:51:56+00:00",
+        "ageHours": 6.23,
+        "position": 5,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 54.93,
+        "rank": 15,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "VW is already upgrading its ID.4 replacement, with more range and faster charging",
+        "url": "https://electrek.co/2026/12/22/vw-already-upgrading-id-4-replacement-with-more-range-and-faster-charging",
+        "source": "Electrek",
+        "publishedAt": "2026-12-22T15:29:47+00:00",
+        "ageHours": 6.6,
+        "position": 7,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 52.19,
+        "rank": 16,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Don't Be Fooled By The Badges, Nissan's New Primera And Arizon EVs Are Pure China",
+        "url": "https://www.carscoops.com/2353655/nissan-primera-arizon-chinese-evs-brazil",
+        "source": "Carscoops",
+        "publishedAt": "2026-12-22T14:00:00+00:00",
+        "ageHours": 8.1,
+        "position": 6,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 50.61,
+        "rank": 17,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Rivian R2 becomes a police SUV, with first US department lined up",
+        "url": "https://electrek.co/2026/12/22/rivian-r2-police-suv-hedfleet-r2pd",
+        "source": "Electrek",
+        "publishedAt": "2026-12-22T14:26:10+00:00",
+        "ageHours": 7.66,
+        "position": 8,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 49.59,
+        "rank": 18,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "This UK Firm Is Building A Ferrari Enzo With A Manual",
+        "url": "https://www.carscoops.com/2353625/ferrari-enzo-manual-swap",
+        "source": "Carscoops",
+        "publishedAt": "2026-12-22T13:00:00+00:00",
+        "ageHours": 9.1,
+        "position": 7,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 48.06,
+        "rank": 19,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Chevrolet Captiva XL Is A Rebadged Chinese SUV For The Middle East",
+        "url": "https://www.carscoops.com/2349053/chevrolet-captiva-xl-middle-east-rebadge",
+        "source": "Carscoops",
+        "publishedAt": "2026-12-22T10:00:00+00:00",
+        "ageHours": 12.1,
+        "position": 8,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 42.84,
+        "rank": 20,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Colombiano que recorría Sudamérica en moto sufrió el robo del vehículo al llegar a Argentina: ofrece recompensa para recuperarlo",
+        "url": "https://www.eltiempo.com/cultura/gente/colombiano-que-recorria-sudamerica-en-moto-sufrio-el-robo-del-vehiculo-al-llegar-a-argentina-ofrece-recompensa-para-recuperarlo-3610865",
+        "source": "El Tiempo",
+        "publishedAt": "2026-12-21T14:28:24+00:00",
+        "ageHours": 31.63,
+        "position": 0,
+        "motor": true,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 39.72,
+        "rank": 21,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Old Nissan Qashqai Refuses To Die, Gains Larger Screens In China",
+        "url": "https://www.carscoops.com/2353669/old-nissan-qashqai-gets-larger-screens-china",
+        "source": "Carscoops",
+        "publishedAt": "2026-12-22T07:30:57+00:00",
+        "ageHours": 14.58,
+        "position": 9,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 38.89,
+        "rank": 22,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Mazda Is Tempting Us With A Mazda3 Hot Hatch At Tokyo",
+        "url": "https://www.carscoops.com/2353631/mazda-3-spirit-racing-tokyo",
+        "source": "Carscoops",
+        "publishedAt": "2026-12-22T05:19:07+00:00",
+        "ageHours": 16.78,
+        "position": 10,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 35.67,
+        "rank": 23,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Made in America: Toyota’s $100 million electric forklift factory",
+        "url": "https://electrek.co/2026/12/21/made-in-america-toyotas-new-100-million-electric-forklift-factory",
+        "source": "Electrek",
+        "publishedAt": "2026-12-22T02:02:26+00:00",
+        "ageHours": 20.06,
+        "position": 9,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 32.77,
+        "rank": 24,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Maybe robots SHOULD steal some jobs: mining’s most explosive gigs go electric",
+        "url": "https://electrek.co/2026/12/21/maybe-robots-should-steal-some-jobs-minings-most-explosive-gigs-go-electric",
+        "source": "Electrek",
+        "publishedAt": "2026-12-22T01:00:34+00:00",
+        "ageHours": 21.09,
+        "position": 10,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 31.17,
+        "rank": 25,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "10 states have adopted plug-in solar – New York just said no",
+        "url": "https://electrek.co/2026/12/21/10-states-have-adopted-plug-in-solar-new-york-just-said-no",
+        "source": "Electrek",
+        "publishedAt": "2026-12-21T23:13:22+00:00",
+        "ageHours": 22.88,
+        "position": 11,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 29.01,
+        "rank": 26,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "You'll Need Almost $6 Million To Buy This Le Mans-Winning Jaguar",
+        "url": "https://www.carscoops.com/2348917/jaguar-xj220lm-for-sale",
+        "source": "Carscoops",
+        "publishedAt": "2026-12-21T23:00:00+00:00",
+        "ageHours": 23.1,
+        "position": 11,
+        "motor": true,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 28.82,
+        "rank": 27,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Tesla sued over doctor’s death in ‘Autopilot’ crash with crossing semi",
+        "url": "https://electrek.co/2026/12/21/tesla-autopilot-lawsuit-crossing-semi-truck-death",
+        "source": "Electrek",
+        "publishedAt": "2026-12-21T23:02:44+00:00",
+        "ageHours": 23.05,
+        "position": 12,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 28.4,
+        "rank": 28,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Nio's All-New ET5T Is A Truly Sexy Estate For China",
+        "url": "https://www.carscoops.com/2353436/nio-et5-touring-china",
+        "source": "Carscoops",
+        "publishedAt": "2026-12-21T22:22:39+00:00",
+        "ageHours": 23.72,
+        "position": 12,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 27.82,
+        "rank": 29,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Kia takes its electric hatch to the dark side with the new Black Edition",
+        "url": "https://electrek.co/2026/12/21/kia-takes-electric-hatch-dark-side-new-black-edition",
+        "source": "Electrek",
+        "publishedAt": "2026-12-21T21:52:36+00:00",
+        "ageHours": 24.22,
+        "position": 13,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 26.99,
+        "rank": 30,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      }
+    ]
+  }
+}
