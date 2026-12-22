@@ -21,6 +21,12 @@ HOST = "https://graph.facebook.com/v27.0"
 INSTAGRAM_HOST = "https://graph.instagram.com/v27.0"
 EXPECTED_IG_ID = "17841438062554418"
 
+class NoRedirect(urllib.request.HTTPRedirectHandler):
+    """Never forward a Meta bearer credential to a redirected request."""
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        return None
+
+
 class MetaCredentialRejected(RuntimeError):
     """Confirmed invalid/expired OAuth credential, not a transport failure."""
 
@@ -40,8 +46,11 @@ def api(method, path, token, values=None, *, host=HOST):
         headers={"Authorization": "Bearer " + token}
     )
     try:
-        with urllib.request.urlopen(request, timeout=35) as response:
-            return json.load(response)
+        with urllib.request.build_opener(NoRedirect()).open(request, timeout=35) as response:
+            result = json.load(response)
+            if not isinstance(result, dict) or "error" in result:
+                raise RuntimeError("Respuesta Meta inválida; no repetir POST")
+            return result
     except urllib.error.HTTPError as err:
         # Meta error details may help diagnosis, but must never expose credentials.
         details = {}
@@ -67,27 +76,54 @@ def api(method, path, token, values=None, *, host=HOST):
             raise MetaCredentialRejected(summary) from None
         raise RuntimeError(summary) from None
 
+def valid_reel(row):
+    if not isinstance(row, dict):
+        return False
+    link = row.get("permalink") or ""
+    return (str(row.get("id", "")).isascii() and str(row.get("id", "")).isdigit()
+            and row.get("media_product_type") == "REELS"
+            and bool(re.fullmatch(r"https://(?:www\.)?instagram\.com/(?:reel|p)/[\w-]+/?", link)))
+
+
 def existing_media(user_id, token, marker, *, host=HOST):
     url = "/" + user_id + "/media"
-    query = {"fields": "id,caption,permalink", "limit": "100"}
-    for _ in range(5):
+    query = {"fields": "id,caption,permalink,media_product_type", "limit": "50"}
+    seen = set()
+    for _ in range(20):
         result = api("GET", url, token, query, host=host)
-        for item in result.get("data", []):
-            if marker in (item.get("caption") or ""):
+        rows = result.get("data")
+        if not isinstance(rows, list) or not all(isinstance(row, dict) for row in rows):
+            raise RuntimeError("No se pudo comprobar duplicados en Meta")
+        for item in rows:
+            if marker in (item.get("caption") or "") or marker[:-1] + "-V1]" in (item.get("caption") or ""):
+                if not valid_reel(item):
+                    media_id = str(item.get("id", ""))
+                    if not media_id.isascii() or not media_id.isdigit():
+                        raise RuntimeError("Posible duplicado sin ID válido")
+                    item = api("GET", "/" + media_id, token, {"fields": "id,permalink,media_product_type"}, host=host)
+                    if str(item.get("id")) != media_id or not valid_reel(item):
+                        raise RuntimeError("Posible duplicado sin enlace Reel confirmado")
                 return item
-        nxt = result.get("paging", {}).get("next")
+        paging = result.get("paging") or {}
+        if not isinstance(paging, dict):
+            raise RuntimeError("Paginación Meta inválida")
+        nxt = paging.get("next")
         if not nxt:
-            break
-        # Follow paging cursor only through the authorized Instagram host.
+            return None
         parsed = urllib.parse.urlparse(nxt)
-        if parsed.scheme != "https" or parsed.hostname != urllib.parse.urlparse(host).hostname:
-            raise RuntimeError("Host de paginacion no permitido")
+        if parsed.scheme != "https" or parsed.netloc != urllib.parse.urlparse(host).netloc:
+            raise RuntimeError("Host de paginación no permitido")
         next_path = re.sub(r"^/v\d+(?:\.\d+)?(?=/)", "", parsed.path)
         if next_path != url:
-            raise RuntimeError("Ruta de paginacion no permitida")
-        query = dict(urllib.parse.parse_qsl(parsed.query))
-        query.pop("access_token", None)
-    return None
+            raise RuntimeError("Ruta de paginación no permitida")
+        cursors = paging.get("cursors") or {}
+        cursor = cursors.get("after") if isinstance(cursors, dict) else None
+        if not isinstance(cursor, str) or not cursor or cursor in seen:
+            raise RuntimeError("Paginación incompleta; publicación bloqueada")
+        seen.add(cursor)
+        query["after"] = cursor
+    raise RuntimeError("No fue posible completar la comprobación de duplicados")
+
 
 def credential(user_id, pinned=None, can_fail_over=False):
     primary = os.getenv("ORBIUNO_IG_ACCESS_TOKEN")
@@ -254,7 +290,12 @@ def main():
     else:
         raise RuntimeError("Meta no termino de procesar; revisar contenedor " + container + " ANTES de reintentar")
     created = api("POST", "/" + user_id + "/media_publish", token, {"creation_id": container}, host=host)
-    item = api("GET", "/" + created["id"], token, {"fields": "id,permalink"}, host=host)
+    media_id = str(created.get("id", ""))
+    if not media_id.isascii() or not media_id.isdigit():
+        raise RuntimeError("Publicación incierta sin ID; no repetir")
+    item = api("GET", "/" + media_id, token, {"fields": "id,permalink,media_product_type"}, host=host)
+    if str(item.get("id")) != media_id or not valid_reel(item):
+        raise RuntimeError("Meta no confirmó el Reel final; reconciliar sin repetir")
     print(json.dumps({"state": "PUBLISHED", "id": item.get("id"), "url": item.get("permalink"), "credential_route": route}))
 
 if __name__ == "__main__":
