@@ -1,0 +1,103 @@
+{
+  "brand": "orbiuno",
+  "edition": "2026-12-22",
+  "slot": "08:00",
+  "newsCount": 6,
+  "video": "ORBIUNO_2026-12-22_0800_6_NOTICIAS.mp4",
+  "duration": 43.908231,
+  "sha256": "74b6867522be12db7603f921cdaedc88711410eda1a5444a8e5efbd5157b7861",
+  "photoCredits": [
+    {
+      "file": "foto-01.jpg",
+      "title": "Presidente de Colombia en El Salvador.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Presidente_de_Colombia_en_El_Salvador.jpg",
+      "license": "CC0",
+      "author": "Fotos Presidencia El Salvador",
+      "context": "Visita oficial de Colombia a El Salvador en 2019; fotografía de archivo, no de la firma actual.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/df/Presidente_de_Colombia_en_El_Salvador.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-02.jpg",
+      "title": "Movie Theater.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Movie_Theater.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "LlDayo",
+      "context": "Sala de cine de archivo de 2018. No muestra la proyección de ninguno de los estrenos.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Movie_Theater.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-03.jpg",
+      "title": "Stretford End, Old Trafford.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Stretford_End,_Old_Trafford.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "HonorTheKing",
+      "context": "Old Trafford, estadio de Manchester United; archivo del club interesado, no del jugador ni de su actual equipo.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Stretford_End%2C_Old_Trafford.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-04.jpg",
+      "title": "Bogotà - skyline.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bogot%C3%A0_-_skyline.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "AlMo18",
+      "context": "Panorámica de Bogotá en 2023, ciudad donde se celebra el concierto. No muestra la función ni el templo.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/Bogot%C3%A0_-_skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-05.jpg",
+      "title": "Meteor falling courtesy NASA.gif",
+      "source": "https://commons.wikimedia.org/wiki/File:Meteor_falling_courtesy_NASA.gif",
+      "license": "Dominio público (NASA)",
+      "author": "NASA",
+      "context": "Meteoro de las Gemínidas, archivo de NASA; ilustra el fenómeno, no un registro de las Úrsidas de 2026.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Meteor_falling_courtesy_NASA.gif",
+      "modified": true
+    },
+    {
+      "file": "foto-06.jpg",
+      "title": "Street Traffic In Barcelona (166082009).jpeg",
+      "source": "https://commons.wikimedia.org/wiki/File:Street_Traffic_In_Barcelona_(166082009).jpeg",
+      "license": "CC BY 3.0",
+      "author": "Todd Dominey",
+      "context": "Tránsito urbano en Barcelona en 2016. Fotografía de archivo, no tomada como parte del estudio.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/92/Street_Traffic_In_Barcelona_%28166082009%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    }
+  ],
+  "voice": "es-CO-SalomeNeural",
+  "voiceSpeed": 1.25,
+  "sourceUrls": [
+    "https://www.noticiascaracol.com/politica/colombia-logra-arancel-cero-para-16-productos-tras-ampliar-su-tlc-con-el-salvador-cuales-son-cb20",
+    "https://www.theguardian.com/film/2026/dec/21/avengers-doomsday-dune-part-three-break-records-dunesday-box-office",
+    "https://www.theguardian.com/football/2026/dec/21/ollie-watkins-manchester-united-target-al-hilal-january-transfer-window",
+    "https://bogota.gov.co/que-hacer/cultura/2026-12/conciertos-gratis-en-navidad-con-la-filarmonica-de-bogota-22-diciembre",
+    "https://www.space.com/stargazing/meteor-showers/dont-miss-the-ursid-meteor-shower-peak-overnight-on-dec-21-22-heres-what-to-expect",
+    "https://www.theguardian.com/environment/2026/dec/22/nitrogen-dioxide-pollution-vehicles-halved-across-western-europe"
+  ],
+  "imagesCount": 6,
+  "logosCount": 6,
+  "sourceLabelsCount": 6,
+  "audioSegments": 7,
+  "openingSpeech": false,
+  "openingCover": true,
+  "openingCoverDuration": 1.5,
+  "fullNewsAudioFiles": 6,
+  "published": false,
+  "qa": "media_licenses_and_render_verified"
+}
