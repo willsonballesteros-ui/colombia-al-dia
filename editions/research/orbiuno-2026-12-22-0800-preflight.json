@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-22",
+  "slot": "0800",
+  "brand": "ORBIUNO",
+  "stage": "editorial-review-and-archive-preflight",
+  "primary": 6,
+  "reserve": 3,
+  "assetsShaVerified": true,
+  "layoutVerified": true,
+  "promotionTestPassed": true,
+  "archivePreflight": {
+    "originalEntries": 1795,
+    "formatOnlyLegacyCorrections": 170,
+    "wordsPreserved": true,
+    "validatorPassedWithCurrentSix": 1801,
+    "unitTestsPassed": 2,
+    "archiveNotChangedInThisCommit": true
+  },
+  "published": false,
+  "notes": "No Facebook/Instagram POST; existing owner restriction. Production and actual public web verification remain pending. No paid services."
+}

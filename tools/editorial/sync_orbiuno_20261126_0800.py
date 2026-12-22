@@ -21,6 +21,58 @@ MEDIA=ROOT/"media"/DAY/f"edicion-{STAMP}-orbiuno"
 RESEARCH=MEDIA/"selected_news.json"
 PAGE=f"orbiuno-{DAY}-{STAMP}.html"
 
+
+def normalize_historical_paragraphs(db, voice, day, slot):
+    """Repair legacy formatting only at the next real edition sync.
+
+    Preserve the sentence/word sequence, existing paragraph boundaries, all
+    sources and credits; never make unreviewed or undersized articles valid.
+    """
+    changed = 0
+    for n in db.get("news", []):
+        if (n.get("date"), n.get("editionSlot")) == (day, slot):
+            continue
+        a = n.get("originalArticleTextEs")
+        if not isinstance(a, str) or not 640 <= len(a.strip()) < 1000 or len(a.strip().split("\n\n")) >= 3:
+            continue
+        if (n.get("verification") != "editorial_verified"
+                or n.get("originalArticleReviewed") is not True
+                or n.get("originalArticleByline") != "Redacción ORBIUNO"):
+            continue
+        a = a.strip()
+        # Add paragraph breaks only at existing sentence-ending whitespace.
+        boundaries = list(re.finditer(r"(?<=[.!?])\s+(?=[A-ZÁÉÍÓÚÜÑ¿¡])", a))
+        existing = [m for m in re.finditer(r"\n\s*\n", a)]
+        need = 3 - len(a.split("\n\n"))
+        candidates = [m for m in boundaries if not any(m.start() < e.end() and m.end() > e.start() for e in existing)]
+        cuts = []
+        for target in (len(a)/3, 2*len(a)/3):
+            if len(cuts) >= need:
+                break
+            options = [m for m in candidates if all(abs(m.start()-x.start()) >= len(a)/8 for x in cuts)
+                       and all(abs(m.start()-x.start()) >= len(a)/8 for x in existing)]
+            if not options:
+                options = [m for m in candidates if m not in cuts]
+            if not options:
+                raise ValueError("LEGACY_PARAGRAPH_BOUNDARIES_MISSING")
+            cuts.append(min(options,key=lambda m:abs(m.start()-target)))
+        repaired = a
+        for m in sorted(cuts,key=lambda m:m.start(),reverse=True):
+            repaired = repaired[:m.start()]+"\n\n"+repaired[m.end():]
+        if repaired.split() != a.split() or len(repaired.split("\n\n")) < 3:
+            raise ValueError("LEGACY_TEXT_CHANGED_OR_INCOMPLETE")
+        if n.get("audioFullTextEs","").split() != a.split():
+            raise ValueError("LEGACY_AUDIO_WORDS_MISMATCH")
+        n["originalArticleTextEs"] = repaired
+        n["audioFullTextEs"] = repaired
+        # Only reformat manifest text if its existing content is exactly equivalent.
+        entry = voice.get("items", {}).get(n.get("id"))
+        if isinstance(entry,dict) and isinstance(entry.get("text"),str) and entry["text"].split() == a.split():
+            entry["text"] = repaired
+        changed += 1
+    return changed
+
+
 def main():
     src=json.loads(RESEARCH.read_text(encoding="utf-8"))
     manifest=json.loads((MEDIA/"orbiuno_manifest.json").read_text(encoding="utf-8"))
@@ -68,13 +120,16 @@ def main():
         })
     voice_path=ROOT/"media/web-voice/manifest.json"
     voice=json.loads(voice_path.read_text(encoding="utf-8")) if voice_path.exists() else {"items":{}}
+    print("LEGACY_PARAGRAPH_FORMAT_REPAIRED", normalize_historical_paragraphs(db, voice, DAY, SLOT), flush=True)
     for i,n in enumerate(src["news"],1):
         audio=MEDIA/f"orbiuno-noticia-{i:02d}.mp3"
         assert audio.stat().st_size>1000
         voice.setdefault("items",{})[f"orbiuno-{KEY}-{i}"]={"url":"./"+audio.relative_to(ROOT).as_posix(),"text":n["originalArticleTextEs"],"voice":"es-CO-SalomeNeural","tempo":1.25}
+    db["editionDate"]=DAY
+    from scripts.validate_news import check
+    check(db)  # Validate the full archive and the newly added edition before persisting.
     voice_path.parent.mkdir(parents=True,exist_ok=True)
     voice_path.write_text(json.dumps(voice,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
-    db["editionDate"]=DAY
     dbpath.write_text(json.dumps(db,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     idx=ROOT/"index.html"
     template=idx.read_text(encoding="utf-8")
