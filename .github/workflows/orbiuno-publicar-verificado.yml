@@ -5,6 +5,13 @@ on:
     types: [completed]
   workflow_dispatch:
     inputs:
+      edition_date:
+        description: 'Fecha AAAA-MM-DD para recuperar una edición de hasta 7 días'
+        type: string
+      reconcile_only:
+        description: 'Consultar el Reel sin subir medios'
+        type: boolean
+        default: false
       slot:
         description: 'Franja Colombia (0800 o 1800)'
         type: choice
@@ -24,6 +31,8 @@ jobs:
     timeout-minutes: 25
     env:
       REQUESTED_SLOT: ${{ inputs.slot }}
+      REQUESTED_DATE: ${{ inputs.edition_date }}
+      RECONCILE_ONLY: ${{ inputs.reconcile_only }}
       ORBIUNO_IG_ACCESS_TOKEN: ${{ secrets.ORBIUNO_IG_ACCESS_TOKEN }}
       ORBIUNO_IG_FALLBACK_ACCESS_TOKEN: ${{ secrets.ORBIUNO_IG_FALLBACK_ACCESS_TOKEN }}
       ORBIUNO_IG_LOGIN_ACCESS_TOKEN: ${{ secrets.ORBIUNO_IG_LOGIN_ACCESS_TOKEN }}
@@ -44,17 +53,28 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          day=$(TZ=America/Bogota date +%F)
+          today=$(TZ=America/Bogota date +%F)
+          day="${REQUESTED_DATE:-$today}"
           hour=$(TZ=America/Bogota date +%H)
+          archive=()
+          if [[ "$day" != "$today" ]]; then
+            [[ "$GITHUB_EVENT_NAME" == workflow_dispatch && "$day" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]]
+            oldest=$(TZ=America/Bogota date -d '7 days ago' +%F)
+            [[ "$(date -d "$day" +%F)" == "$day" && "$day" < "$today" && ! "$day" < "$oldest" ]]
+            current="$REQUESTED_SLOT"
+            archive=(--allow-archive)
+          else
           case "$hour" in
             06|07|08|09|10|11|12|13|14|15) current=0800 ;;
             16|17|18|19|20|21|22|23) current=1800 ;;
             *) echo 'Fuera del ciclo editorial de hoy'; exit 0 ;;
           esac
+          fi
           slot="${REQUESTED_SLOT:-$current}"
+          [[ "$slot" == 0800 || "$slot" == 1800 ]]
           test "$slot" = "$current"
           # Independent final gate: no social send before the scheduled local hour.
-          if (( 10#$hour < 10#${slot:0:2} )); then
+          if [[ "$day" == "$today" ]] && (( 10#$hour < 10#${slot:0:2} )); then
             echo "Preflight only: publication is not authorized until $slot Colombia"
             exit 0
           fi
@@ -79,7 +99,7 @@ jobs:
           valid = (receipt.get('state') == 'published'
                    and receipt.get('sha256') == checked['sha256']
                    and (direct or metricool)
-                   and re.fullmatch(r'https://www\.instagram\.com/(reel|p)/[\w-]+/', receipt.get('permalink', '')))
+                   and re.fullmatch(r'https://www\.instagram\.com/(?:resumen\.noticias/)?(reel|p)/[\w-]+/', receipt.get('permalink', '')))
           sys.exit(0 if valid else 1)
           PY
           then echo 'Publicación ya confirmada con ID, enlace y SHA de la edición'; exit 0; fi
@@ -130,8 +150,17 @@ jobs:
           caption="$(grep -vFx "[ORBIUNO-$day-$slot]" "$folder/orbiuno_caption.txt")"
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          python scripts/publish_meta_direct.py --video-url "$video" --caption "$caption" --edition-key "ORBIUNO-$day-$slot" > /tmp/orbiuno-dry.json
-          if grep -q 'ALREADY_PUBLISHED' /tmp/orbiuno-dry.json; then
+          mode=()
+          if [[ "$RECONCILE_ONLY" == true ]] || { [[ -s "$ledger" ]] && jq -e '.orbiuno != null' "$ledger" >/dev/null; }; then
+            mode=(--reconcile-only)
+          fi
+          args=(--video-url "$video" --caption "$caption" --edition-key "ORBIUNO-$day-$slot" "${archive[@]}")
+          python scripts/publish_meta_direct.py "${args[@]}" "${mode[@]}" > /tmp/orbiuno-dry.json
+          state=$(jq -er '.state' /tmp/orbiuno-dry.json)
+          if [[ "$state" == NOT_FOUND ]]; then
+            echo "::warning::Meta aún no muestra un Reel con la marca de esta edición. Se conserva la reserva."
+            exit 0
+          elif [[ "$state" == ALREADY_PUBLISHED || "$state" == LINK_PENDING ]]; then
             cp /tmp/orbiuno-dry.json /tmp/orbiuno-meta.json
           else
             mkdir -p "$(dirname "$ledger")"
@@ -139,7 +168,7 @@ jobs:
           import json,sys,os
           from pathlib import Path
           p=Path(sys.argv[1]); d=json.loads(p.read_text()) if p.exists() else {'edition':sys.argv[2]}
-          assert d.get('orbiuno',{}).get('state') not in ('published','publishing')
+          assert d.get('orbiuno') is None
           d['orbiuno']={'state':'publishing','edition_key':'ORBIUNO-'+sys.argv[2],'run':os.environ['GITHUB_RUN_ID']}
           p.write_text(json.dumps(d,indent=2)+'\n')
           PY
@@ -147,7 +176,7 @@ jobs:
             git commit -m "ORBIUNO: reservar envío $day $slot"
             git push origin HEAD:main
             route="$(python -c 'import json; print(json.load(open("/tmp/orbiuno-dry.json"))["credential_route"])')"
-            python scripts/publish_meta_direct.py --video-url "$video" --caption "$caption" --edition-key "ORBIUNO-$day-$slot" --credential-route "$route" --publish | tee /tmp/orbiuno-meta.json
+            python scripts/publish_meta_direct.py "${args[@]}" --credential-route "$route" --publish | tee /tmp/orbiuno-meta.json
           fi
           for attempt in 1 2 3 4 5; do
             git fetch origin main
@@ -159,13 +188,13 @@ jobs:
           p=Path(sys.argv[1]); p.parent.mkdir(parents=True,exist_ok=True); d=json.loads(p.read_text()) if p.exists() else {'edition':p.stem}
           r=json.loads(Path('/tmp/orbiuno-meta.json').read_text().splitlines()[-1])
           v=json.loads(Path('/tmp/orbiuno-preflight.json').read_text())
-          assert r['state'] in ('PUBLISHED','ALREADY_PUBLISHED')
-          assert str(r.get('id','')).isdigit() and r.get('url','').startswith('https://www.instagram.com/')
+          assert r['state'] in ('PUBLISHED','ALREADY_PUBLISHED','LINK_PENDING')
+          assert str(r.get('id','')).isdigit()
+          state = 'published_link_pending' if r['state'] == 'LINK_PENDING' else 'published'
           old=d.get('orbiuno',{})
-          if old.get('state')=='published':
-              assert old.get('id')==r['id']
-          else:
-              d['orbiuno']={'state':'published','id':r['id'],'url':r['url'],'permalink':r['url'],'confirmed_at':datetime.now(timezone.utc).isoformat(),'sha256':v['sha256'],'publisher_run':int(os.environ['GITHUB_RUN_ID']), 'credential_route':r.get('credential_route')}
+          assert not old.get('id') or str(old['id']) == r['id']
+          if old.get('state') != 'published' or not old.get('permalink'):
+              d['orbiuno']={'state':state,'id':r['id'],'url':r['url'],'permalink':r['url'],'observed_at':datetime.now(timezone.utc).isoformat(),'sha256':v['sha256'],'publisher_run':int(os.environ['GITHUB_RUN_ID']), 'credential_route':r.get('credential_route')}
               p.write_text(json.dumps(d,indent=2,ensure_ascii=False)+'\n')
           PY
             mkdir -p "$(dirname "$ledger")"

@@ -26,12 +26,13 @@ BOGOTA = ZoneInfo("America/Bogota")
 REPO = "willsonballesteros-ui/colombia-al-dia"
 MYCAR = "willsonballesteros-ui/mycar-al-dia"
 BRANDS = {"orbiuno": 6, "mycar": 5}
-LIMITS = {"discovery": 2, "production": 3, "verify": 3, "instagram-orbiuno": 3, "instagram-mycar": 3}
+LIMITS = {"discovery": 2, "production": 3, "verify": 3, "instagram-orbiuno": 3, "reconcile-orbiuno": 3, "instagram-mycar": 3}
 WORKFLOWS = {
     "discovery": (REPO, "editorial-internacional.yml"),
     "production": (REPO, "editorial-production.yml"),
     "verify": (REPO, "orbiuno-verify-existing.yml"),
     "instagram-orbiuno": (REPO, "orbiuno-publicar-verificado.yml"),
+    "reconcile-orbiuno": (REPO, "orbiuno-publicar-verificado.yml"),
     "instagram-mycar": (MYCAR, "publish-mycar-daily.yml"),
 }
 ACTIVE = {"queued", "in_progress", "waiting", "requested", "pending", "action_required"}
@@ -190,6 +191,8 @@ def receipt_state(receipt, sha, known=True):
         if not valid_id or not sha or receipt.get("sha256") != sha:
             return "RECONCILE"
         link = receipt.get("permalink") or receipt.get("url") or ""
+        if receipt.get("account") == "resumen.noticias":
+            link = link.replace("instagram.com/resumen.noticias/reel/", "instagram.com/reel/", 1)
         return "PUBLISHED" if re.fullmatch(r"https://(?:www\.)?instagram\.com/(?:reel|p)/[\w-]+/?",link) else "PUBLISHED_LINK_PENDING"
     # A prior reservation, error or unknown result is never permission to retry a POST.
     return "RECONCILE"
@@ -225,7 +228,10 @@ def local_orbiuno_receipt(root, day, slot):
     doc = read(root/"editions"/"publication-ledger"/f"{day}-{slot}.json")
     if doc is None:
         return None
-    return doc.get("orbiuno") if isinstance(doc, dict) else doc
+    receipt = doc.get("orbiuno") if isinstance(doc, dict) else doc
+    if isinstance(receipt, dict) and receipt.get("state") == "published_link_pending":
+        return {**receipt, "state": "published"}
+    return receipt
 
 def active_or_recent(stage, now):
     repo, name = WORKFLOWS[stage]
@@ -287,6 +293,9 @@ def plan(root, now, previous, mycar_receipt=(None,False), direct=False, cross=Fa
                 if state in {"PUBLISHED","PUBLISHED_LINK_PENDING"}:
                     b["instagramId"]=str(receipt["id"])
                     b["instagramUrl"]=receipt.get("permalink") or receipt.get("url")
+                if (brand == "orbiuno" and direct and elapsed >= 120 and b["web"] == "VERIFIED"
+                        and state in {"RECONCILE", "PUBLISHED_LINK_PENDING"}):
+                    request("reconcile-orbiuno")
                 if state=="NOT_SENT" and brand=="orbiuno" and b["web"]=="VERIFIED":
                     if direct and elapsed >= 120:
                         request("instagram-orbiuno")
@@ -449,13 +458,16 @@ def dispatch(path, now):
     for stage in report["actions"]:
         repo,name=WORKFLOWS[stage]
         try:
-            if stage in {"instagram-mycar","instagram-orbiuno"} and current[2]<120:
+            if stage in {"instagram-mycar","instagram-orbiuno","reconcile-orbiuno"} and current[2]<120:
                 raise RuntimeError("BEFORE_PUBLICATION")
             if active_or_recent(stage,now):
                 print("SKIP_ACTIVE",stage)
                 continue
             args=["workflow","run",name,"--repo",repo,"--ref","main"]
-            if stage=="instagram-orbiuno": args+=["-f","slot="+report["slot"]]
+            if stage in {"instagram-orbiuno", "reconcile-orbiuno"}:
+                args += ["-f", "slot=" + report["slot"]]
+            if stage == "reconcile-orbiuno":
+                args += ["-f", "reconcile_only=true"]
             gh(args,repo,False)
             print("WORKFLOW_REQUESTED",stage,flush=True)
         except (RuntimeError, ValueError, KeyError, subprocess.SubprocessError) as exc:
@@ -607,6 +619,17 @@ class Tests(unittest.TestCase):
         r=plan(self.root,self.at(8),r,mycar_receipt=(m,True))
         self.assertTrue(r["instagramClosed"])
         self.assertFalse(any(q["stage"]=="INSTAGRAM_PERMALINK_LOOKUP" for q in r["recoveryRequests"]))
+    def test_orbiuno_pending_link_requests_read_only_reconciliation(self):
+        sha = self.media("orbiuno")
+        save(self.root/"editions/publication-ledger"/f"{self.day}-0800.json",
+             {"orbiuno": {"state": "published_link_pending", "id": "123", "sha256": sha}})
+        proof = {"sha256": sha, "resources": 20, "url": f"https://colombia-al-dia.pages.dev/orbiuno-{self.day}-0800.html",
+                 "verifiedAt": self.at(8).isoformat()}
+        r = plan(self.root, self.at(8), {}, direct=True, web_proofs={"orbiuno": proof})
+        self.assertEqual(r["brands"]["orbiuno"]["instagram"], "PUBLISHED_LINK_PENDING")
+        self.assertIn("reconcile-orbiuno", r["actions"])
+        self.assertNotIn("instagram-orbiuno", r["actions"])
+
     def test_uncertain_no_retry(self):
         self.media("orbiuno")
         save(self.root/"editions/publication-ledger"/f"{self.day}-0800.json",{"orbiuno":{"state":"publishing"}})
