@@ -39,6 +39,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+      - name: Pruebas de conciliación y no duplicación Meta
+        run: python scripts/test_native_meta_dedupe.py
       - name: Confirmar web y publicar sin duplicados
         id: meta
         shell: bash
@@ -139,8 +141,10 @@ jobs:
           import json,sys,os
           from pathlib import Path
           p=Path(sys.argv[1]); d=json.loads(p.read_text()) if p.exists() else {'edition':sys.argv[2]}
-          assert d.get('orbiuno',{}).get('state') not in ('published','publishing')
-          d['orbiuno']={'state':'publishing','edition_key':'ORBIUNO-'+sys.argv[2],'run':os.environ['GITHUB_RUN_ID']}
+          proof=json.loads(Path('/tmp/orbiuno-preflight.json').read_text())
+          assert proof.get('state')=='WEB_VERIFIED' and proof.get('edition')=='ORBIUNO-'+sys.argv[2]
+          assert d.get('orbiuno') is None, 'Existe registro previo; reconciliar antes de cualquier POST'
+          d['orbiuno']={'state':'publishing','edition_key':'ORBIUNO-'+sys.argv[2],'run':os.environ['GITHUB_RUN_ID'],'sha256':proof['sha256']}
           p.write_text(json.dumps(d,indent=2)+'\n')
           PY
             git add "$ledger"
@@ -165,6 +169,7 @@ jobs:
           if old.get('state')=='published':
               assert old.get('id')==r['id']
           else:
+              assert not old.get('sha256') or old['sha256']==v['sha256'], 'SHA de reserva distinto: reconciliar'
               d['orbiuno']={'state':'published','id':r['id'],'url':r['url'],'permalink':r['url'],'confirmed_at':datetime.now(timezone.utc).isoformat(),'sha256':v['sha256'],'publisher_run':int(os.environ['GITHUB_RUN_ID']), 'credential_route':r.get('credential_route')}
               p.write_text(json.dumps(d,indent=2,ensure_ascii=False)+'\n')
           PY
