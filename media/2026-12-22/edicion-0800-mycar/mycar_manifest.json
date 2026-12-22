@@ -1,0 +1,90 @@
+{
+  "brand": "mycar",
+  "edition": "2026-12-22",
+  "slot": "08:00",
+  "newsCount": 5,
+  "video": "MYCAR_2026-12-22_0800_5_NOTICIAS.mp4",
+  "duration": 38.065896,
+  "sha256": "03d68fd3ee542c5bb0c2b3f34cbefa556f03804fa6a992bb52a76de85d1de363",
+  "photoCredits": [
+    {
+      "file": "foto-01.jpg",
+      "title": "Bogota Traffic Jam.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Bogota_Traffic_Jam.JPG",
+      "license": "CC BY 3.0",
+      "author": "Tokota",
+      "context": "Tránsito de Bogotá en 2019. Archivo, no imagen de la regulación.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Bogota_Traffic_Jam.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-02.jpg",
+      "title": "Wuling Starlight 560 001.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Wuling_Starlight_560_001.jpg",
+      "license": "CC0",
+      "author": "JustAnotherCarDesigner",
+      "context": "Wuling Starlight 560 original, enero de 2026; vehículo del que deriva la Captiva XL, no la nueva Chevrolet.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/44/Wuling_Starlight_560_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-03.jpg",
+      "title": "0 Nissan Qashqai (J11) 1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:0_Nissan_Qashqai_(J11)_1.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Benespit",
+      "context": "Nissan Qashqai J11, archivo de 2023; no corresponde al equipamiento 2026 del Glory.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f1/0_Nissan_Qashqai_%28J11%29_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-04.jpg",
+      "title": "MAZDA 3 (BP).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:MAZDA_3_(BP).jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Tokumeigakarinoaoshima",
+      "context": "Mazda3 de generación BP en exposición de 2019; archivo del modelo base, no del prototipo Spirit Racing.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/eb/MAZDA_3_%28BP%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-05.jpg",
+      "title": "Kia EV4 hatchback IMG 7795.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Kia_EV4_hatchback_IMG_7795.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Alexander Migl",
+      "context": "Kia EV4 hatchback fotografiado en agosto de 2026; archivo de una configuración distinta de las ediciones negras.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Kia_EV4_hatchback_IMG_7795.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    }
+  ],
+  "voice": "es-CO-SalomeNeural",
+  "voiceSpeed": 1.25,
+  "sourceUrls": [
+    "https://www.infobae.com/colombia/2026/12/22/soat-2027-en-colombia-estos-son-los-aumentos-propuestos-para-motos-carros-taxis-y-vehiculos-de-carga/",
+    "https://www.carscoops.com/2349053/chevrolet-captiva-xl-middle-east-rebadge/",
+    "https://www.carscoops.com/2353669/old-nissan-qashqai-gets-larger-screens-china/",
+    "https://www.carscoops.com/2353631/mazda-3-spirit-racing-tokyo/",
+    "https://electrek.co/2026/12/21/kia-takes-electric-hatch-dark-side-new-black-edition/"
+  ],
+  "imagesCount": 5,
+  "logosCount": 5,
+  "sourceLabelsCount": 5,
+  "audioSegments": 6,
+  "openingSpeech": false,
+  "openingCover": true,
+  "openingCoverDuration": 1.5,
+  "fullNewsAudioFiles": 5,
+  "published": false,
+  "qa": "media_licenses_and_render_verified"
+}

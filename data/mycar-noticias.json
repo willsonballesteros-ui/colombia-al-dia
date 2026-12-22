@@ -5,6 +5,82 @@
   "updated_date": "2026-12-22",
   "editions": [
     {
+      "edition_id": "MYCAR-2026-12-22-0800",
+      "date": "2026-12-22",
+      "slot": "08:00",
+      "title": "SOAT 2027: Superfinanciera propone ajustar las tarifas",
+      "video_url": "https://colombia-al-dia.pages.dev/media/2026-12-22/edicion-0800-mycar/MYCAR_2026-12-22_0800_5_NOTICIAS.mp4",
+      "edition_url": "https://colombia-al-dia.pages.dev/mycar-2026-12-22-0800.html",
+      "instagram_url": null,
+      "items": [
+        {
+          "title": "SOAT 2027: Superfinanciera propone ajustar las tarifas",
+          "summary": "La Superfinanciera abrió a comentarios el proyecto de tarifas máximas del SOAT para 2027.",
+          "source": "Infobae Colombia",
+          "source_url": "https://www.infobae.com/colombia/2026/12/22/soat-2027-en-colombia-estos-son-los-aumentos-propuestos-para-motos-carros-taxis-y-vehiculos-de-carga/",
+          "image_file_title": "Bogota Traffic Jam.JPG",
+          "photo_credit": "Tokota",
+          "photo_license": "CC BY 3.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Bogota_Traffic_Jam.JPG",
+          "photo_context": "Tránsito de Bogotá en 2019. Archivo, no imagen de la regulación.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-22/edicion-0800-mycar/mycar-noticia-01.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-22/edicion-0800-mycar/foto-mycar-01.jpg"
+        },
+        {
+          "title": "Chevrolet revela Captiva XL para Oriente Medio",
+          "summary": "Chevrolet presentó una Captiva XL derivada de la Wuling Starlight 560, con versiones de cinco y siete puestos.",
+          "source": "CarScoops",
+          "source_url": "https://www.carscoops.com/2349053/chevrolet-captiva-xl-middle-east-rebadge/",
+          "image_file_title": "Wuling Starlight 560 001.jpg",
+          "photo_credit": "JustAnotherCarDesigner",
+          "photo_license": "CC0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Wuling_Starlight_560_001.jpg",
+          "photo_context": "Wuling Starlight 560 original, enero de 2026; vehículo del que deriva la Captiva XL, no la nueva Chevrolet.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-22/edicion-0800-mycar/mycar-noticia-02.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-22/edicion-0800-mycar/foto-mycar-02.jpg"
+        },
+        {
+          "title": "Nissan moderniza la segunda generación del Qashqai en China",
+          "summary": "Nissan actualizó el veterano Qashqai Glory en China, donde conserva su motor de dos litros y suma pantallas mayores.",
+          "source": "CarScoops",
+          "source_url": "https://www.carscoops.com/2353669/old-nissan-qashqai-gets-larger-screens-china/",
+          "image_file_title": "0 Nissan Qashqai (J11) 1.jpg",
+          "photo_credit": "Benespit",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:0_Nissan_Qashqai_(J11)_1.jpg",
+          "photo_context": "Nissan Qashqai J11, archivo de 2023; no corresponde al equipamiento 2026 del Glory.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-22/edicion-0800-mycar/mycar-noticia-03.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-22/edicion-0800-mycar/foto-mycar-03.jpg"
+        },
+        {
+          "title": "Mazda prepara un prototipo deportivo para Tokio",
+          "summary": "Mazda llevará al Salón de Tokio un Mazda Spirit Racing 3 con una propuesta más deportiva, todavía sin ficha técnica definitiva.",
+          "source": "CarScoops",
+          "source_url": "https://www.carscoops.com/2353631/mazda-3-spirit-racing-tokyo/",
+          "image_file_title": "MAZDA 3 (BP).jpg",
+          "photo_credit": "Tokumeigakarinoaoshima",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:MAZDA_3_(BP).jpg",
+          "photo_context": "Mazda3 de generación BP en exposición de 2019; archivo del modelo base, no del prototipo Spirit Racing.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-22/edicion-0800-mycar/mycar-noticia-04.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-22/edicion-0800-mycar/foto-mycar-04.jpg"
+        },
+        {
+          "title": "Kia suma ediciones oscuras al eléctrico EV4",
+          "summary": "Kia presentó variantes Black Edition y Black-Line del EV4 con cambios de estilo, sin aumento anunciado de potencia.",
+          "source": "Electrek",
+          "source_url": "https://electrek.co/2026/12/21/kia-takes-electric-hatch-dark-side-new-black-edition/",
+          "image_file_title": "Kia EV4 hatchback IMG 7795.jpg",
+          "photo_credit": "Alexander Migl",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Kia_EV4_hatchback_IMG_7795.jpg",
+          "photo_context": "Kia EV4 hatchback fotografiado en agosto de 2026; archivo de una configuración distinta de las ediciones negras.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-22/edicion-0800-mycar/mycar-noticia-05.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-22/edicion-0800-mycar/foto-mycar-05.jpg"
+        }
+      ]
+    },
+    {
       "edition_id": "MYCAR-2026-12-20-0800",
       "date": "2026-12-20",
       "slot": "08:00",
