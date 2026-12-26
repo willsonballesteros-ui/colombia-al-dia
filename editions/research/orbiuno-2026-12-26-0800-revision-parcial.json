@@ -15,7 +15,8 @@
         551
       ],
       "sourceSHA256": "133f4d7da758a2f91f5fb1d955ec73f6d3f582a6fca4d124a653f8930badd2f2",
-      "approved": false
+      "approved": false,
+      "exactUrlInFeedHistory": false
     },
     {
       "article": "https://bogota.gov.co/mi-ciudad/movilidad/2026-12/estacion-teusaquillo-en-bogota-entra-en-operacion-26-de-diciembre-2026",
@@ -29,7 +30,9 @@
         551
       ],
       "sourceSHA256": "195f59eb9033889f2b458fdce06c1eaa9cd2f7e45726638e19aff13ca56a71a9",
-      "approved": false
+      "approved": false,
+      "exactUrlInFeedHistory": false,
+      "corroboration": "https://www.elespectador.com/bogota/transmilenio-abrira-nueva-estacion-teusaquillo-reemplazara-la-de-la-calle-39/"
     }
   ],
   "pending": [
@@ -37,5 +40,253 @@
     "licencia específica y logo autorizado",
     "selección y reservas"
   ],
-  "discoveryRun": 51938268607
+  "discoveryRun": 51938268607,
+  "catalogReview": [
+    {
+      "url": "https://www.bbc.co.uk/weather/articles/cq1kkelz982mo?at_medium=RSS&at_campaign=rss",
+      "title": "Heavy rain and strong winds to disrupt Boxing Day plans",
+      "publishedAtFeed": "2026-12-26T10:09:42+00:00",
+      "exactUrlInFeedHistory": false,
+      "access": "error de acceso",
+      "approved": false
+    },
+    {
+      "url": "https://www.infobae.com/colombia/2026/12/26/resultado-sinuano-noche-hoy-25-de-diciembre",
+      "title": "Sinuano Noche: Resultado y números ganadores del sorteo de este viernes 25 de diciembre de 2026",
+      "publishedAtFeed": "2026-12-26T10:00:00+00:00",
+      "exactUrlInFeedHistory": false,
+      "access": "error de acceso",
+      "approved": false
+    },
+    {
+      "url": "https://es.euronews.com/2026/12/26/rusia-lanza-misiles-balisticos-contra-kiev-tras-el-fin-de-la-tregua-de-navidad",
+      "title": "Rusia lanza misiles balísticos contra Kiev tras el fin de la tregua de Navidad",
+      "publishedAtFeed": "2026-12-26T08:47:47+00:00",
+      "exactUrlInFeedHistory": false,
+      "access": "error de acceso",
+      "approved": false
+    },
+    {
+      "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/the-lowdown-review-can-someone-please-shower-ethan-hawke-with-all-the-awards",
+      "title": "The Lowdown review – can someone please shower Ethan Hawke with all the awards?",
+      "publishedAtFeed": "2026-12-26T08:01:16+00:00",
+      "exactUrlInFeedHistory": false,
+      "access": "página recuperada",
+      "approved": false
+    },
+    {
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&at_campaign=rss",
+      "title": "Unlicensed betting sponsors to be banned from Premier League",
+      "publishedAtFeed": "2026-12-26T06:07:10+00:00",
+      "exactUrlInFeedHistory": false,
+      "access": "error de acceso",
+      "approved": false
+    },
+    {
+      "url": "https://www.theguardian.com/world/2026/dec/26/great-italian-wine-heist-30000-bottles-crime-marchesi-antinori",
+      "title": "The great Italian wine heist: who stole 30,000 bottles from high-end winery?",
+      "publishedAtFeed": "2026-12-26T08:08:26+00:00",
+      "exactUrlInFeedHistory": false,
+      "access": "página recuperada",
+      "approved": false
+    },
+    {
+      "url": "https://cambiocolombia.com/imaginar-la-democracia/articulo/2026/9/democracia-sustancial",
+      "title": "Democracia sustancial",
+      "publishedAtFeed": "2026-12-26T11:00:00+00:00",
+      "exactUrlInFeedHistory": false,
+      "access": "página recuperada",
+      "approved": false
+    },
+    {
+      "url": "https://www.infobae.com/colombia/2026/12/25/gobierno-de-la-espriella-establecio-estas-nuevas-reglas-para-reconstruir-viviendas-afectadas-por-el-terremoto-del-10-de-agosto",
+      "title": "Gobierno De la Espriella estableció estas nuevas reglas para reconstruir viviendas afectadas por el terremoto del 10 de agosto",
+      "publishedAtFeed": "2026-12-26T10:44:13+00:00",
+      "exactUrlInFeedHistory": false,
+      "access": "página recuperada",
+      "approved": false
+    },
+    {
+      "url": "https://www.infobae.com/colombia/2026/12/26/super-astro-luna-hoy-viernes-25-de-diciembre-de-2026-revisa-el-numero-y-signo-ganador",
+      "title": "Super Astro Luna hoy, viernes 25 de diciembre de 2026: revisa el número y signo ganador",
+      "publishedAtFeed": "2026-12-26T08:36:19+00:00",
+      "exactUrlInFeedHistory": false,
+      "access": "error de acceso",
+      "approved": false
+    },
+    {
+      "url": "https://www.aljazeera.com/features/2026/12/26/the-fish-almost-disappeared-at-the-aral-seas-edge-a-fight-for-survival?traffic_source=rss",
+      "title": "‘The fish almost disappeared’: At the Aral Sea’s edge, a fight for survival",
+      "publishedAtFeed": "2026-12-26T10:31:39+00:00",
+      "exactUrlInFeedHistory": false,
+      "access": "error de acceso",
+      "approved": false
+    },
+    {
+      "url": "https://www.theguardian.com/football/live/2026/dec/26/boxing-day-buildup-to-premier-league-championship-and-more-matchday-live",
+      "title": "Boxing Day buildup, Roberto Fernández hints at Premier League move – matchday live",
+      "publishedAtFeed": "2026-12-26T11:00:23+00:00",
+      "exactUrlInFeedHistory": false,
+      "access": "página recuperada",
+      "approved": false
+    },
+    {
+      "url": "https://www.eltiempo.com/deportes/futbol-internacional/vuelve-el-boxing-day-a-la-premier-league-origen-significado-y-por-que-se-freno-el-ano-pasado-3611934",
+      "title": "Vuelve el Boxing Day a la Premier League: origen, significado y por qué se frenó el año pasado",
+      "publishedAtFeed": "2026-12-25T22:42:17+00:00",
+      "exactUrlInFeedHistory": false,
+      "access": "error de acceso",
+      "approved": false
+    },
+    {
+      "url": "https://www.eltiempo.com/mundo/europa/rusia-lanza-ataque-con-misiles-contra-ucrania-apenas-minutos-despues-de-acabar-el-alto-al-fuego-navideno-reportan-explosiones-en-kiev-3611935",
+      "title": "Rusia lanza ataque con misiles contra Ucrania apenas minutos después de acabar el alto el fuego navideño: reportan explosiones en Kiev",
+      "publishedAtFeed": "2026-12-25T22:38:20+00:00",
+      "exactUrlInFeedHistory": false,
+      "access": "error de acceso",
+      "approved": false
+    },
+    {
+      "url": "https://es.euronews.com/2026/12/26/mortiferas-inundaciones-en-ecuador-los-deslizamientos-de-lodo-dejan-al-menos-17-muertos",
+      "title": "Mortíferas inundaciones en Ecuador: los deslizamientos de lodo dejan al menos 17 muertos",
+      "publishedAtFeed": "2026-12-26T10:01:59+00:00",
+      "exactUrlInFeedHistory": false,
+      "access": "error de acceso",
+      "approved": false
+    },
+    {
+      "url": "https://www.carscoops.com/2351448/zero-star-ancap-crash-test-ratings",
+      "title": "These Three Asian Cars Just Received Zero-Star Crash Ratings",
+      "publishedAtFeed": "2026-12-26T10:00:00+00:00",
+      "exactUrlInFeedHistory": false,
+      "access": "error de acceso",
+      "approved": false
+    },
+    {
+      "url": "https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap",
+      "title": "Ahead of 2028, Vance navigates the VP trap",
+      "publishedAtFeed": "2026-12-26T10:00:00+00:00",
+      "exactUrlInFeedHistory": false,
+      "access": "error de acceso",
+      "approved": false
+    },
+    {
+      "url": "https://www.theguardian.com/society/2026/dec/26/unregulated-gambling-firms-to-be-banned-from-sponsoring-premier-league-clubs",
+      "title": "Unregulated gambling firms to be banned from sponsoring Premier League clubs",
+      "publishedAtFeed": "2026-12-26T09:00:17+00:00",
+      "exactUrlInFeedHistory": false,
+      "access": "página recuperada",
+      "approved": false
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+      "publishedAtFeed": "2026-12-26T09:35:19+00:00",
+      "exactUrlInFeedHistory": false,
+      "access": "error de acceso",
+      "approved": false
+    },
+    {
+      "url": "https://www.eltiempo.com/bogota/las-noticias-que-marcaron-a-bogota-este-3611916",
+      "title": "Las noticias que marcaron a Bogotá este 2026",
+      "publishedAtFeed": "2026-12-26T09:14:00+00:00",
+      "exactUrlInFeedHistory": false,
+      "access": "error de acceso",
+      "approved": false
+    },
+    {
+      "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+      "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+      "publishedAtFeed": "2026-12-26T09:09:57+00:00",
+      "exactUrlInFeedHistory": false,
+      "access": "error de acceso",
+      "approved": false
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/c6qjjrdg0qpwo?at_medium=RSS&at_campaign=rss",
+      "title": "From backstabbing to books - Rachel Duffy a year on from Traitors win",
+      "publishedAtFeed": "2026-12-26T07:43:55+00:00",
+      "exactUrlInFeedHistory": false,
+      "access": "error de acceso",
+      "approved": false
+    },
+    {
+      "url": "https://es.euronews.com/2026/12/26/europa-queda-rezagada-en-ia-y-apuesta-por-la-cuantica-para-recuperar-terreno",
+      "title": "Europa queda rezagada en IA y apuesta por la computación cuántica para recuperar terreno",
+      "publishedAtFeed": "2026-12-26T06:45:21+00:00",
+      "exactUrlInFeedHistory": false,
+      "access": "error de acceso",
+      "approved": false
+    },
+    {
+      "url": "https://www.infobae.com/colombia/2026/12/26/clima-en-cartagena-para-hoy-sabado-26-de-diciembre-de-2026-adios-a-la-incertidumbre-asi-estara-el-clima-en-la-arenosa",
+      "title": "Clima en Cartagena para hoy, sábado 26 de diciembre de 2026: Adiós a la incertidumbre así estará el clima en la arenosa",
+      "publishedAtFeed": "2026-12-26T10:30:00+00:00",
+      "exactUrlInFeedHistory": false,
+      "access": "error de acceso",
+      "approved": false
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss",
+      "title": "Thousands protest in Bangladesh as ousted PM Hasina plans Monday return",
+      "publishedAtFeed": "2026-12-26T10:25:09+00:00",
+      "exactUrlInFeedHistory": false,
+      "access": "error de acceso",
+      "approved": false
+    },
+    {
+      "url": "https://www.aljazeera.com/sports/2026/12/26/lebron-james-bronny-father-son-lakers-76ers-wembanyama-spurs-nba?traffic_source=rss",
+      "title": "Wembanyama inspires Spurs win as LeBron and son Bronny make NBA history",
+      "publishedAtFeed": "2026-12-26T07:04:22+00:00",
+      "exactUrlInFeedHistory": false,
+      "access": "error de acceso",
+      "approved": false
+    },
+    {
+      "url": "https://cambiocolombia.com/poder/articulo/2026/12/lo-que-la-corte-le-tumbo-y-le-condiciono-al-gobierno-en-los-decretos-del-terremoto",
+      "title": "Plata de la salud, contratos sin tope y datos del DANE: lo que la Corte le tumbó al gobierno en los decretos del terremoto",
+      "publishedAtFeed": "2026-12-26T10:00:00+00:00",
+      "exactUrlInFeedHistory": false,
+      "access": "error de acceso",
+      "approved": false
+    },
+    {
+      "url": "https://www.npr.org/2026/12/26/nx-s1-5860973/virginia-rainwater-capture-climate",
+      "title": "How one family went from auto shop owners to environmental campaigners",
+      "publishedAtFeed": "2026-12-26T10:00:00+00:00",
+      "exactUrlInFeedHistory": false,
+      "access": "error de acceso",
+      "approved": false
+    },
+    {
+      "url": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
+      "title": "From AI crash to El Niño: five threats to the global economy in 2027",
+      "publishedAtFeed": "2026-12-26T08:00:16+00:00",
+      "exactUrlInFeedHistory": false,
+      "access": "página recuperada",
+      "approved": false
+    },
+    {
+      "url": "https://www.aljazeera.com/sports/2026/12/26/manchester-united-vs-nottingham-forest-premier-league-teams-prediction?traffic_source=rss",
+      "title": "Manchester United vs Nottingham Forest: Premier League – teams, prediction",
+      "publishedAtFeed": "2026-12-26T06:44:55+00:00",
+      "exactUrlInFeedHistory": false,
+      "access": "error de acceso",
+      "approved": false
+    },
+    {
+      "url": "https://www.eltiempo.com/deportes/tenis/aryna-sabalenka-saca-lo-mejor-de-su-tenis-y-acaba-con-naomi-osaka-el-abierto-de-australia-la-espera-con-todo-3611909",
+      "title": "Aryna Sabalenka saca lo mejor de su tenis y acaba con Naomi Osaka: el Abierto de Australia la espera con todo",
+      "publishedAtFeed": "2026-12-25T18:44:00+00:00",
+      "exactUrlInFeedHistory": false,
+      "access": "error de acceso",
+      "approved": false
+    }
+  ],
+  "additionalCandidate": {
+    "title": "Reino Unido anuncia límites al patrocinio de operadores de apuestas sin licencia",
+    "primary": "https://www.gov.uk/government/news/unlicensed-gambling-firms-to-be-kicked-out-of-sport-in-time-for-the-202728-football-season",
+    "body": "El Gobierno británico anunció que la prohibición del patrocinio de operadores sin licencia británica empezará en agosto de 2027. La medida alcanza a los clubes de la Premier League antes de la temporada 2027-28.",
+    "pending": "Fotografía de archivo autorizada, logo, crédito e historial del evento."
+  }
 }
