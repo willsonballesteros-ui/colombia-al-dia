@@ -1,0 +1,41 @@
+{
+  "editionDate": "2026-12-26",
+  "editionSlot": "08:00",
+  "brand": "ORBIUNO",
+  "items": [
+    {
+      "article": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/balance-de-navidad-es-cultura-2026-supera-actividades-del-ano-2025",
+      "date": "2026-12-25",
+      "text": "Bogotá reportó más de 800 actividades gratuitas en su programación navideña. El balance del Distrito supera los 2,8 millones al sumar las asistencias presenciales y la audiencia de las transmisiones; por eso la cifra no representa visitantes únicos.",
+      "photo": "https://bogota.gov.co/sites/default/files/styles/1050px/public/2026-12/balance-de-navidad-es-cultura-2026-supera-actividades-del-ano-2025.png",
+      "credit": "Secretaría Distrital de Cultura",
+      "photoDescription": "Elenco en escena en La Santamaría",
+      "dimensions": [
+        1050,
+        551
+      ],
+      "sourceSHA256": "133f4d7da758a2f91f5fb1d955ec73f6d3f582a6fca4d124a653f8930badd2f2",
+      "approved": false
+    },
+    {
+      "article": "https://bogota.gov.co/mi-ciudad/movilidad/2026-12/estacion-teusaquillo-en-bogota-entra-en-operacion-26-de-diciembre-2026",
+      "date": "2026-12-25",
+      "text": "La estación definitiva Teusaquillo entra en operación el 26 de diciembre en la avenida Caracas, entre las calles 34 y 37. Sus 16 servicios troncales reemplazan la operación de la estación temporal Avenida 39, que cierra por las obras del metro.",
+      "photo": "https://bogota.gov.co/sites/default/files/styles/1050px/public/2026-12/estacion-teusaquillo-en-bogota-entra-en-operacion-26-de-diciembre-2026.png",
+      "credit": "TransMilenio",
+      "photoDescription": "Exterior con letrero Teusaquillo",
+      "dimensions": [
+        1050,
+        551
+      ],
+      "sourceSHA256": "195f59eb9033889f2b458fdce06c1eaa9cd2f7e45726638e19aff13ca56a71a9",
+      "approved": false
+    }
+  ],
+  "pending": [
+    "contraste e historial por evento",
+    "licencia específica y logo autorizado",
+    "selección y reservas"
+  ],
+  "discoveryRun": 51938268607
+}
