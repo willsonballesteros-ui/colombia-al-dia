@@ -1,0 +1,27 @@
+{
+  "editionDate": "2026-12-26",
+  "editionSlot": "08:00",
+  "brand": "MYCAR",
+  "items": [
+    {
+      "article": "https://bogota.gov.co/mi-ciudad/movilidad/2026-12/obras-reforzamiento-puente-vehicular-calle-170-autopista-norte-bogota",
+      "date": "2026-12-25",
+      "text": "El IDU tiene previsto comenzar a las diez de la noche del sábado 26 de diciembre la rehabilitación del puente de la calle 170 con la autopista Norte. Las obras incluyen recuperar las vigas existentes e instalar dos vigas metálicas. El cronograma anunciado se extiende hasta el 22 de enero.",
+      "photo": "https://bogota.gov.co/sites/default/files/styles/1050px/public/2026-12/obras-reforzamiento-puente-vehicular-calle-170-autopista-norte-bogota.png",
+      "credit": "@BogotáTránsito",
+      "photoDescription": "Vista lateral del puente vehicular",
+      "dimensions": [
+        1050,
+        551
+      ],
+      "sourceSHA256": "c5daa2cf778f5f2c64147f9625fbaf329c9e79fca4b7df37ff5af1b77f25b759",
+      "approved": false
+    }
+  ],
+  "pending": [
+    "contraste e historial por evento",
+    "licencia específica y logo autorizado",
+    "selección y reservas"
+  ],
+  "discoveryRun": 51938268607
+}
