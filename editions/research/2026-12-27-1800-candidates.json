@@ -1,0 +1,1509 @@
+{
+  "generatedAt": "2026-12-27T21:06:52.940168+00:00",
+  "method": "Recency and feed position proxy; no measured views or country quota",
+  "publicationAuthorized": false,
+  "sourcesAttempted": 95,
+  "sourcesWithCurrentCandidates": 22,
+  "sourceResults": [
+    {
+      "source": "AP",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Reuters",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "AFP",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "EFE",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "DPA",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Bloomberg",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Xinhua",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "TASS",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "BBC",
+      "count": 24,
+      "errors": []
+    },
+    {
+      "source": "CNN",
+      "count": 0,
+      "errors": [
+        "ValueError",
+        "URLError"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "count": 25,
+      "errors": []
+    },
+    {
+      "source": "France 24",
+      "count": 24,
+      "errors": []
+    },
+    {
+      "source": "DW",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "The New York Times",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "The Guardian",
+      "count": 39,
+      "errors": []
+    },
+    {
+      "source": "Financial Times",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "The Wall Street Journal",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "El País",
+      "count": 33,
+      "errors": []
+    },
+    {
+      "source": "El Tiempo",
+      "count": 60,
+      "errors": [
+        "ParseError"
+      ]
+    },
+    {
+      "source": "El Espectador",
+      "count": 0,
+      "errors": [
+        "TimeoutError"
+      ]
+    },
+    {
+      "source": "La República",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Portafolio",
+      "count": 0,
+      "errors": [
+        "ParseError"
+      ]
+    },
+    {
+      "source": "Caracol Radio",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Noticias Caracol",
+      "count": 28,
+      "errors": [
+        "ParseError"
+      ]
+    },
+    {
+      "source": "Noticias RCN",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Semana",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "El Colombiano",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "El Heraldo",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Vanguardia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "El País Cali",
+      "count": 0,
+      "errors": [
+        "ValueError"
+      ]
+    },
+    {
+      "source": "El Universal Cartagena",
+      "count": 0,
+      "errors": [
+        "ValueError"
+      ]
+    },
+    {
+      "source": "Cambio Colombia",
+      "count": 20,
+      "errors": []
+    },
+    {
+      "source": "La Silla Vacía",
+      "count": 6,
+      "errors": []
+    },
+    {
+      "source": "Colombiacheck",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Vorágine",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Forbes Colombia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Valora Analitik",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Infobae Colombia",
+      "count": 40,
+      "errors": []
+    },
+    {
+      "source": "Radio Nacional de Colombia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "RTVC Noticias",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Canal Capital",
+      "count": 8,
+      "errors": []
+    },
+    {
+      "source": "DANE",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Banco de la República",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "MinCiencias",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Ministerio de Educación",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Ministerio de Salud",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Ministerio de Ambiente",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "ProColombia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Parques Nacionales",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "IDEAM",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Instituto Humboldt",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "UNGRD",
+      "count": 0,
+      "errors": [
+        "TimeoutError"
+      ]
+    },
+    {
+      "source": "NASA",
+      "count": 4,
+      "errors": []
+    },
+    {
+      "source": "Agencia Espacial Europea",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "NOAA",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Noticias ONU",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "OMS",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "UNESCO",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "UNICEF",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "PNUD",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Nature",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Science",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Scientific American",
+      "count": 4,
+      "errors": []
+    },
+    {
+      "source": "National Geographic",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "The Conversation",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "MIT News",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "CSIC",
+      "count": 0,
+      "errors": [
+        "URLError"
+      ]
+    },
+    {
+      "source": "World Resources Institute",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "FIFA",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Comité Olímpico Internacional",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Unión Ciclista Internacional",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "ESPN Deportes",
+      "count": 0,
+      "errors": [
+        "ValueError"
+      ]
+    },
+    {
+      "source": "Variety",
+      "count": 20,
+      "errors": []
+    },
+    {
+      "source": "Billboard",
+      "count": 20,
+      "errors": []
+    },
+    {
+      "source": "Euronews",
+      "count": 40,
+      "errors": []
+    },
+    {
+      "source": "NPR",
+      "count": 20,
+      "errors": []
+    },
+    {
+      "source": "PBS News",
+      "count": 20,
+      "errors": []
+    },
+    {
+      "source": "The Economist",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Nikkei Asia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "ABC News Australia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Motor1",
+      "count": 6,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "InsideEVs",
+      "count": 1,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Electrek",
+      "count": 5,
+      "errors": []
+    },
+    {
+      "source": "Autocar",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Car and Driver",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Carscoops",
+      "count": 22,
+      "errors": []
+    },
+    {
+      "source": "Auto Express",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "El Carro Colombiano",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Autocosmos México",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Autocosmos Colombia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Stellantis Media",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Toyota Global",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Nissan Global",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "BMW PressClub",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Hyundai News",
+      "count": 0,
+      "errors": []
+    }
+  ],
+  "orbiuno": {
+    "target": 6,
+    "candidates": [
+      {
+        "title": "Gobierno De la Espriella reportó avance del 70% en la liquidación del Ministerio de Igualdad y destaca ahorros millonarios",
+        "url": "https://www.infobae.com/colombia/2026/12/27/gobierno-de-la-espriella-reporto-avance-del-70-en-la-liquidacion-del-ministerio-de-igualdad-y-destaca-ahorros-millonarios",
+        "source": "Infobae Colombia",
+        "publishedAt": "2026-12-27T20:59:14+00:00",
+        "ageHours": 0.13,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 99.7,
+        "rank": 1,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Jack Black Says Inde Navarrette Should Win Best Actress at the Oscars for Her ‘Terrifying’ ‘Obsession’ Performance: ‘She Is the Engine of That Movie’",
+        "url": "https://variety.com/2026/film/news/jack-black-inde-navarrates-obsession-best-actress-oscar-1236984803",
+        "source": "Variety",
+        "publishedAt": "2026-12-27T20:53:30+00:00",
+        "ageHours": 0.22,
+        "position": 1,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 95.33,
+        "rank": 2,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Informe desde Tokio: Japón aprueba presupuesto récord para defensa",
+        "url": "https://www.france24.com/es/video/20261227-informe-desde-tokio-jap%C3%B3n-aprueba-presupuesto-r%C3%A9cord-para-defensa",
+        "source": "France 24",
+        "publishedAt": "2026-12-27T19:03:35+00:00",
+        "ageHours": 2.05,
+        "position": 1,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 91.33,
+        "rank": 3,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "La millonada en premios que se ganó Scottie Scheffler en 2026; la mayor cifra en el PGA Tour",
+        "url": "https://www.noticiascaracol.com/golcaracol/mas-deportes/la-millonada-en-premios-que-se-gano-scottie-scheffler-en-2026-la-mayor-cifra-en-el-pga-tour-cb20",
+        "source": "Noticias Caracol",
+        "publishedAt": "2026-12-27T16:49:38+00:00",
+        "ageHours": 4.29,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 91.0,
+        "rank": 4,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Crecen las voces de rechazo a una intervención militar de Estados Unidos en Cuba",
+        "url": "https://elpais.com/us/2026-12-27/naciones-caribenas-ofrecen-mediar-entre-estados-unidos-y-cuba-en-medio-de-la-creciente-tension.html",
+        "source": "El País",
+        "publishedAt": "2026-12-27T18:18:03+00:00",
+        "ageHours": 2.81,
+        "position": 1,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 89.76,
+        "rank": 5,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Nominados y categorías en los Globe Soccer Awards 2026; se entregarán 15 premios en total",
+        "url": "https://www.noticiascaracol.com/golcaracol/nominados-y-categorias-en-los-globe-soccer-awards-2026-se-entregaran-15-premios-en-total-so35",
+        "source": "Noticias Caracol",
+        "publishedAt": "2026-12-27T15:30:16+00:00",
+        "ageHours": 5.61,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 88.54,
+        "rank": 6,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Globe Soccer Awards, EN VIVO; hora y dónde ver, ONLINE, en Colombia, este 28 de diciembre",
+        "url": "https://www.noticiascaracol.com/golcaracol/globe-soccer-awards-en-vivo-hora-y-donde-ver-online-en-colombia-este-28-de-diciembre-so35",
+        "source": "Noticias Caracol",
+        "publishedAt": "2026-12-27T15:05:36+00:00",
+        "ageHours": 6.02,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 87.8,
+        "rank": 7,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Hombre lanzó placas falsas al ver a la Policía y fue capturado con un carro robado en Bogotá",
+        "url": "https://www.eltiempo.com/bogota/hombre-lanzo-placas-falsas-al-ver-a-la-policia-y-fue-capturado-con-un-carro-robado-en-bogota-3612095",
+        "source": "El Tiempo",
+        "publishedAt": "2026-12-27T14:13:31+00:00",
+        "ageHours": 6.89,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 86.27,
+        "rank": 8,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Tadej Pogacar está de luto: el desgarrador mensaje del mejor ciclista del mundo, que pasa momentos difíciles",
+        "url": "https://www.eltiempo.com/deportes/ciclismo/tadej-pogacar-esta-de-luto-el-desgarrador-mensaje-del-mejor-ciclista-del-mundo-que-pasa-momentos-dificiles-3612093",
+        "source": "El Tiempo",
+        "publishedAt": "2026-12-27T14:01:09+00:00",
+        "ageHours": 7.1,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 85.92,
+        "rank": 9,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Cinco propuestas ciudadanas para mejorar el entorno del Metro de Bogotá",
+        "url": "https://www.lasillavacia.com/red-de-expertos/red-cachaca/cinco-propuestas-ciudadanas-para-mejorar-el-entorno-del-metro-de-bogota",
+        "source": "La Silla Vacía",
+        "publishedAt": "2026-12-27T14:00:00+00:00",
+        "ageHours": 7.11,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 85.9,
+        "rank": 10,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Emma Watson Earns Master’s Degree From Oxford as ‘Harry Potter’ TV Series Premieres: This Experience ‘Was a Dream for Me’",
+        "url": "https://variety.com/2026/film/news/emma-watson-masters-degree-oxford-harry-potter-premieres-1236984775",
+        "source": "Variety",
+        "publishedAt": "2026-12-27T18:40:07+00:00",
+        "ageHours": 2.45,
+        "position": 3,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 85.29,
+        "rank": 11,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Las universidades que más ganaron y perdieron estudiantes en Colombia: hay aumentos de más de 64.000 matrículas",
+        "url": "https://www.infobae.com/colombia/2026/12/27/las-universidades-que-mas-ganaron-y-perdieron-estudiantes-en-colombia-hay-aumentos-de-mas-de-64000-matriculas",
+        "source": "Infobae Colombia",
+        "publishedAt": "2026-12-27T20:01:26+00:00",
+        "ageHours": 1.09,
+        "position": 5,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 85.06,
+        "rank": 12,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Sinuano Día resultados de hoy domingo 27 de diciembre: números ganadores del último sorteo",
+        "url": "https://www.infobae.com/colombia/2026/12/27/sinuano-dia-resultados-de-hoy-domingo-27-de-diciembre-numeros-ganadores-del-ultimo-sorteo",
+        "source": "Infobae Colombia",
+        "publishedAt": "2026-12-27T19:46:06+00:00",
+        "ageHours": 1.35,
+        "position": 7,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 82.41,
+        "rank": 13,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Crystal Palace v Arsenal: Premier League – live",
+        "url": "https://www.theguardian.com/football/live/2026/dec/27/crystal-palace-v-arsenal-premier-league-live",
+        "source": "The Guardian",
+        "publishedAt": "2026-12-27T20:49:23+00:00",
+        "ageHours": 0.29,
+        "position": 13,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 81.28,
+        "rank": 14,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss",
+        "source": "Al Jazeera",
+        "publishedAt": "2026-12-27T18:04:36+00:00",
+        "ageHours": 3.04,
+        "position": 5,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 80.96,
+        "rank": 15,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+        "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "publishedAt": "2026-12-27T18:18:37+00:00",
+        "ageHours": 2.8,
+        "position": 6,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 80.31,
+        "rank": 16,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Chontico Día resultados de hoy domingo 27 de diciembre, esta fue la jugada ganadora",
+        "url": "https://www.infobae.com/colombia/2026/12/27/chontico-dia-resultados-de-hoy-domingo-27-de-diciembre-esta-fue-la-jugada-ganadora",
+        "source": "Infobae Colombia",
+        "publishedAt": "2026-12-27T19:05:01+00:00",
+        "ageHours": 2.03,
+        "position": 8,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 80.15,
+        "rank": 17,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Norbert Putnam, Bassist for Elvis Presley and Producer of Career-Making Jimmy Buffett and Dan Fogelberg Hits, Dies at 84",
+        "url": "https://variety.com/2026/music/obituaries-people-news/norbert-putnam-dead-producer-elvis-presley-jimmy-buffett-1236984552",
+        "source": "Variety",
+        "publishedAt": "2026-12-27T21:04:51+00:00",
+        "ageHours": 0.03,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 79.93,
+        "rank": 18,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Un Caricom dividido pide a Estados Unidos \"abstenerse\" de invadir Cuba",
+        "url": "https://es.euronews.com/2026/12/27/un-caricom-dividido-pide-a-estados-unidos-abstenerse-de-invadir-cuba",
+        "source": "Euronews",
+        "publishedAt": "2026-12-27T21:00:55+00:00",
+        "ageHours": 0.1,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 79.77,
+        "rank": 19,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Agüeros de fin de año en Colombia: tradiciones para recibir el Año Nuevo",
+        "url": "https://www.canalcapital.gov.co/actualidad/agueros-para-recibir-ano-nuevo-colombia",
+        "source": "Canal Capital",
+        "publishedAt": "2026-12-27T21:00:00+00:00",
+        "ageHours": 0.11,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 79.75,
+        "rank": 20,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Why The Ford Mustang Shelby GT350's Flat-Plane Voodoo V8 Has A Reputation For Engine Failure",
+        "url": "https://www.carscoops.com/2352698/why-ford-mustang-shelby-gt350-flat-plane-crank-voodoo-v8-reputation-engine-failure",
+        "source": "Carscoops",
+        "publishedAt": "2026-12-27T21:00:00+00:00",
+        "ageHours": 0.11,
+        "position": 0,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 79.75,
+        "rank": 21,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Comunidad del Caribe se ofrece a mediar entre Cuba y Estados Unidos ante las recientes tensiones",
+        "url": "https://www.noticiascaracol.com/mundo/comunidad-del-caribe-se-ofrece-a-mediar-entre-cuba-y-estados-unidos-ante-las-recientes-tensiones-cb20",
+        "source": "Noticias Caracol",
+        "publishedAt": "2026-12-27T20:56:05+00:00",
+        "ageHours": 0.18,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 79.59,
+        "rank": 22,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "‘A Charlie Brown Christmas’ and More Soundtracks With the Most Weeks at No. 1 on Billboard’s Soundtracks Chart: Full List",
+        "url": "https://www.billboard.com/lists/billboard-top-soundtracks-chart-most-weeks-no-1-full-list",
+        "source": "Billboard",
+        "publishedAt": "2026-12-27T20:53:17+00:00",
+        "ageHours": 0.23,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 79.48,
+        "rank": 23,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "¿Acertadas, pero incompletas? Expertos evalúan las medidas del presidente De La Espriella para 'adelgazar' en un 40 % el Estado",
+        "url": "https://www.eltiempo.com/economia/sectores/acertadas-pero-incompletas-expertos-evaluan-las-medidas-del-presidente-de-la-espriella-para-adelgazar-en-un-40-el-estado-3612136",
+        "source": "El Tiempo",
+        "publishedAt": "2026-12-27T20:53:05+00:00",
+        "ageHours": 0.23,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 79.48,
+        "rank": 24,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Ataque con explosivo lanzado desde un dron contra base militar en Cubará, Boyacá, deja dos soldados heridos: anuncian consejo de seguridad",
+        "url": "https://www.eltiempo.com/colombia/otras-ciudades/ataque-con-explosivo-lanzado-desde-un-dron-contra-base-militar-en-cubara-boyaca-deja-dos-soldados-heridos-anuncian-consejo-de-seguridad-3612087",
+        "source": "El Tiempo",
+        "publishedAt": "2026-12-27T09:39:09+00:00",
+        "ageHours": 11.46,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 79.12,
+        "rank": 25,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "De La Espriella busca reubicar en el sector privado a funcionarios y contratistas que salgan del Ejecutivo tras reforma estatal: 'Trasladar talento'",
+        "url": "https://www.eltiempo.com/politica/gobierno/de-la-espriella-busca-reubicar-en-el-sector-privado-a-funcionarios-y-contratistas-que-salgan-del-ejecutivo-tras-reforma-estatal-trasladar-talento-3612135",
+        "source": "El Tiempo",
+        "publishedAt": "2026-12-27T20:32:18+00:00",
+        "ageHours": 0.58,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 78.69,
+        "rank": 26,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "¿Censura a la sátira política en el Carnaval de Negros y Blancos en Pasto? Cláusula abre polémica",
+        "url": "https://www.noticiascaracol.com/colombia/censura-a-la-satira-politica-en-el-carnaval-de-negros-y-blancos-en-pasto-clausula-abre-polemica-rg10",
+        "source": "Noticias Caracol",
+        "publishedAt": "2026-12-27T20:08:18+00:00",
+        "ageHours": 0.98,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 77.8,
+        "rank": 27,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Juan Pablo Montoya, contundente tras los escándalos en Ferrari: sin tapujos sobre los problemas entre Lewis Hamilton y Charles Leclerc",
+        "url": "https://www.eltiempo.com/deportes/automovilismo/juan-pablo-montoya-contundente-tras-los-escandalos-en-ferrari-sin-tapujos-sobre-los-problemas-entre-lewis-hamilton-y-charles-leclerc-3612134",
+        "source": "El Tiempo",
+        "publishedAt": "2026-12-27T20:06:47+00:00",
+        "ageHours": 1.0,
+        "position": 0,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 77.76,
+        "rank": 28,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Trump targets Somali remittances in new national security move",
+        "url": "https://www.pbs.org/newshour/politics/trump-targets-somali-remittances-in-new-national-security-move",
+        "source": "PBS News",
+        "publishedAt": "2026-12-27T20:01:16+00:00",
+        "ageHours": 1.09,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 77.56,
+        "rank": 29,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "US northeast braces for another powerful winter storm",
+        "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "publishedAt": "2026-12-27T17:48:06+00:00",
+        "ageHours": 3.31,
+        "position": 8,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 77.53,
+        "rank": 30,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      }
+    ]
+  },
+  "mycar": {
+    "target": 5,
+    "candidates": [
+      {
+        "title": "Why The Ford Mustang Shelby GT350's Flat-Plane Voodoo V8 Has A Reputation For Engine Failure",
+        "url": "https://www.carscoops.com/2352698/why-ford-mustang-shelby-gt350-flat-plane-crank-voodoo-v8-reputation-engine-failure",
+        "source": "Carscoops",
+        "publishedAt": "2026-12-27T21:00:00+00:00",
+        "ageHours": 0.11,
+        "position": 0,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 79.75,
+        "rank": 1,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Juan Pablo Montoya, contundente tras los escándalos en Ferrari: sin tapujos sobre los problemas entre Lewis Hamilton y Charles Leclerc",
+        "url": "https://www.eltiempo.com/deportes/automovilismo/juan-pablo-montoya-contundente-tras-los-escandalos-en-ferrari-sin-tapujos-sobre-los-problemas-entre-lewis-hamilton-y-charles-leclerc-3612134",
+        "source": "El Tiempo",
+        "publishedAt": "2026-12-27T20:06:47+00:00",
+        "ageHours": 1.0,
+        "position": 0,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 77.76,
+        "rank": 2,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Las CAR, en la mira del Gobierno, que evalúa eliminarlas o fusionarlas: ¿por qué son tan valiosas y a la vez tan cuestionadas?",
+        "url": "https://www.eltiempo.com/vida/medio-ambiente/las-car-en-la-mira-del-gobierno-que-evalua-eliminarlas-o-fusionarlas-por-que-son-tan-valiosas-y-a-la-vez-tan-cuestionadas-3612127",
+        "source": "El Tiempo",
+        "publishedAt": "2026-12-27T18:49:47+00:00",
+        "ageHours": 2.28,
+        "position": 0,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 75.02,
+        "rank": 3,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "The future CAN coexist with farming: Utah rancher leases 1,100 acres and cashes in",
+        "url": "https://electrek.co/2026/12/27/the-future-can-coexist-with-farming-utah-rancher-leases-1100-acres-and-cashes-in",
+        "source": "Electrek",
+        "publishedAt": "2026-12-27T18:47:10+00:00",
+        "ageHours": 2.33,
+        "position": 0,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 74.91,
+        "rank": 4,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "The 5 Coolest Cars Coming To America In 2027",
+        "url": "https://www.carscoops.com/2352417/cars-coming-to-america-in-2027",
+        "source": "Carscoops",
+        "publishedAt": "2026-12-27T20:00:00+00:00",
+        "ageHours": 1.11,
+        "position": 1,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 73.35,
+        "rank": 5,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Gordon Ramsay Just Added A $380,000 Mustang To His Car Collection",
+        "url": "https://www.motor1.com/news/819951/gordon-ramsay-ford-mustang-gtd",
+        "source": "Motor1",
+        "publishedAt": "2026-12-27T18:00:00+00:00",
+        "ageHours": 3.11,
+        "position": 0,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 73.32,
+        "rank": 6,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "How Much The Nissan Skyline GT-R's Horsepower Has Risen Since Its 1969 Debut",
+        "url": "https://www.carscoops.com/2352406/how-horsepower-increased-nissan-skyline-gt-r-since-1969-debut",
+        "source": "Carscoops",
+        "publishedAt": "2026-12-27T19:00:00+00:00",
+        "ageHours": 2.11,
+        "position": 2,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 68.23,
+        "rank": 7,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "BYD is bringing 1,500 kW flash charging to China’s coldest highways",
+        "url": "https://electrek.co/2026/12/27/byd-is-bringing-1500-kw-flash-charging-to-chinas-coldest-highways",
+        "source": "Electrek",
+        "publishedAt": "2026-12-27T16:36:40+00:00",
+        "ageHours": 4.5,
+        "position": 1,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 66.43,
+        "rank": 8,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "VinFast Will Give You A Free E-Bike If You Buy A VF8 (You Still Shouldn't)",
+        "url": "https://insideevs.com/news/819962/vinfast-vf8-free-ebike-deal",
+        "source": "InsideEVs",
+        "publishedAt": "2026-12-27T13:00:00+00:00",
+        "ageHours": 8.11,
+        "position": 0,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 64.23,
+        "rank": 9,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "What Are The Differences Between Dual Clutch And Traditional Automatic Transmissions?",
+        "url": "https://www.carscoops.com/2351765/dct-vs-traditional-automatic-transmission-differences",
+        "source": "Carscoops",
+        "publishedAt": "2026-12-27T18:00:00+00:00",
+        "ageHours": 3.11,
+        "position": 3,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 63.94,
+        "rank": 10,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "There’s more than one way to electrify trucking: Volvo Electric semis get to work",
+        "url": "https://electrek.co/2026/12/27/theres-more-than-one-way-to-electrify-trucking-volvo-electric-semis-get-to-work",
+        "source": "Electrek",
+        "publishedAt": "2026-12-27T15:11:22+00:00",
+        "ageHours": 5.93,
+        "position": 2,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 60.82,
+        "rank": 11,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Police Said The Tonale Couldn't Handle Pursuits, So Alfa Romeo Fixed It",
+        "url": "https://www.carscoops.com/2351771/alfa-romeo-tonale-police-car-update",
+        "source": "Carscoops",
+        "publishedAt": "2026-12-27T17:00:00+00:00",
+        "ageHours": 4.11,
+        "position": 4,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 60.23,
+        "rank": 12,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "This Kit Turns Retired Porsche Race Cars Into Road-Legal Rally Monsters",
+        "url": "https://www.carscoops.com/2351841/porsche-911-gt3-cup-rally-car-kit",
+        "source": "Carscoops",
+        "publishedAt": "2026-12-27T10:00:00+00:00",
+        "ageHours": 11.11,
+        "position": 0,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 59.62,
+        "rank": 13,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Electric when it can be, diesel when it must be: Siemens’ big hybrid locomotive",
+        "url": "https://electrek.co/2026/12/27/electric-when-it-can-be-diesel-when-it-must-be-siemens-big-hybrid-locomotive",
+        "source": "Electrek",
+        "publishedAt": "2026-12-27T14:19:55+00:00",
+        "ageHours": 6.78,
+        "position": 3,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 57.09,
+        "rank": 14,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "You Could Buy A Brand-New 16-Cylinder Cadillac In The '90s, But It Was Weird",
+        "url": "https://www.carscoops.com/2351763/cadillac-mosler-twinstar-16-cylinders",
+        "source": "Carscoops",
+        "publishedAt": "2026-12-27T16:00:00+00:00",
+        "ageHours": 5.11,
+        "position": 5,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 56.95,
+        "rank": 15,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "The Warning Signs That Mean It May Be Time To Stop Driving",
+        "url": "https://www.carscoops.com/2352302/when-should-someone-stop-driving",
+        "source": "Carscoops",
+        "publishedAt": "2026-12-27T15:00:00+00:00",
+        "ageHours": 6.11,
+        "position": 6,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 54.0,
+        "rank": 16,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "La CAR detectó incumplimientos ambientales en más de la mitad de los vehículos revisados en Cundinamarca",
+        "url": "https://www.infobae.com/colombia/2026/12/27/la-car-detecto-incumplimientos-ambientales-en-mas-de-la-mitad-de-los-vehiculos-revisados-en-cundinamarca",
+        "source": "Infobae Colombia",
+        "publishedAt": "2026-12-27T18:01:49+00:00",
+        "ageHours": 3.08,
+        "position": 20,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 53.38,
+        "rank": 17,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Gobierno De La Espriella destapa sus cartas para el recorte del Estado: menos ministerios, recorte de OPS y revisión de las CAR",
+        "url": "https://www.eltiempo.com/politica/gobierno/gobierno-de-la-espriella-destapa-sus-cartas-para-el-recorte-del-estado-menos-ministerios-recorte-de-ops-y-revision-de-las-car-3612058",
+        "source": "El Tiempo",
+        "publishedAt": "2026-12-27T04:30:00+00:00",
+        "ageHours": 16.61,
+        "position": 0,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 52.53,
+        "rank": 18,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "If You Want 300,000 Miles Out Of Your Vehicle, These Are Your Best Bet",
+        "url": "https://www.carscoops.com/2351762/vehicles-that-can-last-300000-miles",
+        "source": "Carscoops",
+        "publishedAt": "2026-12-27T13:00:00+00:00",
+        "ageHours": 8.11,
+        "position": 7,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 49.65,
+        "rank": 19,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Nissan Just Killed Its Cheapest And Longest-Range Leaf",
+        "url": "https://www.carscoops.com/2351694/2027-nissan-leaf-higher-price-lower-range",
+        "source": "Carscoops",
+        "publishedAt": "2026-12-26T23:00:00+00:00",
+        "ageHours": 22.11,
+        "position": 1,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 42.72,
+        "rank": 20,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "This 1981 Corvette Sat In A Garage For Years. Then It Was Brought Back To Life",
+        "url": "https://www.motor1.com/news/819959/1981-corvette-detailing-revival",
+        "source": "Motor1",
+        "publishedAt": "2026-12-26T21:00:00+00:00",
+        "ageHours": 24.11,
+        "position": 1,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 40.97,
+        "rank": 21,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "This Is The Nissan Skyline Coupe Fans Actually Want",
+        "url": "https://www.motor1.com/news/819816/nissan-skyline-coupe-rendering",
+        "source": "Motor1",
+        "publishedAt": "2026-12-26T15:00:00+00:00",
+        "ageHours": 30.11,
+        "position": 2,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 33.54,
+        "rank": 22,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "These Three Asian Cars Just Received Zero-Star Crash Ratings",
+        "url": "https://www.carscoops.com/2351448/zero-star-ancap-crash-test-ratings",
+        "source": "Carscoops",
+        "publishedAt": "2026-12-26T10:00:00+00:00",
+        "ageHours": 35.11,
+        "position": 2,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 30.59,
+        "rank": 23,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "The world’s largest offshore wind farm just generated its first power",
+        "url": "https://electrek.co/2026/12/26/the-worlds-largest-offshore-wind-farm-just-generated-its-first-power",
+        "source": "Electrek",
+        "publishedAt": "2026-12-26T15:00:00+00:00",
+        "ageHours": 30.11,
+        "position": 4,
+        "motor": true,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 29.57,
+        "rank": 24,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "3 Downsides Of Nitrogen-Filled Tires That Are Easy To Overlook",
+        "url": "https://www.carscoops.com/2351674/downsides-nitrogen-filled-tires",
+        "source": "Carscoops",
+        "publishedAt": "2026-12-26T21:00:00+00:00",
+        "ageHours": 24.11,
+        "position": 10,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 28.47,
+        "rank": 25,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Toyota Land Cruisers Are Expensive, But These Alternatives Cost Much Less",
+        "url": "https://www.carscoops.com/2351675/toyota-land-cruisers-expensive-alternatives-cheaper",
+        "source": "Carscoops",
+        "publishedAt": "2026-12-26T20:00:00+00:00",
+        "ageHours": 25.11,
+        "position": 11,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 27.13,
+        "rank": 26,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Why California Banned Lead Wheel Weights (And What Replaced Them)",
+        "url": "https://www.carscoops.com/2351676/california-lead-wheel-weight-ban-explained",
+        "source": "Carscoops",
+        "publishedAt": "2026-12-26T19:00:00+00:00",
+        "ageHours": 26.11,
+        "position": 12,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 25.88,
+        "rank": 27,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "This Porsche 911 Turbo Looks Like A Ferrari Testarossa In Disguise",
+        "url": "https://www.motor1.com/news/820061/porsche-969-turbo-rinspeed-storia",
+        "source": "Motor1",
+        "publishedAt": "2026-12-26T02:00:00+00:00",
+        "ageHours": 43.11,
+        "position": 3,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 24.75,
+        "rank": 28,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Why 2003-2004 Ford Mustang SVT Cobras Are Rising In Value",
+        "url": "https://www.carscoops.com/2351678/why-2003-2004-terminator-new-edge-ford-mustang-svt-cobra-rising-value",
+        "source": "Carscoops",
+        "publishedAt": "2026-12-26T18:00:00+00:00",
+        "ageHours": 27.11,
+        "position": 13,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 24.72,
+        "rank": 29,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Alpina's B6 3.5 S Was The Real OG M3",
+        "url": "https://www.carscoops.com/2351542/alpina-b6-3-5-s-bmw-e30-m3",
+        "source": "Carscoops",
+        "publishedAt": "2026-12-26T17:00:00+00:00",
+        "ageHours": 28.11,
+        "position": 14,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 23.63,
+        "rank": 30,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      }
+    ]
+  }
+}
