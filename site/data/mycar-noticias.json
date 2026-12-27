@@ -5,6 +5,82 @@
   "updated_date": "2026-12-27",
   "editions": [
     {
+      "edition_id": "MYCAR-2026-12-27-1800",
+      "date": "2026-12-27",
+      "slot": "18:00",
+      "title": "Metro de Bogotá: nuevo cierre en la Caracas con calle 32 desde mañana",
+      "video_url": "https://colombia-al-dia.pages.dev/media/2026-12-27/edicion-1800-mycar/MYCAR_2026-12-27_1800_5_NOTICIAS.mp4",
+      "edition_url": "https://colombia-al-dia.pages.dev/mycar-2026-12-27-1800.html",
+      "instagram_url": null,
+      "items": [
+        {
+          "title": "Metro de Bogotá: nuevo cierre en la Caracas con calle 32 desde mañana",
+          "summary": "Desde el lunes 28 de diciembre comienza la segunda etapa de intervención en la Caracas con calle 32 para construir las calzadas definitivas de TransMilenio.",
+          "source": "Portal Bogotá",
+          "source_url": "https://bogota.gov.co/mi-ciudad/movilidad/2026-12/cierre-avenida-caracas-con-calle-32-para-avanzar-obras-metro-de-bogota",
+          "image_file_title": "Metro de bogota avenida caracas.jpg",
+          "photo_credit": "Seferaz",
+          "photo_license": "CC BY 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Metro_de_bogota_avenida_caracas.jpg",
+          "photo_context": "Obras del Metro en avenida Caracas, Bogotá, noviembre de 2025. Archivo: no corresponde al cierre específico de la calle 32 anunciado para el 28 de diciembre. Imagen de archivo redimensionada; se mantiene la licencia indicada.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-27/edicion-1800-mycar/mycar-noticia-01.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-27/edicion-1800-mycar/foto-mycar-01.jpg"
+        },
+        {
+          "title": "BYD lleva su carga ultrarrápida al noreste de China",
+          "summary": "BYD anunció su estación número 3.000 de carga rápida en carretera, ubicada en la provincia china de Jilin.",
+          "source": "Electrek",
+          "source_url": "https://electrek.co/2026/12/27/byd-is-bringing-1500-kw-flash-charging-to-chinas-coldest-highways/",
+          "image_file_title": "BYD Flash Charging in Guilin 1.jpg",
+          "photo_credit": "Renek78",
+          "photo_license": "CC0 1.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:BYD_Flash_Charging_in_Guilin_1.jpg",
+          "photo_context": "Estación BYD Flash Charging en Guilin, China, noviembre de 2026. Archivo; no es la estación de la provincia de Jilin anunciada hoy. Imagen de archivo redimensionada; se mantiene la licencia indicada.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-27/edicion-1800-mycar/mycar-noticia-02.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-27/edicion-1800-mycar/foto-mycar-02.jpg"
+        },
+        {
+          "title": "Nissan cambia la versión de entrada del Leaf 2027 en Estados Unidos",
+          "summary": "El Leaf pierde la versión S+ en Estados Unidos. La nueva versión inicial SV+ anuncia hasta 288 millas de autonomía según la EPA.",
+          "source": "CarScoops",
+          "source_url": "https://www.carscoops.com/2351694/2027-nissan-leaf-higher-price-lower-range/",
+          "image_file_title": "Nissan Leaf (ZE2) Auto Zuerich 2026 IMG 8724.jpg",
+          "photo_credit": "Alexander Migl",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Nissan_Leaf_(ZE2)_Auto_Zuerich_2026_IMG_8724.jpg",
+          "photo_context": "Nissan Leaf de tercera generación en Auto Zürich, noviembre de 2026. Archivo; no representa una versión estadounidense concreta. Imagen de archivo redimensionada; se mantiene la licencia indicada.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-27/edicion-1800-mycar/mycar-noticia-03.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-27/edicion-1800-mycar/foto-mycar-03.jpg"
+        },
+        {
+          "title": "Alfa Romeo actualiza el Tonale para las flotillas de la Policía italiana",
+          "summary": "La marca entregó una versión actualizada del Tonale a la Polizia di Stato, con modificaciones de suspensión, ruedas y frenos.",
+          "source": "CarScoops",
+          "source_url": "https://www.carscoops.com/2351771/alfa-romeo-tonale-police-car-update/",
+          "image_file_title": "Alfa Romeo Tonale Polizia.jpg",
+          "photo_credit": "Corvettec6r",
+          "photo_license": "CC BY 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Alfa_Romeo_Tonale_Polizia.jpg",
+          "photo_context": "Alfa Romeo Tonale de la Polizia italiana en agosto de 2024. Archivo de la versión previa, no el vehículo actualizado entregado en 2026. Imagen de archivo redimensionada; se mantiene la licencia indicada.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-27/edicion-1800-mycar/mycar-noticia-04.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-27/edicion-1800-mycar/foto-mycar-04.jpg"
+        },
+        {
+          "title": "Gordon Ramsay suma un Ford Mustang GTD Liquid Carbon a su colección",
+          "summary": "El chef recibió en Los Ángeles un Mustang GTD con abundantes elementos de fibra de carbono expuesta, según Motor1.",
+          "source": "Motor1",
+          "source_url": "https://www.motor1.com/news/819951/gordon-ramsay-ford-mustang-gtd/",
+          "image_file_title": "2025 Ford Mustang GTD.jpg",
+          "photo_credit": "Calreyn88",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:2025_Ford_Mustang_GTD.jpg",
+          "photo_context": "Ford Mustang GTD en julio de 2025. Archivo del modelo base, no es la unidad privada de Gordon Ramsay ni su acabado Liquid Carbon. Imagen de archivo redimensionada; se mantiene la licencia indicada.",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-27/edicion-1800-mycar/mycar-noticia-05.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-27/edicion-1800-mycar/foto-mycar-05.jpg"
+        }
+      ]
+    },
+    {
       "edition_id": "MYCAR-2026-12-22-0800",
       "date": "2026-12-22",
       "slot": "08:00",
