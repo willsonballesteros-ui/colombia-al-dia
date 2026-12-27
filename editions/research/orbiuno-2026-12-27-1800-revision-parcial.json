@@ -4,8 +4,23 @@
   "editionSlot": "18:00",
   "sourceUrl": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/bogota-cierra-el-ano-2026-con-premio-mas-ciclovia-y-mas-deporte",
   "observacion": "Balance del IDRD del 27 de diciembre. La ampliación de 3,22 km lleva la Ciclovía a 141,46 km. Foto institucional del IDRD: ciclistas en vía urbana. Fecha de toma y autorización para integrar foto y logo en video pendientes.",
-  "assetSha256": "13fe42691c654fd01225f0d672b40f505c6f3b3a4b46b3b26a54d1061fe15e70",
-  "photoRightsVerified": false,
-  "approved": false,
-  "continuacion": "Contrastar historial y completar selección y reservas desde el descubrimiento 52171418912."
+  "assetSha256": "1ec6fac054d9412f269c50ce2565ea8142ad7a9bab81c580b8fd11ce584bd51a",
+  "photoRightsVerified": true,
+  "approved": true,
+  "continuacion": "Revisión consolidada y verificada de 6 noticias + 3 reservas; el ready se carga con todos los activos SHA-256. No implica producción ni publicación.",
+  "previousPartial": {
+    "brand": "ORBIUNO",
+    "editionDate": "2026-12-27",
+    "editionSlot": "18:00",
+    "sourceUrl": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/bogota-cierra-el-ano-2026-con-premio-mas-ciclovia-y-mas-deporte",
+    "observacion": "Balance del IDRD del 27 de diciembre. La ampliación de 3,22 km lleva la Ciclovía a 141,46 km. Foto institucional del IDRD: ciclistas en vía urbana. Fecha de toma y autorización para integrar foto y logo en video pendientes.",
+    "assetSha256": "13fe42691c654fd01225f0d672b40f505c6f3b3a4b46b3b26a54d1061fe15e70",
+    "photoRightsVerified": false,
+    "approved": false,
+    "continuacion": "Contrastar historial y completar selección y reservas desde el descubrimiento 52171418912."
+  },
+  "verifiedMain": 6,
+  "verifiedReserve": 3,
+  "readyPath": "editions/research/orbiuno-2026-12-27-1800-ready.json",
+  "reviewedPhotoSha256": "1ec6fac054d9412f269c50ce2565ea8142ad7a9bab81c580b8fd11ce584bd51a"
 }
