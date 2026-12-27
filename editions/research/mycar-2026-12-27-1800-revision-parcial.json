@@ -1,0 +1,63 @@
+{
+  "brand": "MYCAR",
+  "editionDate": "2026-12-27",
+  "editionSlot": "18:00",
+  "previousPartial": {
+    "brand": "MYCAR",
+    "editionDate": "2026-12-27",
+    "editionSlot": "18:00",
+    "sourceUrl": "https://bogota.gov.co/mi-ciudad/movilidad/2026-12/cierre-avenida-caracas-con-calle-32-para-avanzar-obras-metro-de-bogota",
+    "observacion": "Original del 27 de diciembre, 14:52 Bogotá. La segunda etapa comienza el 28 para construir carriles definitivos de TransMilenio. La imagen atribuida a Empresa Metro de Bogotá incorpora un esquema del frente de obra. Pendiente fotografía auténtica autorizada y comprobación de derechos de logo.",
+    "assetSha256": "7313cf91436044e315c9dc915af64f95deba8c78eff28ca631e765e5d22e3e56",
+    "photoRightsVerified": false,
+    "approved": false,
+    "continuacion": "Contrastar historial y completar selección y reservas desde el descubrimiento 52171418912."
+  },
+  "approved": true,
+  "approvedCount": 8,
+  "principalCount": 5,
+  "reserveCount": 3,
+  "discoveryRun": 52171418912,
+  "historyEntries": 247,
+  "productionAuthorized": true,
+  "publicationConfirmed": false,
+  "readyPath": "editions/research/mycar-2026-12-27-1800-ready.json",
+  "validation": "Original supervisor promote_review executed locally with actual 247 historical entries and all 8 image/5 logo SHA256 assets; passed 18 supervisor regression tests. Production and web/social receipts not implied.",
+  "assetUse": "Photographs of archival models or locations, visibly identified; resize retained under indicated individual licenses; cached source logos reused for editorial identification only.",
+  "selected": [
+    {
+      "title": "Metro de Bogotá: nuevo cierre en la Caracas con calle 32 desde mañana",
+      "url": "https://bogota.gov.co/mi-ciudad/movilidad/2026-12/cierre-avenida-caracas-con-calle-32-para-avanzar-obras-metro-de-bogota"
+    },
+    {
+      "title": "BYD lleva su carga ultrarrápida al noreste de China",
+      "url": "https://electrek.co/2026/12/27/byd-is-bringing-1500-kw-flash-charging-to-chinas-coldest-highways/"
+    },
+    {
+      "title": "Nissan cambia la versión de entrada del Leaf 2027 en Estados Unidos",
+      "url": "https://www.carscoops.com/2351694/2027-nissan-leaf-higher-price-lower-range/"
+    },
+    {
+      "title": "Alfa Romeo actualiza el Tonale para las flotillas de la Policía italiana",
+      "url": "https://www.carscoops.com/2351771/alfa-romeo-tonale-police-car-update/"
+    },
+    {
+      "title": "Gordon Ramsay suma un Ford Mustang GTD Liquid Carbon a su colección",
+      "url": "https://www.motor1.com/news/819951/gordon-ramsay-ford-mustang-gtd/"
+    }
+  ],
+  "reserve": [
+    {
+      "title": "Porsche da otra oportunidad a sus 911 GT3 Cup mediante un kit de rally",
+      "url": "https://www.carscoops.com/2351841/porsche-911-gt3-cup-rally-car-kit/"
+    },
+    {
+      "title": "VinFast ofrece una bicicleta eléctrica con el VF8 en Estados Unidos",
+      "url": "https://insideevs.com/news/819962/vinfast-vf8-free-ebike-deal/"
+    },
+    {
+      "title": "Automática convencional o doble embrague: ¿qué cambia al conducir?",
+      "url": "https://www.carscoops.com/2351765/dct-vs-traditional-automatic-transmission-differences/"
+    }
+  ]
+}
