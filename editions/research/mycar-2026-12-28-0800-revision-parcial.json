@@ -10,7 +10,7 @@
   "approved": false,
   "photoRightsVerified": false,
   "logoVerified": false,
-  "nextCandidateIndex": 20,
+  "nextCandidateIndex": 25,
   "nextAction": "Conciliar historial y contrastar el lote del descubrimiento; completar derechos antes de selección.",
   "firstBatch": [
     {
@@ -211,6 +211,58 @@
         "locatedUrl": "https://electrek.co/2026/12/27/theres-more-than-one-way-to-electrify-trucking-volvo-electric-semis-get-to-work",
         "source": "Electrek",
         "feedDate": "2026-12-27T15:11:22+00:00",
+        "pageReturned": true,
+        "sourceExcerpt": "L0: 【0†iframe†www.googletagmanager.com】 【1†iframe†www.googletagmanager.com】 【2†Skip to main content】",
+        "approved": false,
+        "reason": "Pendiente verificación de pertinencia, fecha, historial, licencia, binario y logo."
+      }
+    ],
+    [
+      {
+        "url": "https://www.carscoops.com/2351765/dct-vs-traditional-automatic-transmission-differences",
+        "locatedUrl": "https://www.carscoops.com/2351765/dct-vs-traditional-automatic-transmission-differences",
+        "source": "Carscoops",
+        "feedDate": "2026-12-27T18:00:00+00:00",
+        "pageReturned": true,
+        "sourceExcerpt": "",
+        "approved": false,
+        "reason": "Pendiente verificación de pertinencia, fecha, historial, licencia, binario y logo."
+      },
+      {
+        "url": "https://www.motor1.com/news/819951/gordon-ramsay-ford-mustang-gtd",
+        "locatedUrl": "https://www.motor1.com/news/819951/gordon-ramsay-ford-mustang-gtd",
+        "source": "Motor1",
+        "feedDate": "2026-12-27T18:00:00+00:00",
+        "pageReturned": true,
+        "sourceExcerpt": "L8: # Gordon Ramsay Just Added A $380,000 Mustang To His Car Collection",
+        "approved": false,
+        "reason": "Pendiente verificación de pertinencia, fecha, historial, licencia, binario y logo."
+      },
+      {
+        "url": "https://www.carscoops.com/2351771/alfa-romeo-tonale-police-car-update",
+        "locatedUrl": "https://www.carscoops.com/2351771/alfa-romeo-tonale-police-car-update",
+        "source": "Carscoops",
+        "feedDate": "2026-12-27T17:00:00+00:00",
+        "pageReturned": true,
+        "sourceExcerpt": "",
+        "approved": false,
+        "reason": "Pendiente verificación de pertinencia, fecha, historial, licencia, binario y logo."
+      },
+      {
+        "url": "https://www.carscoops.com/2351841/porsche-911-gt3-cup-rally-car-kit",
+        "locatedUrl": "https://www.carscoops.com/2351841/porsche-911-gt3-cup-rally-car-kit",
+        "source": "Carscoops",
+        "feedDate": "2026-12-27T10:00:00+00:00",
+        "pageReturned": true,
+        "sourceExcerpt": "",
+        "approved": false,
+        "reason": "Pendiente verificación de pertinencia, fecha, historial, licencia, binario y logo."
+      },
+      {
+        "url": "https://electrek.co/2026/12/27/electric-when-it-can-be-diesel-when-it-must-be-siemens-big-hybrid-locomotive",
+        "locatedUrl": "https://electrek.co/2026/12/27/electric-when-it-can-be-diesel-when-it-must-be-siemens-big-hybrid-locomotive",
+        "source": "Electrek",
+        "feedDate": "2026-12-27T14:19:55+00:00",
         "pageReturned": true,
         "sourceExcerpt": "L0: 【0†iframe†www.googletagmanager.com】 【1†iframe†www.googletagmanager.com】 【2†Skip to main content】",
         "approved": false,
