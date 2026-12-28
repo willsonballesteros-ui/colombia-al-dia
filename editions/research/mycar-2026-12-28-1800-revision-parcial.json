@@ -24,7 +24,7 @@
       "approved": false
     }
   ],
-  "nextCandidateIndex": 20,
+  "nextCandidateIndex": 25,
   "nextAction": "Conciliar con historial, cotejar hora y obtener foto con autorización explícita para video. Incorporar lote central al estar disponible.",
   "batches": [
     [
@@ -270,6 +270,68 @@
         "feedDate": "2026-12-28T16:51:36+00:00",
         "pageReturned": true,
         "sourceExcerpt": "L74: And after a Cybercab crash this month, the app was marking parts of the new map as 【54†“service blocked.”】",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente contraste de evento, fecha y activos autorizados"
+      }
+    ],
+    [
+      {
+        "url": "https://insideevs.com/news/820185/aptera-real-world-solar-range",
+        "locatedUrl": "https://insideevs.com/news/820185/aptera-real-world-solar-range/",
+        "title": "The Aptera Solar EV Went On A Road Trip. Here's How Much It Charged Itself",
+        "source": "InsideEVs",
+        "feedDate": "2026-12-28T13:05:16+00:00",
+        "pageReturned": true,
+        "sourceExcerpt": "L32:   * Moving out of a palm tree’s shade more than doubled solar output from 87 to 200 watts.",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente contraste de evento, fecha y activos autorizados"
+      },
+      {
+        "url": "https://www.motor1.com/news/820026/corvair-flat-six-teardown",
+        "locatedUrl": "https://www.motor1.com/",
+        "title": "He Bought A 60-Year-Old Chevy Engine For $100. What He Found Inside Was Wild",
+        "source": "Motor1",
+        "feedDate": "2026-12-28T14:00:00+00:00",
+        "pageReturned": true,
+        "sourceExcerpt": "L129: The next-generation Mazda CX-3 could debut in July 2027 with a mild-hybrid powertrain, returning as the entry-level model in the ",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente contraste de evento, fecha y activos autorizados"
+      },
+      {
+        "url": "https://electrek.co/2026/12/28/toyota-reveals-closer-look-at-next-corolla-video",
+        "locatedUrl": "https://electrek.co/2026/12/28/toyota-reveals-closer-look-at-next-corolla-video/",
+        "title": "Toyota reveals a closer look at the next Corolla [Video]",
+        "source": "Electrek",
+        "feedDate": "2026-12-28T15:39:29+00:00",
+        "pageReturned": true,
+        "sourceExcerpt": "L51: 【35†Toyota’s】 best-selling vehicle is getting a complete makeover, and the next version looks anything but familiar.",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente contraste de evento, fecha y activos autorizados"
+      },
+      {
+        "url": "https://www.carscoops.com/2357390/vw-tokyo-auto-salon-teaser-looks-like-camaro",
+        "locatedUrl": "https://www.carscoops.com/?p=3310539",
+        "title": "VW's Latest Teaser Looks Like A Camaro, But Don't Get Too Excited",
+        "source": "Carscoops",
+        "feedDate": "2026-12-28T14:21:37+00:00",
+        "pageReturned": true,
+        "sourceExcerpt": "L120: ### 【48†VW's Latest Teaser Looks Like A Camaro, But Don't Get Too Excited】",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente contraste de evento, fecha y activos autorizados"
+      },
+      {
+        "url": "https://electrek.co/2026/12/28/these-were-the-absolute-biggest-e-bike-news-stories-of-the-year",
+        "locatedUrl": "https://electrek.co/2026/12/28/these-were-the-absolute-biggest-e-bike-news-stories-of-the-year/?extended-comments=1",
+        "title": "These were the absolute biggest e-bike news stories of the year",
+        "source": "Electrek",
+        "feedDate": "2026-12-28T15:26:59+00:00",
+        "pageReturned": true,
+        "sourceExcerpt": "L84: One of the year’s 【45†biggest e-bike recalls】 came from one of the industry’s most established names.",
         "approved": false,
         "photoRightsVerified": false,
         "reason": "Pendiente contraste de evento, fecha y activos autorizados"
