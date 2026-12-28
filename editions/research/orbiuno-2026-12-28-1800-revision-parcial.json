@@ -34,7 +34,7 @@
       "approved": false
     }
   ],
-  "nextCandidateIndex": 15,
+  "nextCandidateIndex": 20,
   "nextAction": "Conciliar con historial, cotejar hora y obtener foto con autorización explícita para video. Incorporar lote central al estar disponible.",
   "batches": [
     [
@@ -216,6 +216,68 @@
         "title": "Wham!’s ‘Last Christmas’ Tops Billboard Global Charts in Record Week for Holiday Hits",
         "source": "Billboard",
         "feedDate": "2026-12-28T19:13:55+00:00",
+        "pageReturned": false,
+        "sourceExcerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Contenido del original pendiente"
+      }
+    ],
+    [
+      {
+        "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
+        "locatedUrl": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
+        "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+        "source": "BBC",
+        "feedDate": "2026-12-28T21:15:46+00:00",
+        "pageReturned": false,
+        "sourceExcerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Contenido del original pendiente"
+      },
+      {
+        "url": "https://www.infobae.com/colombia/2026/12/28/el-banco-de-la-republica-explico-como-el-aumento-del-salario-minimo-de-2026-presiono-la-subida-de-precios-en-colombia",
+        "locatedUrl": "https://www.infobae.com/colombia/2026/12/07/salario-minimo-de-2027-banco-de-la-republica-no-respalda-una-subida-como-la-de-2026-y-destapo-problemas-para-los-precios-de-los-productos-y-servicios/",
+        "title": "El Banco de la República explicó cómo el aumento del salario mínimo de 2026 presionó la subida de precios en Colombia",
+        "source": "Infobae Colombia",
+        "feedDate": "2026-12-28T21:10:58+00:00",
+        "pageReturned": true,
+        "sourceExcerpt": "L39: ## Leonardo Villar, gerente general del Emisor, aseguró que “no ganamos nada si aumenta el salario nominal, pero ese incremento te",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente contraste de evento, fecha y activos autorizados"
+      },
+      {
+        "url": "https://www.canalcapital.gov.co/actualidad/ano-nuevo-tradiciones-distintas-partes-del-mundo",
+        "locatedUrl": "https://www.canalcapital.gov.co/actualidad/ano-nuevo-tradiciones-distintas-partes-del-mundo",
+        "title": "Así reciben el Año Nuevo en distintas partes del mundo: estas son sus tradiciones",
+        "source": "Canal Capital",
+        "feedDate": "2026-12-28T21:06:53+00:00",
+        "pageReturned": false,
+        "sourceExcerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Contenido del original pendiente"
+      },
+      {
+        "url": "https://www.carscoops.com/2353934/nissan-z-tokyo-auto-salon",
+        "locatedUrl": "https://www.carscoops.com/2353934/nissan-z-tokyo-auto-salon",
+        "title": "Nissan Heads To The Tokyo Auto Show With The Perfect Fairlady Z",
+        "source": "Carscoops",
+        "feedDate": "2026-12-28T21:00:00+00:00",
+        "pageReturned": false,
+        "sourceExcerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Contenido del original pendiente"
+      },
+      {
+        "url": "https://www.pbs.org/newshour/science/a-solar-eclipse-a-giant-asteroid-and-rover-moon-landings-2027-promises-another-big-year-in-space",
+        "locatedUrl": "https://www.pbs.org/newshour/science/a-solar-eclipse-a-giant-asteroid-and-rover-moon-landings-2027-promises-another-big-year-in-space",
+        "title": "A solar eclipse, a giant asteroid and rover moon landings: 2027 promises another big year in space",
+        "source": "PBS News",
+        "feedDate": "2026-12-28T20:59:03+00:00",
         "pageReturned": false,
         "sourceExcerpt": "",
         "approved": false,
