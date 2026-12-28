@@ -1,0 +1,29 @@
+{
+  "brand": "MYCAR",
+  "editionDate": "2026-12-28",
+  "editionSlot": "18:00",
+  "supplemental": [
+    {
+      "url": "https://bogota.gov.co/mi-ciudad/movilidad/2026-12/inicio-izaje-vigas-puente-de-calle-100-con-carrera-septima-en-bogota",
+      "source": "Portal Bogotá",
+      "originalOpened": true,
+      "originalDate": "2026-12-28",
+      "notes": "El IDU anunció que empezó el izaje en calle 100 con Séptima; el diseño prevé dos carriles por sentido. Foto de obras acreditada al IDU.",
+      "photoRightsVerified": false,
+      "logoVerified": false,
+      "approved": false
+    },
+    {
+      "url": "https://bogota.gov.co/mi-ciudad/movilidad/2026-12/la-umv-tapo-90-mil-huecos-tapados-en-2026-en-vias-locales-de-bogota",
+      "source": "Portal Bogotá",
+      "originalOpened": true,
+      "originalDate": "2026-12-28",
+      "notes": "La UMV reportó superar el millón de metros cuadrados intervenidos durante 2026. Foto institucional de frente de obra acreditada a UMV.",
+      "photoRightsVerified": false,
+      "logoVerified": false,
+      "approved": false
+    }
+  ],
+  "nextCandidateIndex": 0,
+  "nextAction": "Conciliar con historial, cotejar hora y obtener foto con autorización explícita para video. Incorporar lote central al estar disponible."
+}
