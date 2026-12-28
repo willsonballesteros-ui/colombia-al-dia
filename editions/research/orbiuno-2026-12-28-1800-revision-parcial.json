@@ -34,7 +34,7 @@
       "approved": false
     }
   ],
-  "nextCandidateIndex": 20,
+  "nextCandidateIndex": 25,
   "nextAction": "Conciliar con historial, cotejar hora y obtener foto con autorización explícita para video. Incorporar lote central al estar disponible.",
   "batches": [
     [
@@ -278,6 +278,68 @@
         "title": "A solar eclipse, a giant asteroid and rover moon landings: 2027 promises another big year in space",
         "source": "PBS News",
         "feedDate": "2026-12-28T20:59:03+00:00",
+        "pageReturned": false,
+        "sourceExcerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Contenido del original pendiente"
+      }
+    ],
+    [
+      {
+        "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration",
+        "locatedUrl": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration",
+        "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+        "source": "NASA",
+        "feedDate": "2026-12-28T20:58:44+00:00",
+        "pageReturned": false,
+        "sourceExcerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Contenido del original pendiente"
+      },
+      {
+        "url": "https://www.billboard.com/video/billboard-hot-100-top-10-countdown-january-2-2027",
+        "locatedUrl": "https://www.billboard.com/video/billboard-hot-100-top-10-countdown-january-2-2027",
+        "title": "Billboard Hot 100 Top 10 Countdown for Jan. 2, 2027 | Billboard News",
+        "source": "Billboard",
+        "feedDate": "2026-12-28T20:50:35+00:00",
+        "pageReturned": false,
+        "sourceExcerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Contenido del original pendiente"
+      },
+      {
+        "url": "https://www.noticiascaracol.com/mundo/manifestacion-en-la-tribuna-antiimperialista-en-rechazo-de-los-ataques-de-estados-unidos-contra-cuba-cb20",
+        "locatedUrl": "https://www.noticiascaracol.com/mundo/lo-que-se-sabe-desde-cuba-sobre-el-ataque-de-estados-unidos-explosiones-en-la-habana-rg10",
+        "title": "Manifestación en la Tribuna Antiimperialista en rechazo de los ataques de EE. UU. contra Cuba",
+        "source": "Noticias Caracol",
+        "feedDate": "2026-12-28T20:45:13+00:00",
+        "pageReturned": true,
+        "sourceExcerpt": "L198: ### 6:20 a.m. - Cuba confirma una persona herida en el ataque de Estados Unidos",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente contraste de evento, fecha y activos autorizados"
+      },
+      {
+        "url": "https://www.infobae.com/colombia/2026/12/28/linda-caicedo-recibe-el-premio-al-mejor-gol-de-la-liga-femenina-espanola-202526",
+        "locatedUrl": "https://www.infobae.com/colombia/2026/12/28/linda-caicedo-recibe-el-premio-al-mejor-gol-de-la-liga-femenina-espanola-202526",
+        "title": "Este fue el tanto de la colombiana Linda Caicedo que fue elegido el mejor gol de la Liga Femenina española 2025/26",
+        "source": "Infobae Colombia",
+        "feedDate": "2026-12-28T19:17:58+00:00",
+        "pageReturned": false,
+        "sourceExcerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Contenido del original pendiente"
+      },
+      {
+        "url": "https://es.euronews.com/2026/12/28/euronews-hoy-las-noticias-del-lunes-28-de-diciembre-de-2026-eeuu-bombardea-una-instalacion",
+        "locatedUrl": "https://es.euronews.com/2026/12/28/euronews-hoy-las-noticias-del-lunes-28-de-diciembre-de-2026-eeuu-bombardea-una-instalacion",
+        "title": "EURONEWS HOY | Las noticias del lunes 28 de diciembre de 2026: EE.UU. bombardea una instalación militar cubana",
+        "source": "Euronews",
+        "feedDate": "2026-12-28T20:27:54+00:00",
         "pageReturned": false,
         "sourceExcerpt": "",
         "approved": false,
