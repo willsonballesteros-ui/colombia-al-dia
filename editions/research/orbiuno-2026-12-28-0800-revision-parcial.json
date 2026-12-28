@@ -9,7 +9,7 @@
   "approved": false,
   "photoRightsVerified": false,
   "logoVerified": false,
-  "nextCandidateIndex": 5,
+  "nextCandidateIndex": 10,
   "nextAction": "Conciliar historial y contrastar el lote del descubrimiento; completar derechos antes de selección.",
   "firstBatch": [
     {
@@ -56,5 +56,59 @@
       "result": "Pendiente cotejo de fecha, hechos y activos"
     }
   ],
-  "assetReview": "Sin licencia, binario y logo comprobados en este lote"
+  "assetReview": "Sin licencia, binario y logo comprobados en este lote",
+  "additionalBatches": [
+    [
+      {
+        "url": "https://es.euronews.com/2026/12/28/la-constelacion-italiana-iride-suma-6-satelites-lanzados-desde-kourou",
+        "locatedUrl": "https://es.euronews.com/2026/12/28/la-constelacion-italiana-iride-suma-6-satelites-lanzados-desde-kourou",
+        "source": "Euronews",
+        "feedDate": "2026-12-28T10:17:03+00:00",
+        "pageReturned": true,
+        "sourceExcerpt": "L296: Prosigue la ampliación de la constelación italiana Iride para la observación de la Tierra. Tal y como 【128†ha informado",
+        "approved": false,
+        "reason": "Pendiente verificación de pertinencia, fecha, historial, licencia, binario y logo."
+      },
+      {
+        "url": "https://www.pbs.org/newshour/politics/trump-says-u-s-has-launched-strikes-on-cuba-after-months-of-rising-tensions",
+        "locatedUrl": "https://www.pbs.org/newshour/politics/trump-says-u-s-has-launched-strikes-on-cuba-after-months-of-rising-tensions",
+        "source": "PBS News",
+        "feedDate": "2026-12-28T08:35:41+00:00",
+        "pageReturned": false,
+        "sourceExcerpt": "",
+        "approved": false,
+        "reason": "Pendiente verificación de pertinencia, fecha, historial, licencia, binario y logo."
+      },
+      {
+        "url": "https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates",
+        "locatedUrl": "https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates",
+        "source": "The Guardian",
+        "feedDate": "2026-12-28T11:15:39+00:00",
+        "pageReturned": true,
+        "sourceExcerpt": "L0: 【0†Image†sb.scorecardresearch.com】 【1†Skip to main content】【2†Skip to navigation】",
+        "approved": false,
+        "reason": "Pendiente verificación de pertinencia, fecha, historial, licencia, binario y logo."
+      },
+      {
+        "url": "https://es.euronews.com/2026/12/28/los-ganadores-y-perdedores-del-mercado-en-2026-y-que-podria-impulsar-2027",
+        "locatedUrl": "https://es.euronews.com/2026/12/28/los-ganadores-y-perdedores-del-mercado-en-2026-y-que-podria-impulsar-2027",
+        "source": "Euronews",
+        "feedDate": "2026-12-28T09:08:19+00:00",
+        "pageReturned": true,
+        "sourceExcerpt": "L282: # Los ganadores y perdedores de los mercados financieros en 2026 y las claves de la inversión en 2027",
+        "approved": false,
+        "reason": "Pendiente verificación de pertinencia, fecha, historial, licencia, binario y logo."
+      },
+      {
+        "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
+        "locatedUrl": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
+        "source": "NPR",
+        "feedDate": "2026-12-28T08:20:42+00:00",
+        "pageReturned": false,
+        "sourceExcerpt": "",
+        "approved": false,
+        "reason": "Pendiente verificación de pertinencia, fecha, historial, licencia, binario y logo."
+      }
+    ]
+  ]
 }
