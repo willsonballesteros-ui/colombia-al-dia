@@ -10,6 +10,54 @@
   "approved": false,
   "photoRightsVerified": false,
   "logoVerified": false,
-  "nextCandidateIndex": 0,
-  "nextAction": "Conciliar historial y contrastar el lote del descubrimiento; completar derechos antes de selección."
+  "nextCandidateIndex": 5,
+  "nextAction": "Conciliar historial y contrastar el lote del descubrimiento; completar derechos antes de selección.",
+  "firstBatch": [
+    {
+      "url": "https://www.motor1.com/news/820154/ferrari-hypercar-design-patents",
+      "source": "Motor1",
+      "approved": false,
+      "photoRightsVerified": false,
+      "locatedUrl": "https://www.motor1.com/news/820154/ferrari-hypercar-design-patents/",
+      "evidence": "L7: ## Vietnam filings reveal a radical Ferrari hypercar shape while separate US patents focus on flexible active aero strips, not a confirmed production model. L8: ",
+      "result": "Pendiente cotejo de fecha, hechos y activos"
+    },
+    {
+      "url": "https://www.carscoops.com/2353924/zeekr-009-china-diamonds-jades",
+      "source": "Carscoops",
+      "approved": false,
+      "photoRightsVerified": false,
+      "locatedUrl": "https://www.carscoops.com/2353924/zeekr-009-china-diamonds-jades/",
+      "evidence": "L32:   * 【32†About】 L33:   * 【33†Editorial Policies】",
+      "result": "Pendiente cotejo de fecha, hechos y activos"
+    },
+    {
+      "url": "https://insideevs.com/news/820137/2027-bmw-ix5-range-increase-before-us-deliveries",
+      "source": "InsideEVs",
+      "approved": false,
+      "photoRightsVerified": false,
+      "locatedUrl": "https://insideevs.com/news/820137/2027-bmw-ix5-range-increase-before-us-deliveries/",
+      "evidence": "L34:   * BMW upped the 2027 iX5’s maximum estimated range for a second time. L35:   * Originally, the German brand’s largest electric SUV was advertised with up to 435 mi",
+      "result": "Pendiente cotejo de fecha, hechos y activos"
+    },
+    {
+      "url": "https://www.motor1.com/news/820144/japan-driverless-car-rules-tesla",
+      "source": "Motor1",
+      "approved": false,
+      "photoRightsVerified": false,
+      "locatedUrl": "https://www.motor1.com/news/820144/japan-driverless-car-rules-tesla/",
+      "evidence": "L33: That timing put Tesla's Cybercab straight in the spotlight, since it's the most famous steering-wheel-free car on the planet. Japan has not approved the Cybercab, an",
+      "result": "Pendiente cotejo de fecha, hechos y activos"
+    },
+    {
+      "url": "https://www.motor1.com/news/820134/chevy-blazer-ev-future",
+      "source": "Motor1",
+      "approved": false,
+      "photoRightsVerified": false,
+      "locatedUrl": "https://www.motor1.com/news/820134/chevy-blazer-ev-future/",
+      "evidence": "L34: Chevrolet may never build a second-generation Blazer EV, according to GM Authority's sources, and the sales numbers behind that report are brutal. Chevrolet moved ju",
+      "result": "Pendiente cotejo de fecha, hechos y activos"
+    }
+  ],
+  "assetReview": "Sin licencia, binario y logo comprobados en este lote"
 }
