@@ -9,7 +9,7 @@
   "approved": false,
   "photoRightsVerified": false,
   "logoVerified": false,
-  "nextCandidateIndex": 10,
+  "nextCandidateIndex": 15,
   "nextAction": "Conciliar historial y contrastar el lote del descubrimiento; completar derechos antes de selección.",
   "firstBatch": [
     {
@@ -106,6 +106,58 @@
         "feedDate": "2026-12-28T08:20:42+00:00",
         "pageReturned": false,
         "sourceExcerpt": "",
+        "approved": false,
+        "reason": "Pendiente verificación de pertinencia, fecha, historial, licencia, binario y logo."
+      }
+    ],
+    [
+      {
+        "url": "https://es.euronews.com/2026/12/28/felipe-vi-inicia-la-ronda-de-consultas-para-la-investidura-de-feijoo",
+        "locatedUrl": "https://es.euronews.com/2026/12/28/felipe-vi-inicia-la-ronda-de-consultas-para-la-investidura-de-feijoo",
+        "source": "Euronews",
+        "feedDate": "2026-12-28T11:02:34+00:00",
+        "pageReturned": false,
+        "sourceExcerpt": "",
+        "approved": false,
+        "reason": "Pendiente verificación de pertinencia, fecha, historial, licencia, binario y logo."
+      },
+      {
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/kremlin-condemns-us-strike-on-cuba-calling-it?traffic_source=rss",
+        "locatedUrl": "https://www.aljazeera.com/?t=1794059860",
+        "source": "Al Jazeera",
+        "feedDate": "2026-12-28T11:00:17+00:00",
+        "pageReturned": true,
+        "sourceExcerpt": "L155: ### 【64†Q&A: Cuba’s top diplomat in Washington discusses US threats】",
+        "approved": false,
+        "reason": "Pendiente verificación de pertinencia, fecha, historial, licencia, binario y logo."
+      },
+      {
+        "url": "https://www.npr.org/2026/12/28/nx-s1-6022250/obituaries-2026",
+        "locatedUrl": "https://www.npr.org/2026/12/28/nx-s1-6022250/obituaries-2026",
+        "source": "NPR",
+        "feedDate": "2026-12-28T11:00:00+00:00",
+        "pageReturned": false,
+        "sourceExcerpt": "",
+        "approved": false,
+        "reason": "Pendiente verificación de pertinencia, fecha, historial, licencia, binario y logo."
+      },
+      {
+        "url": "https://www.scientificamerican.com/podcast/episode/the-weird-and-wonderful-books-scientific-american-loved-reading-in-2026",
+        "locatedUrl": "https://www.scientificamerican.com/podcast/episode/the-weird-and-wonderful-books-scientific-american-loved-reading-in-2026",
+        "source": "Scientific American",
+        "feedDate": "2026-12-28T11:00:00+00:00",
+        "pageReturned": false,
+        "sourceExcerpt": "",
+        "approved": false,
+        "reason": "Pendiente verificación de pertinencia, fecha, historial, licencia, binario y logo."
+      },
+      {
+        "url": "https://www.noticiascaracol.com/mundo/cubanos-en-miami-salen-a-las-calles-a-celebrar-el-ataque-de-estados-unidos-contra-cuba-so35",
+        "locatedUrl": "https://www.noticiascaracol.com/mundo/cubanos-en-miami-salen-a-las-calles-a-celebrar-el-ataque-de-estados-unidos-contra-cuba-so35",
+        "source": "Noticias Caracol",
+        "feedDate": "2026-12-28T10:52:11+00:00",
+        "pageReturned": true,
+        "sourceExcerpt": "L156: Uno de los puntos de encuentro fue el emblemático restaurante Versailles, ubicado en la Pequeña Habana, donde integrant",
         "approved": false,
         "reason": "Pendiente verificación de pertinencia, fecha, historial, licencia, binario y logo."
       }
