@@ -24,7 +24,7 @@
       "approved": false
     }
   ],
-  "nextCandidateIndex": 5,
+  "nextCandidateIndex": 10,
   "nextAction": "Conciliar con historial, cotejar hora y obtener foto con autorización explícita para video. Incorporar lote central al estar disponible.",
   "batches": [
     [
@@ -84,6 +84,68 @@
         "feedDate": "2026-12-28T19:22:55+00:00",
         "pageReturned": true,
         "sourceExcerpt": "L171: All News Charging Autonomous Vehicles Sales Manufacturing / Production Battery Tech Range / Efficiency Pricing Software Repair / ",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente contraste de evento, fecha y activos autorizados"
+      }
+    ],
+    [
+      {
+        "url": "https://electrek.co/2026/12/28/ireland-just-broke-its-wind-power-record-but-theres-a-catch",
+        "locatedUrl": "https://electrek.co/2026/12/28/ireland-just-broke-its-wind-power-record-but-theres-a-catch",
+        "title": "Ireland just broke its wind power record – but there’s a catch",
+        "source": "Electrek",
+        "feedDate": "2026-12-28T20:20:12+00:00",
+        "pageReturned": false,
+        "sourceExcerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Sin relación automotriz acreditada"
+      },
+      {
+        "url": "https://www.carscoops.com/2358104/deadly-gases-ford-escape-bronco-sport-recall",
+        "locatedUrl": "https://www.carscoops.com/",
+        "title": "Deadly Gases Could Seep Into Ford Escape And Bronco Sport, Even As They're Being Driven",
+        "source": "Carscoops",
+        "feedDate": "2026-12-28T20:04:34+00:00",
+        "pageReturned": true,
+        "sourceExcerpt": "L75: ### 【44†Nissan Heads To The Tokyo Auto Show With The Perfect Fairlady Z】",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente contraste de evento, fecha y activos autorizados"
+      },
+      {
+        "url": "https://electrek.co/2026/12/28/uk-largest-offshore-wind-turbines-just-came-online",
+        "locatedUrl": "https://electrek.co/2026/12/28/uk-largest-offshore-wind-turbines-just-came-online/",
+        "title": "The UK’s largest offshore wind turbines just came online",
+        "source": "Electrek",
+        "feedDate": "2026-12-28T19:33:41+00:00",
+        "pageReturned": true,
+        "sourceExcerpt": "L52: 【41†Image: UK largest offshore wind turbines】 Photo: Inch Cape Offshore Limited",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Sin relación automotriz acreditada"
+      },
+      {
+        "url": "https://www.motor1.com/news/820223/mazda-cx3-hybrid-2027-report",
+        "locatedUrl": "https://www.motor1.com/news/410908/toyota-yaris-crossover-april-reveal/",
+        "title": "Mazda's Smallest SUV Could Return With Hybrid Power",
+        "source": "Motor1",
+        "feedDate": "2026-12-28T18:00:00+00:00",
+        "pageReturned": true,
+        "sourceExcerpt": "L169: All Trending Official Industry Manufacturing / Production Supercars Aftermarket / Tuning Technology Design Pricing Teasers For Sa",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente contraste de evento, fecha y activos autorizados"
+      },
+      {
+        "url": "https://insideevs.com/news/820219/byd-us-needs-more-ev-competition",
+        "locatedUrl": "https://insideevs.com/news/820219/byd-us-needs-more-ev-competition/",
+        "title": "BYD Exec Says The U.S. EV Market Needs More Competition, Not Protection",
+        "source": "InsideEVs",
+        "feedDate": "2026-12-28T17:55:20+00:00",
+        "pageReturned": true,
+        "sourceExcerpt": "L21:   * [Input] (https://twitter.com/intent/tweet?url=https%3A%2F%2Finsideevs.com%2Fnews%2F820219%2Fbyd-us-needs-more-ev-competition%2",
         "approved": false,
         "photoRightsVerified": false,
         "reason": "Pendiente contraste de evento, fecha y activos autorizados"
