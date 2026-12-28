@@ -9,7 +9,7 @@
   "approved": false,
   "photoRightsVerified": false,
   "logoVerified": false,
-  "nextCandidateIndex": 25,
+  "nextCandidateIndex": 30,
   "nextAction": "Conciliar historial y contrastar el lote del descubrimiento; completar derechos antes de selección.",
   "firstBatch": [
     {
@@ -262,6 +262,58 @@
         "feedDate": "2026-12-28T09:59:22+00:00",
         "pageReturned": false,
         "sourceExcerpt": "",
+        "approved": false,
+        "reason": "Pendiente verificación de pertinencia, fecha, historial, licencia, binario y logo."
+      }
+    ],
+    [
+      {
+        "url": "https://www.noticiascaracol.com/mundo/rusia-califica-de-agresion-flagrante-el-ataque-de-estados-unidos-contra-cuba-so35",
+        "locatedUrl": "https://www.noticiascaracol.com/mundo/rusia-califica-de-agresion-flagrante-el-ataque-de-estados-unidos-contra-cuba-so35",
+        "source": "Noticias Caracol",
+        "feedDate": "2026-12-28T09:51:19+00:00",
+        "pageReturned": true,
+        "sourceExcerpt": "L149: 【58†Image: Rusia califica de \"agresión flagrante\" el ataque de Estados Unidos contra Cuba†caracoltv.brightspotcdn.com】",
+        "approved": false,
+        "reason": "Pendiente verificación de pertinencia, fecha, historial, licencia, binario y logo."
+      },
+      {
+        "url": "https://www.eltiempo.com/deportes/futbol-internacional/manchester-united-sale-del-descenso-y-arsenal-tropieza-en-la-jornada-17-de-la-premier-league-3612143",
+        "locatedUrl": "https://www.eltiempo.com/deportes/futbol-internacional/manchester-united-sale-del-descenso-y-arsenal-tropieza-en-la-jornada-17-de-la-premier-league-3612143",
+        "source": "El Tiempo",
+        "feedDate": "2026-12-27T22:08:22+00:00",
+        "pageReturned": false,
+        "sourceExcerpt": "",
+        "approved": false,
+        "reason": "Pendiente verificación de pertinencia, fecha, historial, licencia, binario y logo."
+      },
+      {
+        "url": "https://www.eltiempo.com/mundo/eeuu-y-canada/trump-revelo-detalles-del-ataque-de-estados-unidos-contra-cuba-aseguro-que-habia-advertido-a-la-isla-y-dijo-que-la-operacion-fue-una-decision-facil-3612199",
+        "locatedUrl": "https://www.eltiempo.com/mundo/eeuu-y-canada/trump-revelo-detalles-del-ataque-de-estados-unidos-contra-cuba-aseguro-que-habia-advertido-a-la-isla-y-dijo-que-la-operacion-fue-una-decision-facil-3612199",
+        "source": "El Tiempo",
+        "feedDate": "2026-12-28T09:48:10+00:00",
+        "pageReturned": false,
+        "sourceExcerpt": "",
+        "approved": false,
+        "reason": "Pendiente verificación de pertinencia, fecha, historial, licencia, binario y logo."
+      },
+      {
+        "url": "https://www.pbs.org/newshour/politics/a-timeline-of-u-s-cuba-tensions-from-revolution-to-trumps-energy-blockade",
+        "locatedUrl": "https://www.pbs.org/newshour/politics/a-timeline-of-u-s-cuba-tensions-from-revolution-to-trumps-energy-blockade",
+        "source": "PBS News",
+        "feedDate": "2026-12-28T09:43:40+00:00",
+        "pageReturned": false,
+        "sourceExcerpt": "",
+        "approved": false,
+        "reason": "Pendiente verificación de pertinencia, fecha, historial, licencia, binario y logo."
+      },
+      {
+        "url": "https://www.noticiascaracol.com/mundo/imagenes-y-videos-del-ataque-de-estados-unidos-contra-cuba-so35",
+        "locatedUrl": "https://www.noticiascaracol.com/mundo/imagenes-y-videos-del-ataque-de-estados-unidos-contra-cuba-so35",
+        "source": "Noticias Caracol",
+        "feedDate": "2026-12-28T09:42:32+00:00",
+        "pageReturned": true,
+        "sourceExcerpt": "L128: ## Las primeras imágenes del ataque de Estados Unidos contra Cuba muestran columnas de humo y daños en una instalación ",
         "approved": false,
         "reason": "Pendiente verificación de pertinencia, fecha, historial, licencia, binario y logo."
       }
