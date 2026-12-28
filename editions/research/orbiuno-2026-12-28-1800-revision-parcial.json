@@ -34,6 +34,70 @@
       "approved": false
     }
   ],
-  "nextCandidateIndex": 0,
-  "nextAction": "Conciliar con historial, cotejar hora y obtener foto con autorización explícita para video. Incorporar lote central al estar disponible."
+  "nextCandidateIndex": 5,
+  "nextAction": "Conciliar con historial, cotejar hora y obtener foto con autorización explícita para video. Incorporar lote central al estar disponible.",
+  "batches": [
+    [
+      {
+        "url": "https://www.aljazeera.com/sports/2026/12/28/who-are-the-top-ten-transfer-targets-in-the-january-transfer-window?traffic_source=rss",
+        "locatedUrl": "https://www.aljazeera.com/sports/2026/12/28/who-are-the-top-ten-transfer-targets-in-the-january-transfer-window?traffic_source=rss",
+        "title": "Who are January’s top 10 transfer window targets? Vinicius, Nusa, Rashford?",
+        "source": "Al Jazeera",
+        "feedDate": "2026-12-28T20:42:01+00:00",
+        "pageReturned": false,
+        "sourceExcerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Contenido del original pendiente"
+      },
+      {
+        "url": "https://www.noticiascaracol.com/mundo/un-ano-de-presion-creciente-de-ee-uu-a-cuba-hasta-el-ataque-de-precision-en-la-habana-cb20",
+        "locatedUrl": "https://www.noticiascaracol.com/autor/noticias-caracol?00000172-33fc-d64b-a7f6-f3fc0b5b0000-page=2",
+        "title": "Un año de presión creciente de EE.UU. a Cuba hasta el \"ataque de precisión\" en La Habana",
+        "source": "Noticias Caracol",
+        "feedDate": "2026-12-28T20:01:17+00:00",
+        "pageReturned": true,
+        "sourceExcerpt": "L142: ## 【52†Estados Unidos y la Unión Europea anuncian restricciones en vuelos tras ataque a Cuba】",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente contraste de evento, fecha y activos autorizados"
+      },
+      {
+        "url": "https://www.infobae.com/colombia/2026/12/28/cundinamarca-enfrenta-un-deficit-de-lluvias-de-hasta-91-crece-la-alerta-por-desabastecimiento-e-incendios-en-2027",
+        "locatedUrl": "https://www.infobae.com/colombia/2026/12/28/cundinamarca-enfrenta-un-deficit-de-lluvias-de-hasta-91-crece-la-alerta-por-desabastecimiento-e-incendios-en-2027",
+        "title": "Cundinamarca enfrenta un déficit de lluvias de hasta 91%: crece la alerta por desabastecimiento e incendios en 2027",
+        "source": "Infobae Colombia",
+        "feedDate": "2026-12-28T20:55:21+00:00",
+        "pageReturned": false,
+        "sourceExcerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Contenido del original pendiente"
+      },
+      {
+        "url": "https://www.billboard.com/music/chart-beat/christmas-music-tops-hot-100-billboard-200-simultaneously-1236414039",
+        "locatedUrl": "https://www.billboard.com/music/chart-beat/christmas-music-tops-hot-100-billboard-200-simultaneously-1236414039",
+        "title": "Christmas Music Tops Both of Billboard’s Marquee Charts Simultaneously for the First Time Since the Winter of 1958-59",
+        "source": "Billboard",
+        "feedDate": "2026-12-28T20:48:08+00:00",
+        "pageReturned": false,
+        "sourceExcerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Contenido del original pendiente"
+      },
+      {
+        "url": "https://www.pbs.org/newshour/world/radomir-saicic-wins-serbias-presidential-election-early-official-tally-confirms",
+        "locatedUrl": "https://www.pbs.org/newshour/world/radomir-saicic-wins-serbias-presidential-election-early-official-tally-confirms",
+        "title": "Radomir Saicic wins Serbia's presidential election, early official tally confirms",
+        "source": "PBS News",
+        "feedDate": "2026-12-28T20:36:21+00:00",
+        "pageReturned": false,
+        "sourceExcerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Contenido del original pendiente"
+      }
+    ]
+  ]
 }
