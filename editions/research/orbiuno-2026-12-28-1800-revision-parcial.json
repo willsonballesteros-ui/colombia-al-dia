@@ -34,7 +34,7 @@
       "approved": false
     }
   ],
-  "nextCandidateIndex": 10,
+  "nextCandidateIndex": 15,
   "nextAction": "Conciliar con historial, cotejar hora y obtener foto con autorización explícita para video. Incorporar lote central al estar disponible.",
   "batches": [
     [
@@ -154,6 +154,68 @@
         "title": "Donald Trump habló en Mar-a-Lago tras ataque en Cuba y reveló datos de las armas que tenían en la isla; lanzó fuerte advertencia: 'Ataque devastador'",
         "source": "El Tiempo",
         "feedDate": "2026-12-28T15:07:36+00:00",
+        "pageReturned": false,
+        "sourceExcerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Contenido del original pendiente"
+      }
+    ],
+    [
+      {
+        "url": "https://variety.com/2026/music/news/mariah-carey-record-billboard-hot-100-holiday-songs-1236985211",
+        "locatedUrl": "https://variety.com/2026/music/news/mariah-carey-record-billboard-hot-100-holiday-songs-1236985211",
+        "title": "Mariah Carey’s ‘All I Want for Christmas’ Leads a Record 49 Holiday Songs in the Billboard Hot 100’s Top 50",
+        "source": "Variety",
+        "feedDate": "2026-12-28T18:50:12+00:00",
+        "pageReturned": false,
+        "sourceExcerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Contenido del original pendiente"
+      },
+      {
+        "url": "https://www.theguardian.com/commentisfree/2026/dec/28/donald-trump-cuba-us-president-venezuela-takeover",
+        "locatedUrl": "https://www.theguardian.com/commentisfree/2026/dec/28/donald-trump-cuba-us-president-venezuela-takeover",
+        "title": "Now Trump’s gangsters have come for Cuba. But this new shakedown is far riskier than he thinks | Simon Tisdall",
+        "source": "The Guardian",
+        "feedDate": "2026-12-28T13:05:23+00:00",
+        "pageReturned": true,
+        "sourceExcerpt": "L0: 【0†Image†sb.scorecardresearch.com】 【1†Skip to main content】【2†Skip to navigation】",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente contraste de evento, fecha y activos autorizados"
+      },
+      {
+        "url": "https://www.carscoops.com/2357868/toyota-celica-wrc-tokyo-auto-salon",
+        "locatedUrl": "https://www.carscoops.com/2357868/toyota-celica-wrc-tokyo-auto-salon/",
+        "title": "Toyota's Celica WRC Car Is Launching Next Month",
+        "source": "Carscoops",
+        "feedDate": "2026-12-28T17:44:06+00:00",
+        "pageReturned": true,
+        "sourceExcerpt": "L48: The iconic Celica badge is finally roaring back to life on dirt and tarmac",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente contraste de evento, fecha y activos autorizados"
+      },
+      {
+        "url": "https://www.infobae.com/colombia/2026/12/28/sinuano-dia-resultados-de-hoy-lunes-28-de-diciembre-ganadores-del-ultimo-sorteo",
+        "locatedUrl": "https://www.infobae.com/colombia/2026/12/28/sinuano-dia-resultados-de-hoy-lunes-28-de-diciembre-ganadores-del-ultimo-sorteo/",
+        "title": "Sinuano Día resultados de hoy lunes 28 de diciembre: ganadores del último sorteo",
+        "source": "Infobae Colombia",
+        "feedDate": "2026-12-28T20:09:42+00:00",
+        "pageReturned": true,
+        "sourceExcerpt": "L39: ## Sinuano realiza dos sorteos al día, esta es la combinación ganadora del premio de las 2:30 p. m.",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente contraste de evento, fecha y activos autorizados"
+      },
+      {
+        "url": "https://www.billboard.com/music/chart-beat/wham-last-christmas-record-week-holiday-hits-global-charts-1236413952",
+        "locatedUrl": "https://www.billboard.com/music/chart-beat/wham-last-christmas-record-week-holiday-hits-global-charts-1236413952",
+        "title": "Wham!’s ‘Last Christmas’ Tops Billboard Global Charts in Record Week for Holiday Hits",
+        "source": "Billboard",
+        "feedDate": "2026-12-28T19:13:55+00:00",
         "pageReturned": false,
         "sourceExcerpt": "",
         "approved": false,
