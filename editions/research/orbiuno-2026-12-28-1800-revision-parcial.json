@@ -34,7 +34,7 @@
       "approved": false
     }
   ],
-  "nextCandidateIndex": 5,
+  "nextCandidateIndex": 10,
   "nextAction": "Conciliar con historial, cotejar hora y obtener foto con autorización explícita para video. Incorporar lote central al estar disponible.",
   "batches": [
     [
@@ -92,6 +92,68 @@
         "title": "Radomir Saicic wins Serbia's presidential election, early official tally confirms",
         "source": "PBS News",
         "feedDate": "2026-12-28T20:36:21+00:00",
+        "pageReturned": false,
+        "sourceExcerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Contenido del original pendiente"
+      }
+    ],
+    [
+      {
+        "url": "https://electrek.co/2026/12/28/ireland-just-broke-its-wind-power-record-but-theres-a-catch",
+        "locatedUrl": "https://electrek.co/2026/12/28/ireland-just-broke-its-wind-power-record-but-theres-a-catch",
+        "title": "Ireland just broke its wind power record – but there’s a catch",
+        "source": "Electrek",
+        "feedDate": "2026-12-28T20:20:12+00:00",
+        "pageReturned": false,
+        "sourceExcerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Contenido del original pendiente"
+      },
+      {
+        "url": "https://variety.com/2026/tv/news/harry-potter-hbo-premiere-ratings-1236985154",
+        "locatedUrl": "https://variety.com/2026/tv/news/harry-potter-hbo-premiere-ratings-1236985154",
+        "title": "‘Harry Potter’ HBO Series Hits a Record 46.8 Million Global Viewers in Three Days",
+        "source": "Variety",
+        "feedDate": "2026-12-28T20:03:47+00:00",
+        "pageReturned": false,
+        "sourceExcerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Contenido del original pendiente"
+      },
+      {
+        "url": "https://www.eltiempo.com/cultura/gente/ambulancia-llevaba-a-una-paciente-con-muerte-cerebral-y-tras-coger-un-hueco-ella-se-recupero-comenzo-a-respirar-normalmente-de-nuevo-3612290",
+        "locatedUrl": "https://www.eltiempo.com/cultura/gente/ambulancia-llevaba-a-una-paciente-con-muerte-cerebral-y-tras-coger-un-hueco-ella-se-recupero-comenzo-a-respirar-normalmente-de-nuevo-3612290",
+        "title": "Ambulancia llevaba a una paciente con muerte cerebral y, tras coger un hueco, ella se recuperó: 'Comenzó a respirar normalmente de nuevo'",
+        "source": "El Tiempo",
+        "feedDate": "2026-12-28T17:28:04+00:00",
+        "pageReturned": false,
+        "sourceExcerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Contenido del original pendiente"
+      },
+      {
+        "url": "https://electrek.co/2026/12/28/uk-largest-offshore-wind-turbines-just-came-online",
+        "locatedUrl": "https://electrek.co/2026/12/28/uk-largest-offshore-wind-turbines-just-came-online/",
+        "title": "The UK’s largest offshore wind turbines just came online",
+        "source": "Electrek",
+        "feedDate": "2026-12-28T19:33:41+00:00",
+        "pageReturned": true,
+        "sourceExcerpt": "L52: 【41†Image: UK largest offshore wind turbines】 Photo: Inch Cape Offshore Limited",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente contraste de evento, fecha y activos autorizados"
+      },
+      {
+        "url": "https://www.eltiempo.com/mundo/eeuu-y-canada/donald-trump-habla-en-mar-a-lago-tras-el-ataque-estadounidense-a-cuba-servia-de-base-para-potencias-extranjeras-3612256",
+        "locatedUrl": "https://www.eltiempo.com/mundo/eeuu-y-canada/donald-trump-habla-en-mar-a-lago-tras-el-ataque-estadounidense-a-cuba-servia-de-base-para-potencias-extranjeras-3612256",
+        "title": "Donald Trump habló en Mar-a-Lago tras ataque en Cuba y reveló datos de las armas que tenían en la isla; lanzó fuerte advertencia: 'Ataque devastador'",
+        "source": "El Tiempo",
+        "feedDate": "2026-12-28T15:07:36+00:00",
         "pageReturned": false,
         "sourceExcerpt": "",
         "approved": false,
