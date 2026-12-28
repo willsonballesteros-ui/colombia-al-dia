@@ -10,7 +10,7 @@
   "approved": false,
   "photoRightsVerified": false,
   "logoVerified": false,
-  "nextCandidateIndex": 25,
+  "nextCandidateIndex": 30,
   "nextAction": "Conciliar historial y contrastar el lote del descubrimiento; completar derechos antes de selección.",
   "firstBatch": [
     {
@@ -265,6 +265,58 @@
         "feedDate": "2026-12-27T14:19:55+00:00",
         "pageReturned": true,
         "sourceExcerpt": "L0: 【0†iframe†www.googletagmanager.com】 【1†iframe†www.googletagmanager.com】 【2†Skip to main content】",
+        "approved": false,
+        "reason": "Pendiente verificación de pertinencia, fecha, historial, licencia, binario y logo."
+      }
+    ],
+    [
+      {
+        "url": "https://www.carscoops.com/2351763/cadillac-mosler-twinstar-16-cylinders",
+        "locatedUrl": "https://www.carscoops.com/2351763/cadillac-mosler-twinstar-16-cylinders",
+        "source": "Carscoops",
+        "feedDate": "2026-12-27T16:00:00+00:00",
+        "pageReturned": true,
+        "sourceExcerpt": "",
+        "approved": false,
+        "reason": "Pendiente verificación de pertinencia, fecha, historial, licencia, binario y logo."
+      },
+      {
+        "url": "https://www.carscoops.com/2352302/when-should-someone-stop-driving",
+        "locatedUrl": "https://www.carscoops.com/2352302/when-should-someone-stop-driving",
+        "source": "Carscoops",
+        "feedDate": "2026-12-27T15:00:00+00:00",
+        "pageReturned": true,
+        "sourceExcerpt": "",
+        "approved": false,
+        "reason": "Pendiente verificación de pertinencia, fecha, historial, licencia, binario y logo."
+      },
+      {
+        "url": "https://www.carscoops.com/2351762/vehicles-that-can-last-300000-miles",
+        "locatedUrl": "https://www.carscoops.com/2351762/vehicles-that-can-last-300000-miles",
+        "source": "Carscoops",
+        "feedDate": "2026-12-27T13:00:00+00:00",
+        "pageReturned": true,
+        "sourceExcerpt": "",
+        "approved": false,
+        "reason": "Pendiente verificación de pertinencia, fecha, historial, licencia, binario y logo."
+      },
+      {
+        "url": "https://www.carscoops.com/2351694/2027-nissan-leaf-higher-price-lower-range",
+        "locatedUrl": "https://www.carscoops.com/2351694/2027-nissan-leaf-higher-price-lower-range",
+        "source": "Carscoops",
+        "feedDate": "2026-12-26T23:00:00+00:00",
+        "pageReturned": true,
+        "sourceExcerpt": "",
+        "approved": false,
+        "reason": "Pendiente verificación de pertinencia, fecha, historial, licencia, binario y logo."
+      },
+      {
+        "url": "https://www.motor1.com/news/819959/1981-corvette-detailing-revival",
+        "locatedUrl": "https://www.motor1.com/news/819959/1981-corvette-detailing-revival",
+        "source": "Motor1",
+        "feedDate": "2026-12-26T21:00:00+00:00",
+        "pageReturned": true,
+        "sourceExcerpt": "L8: # This 1981 Corvette Sat In A Garage For Years. Then It Was Brought Back To Life",
         "approved": false,
         "reason": "Pendiente verificación de pertinencia, fecha, historial, licencia, binario y logo."
       }
