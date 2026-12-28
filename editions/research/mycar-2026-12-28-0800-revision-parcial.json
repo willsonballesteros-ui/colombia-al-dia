@@ -10,7 +10,7 @@
   "approved": false,
   "photoRightsVerified": false,
   "logoVerified": false,
-  "nextCandidateIndex": 5,
+  "nextCandidateIndex": 10,
   "nextAction": "Conciliar historial y contrastar el lote del descubrimiento; completar derechos antes de selección.",
   "firstBatch": [
     {
@@ -59,5 +59,59 @@
       "result": "Pendiente cotejo de fecha, hechos y activos"
     }
   ],
-  "assetReview": "Sin licencia, binario y logo comprobados en este lote"
+  "assetReview": "Sin licencia, binario y logo comprobados en este lote",
+  "additionalBatches": [
+    [
+      {
+        "url": "https://www.motor1.com/news/820122/lamborghini-diablo-gt-barn-find",
+        "locatedUrl": "https://www.motor1.com/news/820122/lamborghini-diablo-gt-barn-find/",
+        "source": "Motor1",
+        "feedDate": "2026-12-28T07:45:00+00:00",
+        "pageReturned": true,
+        "sourceExcerpt": "L7: ## An almost untouched Lamborghini Diablo GT emerges from a Lake Orta garage after two decades under one owner's quiet ca",
+        "approved": false,
+        "reason": "Pendiente verificación de pertinencia, fecha, historial, licencia, binario y logo."
+      },
+      {
+        "url": "https://www.motor1.com/news/820118/renault-alpine-a390-inverter-recall",
+        "locatedUrl": "https://www.motor1.com/news/820118/renault-alpine-a390-inverter-recall/",
+        "source": "Motor1",
+        "feedDate": "2026-12-28T07:00:22+00:00",
+        "pageReturned": true,
+        "sourceExcerpt": "L57: The fault can disable the car outright and trigger the dashboard's red STOP warning light, according to Alpine's own ale",
+        "approved": false,
+        "reason": "Pendiente verificación de pertinencia, fecha, historial, licencia, binario y logo."
+      },
+      {
+        "url": "https://www.infobae.com/colombia/2026/12/28/de-la-espriella-puso-en-la-mira-a-las-33-car-ordeno-evaluar-su-eliminacion-y-trasladar-sus-funciones-al-ministerio-de-ambiente",
+        "locatedUrl": "https://www.infobae.com/colombia/2026/12/28/de-la-espriella-puso-en-la-mira-a-las-33-car-ordeno-evaluar-su-eliminacion-y-trasladar-sus-funciones-al-ministerio-de-ambiente/",
+        "source": "Infobae Colombia",
+        "feedDate": "2026-12-28T06:40:16+00:00",
+        "pageReturned": true,
+        "sourceExcerpt": "L39: ## La iniciativa contempla tres escenarios para reorganizar estas entidades y se enmarca en el plan del Gobierno para re",
+        "approved": false,
+        "reason": "Pendiente verificación de pertinencia, fecha, historial, licencia, binario y logo."
+      },
+      {
+        "url": "https://www.motor1.com/news/820117/czinger-21c-vmax-rattlesnake-green",
+        "locatedUrl": "https://www.motor1.com/news/820117/czinger-21c-vmax-rattlesnake-green/",
+        "source": "Motor1",
+        "feedDate": "2026-12-28T06:32:53+00:00",
+        "pageReturned": true,
+        "sourceExcerpt": "L32: Jay Leno just drove home one of the rarest American hypercars ever built. Czinger Vehicles made sure the handoff looked ",
+        "approved": false,
+        "reason": "Pendiente verificación de pertinencia, fecha, historial, licencia, binario y logo."
+      },
+      {
+        "url": "https://electrek.co/2026/12/27/new-electric-bmw-m3-proves-to-be-quicker-than-bmw-m4-gt4-video",
+        "locatedUrl": "https://electrek.co/2026/12/27/new-electric-bmw-m3-proves-to-be-quicker-than-bmw-m4-gt4-video",
+        "source": "Electrek",
+        "feedDate": "2026-12-27T21:53:35+00:00",
+        "pageReturned": true,
+        "sourceExcerpt": "L0: 【0†iframe†www.googletagmanager.com】 【1†iframe†www.googletagmanager.com】 【2†Skip to main content】",
+        "approved": false,
+        "reason": "Pendiente verificación de pertinencia, fecha, historial, licencia, binario y logo."
+      }
+    ]
+  ]
 }
