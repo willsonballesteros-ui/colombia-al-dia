@@ -1,0 +1,1510 @@
+{
+  "generatedAt": "2026-12-28T11:16:06.134420+00:00",
+  "method": "Recency and feed position proxy; no measured views or country quota",
+  "publicationAuthorized": false,
+  "sourcesAttempted": 95,
+  "sourcesWithCurrentCandidates": 21,
+  "sourceResults": [
+    {
+      "source": "AP",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Reuters",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "AFP",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "EFE",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "DPA",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Bloomberg",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Xinhua",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "TASS",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "BBC",
+      "count": 29,
+      "errors": []
+    },
+    {
+      "source": "CNN",
+      "count": 0,
+      "errors": [
+        "ValueError",
+        "URLError"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "count": 25,
+      "errors": []
+    },
+    {
+      "source": "France 24",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "DW",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "The New York Times",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "The Guardian",
+      "count": 39,
+      "errors": []
+    },
+    {
+      "source": "Financial Times",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "The Wall Street Journal",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "El País",
+      "count": 36,
+      "errors": []
+    },
+    {
+      "source": "El Tiempo",
+      "count": 65,
+      "errors": [
+        "ParseError"
+      ]
+    },
+    {
+      "source": "El Espectador",
+      "count": 0,
+      "errors": [
+        "TimeoutError"
+      ]
+    },
+    {
+      "source": "La República",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Portafolio",
+      "count": 0,
+      "errors": [
+        "ParseError"
+      ]
+    },
+    {
+      "source": "Caracol Radio",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Noticias Caracol",
+      "count": 32,
+      "errors": [
+        "ParseError"
+      ]
+    },
+    {
+      "source": "Noticias RCN",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Semana",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "El Colombiano",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "El Heraldo",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Vanguardia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "El País Cali",
+      "count": 0,
+      "errors": [
+        "ValueError"
+      ]
+    },
+    {
+      "source": "El Universal Cartagena",
+      "count": 0,
+      "errors": [
+        "ValueError"
+      ]
+    },
+    {
+      "source": "Cambio Colombia",
+      "count": 20,
+      "errors": []
+    },
+    {
+      "source": "La Silla Vacía",
+      "count": 6,
+      "errors": []
+    },
+    {
+      "source": "Colombiacheck",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Vorágine",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Forbes Colombia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Valora Analitik",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Infobae Colombia",
+      "count": 40,
+      "errors": []
+    },
+    {
+      "source": "Radio Nacional de Colombia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "RTVC Noticias",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Canal Capital",
+      "count": 8,
+      "errors": []
+    },
+    {
+      "source": "DANE",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Banco de la República",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "MinCiencias",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Ministerio de Educación",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Ministerio de Salud",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Ministerio de Ambiente",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "ProColombia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Parques Nacionales",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "IDEAM",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Instituto Humboldt",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "UNGRD",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "NASA",
+      "count": 6,
+      "errors": []
+    },
+    {
+      "source": "Agencia Espacial Europea",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "NOAA",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Noticias ONU",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "OMS",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "UNESCO",
+      "count": 0,
+      "errors": [
+        "RemoteDisconnected"
+      ]
+    },
+    {
+      "source": "UNICEF",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "PNUD",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Nature",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Science",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Scientific American",
+      "count": 6,
+      "errors": []
+    },
+    {
+      "source": "National Geographic",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "The Conversation",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "MIT News",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "CSIC",
+      "count": 0,
+      "errors": [
+        "URLError"
+      ]
+    },
+    {
+      "source": "World Resources Institute",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "FIFA",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Comité Olímpico Internacional",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Unión Ciclista Internacional",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "ESPN Deportes",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Variety",
+      "count": 20,
+      "errors": []
+    },
+    {
+      "source": "Billboard",
+      "count": 20,
+      "errors": []
+    },
+    {
+      "source": "Euronews",
+      "count": 40,
+      "errors": []
+    },
+    {
+      "source": "NPR",
+      "count": 20,
+      "errors": []
+    },
+    {
+      "source": "PBS News",
+      "count": 20,
+      "errors": []
+    },
+    {
+      "source": "The Economist",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Nikkei Asia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "ABC News Australia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Motor1",
+      "count": 9,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "InsideEVs",
+      "count": 2,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Electrek",
+      "count": 6,
+      "errors": []
+    },
+    {
+      "source": "Autocar",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Car and Driver",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Carscoops",
+      "count": 24,
+      "errors": []
+    },
+    {
+      "source": "Auto Express",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "El Carro Colombiano",
+      "count": 0,
+      "errors": [
+        "HTTPError",
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Autocosmos México",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Autocosmos Colombia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Stellantis Media",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Toyota Global",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Nissan Global",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "BMW PressClub",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Hyundai News",
+      "count": 0,
+      "errors": []
+    }
+  ],
+  "orbiuno": {
+    "target": 6,
+    "candidates": [
+      {
+        "title": "Lo que ha dicho Donald Trump sobre ataque de Estados Unidos a Cuba y la advertencia que lanzó",
+        "url": "https://www.noticiascaracol.com/mundo/lo-que-ha-dicho-donald-trump-sobre-ataque-de-estados-unidos-a-cuba-y-la-advertencia-que-lanzo-rg10",
+        "source": "Noticias Caracol",
+        "publishedAt": "2026-12-28T10:58:56+00:00",
+        "ageHours": 0.29,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 99.34,
+        "rank": 1,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Trump dice que EE.UU. lanzó \"ataque de precisión\" contra Cuba y que destruyó \"armamento ofensivo\"",
+        "url": "https://www.noticiascaracol.com/mundo/trump-dice-que-ee-uu-lanzo-ataque-de-precision-contra-cuba-y-que-destruyo-armamento-ofensivo-rg10",
+        "source": "Noticias Caracol",
+        "publishedAt": "2026-12-28T08:15:59+00:00",
+        "ageHours": 3.0,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 93.54,
+        "rank": 2,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "ATENCIÓN | Presidente Donald Trump dijo que Estados Unidos lanzó 'ataque de precisión' contra Cuba y advierte por operación 'más potente' si responde",
+        "url": "https://www.eltiempo.com/mundo/latinoamerica/presidente-donald-trump-afirma-que-estados-unidos-lanzo-un-ataque-de-precision-contra-cuba-3612190",
+        "source": "El Tiempo",
+        "publishedAt": "2026-12-28T07:31:23+00:00",
+        "ageHours": 3.75,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 92.04,
+        "rank": 3,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Estados Unidos lanza un “ataque de precisión” contra Cuba",
+        "url": "https://elpais.com/internacional/2026-12-28/trump-asegura-que-ee-uu-ha-atacado-cuba.html",
+        "source": "El País",
+        "publishedAt": "2026-12-28T07:30:33+00:00",
+        "ageHours": 3.76,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 92.02,
+        "rank": 4,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Patrick Mahomes inspires Kansas City Chiefs’ win over San Francisco 49ers",
+        "url": "https://www.aljazeera.com/sports/2026/12/28/patrick-mahomes-inspires-kansas-city-chiefs-win-over-san-francisco-49ers?traffic_source=rss",
+        "source": "Al Jazeera",
+        "publishedAt": "2026-12-28T10:29:51+00:00",
+        "ageHours": 0.77,
+        "position": 2,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 91.12,
+        "rank": 5,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "La constelación italiana Iride suma 6 nuevos satélites lanzados desde la Guayana Francesa",
+        "url": "https://es.euronews.com/2026/12/28/la-constelacion-italiana-iride-suma-6-satelites-lanzados-desde-kourou",
+        "source": "Euronews",
+        "publishedAt": "2026-12-28T10:17:03+00:00",
+        "ageHours": 0.98,
+        "position": 2,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 90.66,
+        "rank": 6,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Trump says U.S. has launched strikes on Cuba after months of rising tensions",
+        "url": "https://www.pbs.org/newshour/politics/trump-says-u-s-has-launched-strikes-on-cuba-after-months-of-rising-tensions",
+        "source": "PBS News",
+        "publishedAt": "2026-12-28T08:35:41+00:00",
+        "ageHours": 2.67,
+        "position": 1,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 90.04,
+        "rank": 7,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Trump says US launched ‘precision strike’ against Cuba and claims ‘all offensive weapons’ destroyed – live updates",
+        "url": "https://www.theguardian.com/us-news/live/2026/dec/28/cuba-strike-attack-us-trump-administration-live-updates",
+        "source": "The Guardian",
+        "publishedAt": "2026-12-28T11:15:39+00:00",
+        "ageHours": 0.01,
+        "position": 6,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 86.34,
+        "rank": 8,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Los ganadores y perdedores de los mercados financieros en 2026 y las claves de la inversión en 2027",
+        "url": "https://es.euronews.com/2026/12/28/los-ganadores-y-perdedores-del-mercado-en-2026-y-que-podria-impulsar-2027",
+        "source": "Euronews",
+        "publishedAt": "2026-12-28T09:08:19+00:00",
+        "ageHours": 2.13,
+        "position": 5,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 82.83,
+        "rank": 9,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Trump says U.S. launched 'precision strike' against Cuba",
+        "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
+        "source": "NPR",
+        "publishedAt": "2026-12-28T08:20:42+00:00",
+        "ageHours": 2.92,
+        "position": 5,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 81.2,
+        "rank": 10,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Felipe VI inicia la ronda de consultas para la investidura de Feijóo en plena negociación entre PP y Vox",
+        "url": "https://es.euronews.com/2026/12/28/felipe-vi-inicia-la-ronda-de-consultas-para-la-investidura-de-feijoo",
+        "source": "Euronews",
+        "publishedAt": "2026-12-28T11:02:34+00:00",
+        "ageHours": 0.23,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 79.48,
+        "rank": 11,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Kremlin condemns US strike on Cuba, calling it ‘unprovoked’",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/kremlin-condemns-us-strike-on-cuba-calling-it?traffic_source=rss",
+        "source": "Al Jazeera",
+        "publishedAt": "2026-12-28T11:00:17+00:00",
+        "ageHours": 0.26,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 79.41,
+        "rank": 12,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Remembering the actors, writers and artists we lost in 2026",
+        "url": "https://www.npr.org/2026/12/28/nx-s1-6022250/obituaries-2026",
+        "source": "NPR",
+        "publishedAt": "2026-12-28T11:00:00+00:00",
+        "ageHours": 0.27,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 79.38,
+        "rank": 13,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "The weird and wonderful books Scientific American loved reading in 2026",
+        "url": "https://www.scientificamerican.com/podcast/episode/the-weird-and-wonderful-books-scientific-american-loved-reading-in-2026",
+        "source": "Scientific American",
+        "publishedAt": "2026-12-28T11:00:00+00:00",
+        "ageHours": 0.27,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 79.38,
+        "rank": 14,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Cubanos en Miami salen a las calles a celebrar el ataque de Estados Unidos contra Cuba",
+        "url": "https://www.noticiascaracol.com/mundo/cubanos-en-miami-salen-a-las-calles-a-celebrar-el-ataque-de-estados-unidos-contra-cuba-so35",
+        "source": "Noticias Caracol",
+        "publishedAt": "2026-12-28T10:52:11+00:00",
+        "ageHours": 0.4,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 79.09,
+        "rank": 15,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Petro criticó la operación de EEUU contra objetivos militares del régimen de Cuba: “Ha sido roto el derecho internacional”",
+        "url": "https://www.infobae.com/colombia/2026/12/28/petro-critico-la-operacion-de-eeuu-contra-objetivos-militares-del-regimen-de-cuba-ha-sido-roto-el-derecho-internacional",
+        "source": "Infobae Colombia",
+        "publishedAt": "2026-12-28T10:48:23+00:00",
+        "ageHours": 0.46,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 78.96,
+        "rank": 16,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Un recorrido por el barrio de Nueva York donde el voto republicano creció en las ‘midterms’",
+        "url": "https://elpais.com/us/2026-12-28/un-recorrido-por-el-barrio-de-nueva-york-donde-el-voto-republicano-crecio-en-las-midterms.html",
+        "source": "El País",
+        "publishedAt": "2026-12-28T08:09:02+00:00",
+        "ageHours": 3.12,
+        "position": 7,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 78.71,
+        "rank": 17,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Trump Attacks Cuba: First Reactions",
+        "url": "https://variety.com/2026/politics/global/trump-attacks-cuba-first-reactions-analysis-1236984927",
+        "source": "Variety",
+        "publishedAt": "2026-12-28T10:38:40+00:00",
+        "ageHours": 0.62,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 78.6,
+        "rank": 18,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Why has the US struck Cuba and what do we know so far?",
+        "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "publishedAt": "2026-12-28T10:28:26+00:00",
+        "ageHours": 0.79,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 78.22,
+        "rank": 19,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Cuba denuncia ante la ONU el ataque de Estados Unidos como 'atentado inaceptable' contra su soberanía e integridad territorial y niega ser una amenaza",
+        "url": "https://www.eltiempo.com/mundo/latinoamerica/cuba-denuncia-ante-la-onu-el-ataque-de-estados-unidos-como-atentado-inaceptable-contra-su-soberania-e-integridad-territorial-y-niega-ser-una-amenaza-3612200",
+        "source": "El Tiempo",
+        "publishedAt": "2026-12-28T10:25:43+00:00",
+        "ageHours": 0.84,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 78.11,
+        "rank": 20,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "¿Cómo fue el ataque de precisión de Estados Unidos contra Cuba? Esto fue lo que dijo Trump",
+        "url": "https://www.noticiascaracol.com/mundo/como-fue-el-ataque-de-precision-de-estados-unidos-contra-cuba-esto-fue-lo-que-dijo-trump-rg10",
+        "source": "Noticias Caracol",
+        "publishedAt": "2026-12-28T10:17:52+00:00",
+        "ageHours": 0.97,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 77.82,
+        "rank": 21,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Ferrari's Next Hypercar May Have Just Been Revealed In Patent Filing",
+        "url": "https://www.motor1.com/news/820154/ferrari-hypercar-design-patents",
+        "source": "Motor1",
+        "publishedAt": "2026-12-28T10:15:08+00:00",
+        "ageHours": 1.02,
+        "position": 0,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 77.71,
+        "rank": 22,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Zeekr's New 009 Has Real Diamonds And Jades",
+        "url": "https://www.carscoops.com/2353924/zeekr-009-china-diamonds-jades",
+        "source": "Carscoops",
+        "publishedAt": "2026-12-28T10:00:00+00:00",
+        "ageHours": 1.27,
+        "position": 0,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 77.17,
+        "rank": 23,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "How botched executions and a firing squad defined the death penalty in 2026",
+        "url": "https://www.npr.org/2026/12/28/nx-s1-6088104/death-penalty-2026-year-executions",
+        "source": "NPR",
+        "publishedAt": "2026-12-28T10:00:00+00:00",
+        "ageHours": 1.27,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 77.17,
+        "rank": 24,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Cuba rechaza el ataque militar de Estados Unidos contra La Habana y exige respeto a su soberanía: 'Esta agresión viola el derecho internacional'",
+        "url": "https://www.eltiempo.com/mundo/latinoamerica/cuba-rechaza-el-ataque-militar-de-estados-unidos-contra-la-habana-y-exige-respeto-a-su-soberania-esta-agresion-viola-el-derecho-internacional-3612198",
+        "source": "El Tiempo",
+        "publishedAt": "2026-12-28T09:59:22+00:00",
+        "ageHours": 1.28,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 77.14,
+        "rank": 25,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "\"Agresión flagrante\": Rusia, China e Irán rechazan ofensiva militar de Estados Unidos contra Cuba",
+        "url": "https://www.noticiascaracol.com/mundo/rusia-califica-de-agresion-flagrante-el-ataque-de-estados-unidos-contra-cuba-so35",
+        "source": "Noticias Caracol",
+        "publishedAt": "2026-12-28T09:51:19+00:00",
+        "ageHours": 1.41,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 76.86,
+        "rank": 26,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Manchester United sale del descenso y Arsenal tropieza en la jornada 17 de la Premier League",
+        "url": "https://www.eltiempo.com/deportes/futbol-internacional/manchester-united-sale-del-descenso-y-arsenal-tropieza-en-la-jornada-17-de-la-premier-league-3612143",
+        "source": "El Tiempo",
+        "publishedAt": "2026-12-27T22:08:22+00:00",
+        "ageHours": 13.13,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 76.82,
+        "rank": 27,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Trump reveló detalles del ataque de Estados Unidos contra Cuba: aseguró que había advertido a la isla y dijo que la operación fue 'una decisión fácil'",
+        "url": "https://www.eltiempo.com/mundo/eeuu-y-canada/trump-revelo-detalles-del-ataque-de-estados-unidos-contra-cuba-aseguro-que-habia-advertido-a-la-isla-y-dijo-que-la-operacion-fue-una-decision-facil-3612199",
+        "source": "El Tiempo",
+        "publishedAt": "2026-12-28T09:48:10+00:00",
+        "ageHours": 1.47,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 76.73,
+        "rank": 28,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "A timeline of U.S.-Cuba tensions from revolution to Trump's energy blockade",
+        "url": "https://www.pbs.org/newshour/politics/a-timeline-of-u-s-cuba-tensions-from-revolution-to-trumps-energy-blockade",
+        "source": "PBS News",
+        "publishedAt": "2026-12-28T09:43:40+00:00",
+        "ageHours": 1.54,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 76.58,
+        "rank": 29,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Imágenes y videos del ataque de Estados Unidos contra Cuba",
+        "url": "https://www.noticiascaracol.com/mundo/imagenes-y-videos-del-ataque-de-estados-unidos-contra-cuba-so35",
+        "source": "Noticias Caracol",
+        "publishedAt": "2026-12-28T09:42:32+00:00",
+        "ageHours": 1.56,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 76.54,
+        "rank": 30,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      }
+    ]
+  },
+  "mycar": {
+    "target": 5,
+    "candidates": [
+      {
+        "title": "Ferrari's Next Hypercar May Have Just Been Revealed In Patent Filing",
+        "url": "https://www.motor1.com/news/820154/ferrari-hypercar-design-patents",
+        "source": "Motor1",
+        "publishedAt": "2026-12-28T10:15:08+00:00",
+        "ageHours": 1.02,
+        "position": 0,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 77.71,
+        "rank": 1,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Zeekr's New 009 Has Real Diamonds And Jades",
+        "url": "https://www.carscoops.com/2353924/zeekr-009-china-diamonds-jades",
+        "source": "Carscoops",
+        "publishedAt": "2026-12-28T10:00:00+00:00",
+        "ageHours": 1.27,
+        "position": 0,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 77.17,
+        "rank": 2,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "The 2027 BMW iX5 Gets Another Range Bump Ahead Of U.S. Deliveries",
+        "url": "https://insideevs.com/news/820137/2027-bmw-ix5-range-increase-before-us-deliveries",
+        "source": "InsideEVs",
+        "publishedAt": "2026-12-28T08:32:45+00:00",
+        "ageHours": 2.72,
+        "position": 0,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 74.11,
+        "rank": 3,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Tesla Cybercab Gets Regulatory Boost As Japan Drops Steering Wheel Rules",
+        "url": "https://www.motor1.com/news/820144/japan-driverless-car-rules-tesla",
+        "source": "Motor1",
+        "publishedAt": "2026-12-28T09:15:00+00:00",
+        "ageHours": 2.02,
+        "position": 1,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 71.39,
+        "rank": 4,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Chevy Blazer EV Future In Doubt After 79 Percent Sales Plunge",
+        "url": "https://www.motor1.com/news/820134/chevy-blazer-ev-future",
+        "source": "Motor1",
+        "publishedAt": "2026-12-28T08:30:04+00:00",
+        "ageHours": 2.77,
+        "position": 2,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 66.86,
+        "rank": 5,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "This Forgotten Lamborghini Diablo GT Is A $2 Million Barn Find",
+        "url": "https://www.motor1.com/news/820122/lamborghini-diablo-gt-barn-find",
+        "source": "Motor1",
+        "publishedAt": "2026-12-28T07:45:00+00:00",
+        "ageHours": 3.52,
+        "position": 3,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 63.12,
+        "rank": 6,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Alpine Recalls 2,200 A390 EVs Over Fire Risk, Tells Owners To Stop Driving",
+        "url": "https://www.motor1.com/news/820118/renault-alpine-a390-inverter-recall",
+        "source": "Motor1",
+        "publishedAt": "2026-12-28T07:00:22+00:00",
+        "ageHours": 4.26,
+        "position": 4,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 59.94,
+        "rank": 7,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "De la Espriella puso en la mira a las 33 CAR: ordenó evaluar su eliminación y trasladar sus funciones al Ministerio de Ambiente",
+        "url": "https://www.infobae.com/colombia/2026/12/28/de-la-espriella-puso-en-la-mira-a-las-33-car-ordeno-evaluar-su-eliminacion-y-trasladar-sus-funciones-al-ministerio-de-ambiente",
+        "source": "Infobae Colombia",
+        "publishedAt": "2026-12-28T06:40:16+00:00",
+        "ageHours": 4.6,
+        "position": 4,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 59.3,
+        "rank": 8,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Jay Leno's Garage Welcomes A Striking New American Hypercar",
+        "url": "https://www.motor1.com/news/820117/czinger-21c-vmax-rattlesnake-green",
+        "source": "Motor1",
+        "publishedAt": "2026-12-28T06:32:53+00:00",
+        "ageHours": 4.72,
+        "position": 5,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 57.68,
+        "rank": 9,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "New electric BMW M3 proves to be quicker than BMW M4 GT4 [video]",
+        "url": "https://electrek.co/2026/12/27/new-electric-bmw-m3-proves-to-be-quicker-than-bmw-m4-gt4-video",
+        "source": "Electrek",
+        "publishedAt": "2026-12-27T21:53:35+00:00",
+        "ageHours": 13.38,
+        "position": 0,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 56.5,
+        "rank": 10,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Juan Pablo Montoya, contundente tras los escándalos en Ferrari: sin tapujos sobre los problemas entre Lewis Hamilton y Charles Leclerc",
+        "url": "https://www.eltiempo.com/deportes/automovilismo/juan-pablo-montoya-contundente-tras-los-escandalos-en-ferrari-sin-tapujos-sobre-los-problemas-entre-lewis-hamilton-y-charles-leclerc-3612134",
+        "source": "El Tiempo",
+        "publishedAt": "2026-12-27T20:06:47+00:00",
+        "ageHours": 15.16,
+        "position": 0,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 54.24,
+        "rank": 11,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Mansory's Lamborghini Temerario Is Like An SV, But Way Tackier",
+        "url": "https://www.carscoops.com/2346422/mansory-lamborghini-temerario",
+        "source": "Carscoops",
+        "publishedAt": "2026-12-27T23:00:00+00:00",
+        "ageHours": 12.27,
+        "position": 1,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 53.82,
+        "rank": 12,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "The future CAN coexist with farming: Utah rancher leases 1,100 acres and cashes in",
+        "url": "https://electrek.co/2026/12/27/the-future-can-coexist-with-farming-utah-rancher-leases-1100-acres-and-cashes-in",
+        "source": "Electrek",
+        "publishedAt": "2026-12-27T18:47:10+00:00",
+        "ageHours": 16.48,
+        "position": 1,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 48.51,
+        "rank": 13,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Why The Ford Mustang Shelby GT350's Flat-Plane Voodoo V8 Has A Reputation For Engine Failure",
+        "url": "https://www.carscoops.com/2352698/why-ford-mustang-shelby-gt350-flat-plane-crank-voodoo-v8-reputation-engine-failure",
+        "source": "Carscoops",
+        "publishedAt": "2026-12-27T21:00:00+00:00",
+        "ageHours": 14.27,
+        "position": 2,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 48.21,
+        "rank": 14,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "The 5 Coolest Cars Coming To America In 2027",
+        "url": "https://www.carscoops.com/2352417/cars-coming-to-america-in-2027",
+        "source": "Carscoops",
+        "publishedAt": "2026-12-27T20:00:00+00:00",
+        "ageHours": 15.27,
+        "position": 3,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 44.74,
+        "rank": 15,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "BYD is bringing 1,500 kW flash charging to China’s coldest highways",
+        "url": "https://electrek.co/2026/12/27/byd-is-bringing-1500-kw-flash-charging-to-chinas-coldest-highways",
+        "source": "Electrek",
+        "publishedAt": "2026-12-27T16:36:40+00:00",
+        "ageHours": 18.66,
+        "position": 2,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 43.13,
+        "rank": 16,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Bogotá inmovilizó cerca de 3.700 vehículos en 2026: estos son los límites de emisiones que pueden llevar a comparendo",
+        "url": "https://www.infobae.com/colombia/2026/12/28/bogota-inmovilizo-cerca-de-3700-vehiculos-en-2026-estos-son-los-limites-de-emisiones-que-pueden-llevar-a-comparendo",
+        "source": "Infobae Colombia",
+        "publishedAt": "2026-12-28T01:36:14+00:00",
+        "ageHours": 9.66,
+        "position": 15,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 43.03,
+        "rank": 17,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "VinFast Will Give You A Free E-Bike If You Buy A VF8 (You Still Shouldn't)",
+        "url": "https://insideevs.com/news/819962/vinfast-vf8-free-ebike-deal",
+        "source": "InsideEVs",
+        "publishedAt": "2026-12-27T13:00:00+00:00",
+        "ageHours": 22.27,
+        "position": 1,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 42.58,
+        "rank": 18,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "How Much The Nissan Skyline GT-R's Horsepower Has Risen Since Its 1969 Debut",
+        "url": "https://www.carscoops.com/2352406/how-horsepower-increased-nissan-skyline-gt-r-since-1969-debut",
+        "source": "Carscoops",
+        "publishedAt": "2026-12-27T19:00:00+00:00",
+        "ageHours": 16.27,
+        "position": 4,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 41.81,
+        "rank": 19,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "There’s more than one way to electrify trucking: Volvo Electric semis get to work",
+        "url": "https://electrek.co/2026/12/27/theres-more-than-one-way-to-electrify-trucking-volvo-electric-semis-get-to-work",
+        "source": "Electrek",
+        "publishedAt": "2026-12-27T15:11:22+00:00",
+        "ageHours": 20.08,
+        "position": 3,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 39.45,
+        "rank": 20,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "What Are The Differences Between Dual Clutch And Traditional Automatic Transmissions?",
+        "url": "https://www.carscoops.com/2351765/dct-vs-traditional-automatic-transmission-differences",
+        "source": "Carscoops",
+        "publishedAt": "2026-12-27T18:00:00+00:00",
+        "ageHours": 17.27,
+        "position": 5,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 39.28,
+        "rank": 21,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Gordon Ramsay Just Added A $380,000 Mustang To His Car Collection",
+        "url": "https://www.motor1.com/news/819951/gordon-ramsay-ford-mustang-gtd",
+        "source": "Motor1",
+        "publishedAt": "2026-12-27T18:00:00+00:00",
+        "ageHours": 17.27,
+        "position": 6,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 38.15,
+        "rank": 22,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Police Said The Tonale Couldn't Handle Pursuits, So Alfa Romeo Fixed It",
+        "url": "https://www.carscoops.com/2351771/alfa-romeo-tonale-police-car-update",
+        "source": "Carscoops",
+        "publishedAt": "2026-12-27T17:00:00+00:00",
+        "ageHours": 18.27,
+        "position": 6,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 37.05,
+        "rank": 23,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "This Kit Turns Retired Porsche Race Cars Into Road-Legal Rally Monsters",
+        "url": "https://www.carscoops.com/2351841/porsche-911-gt3-cup-rally-car-kit",
+        "source": "Carscoops",
+        "publishedAt": "2026-12-27T10:00:00+00:00",
+        "ageHours": 25.27,
+        "position": 2,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 37.05,
+        "rank": 24,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Electric when it can be, diesel when it must be: Siemens’ big hybrid locomotive",
+        "url": "https://electrek.co/2026/12/27/electric-when-it-can-be-diesel-when-it-must-be-siemens-big-hybrid-locomotive",
+        "source": "Electrek",
+        "publishedAt": "2026-12-27T14:19:55+00:00",
+        "ageHours": 20.94,
+        "position": 4,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 36.87,
+        "rank": 25,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "You Could Buy A Brand-New 16-Cylinder Cadillac In The '90s, But It Was Weird",
+        "url": "https://www.carscoops.com/2351763/cadillac-mosler-twinstar-16-cylinders",
+        "source": "Carscoops",
+        "publishedAt": "2026-12-27T16:00:00+00:00",
+        "ageHours": 19.27,
+        "position": 7,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 35.06,
+        "rank": 26,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "The Warning Signs That Mean It May Be Time To Stop Driving",
+        "url": "https://www.carscoops.com/2352302/when-should-someone-stop-driving",
+        "source": "Carscoops",
+        "publishedAt": "2026-12-27T15:00:00+00:00",
+        "ageHours": 20.27,
+        "position": 8,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 33.25,
+        "rank": 27,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "If You Want 300,000 Miles Out Of Your Vehicle, These Are Your Best Bet",
+        "url": "https://www.carscoops.com/2351762/vehicles-that-can-last-300000-miles",
+        "source": "Carscoops",
+        "publishedAt": "2026-12-27T13:00:00+00:00",
+        "ageHours": 22.27,
+        "position": 9,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 30.67,
+        "rank": 28,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Nissan Just Killed Its Cheapest And Longest-Range Leaf",
+        "url": "https://www.carscoops.com/2351694/2027-nissan-leaf-higher-price-lower-range",
+        "source": "Carscoops",
+        "publishedAt": "2026-12-26T23:00:00+00:00",
+        "ageHours": 36.27,
+        "position": 3,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 27.76,
+        "rank": 29,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "This 1981 Corvette Sat In A Garage For Years. Then It Was Brought Back To Life",
+        "url": "https://www.motor1.com/news/819959/1981-corvette-detailing-revival",
+        "source": "Motor1",
+        "publishedAt": "2026-12-26T21:00:00+00:00",
+        "ageHours": 38.27,
+        "position": 7,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 21.58,
+        "rank": 30,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      }
+    ]
+  }
+}
