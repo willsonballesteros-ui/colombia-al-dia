@@ -10,7 +10,7 @@
   "approved": false,
   "photoRightsVerified": false,
   "logoVerified": false,
-  "nextCandidateIndex": 10,
+  "nextCandidateIndex": 15,
   "nextAction": "Conciliar historial y contrastar el lote del descubrimiento; completar derechos antes de selección.",
   "firstBatch": [
     {
@@ -109,6 +109,58 @@
         "feedDate": "2026-12-27T21:53:35+00:00",
         "pageReturned": true,
         "sourceExcerpt": "L0: 【0†iframe†www.googletagmanager.com】 【1†iframe†www.googletagmanager.com】 【2†Skip to main content】",
+        "approved": false,
+        "reason": "Pendiente verificación de pertinencia, fecha, historial, licencia, binario y logo."
+      }
+    ],
+    [
+      {
+        "url": "https://www.eltiempo.com/deportes/automovilismo/juan-pablo-montoya-contundente-tras-los-escandalos-en-ferrari-sin-tapujos-sobre-los-problemas-entre-lewis-hamilton-y-charles-leclerc-3612134",
+        "locatedUrl": "https://www.eltiempo.com/deportes/automovilismo/juan-pablo-montoya-contundente-tras-los-escandalos-en-ferrari-sin-tapujos-sobre-los-problemas-entre-lewis-hamilton-y-charles-leclerc-3612134",
+        "source": "El Tiempo",
+        "feedDate": "2026-12-27T20:06:47+00:00",
+        "pageReturned": false,
+        "sourceExcerpt": "",
+        "approved": false,
+        "reason": "Pendiente verificación de pertinencia, fecha, historial, licencia, binario y logo."
+      },
+      {
+        "url": "https://www.carscoops.com/2346422/mansory-lamborghini-temerario",
+        "locatedUrl": "https://www.carscoops.com/2346422/mansory-lamborghini-temerario",
+        "source": "Carscoops",
+        "feedDate": "2026-12-27T23:00:00+00:00",
+        "pageReturned": true,
+        "sourceExcerpt": "",
+        "approved": false,
+        "reason": "Pendiente verificación de pertinencia, fecha, historial, licencia, binario y logo."
+      },
+      {
+        "url": "https://electrek.co/2026/12/27/the-future-can-coexist-with-farming-utah-rancher-leases-1100-acres-and-cashes-in",
+        "locatedUrl": "https://electrek.co/2026/12/27/the-future-can-coexist-with-farming-utah-rancher-leases-1100-acres-and-cashes-in",
+        "source": "Electrek",
+        "feedDate": "2026-12-27T18:47:10+00:00",
+        "pageReturned": true,
+        "sourceExcerpt": "L0: 【0†iframe†www.googletagmanager.com】 【1†iframe†www.googletagmanager.com】 【2†Skip to main content】",
+        "approved": false,
+        "reason": "Pendiente verificación de pertinencia, fecha, historial, licencia, binario y logo."
+      },
+      {
+        "url": "https://www.carscoops.com/2352698/why-ford-mustang-shelby-gt350-flat-plane-crank-voodoo-v8-reputation-engine-failure",
+        "locatedUrl": "https://www.carscoops.com/2352698/why-ford-mustang-shelby-gt350-flat-plane-crank-voodoo-v8-reputation-engine-failure",
+        "source": "Carscoops",
+        "feedDate": "2026-12-27T21:00:00+00:00",
+        "pageReturned": true,
+        "sourceExcerpt": "",
+        "approved": false,
+        "reason": "Pendiente verificación de pertinencia, fecha, historial, licencia, binario y logo."
+      },
+      {
+        "url": "https://www.carscoops.com/2352417/cars-coming-to-america-in-2027",
+        "locatedUrl": "https://www.carscoops.com/2352417/cars-coming-to-america-in-2027",
+        "source": "Carscoops",
+        "feedDate": "2026-12-27T20:00:00+00:00",
+        "pageReturned": true,
+        "sourceExcerpt": "",
         "approved": false,
         "reason": "Pendiente verificación de pertinencia, fecha, historial, licencia, binario y logo."
       }
