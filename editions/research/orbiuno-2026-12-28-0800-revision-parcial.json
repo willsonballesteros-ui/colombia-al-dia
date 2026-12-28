@@ -9,7 +9,7 @@
   "approved": false,
   "photoRightsVerified": false,
   "logoVerified": false,
-  "nextCandidateIndex": 20,
+  "nextCandidateIndex": 25,
   "nextAction": "Conciliar historial y contrastar el lote del descubrimiento; completar derechos antes de selección.",
   "firstBatch": [
     {
@@ -208,6 +208,58 @@
         "locatedUrl": "https://www.eltiempo.com/mundo/latinoamerica/cuba-denuncia-ante-la-onu-el-ataque-de-estados-unidos-como-atentado-inaceptable-contra-su-soberania-e-integridad-territorial-y-niega-ser-una-amenaza-3612200",
         "source": "El Tiempo",
         "feedDate": "2026-12-28T10:25:43+00:00",
+        "pageReturned": false,
+        "sourceExcerpt": "",
+        "approved": false,
+        "reason": "Pendiente verificación de pertinencia, fecha, historial, licencia, binario y logo."
+      }
+    ],
+    [
+      {
+        "url": "https://www.noticiascaracol.com/mundo/como-fue-el-ataque-de-precision-de-estados-unidos-contra-cuba-esto-fue-lo-que-dijo-trump-rg10",
+        "locatedUrl": "https://www.noticiascaracol.com/mundo/como-fue-el-ataque-de-precision-de-estados-unidos-contra-cuba-esto-fue-lo-que-dijo-trump-rg10?_amp=true",
+        "source": "Noticias Caracol",
+        "feedDate": "2026-12-28T10:17:52+00:00",
+        "pageReturned": false,
+        "sourceExcerpt": "",
+        "approved": false,
+        "reason": "Pendiente verificación de pertinencia, fecha, historial, licencia, binario y logo."
+      },
+      {
+        "url": "https://www.motor1.com/news/820154/ferrari-hypercar-design-patents",
+        "locatedUrl": "https://www.motor1.com/news/820154/ferrari-hypercar-design-patents/",
+        "source": "Motor1",
+        "feedDate": "2026-12-28T10:15:08+00:00",
+        "pageReturned": true,
+        "sourceExcerpt": "L7: ## Vietnam filings reveal a radical Ferrari hypercar shape while separate US patents focus on flexible active aero strips",
+        "approved": false,
+        "reason": "Pendiente verificación de pertinencia, fecha, historial, licencia, binario y logo."
+      },
+      {
+        "url": "https://www.carscoops.com/2353924/zeekr-009-china-diamonds-jades",
+        "locatedUrl": "https://www.carscoops.com/2353924/zeekr-009-china-diamonds-jades/",
+        "source": "Carscoops",
+        "feedDate": "2026-12-28T10:00:00+00:00",
+        "pageReturned": true,
+        "sourceExcerpt": "L57: A few months ago, we 【44†drove several new Zeekr models on the snow in New Zealand】, and spent time being ferried around",
+        "approved": false,
+        "reason": "Pendiente verificación de pertinencia, fecha, historial, licencia, binario y logo."
+      },
+      {
+        "url": "https://www.npr.org/2026/12/28/nx-s1-6088104/death-penalty-2026-year-executions",
+        "locatedUrl": "https://www.npr.org/2026/12/28/nx-s1-6088104/death-penalty-2026-year-executions",
+        "source": "NPR",
+        "feedDate": "2026-12-28T10:00:00+00:00",
+        "pageReturned": false,
+        "sourceExcerpt": "",
+        "approved": false,
+        "reason": "Pendiente verificación de pertinencia, fecha, historial, licencia, binario y logo."
+      },
+      {
+        "url": "https://www.eltiempo.com/mundo/latinoamerica/cuba-rechaza-el-ataque-militar-de-estados-unidos-contra-la-habana-y-exige-respeto-a-su-soberania-esta-agresion-viola-el-derecho-internacional-3612198",
+        "locatedUrl": "https://www.eltiempo.com/mundo/latinoamerica/cuba-rechaza-el-ataque-militar-de-estados-unidos-contra-la-habana-y-exige-respeto-a-su-soberania-esta-agresion-viola-el-derecho-internacional-3612198",
+        "source": "El Tiempo",
+        "feedDate": "2026-12-28T09:59:22+00:00",
         "pageReturned": false,
         "sourceExcerpt": "",
         "approved": false,
