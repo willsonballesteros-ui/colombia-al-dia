@@ -24,7 +24,7 @@
       "approved": false
     }
   ],
-  "nextCandidateIndex": 25,
+  "nextCandidateIndex": 30,
   "nextAction": "Conciliar con historial, cotejar hora y obtener foto con autorización explícita para video. Incorporar lote central al estar disponible.",
   "batches": [
     [
@@ -332,6 +332,68 @@
         "feedDate": "2026-12-28T15:26:59+00:00",
         "pageReturned": true,
         "sourceExcerpt": "L84: One of the year’s 【45†biggest e-bike recalls】 came from one of the industry’s most established names.",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente contraste de evento, fecha y activos autorizados"
+      }
+    ],
+    [
+      {
+        "url": "https://insideevs.com/news/820164/byd-assisted-driving-free-china",
+        "locatedUrl": "https://insideevs.com/news/820164/byd-assisted-driving-free-china/",
+        "title": "BYD Is Giving 3 Million Drivers Its Answer To Tesla FSD For Free",
+        "source": "InsideEVs",
+        "feedDate": "2026-12-28T11:42:10+00:00",
+        "pageReturned": true,
+        "sourceExcerpt": "L7: ## The Chinese automaker is bringing advanced city driving assistance to some of its cheapest cars, with no subscription required.",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente contraste de evento, fecha y activos autorizados"
+      },
+      {
+        "url": "https://variety.com/2026/film/awards/aaron-taylor-johnson-werwulf-robert-pattinson-james-bond-1236984091",
+        "locatedUrl": "https://variety.com/2026/film/awards/aaron-taylor-johnson-werwulf-robert-pattinson-james-bond-1236984091",
+        "title": "‘Werwulf’ Star Aaron Taylor-Johnson on Running Naked on All Fours, Why He’s ‘Super Excited’ for Robert Pattinson’s James Bond and Reuniting With Tom Ford for ‘Cry to Heaven’",
+        "source": "Variety",
+        "feedDate": "2026-12-28T15:00:00+00:00",
+        "pageReturned": false,
+        "sourceExcerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Contenido del original pendiente"
+      },
+      {
+        "url": "https://electrek.co/2026/12/28/elon-musk-2026-scorecard-tesla-predictions",
+        "locatedUrl": "https://electrek.co/2026/12/28/elon-musk-2026-scorecard-tesla-predictions/",
+        "title": "Elon Musk’s 2026 scorecard: 7 of 28 Tesla predictions came true",
+        "source": "Electrek",
+        "feedDate": "2026-12-28T15:00:05+00:00",
+        "pageReturned": true,
+        "sourceExcerpt": "L44: # Elon Musk’s 2026 scorecard: 7 of 28 Tesla predictions came true",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente contraste de evento, fecha y activos autorizados"
+      },
+      {
+        "url": "https://www.bbc.co.uk/sport/formula1/articles/cqd00j2734pxo?at_medium=RSS&at_campaign=rss",
+        "locatedUrl": "https://www.bbc.co.uk/sport/formula1/articles/cqd00j2734pxo?at_medium=RSS&at_campaign=rss",
+        "title": "Horner in the running to be Ferrari team boss",
+        "source": "BBC",
+        "feedDate": "2026-12-28T16:25:32+00:00",
+        "pageReturned": false,
+        "sourceExcerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Contenido del original pendiente"
+      },
+      {
+        "url": "https://www.carscoops.com/2353924/zeekr-009-china-diamonds-jades",
+        "locatedUrl": "https://www.carscoops.com/2353924/zeekr-009-china-diamonds-jades/",
+        "title": "Zeekr's New 009 Has Real Diamonds And Jades",
+        "source": "Carscoops",
+        "feedDate": "2026-12-28T10:00:00+00:00",
+        "pageReturned": true,
+        "sourceExcerpt": "L57: A few months ago, we 【44†drove several new Zeekr models on the snow in New Zealand】, and spent time being ferried around in the co",
         "approved": false,
         "photoRightsVerified": false,
         "reason": "Pendiente contraste de evento, fecha y activos autorizados"
