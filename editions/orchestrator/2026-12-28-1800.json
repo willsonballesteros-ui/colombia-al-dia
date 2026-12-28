@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-28",
+  "slot": "1800",
+  "observedAt": "2026-12-28T16:26:53.909630-05:00",
+  "attempts": {},
+  "brands": {
+    "orbiuno": {
+      "newsCount": 6,
+      "editorial": "WAITING_REVIEW",
+      "media": "PENDING",
+      "web": "UNCONFIRMED",
+      "instagram": "NOT_SENT",
+      "facebook": "UNCONFIRMED",
+      "tiktok": "UNCONFIRMED",
+      "reviewedCandidates": 0,
+      "instagramClosed": false
+    },
+    "mycar": {
+      "newsCount": 5,
+      "editorial": "WAITING_REVIEW",
+      "media": "PENDING",
+      "web": "UNCONFIRMED",
+      "instagram": "EXTERNAL_SCHEDULE_UNVERIFIED",
+      "facebook": "UNCONFIRMED",
+      "tiktok": "UNCONFIRMED",
+      "reviewedCandidates": 0,
+      "instagramClosed": false
+    }
+  },
+  "actions": [],
+  "recoveryRequests": [],
+  "sourceCount": 95,
+  "sourcesWithCandidates": 21,
+  "lastAttempts": {},
+  "retryCooldown": {},
+  "instagramClosed": false,
+  "deferred": {}
+}
