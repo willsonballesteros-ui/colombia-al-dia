@@ -10,7 +10,7 @@
   "approved": false,
   "photoRightsVerified": false,
   "logoVerified": false,
-  "nextCandidateIndex": 15,
+  "nextCandidateIndex": 20,
   "nextAction": "Conciliar historial y contrastar el lote del descubrimiento; completar derechos antes de selección.",
   "firstBatch": [
     {
@@ -161,6 +161,58 @@
         "feedDate": "2026-12-27T20:00:00+00:00",
         "pageReturned": true,
         "sourceExcerpt": "",
+        "approved": false,
+        "reason": "Pendiente verificación de pertinencia, fecha, historial, licencia, binario y logo."
+      }
+    ],
+    [
+      {
+        "url": "https://electrek.co/2026/12/27/byd-is-bringing-1500-kw-flash-charging-to-chinas-coldest-highways",
+        "locatedUrl": "https://electrek.co/2026/12/27/byd-is-bringing-1500-kw-flash-charging-to-chinas-coldest-highways",
+        "source": "Electrek",
+        "feedDate": "2026-12-27T16:36:40+00:00",
+        "pageReturned": true,
+        "sourceExcerpt": "L0: 【0†iframe†www.googletagmanager.com】 【1†iframe†www.googletagmanager.com】 【2†Skip to main content】",
+        "approved": false,
+        "reason": "Pendiente verificación de pertinencia, fecha, historial, licencia, binario y logo."
+      },
+      {
+        "url": "https://www.infobae.com/colombia/2026/12/28/bogota-inmovilizo-cerca-de-3700-vehiculos-en-2026-estos-son-los-limites-de-emisiones-que-pueden-llevar-a-comparendo",
+        "locatedUrl": "https://www.infobae.com/colombia/2026/12/28/bogota-inmovilizo-cerca-de-3700-vehiculos-en-2026-estos-son-los-limites-de-emisiones-que-pueden-llevar-a-comparendo/",
+        "source": "Infobae Colombia",
+        "feedDate": "2026-12-28T01:36:14+00:00",
+        "pageReturned": true,
+        "sourceExcerpt": "L38: # Bogotá inmovilizó cerca de 3.700 vehículos en 2026: estos son los límites de emisiones que pueden llevar a comparendo",
+        "approved": false,
+        "reason": "Pendiente verificación de pertinencia, fecha, historial, licencia, binario y logo."
+      },
+      {
+        "url": "https://insideevs.com/news/819962/vinfast-vf8-free-ebike-deal",
+        "locatedUrl": "https://insideevs.com/news/819962/vinfast-vf8-free-ebike-deal",
+        "source": "InsideEVs",
+        "feedDate": "2026-12-27T13:00:00+00:00",
+        "pageReturned": true,
+        "sourceExcerpt": "L8: # VinFast Will Give You A Free E-Bike If You Buy A VF8 (You Still Shouldn't)",
+        "approved": false,
+        "reason": "Pendiente verificación de pertinencia, fecha, historial, licencia, binario y logo."
+      },
+      {
+        "url": "https://www.carscoops.com/2352406/how-horsepower-increased-nissan-skyline-gt-r-since-1969-debut",
+        "locatedUrl": "https://www.carscoops.com/2352406/how-horsepower-increased-nissan-skyline-gt-r-since-1969-debut",
+        "source": "Carscoops",
+        "feedDate": "2026-12-27T19:00:00+00:00",
+        "pageReturned": true,
+        "sourceExcerpt": "",
+        "approved": false,
+        "reason": "Pendiente verificación de pertinencia, fecha, historial, licencia, binario y logo."
+      },
+      {
+        "url": "https://electrek.co/2026/12/27/theres-more-than-one-way-to-electrify-trucking-volvo-electric-semis-get-to-work",
+        "locatedUrl": "https://electrek.co/2026/12/27/theres-more-than-one-way-to-electrify-trucking-volvo-electric-semis-get-to-work",
+        "source": "Electrek",
+        "feedDate": "2026-12-27T15:11:22+00:00",
+        "pageReturned": true,
+        "sourceExcerpt": "L0: 【0†iframe†www.googletagmanager.com】 【1†iframe†www.googletagmanager.com】 【2†Skip to main content】",
         "approved": false,
         "reason": "Pendiente verificación de pertinencia, fecha, historial, licencia, binario y logo."
       }
