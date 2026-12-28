@@ -34,7 +34,7 @@
       "approved": false
     }
   ],
-  "nextCandidateIndex": 25,
+  "nextCandidateIndex": 30,
   "nextAction": "Conciliar con historial, cotejar hora y obtener foto con autorización explícita para video. Incorporar lote central al estar disponible.",
   "batches": [
     [
@@ -340,6 +340,68 @@
         "title": "EURONEWS HOY | Las noticias del lunes 28 de diciembre de 2026: EE.UU. bombardea una instalación militar cubana",
         "source": "Euronews",
         "feedDate": "2026-12-28T20:27:54+00:00",
+        "pageReturned": false,
+        "sourceExcerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Contenido del original pendiente"
+      }
+    ],
+    [
+      {
+        "url": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/facultades-extraordinarias-le-permiten-al-presidente-de-la-espriella-cerrar-y-fusionar-corporaciones-autonomas-regionales-car-3612369",
+        "locatedUrl": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/facultades-extraordinarias-le-permiten-al-presidente-de-la-espriella-cerrar-y-fusionar-corporaciones-autonomas-regionales-car-3612369",
+        "title": "¿Facultades extraordinarias le permiten al presidente De La Espriella cerrar y fusionar corporaciones autónomas regionales (CAR)?",
+        "source": "El Tiempo",
+        "feedDate": "2026-12-28T20:22:46+00:00",
+        "pageReturned": false,
+        "sourceExcerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Contenido del original pendiente"
+      },
+      {
+        "url": "https://electrek.co/2026/12/28/chevys-bigger-electric-suv-could-be-running-out-of-time",
+        "locatedUrl": "https://electrek.co/2026/12/28/chevys-bigger-electric-suv-could-be-running-out-of-time/?extended-comments=1",
+        "title": "Chevy’s bigger electric SUV could be running out of time",
+        "source": "Electrek",
+        "feedDate": "2026-12-28T20:22:21+00:00",
+        "pageReturned": true,
+        "sourceExcerpt": "L54: When Chevy introduced it in 2023, the Blazer EV was expected to bring the brand into the heart of the competitive midsize electric",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente contraste de evento, fecha y activos autorizados"
+      },
+      {
+        "url": "https://www.eltiempo.com/bogota/encuentran-sin-vida-a-angie-paola-lopez-la-nina-de-10-anos-que-habia-desaparecido-en-inmediaciones-del-embalse-de-tomine-3612370",
+        "locatedUrl": "https://www.eltiempo.com/bogota/encuentran-sin-vida-a-angie-paola-lopez-la-nina-de-10-anos-que-habia-desaparecido-en-inmediaciones-del-embalse-de-tomine-3612370",
+        "title": "Encuentran sin vida a Angie Paola López, la niña de 10 años que había desaparecido en inmediaciones del embalse de Tominé",
+        "source": "El Tiempo",
+        "feedDate": "2026-12-28T20:21:31+00:00",
+        "pageReturned": false,
+        "sourceExcerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Contenido del original pendiente"
+      },
+      {
+        "url": "https://www.infobae.com/colombia/2026/12/28/chontico-dia-resultados-de-hoy-lunes-28-de-diciembre-esta-fue-la-jugada-ganadora",
+        "locatedUrl": "https://www.infobae.com/colombia/2026/12/28/chontico-dia-resultados-de-hoy-lunes-28-de-diciembre-esta-fue-la-jugada-ganadora/?outputType=amp-type",
+        "title": "Chontico Día resultados de hoy lunes 28 de diciembre, esta fue la jugada ganadora",
+        "source": "Infobae Colombia",
+        "feedDate": "2026-12-28T19:13:03+00:00",
+        "pageReturned": false,
+        "sourceExcerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Contenido del original pendiente"
+      },
+      {
+        "url": "https://www.noticiascaracol.com/mundo/temblor-de-magnitud-5-4-se-registro-frente-a-las-costas-de-el-salvador-epicentro-y-caracteristicas-rg10",
+        "locatedUrl": "https://www.noticiascaracol.com/mundo/temblor-de-magnitud-5-4-se-registro-frente-a-las-costas-de-el-salvador-epicentro-y-caracteristicas-rg10",
+        "title": "Temblor de magnitud 5,4 se registró frente a las costas de El Salvador: epicentro y características",
+        "source": "Noticias Caracol",
+        "feedDate": "2026-12-28T20:16:52+00:00",
         "pageReturned": false,
         "sourceExcerpt": "",
         "approved": false,
