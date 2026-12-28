@@ -24,7 +24,7 @@
       "approved": false
     }
   ],
-  "nextCandidateIndex": 10,
+  "nextCandidateIndex": 15,
   "nextAction": "Conciliar con historial, cotejar hora y obtener foto con autorización explícita para video. Incorporar lote central al estar disponible.",
   "batches": [
     [
@@ -146,6 +146,68 @@
         "feedDate": "2026-12-28T17:55:20+00:00",
         "pageReturned": true,
         "sourceExcerpt": "L21:   * [Input] (https://twitter.com/intent/tweet?url=https%3A%2F%2Finsideevs.com%2Fnews%2F820219%2Fbyd-us-needs-more-ev-competition%2",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente contraste de evento, fecha y activos autorizados"
+      }
+    ],
+    [
+      {
+        "url": "https://www.carscoops.com/2353928/e39-bmw-m5-touring-prototype",
+        "locatedUrl": "https://www.carscoops.com/2353928/e39-bmw-m5-touring-prototype/",
+        "title": "BMW Reveals Another Stillborn M Car From Its Vault",
+        "source": "Carscoops",
+        "feedDate": "2026-12-28T19:00:00+00:00",
+        "pageReturned": true,
+        "sourceExcerpt": "L52: 【42†Image: Side profile view of the silver BMW M5 Touring】 【43†BMW M/YouTube†www.youtube.com】",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente contraste de evento, fecha y activos autorizados"
+      },
+      {
+        "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/el-expediente-detras-del-polemico-bombardeo-a-la-carretera-de-el-naya-cauca-se-habia-ordenado-su-inhabilitacion-3612248",
+        "locatedUrl": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/el-expediente-detras-del-polemico-bombardeo-a-la-carretera-de-el-naya-cauca-se-habia-ordenado-su-inhabilitacion-3612248",
+        "title": "El expediente detrás del bombardeo a la carretera de las disidencias de las Farc entre Cauca y Valle: CAR había ordenado su inhabilitación",
+        "source": "El Tiempo",
+        "feedDate": "2026-12-28T14:41:25+00:00",
+        "pageReturned": false,
+        "sourceExcerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Contenido del original pendiente"
+      },
+      {
+        "url": "https://electrek.co/2026/12/28/anker-s4-4k-triple-laser-solar-4-cam-kit",
+        "locatedUrl": "https://electrek.co/2026/12/28/anker-s4-4k-triple-laser-solar-4-cam-kit/?extended-comments=1",
+        "title": "Anker S4 4K triple-laser solar 4-cam kit + display hits $1,140 low ($510 off), SOLIX 1,024Wh Gen2 power station $530, more",
+        "source": "Electrek",
+        "feedDate": "2026-12-28T19:00:00+00:00",
+        "pageReturned": true,
+        "sourceExcerpt": "L42: # Anker S4 4K triple-laser solar 4-cam kit + display hits $1,140 low ($510 off), SOLIX 1,024Wh Gen2 power station $530, more",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente contraste de evento, fecha y activos autorizados"
+      },
+      {
+        "url": "https://www.carscoops.com/2357778/toyota-corolla-next-gen-video-contest",
+        "locatedUrl": "https://www.carscoops.com/2357778/toyota-corolla-next-gen-video-contest/",
+        "title": "Toyota Gave This Next-Gen Corolla Video Its Blessing, But It's Not What You Think",
+        "source": "Carscoops",
+        "feedDate": "2026-12-28T16:59:19+00:00",
+        "pageReturned": true,
+        "sourceExcerpt": "L43: Toyota Gave This Next-Gen Corolla Video Its Blessing, But It's Not What You Think",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente contraste de evento, fecha y activos autorizados"
+      },
+      {
+        "url": "https://electrek.co/2026/12/28/hyundai-ioniq-9-60k-starting-price-fanciest-trim-costs-less",
+        "locatedUrl": "https://electrek.co/2026/12/28/hyundai-ioniq-9-60k-starting-price-fanciest-trim-costs-less/?extended-comments=1",
+        "title": "The Hyundai IONIQ 9 keeps its $60K starting price, but its fanciest trim costs less",
+        "source": "Electrek",
+        "feedDate": "2026-12-28T18:42:05+00:00",
+        "pageReturned": true,
+        "sourceExcerpt": "L50: Hyundai is making a few changes to 【39†its 2027 EV lineup】, including adding the high-performance IONIQ 6 N, minor updates to the ",
         "approved": false,
         "photoRightsVerified": false,
         "reason": "Pendiente contraste de evento, fecha y activos autorizados"
