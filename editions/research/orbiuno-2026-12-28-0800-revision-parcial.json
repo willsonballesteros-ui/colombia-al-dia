@@ -9,7 +9,7 @@
   "approved": false,
   "photoRightsVerified": false,
   "logoVerified": false,
-  "nextCandidateIndex": 15,
+  "nextCandidateIndex": 20,
   "nextAction": "Conciliar historial y contrastar el lote del descubrimiento; completar derechos antes de selección.",
   "firstBatch": [
     {
@@ -158,6 +158,58 @@
         "feedDate": "2026-12-28T10:52:11+00:00",
         "pageReturned": true,
         "sourceExcerpt": "L156: Uno de los puntos de encuentro fue el emblemático restaurante Versailles, ubicado en la Pequeña Habana, donde integrant",
+        "approved": false,
+        "reason": "Pendiente verificación de pertinencia, fecha, historial, licencia, binario y logo."
+      }
+    ],
+    [
+      {
+        "url": "https://www.infobae.com/colombia/2026/12/28/petro-critico-la-operacion-de-eeuu-contra-objetivos-militares-del-regimen-de-cuba-ha-sido-roto-el-derecho-internacional",
+        "locatedUrl": "https://www.infobae.com/colombia/2026/12/28/petro-critico-la-operacion-de-eeuu-contra-objetivos-militares-del-regimen-de-cuba-ha-sido-roto-el-derecho-internacional/",
+        "source": "Infobae Colombia",
+        "feedDate": "2026-12-28T10:48:23+00:00",
+        "pageReturned": true,
+        "sourceExcerpt": "L39: ## El expresidente colombiano pidió al Congreso estadounidense imponer sanciones contra los responsables de la ofensiva ",
+        "approved": false,
+        "reason": "Pendiente verificación de pertinencia, fecha, historial, licencia, binario y logo."
+      },
+      {
+        "url": "https://elpais.com/us/2026-12-28/un-recorrido-por-el-barrio-de-nueva-york-donde-el-voto-republicano-crecio-en-las-midterms.html",
+        "locatedUrl": "https://elpais.com/us/2026-12-28/un-recorrido-por-el-barrio-de-nueva-york-donde-el-voto-republicano-crecio-en-las-midterms.html",
+        "source": "El País",
+        "feedDate": "2026-12-28T08:09:02+00:00",
+        "pageReturned": true,
+        "sourceExcerpt": "L34: Paola Ramos durante una entrevista en el Distrito 12 de Nueva York, donde los republicanos aumentaron los votos en las '",
+        "approved": false,
+        "reason": "Pendiente verificación de pertinencia, fecha, historial, licencia, binario y logo."
+      },
+      {
+        "url": "https://variety.com/2026/politics/global/trump-attacks-cuba-first-reactions-analysis-1236984927",
+        "locatedUrl": "https://variety.com/2026/politics/global/trump-attacks-cuba-first-reactions-analysis-1236984927",
+        "source": "Variety",
+        "feedDate": "2026-12-28T10:38:40+00:00",
+        "pageReturned": false,
+        "sourceExcerpt": "",
+        "approved": false,
+        "reason": "Pendiente verificación de pertinencia, fecha, historial, licencia, binario y logo."
+      },
+      {
+        "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+        "locatedUrl": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "feedDate": "2026-12-28T10:28:26+00:00",
+        "pageReturned": false,
+        "sourceExcerpt": "",
+        "approved": false,
+        "reason": "Pendiente verificación de pertinencia, fecha, historial, licencia, binario y logo."
+      },
+      {
+        "url": "https://www.eltiempo.com/mundo/latinoamerica/cuba-denuncia-ante-la-onu-el-ataque-de-estados-unidos-como-atentado-inaceptable-contra-su-soberania-e-integridad-territorial-y-niega-ser-una-amenaza-3612200",
+        "locatedUrl": "https://www.eltiempo.com/mundo/latinoamerica/cuba-denuncia-ante-la-onu-el-ataque-de-estados-unidos-como-atentado-inaceptable-contra-su-soberania-e-integridad-territorial-y-niega-ser-una-amenaza-3612200",
+        "source": "El Tiempo",
+        "feedDate": "2026-12-28T10:25:43+00:00",
+        "pageReturned": false,
+        "sourceExcerpt": "",
         "approved": false,
         "reason": "Pendiente verificación de pertinencia, fecha, historial, licencia, binario y logo."
       }
