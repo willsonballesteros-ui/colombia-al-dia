@@ -24,7 +24,7 @@
       "approved": false
     }
   ],
-  "nextCandidateIndex": 15,
+  "nextCandidateIndex": 20,
   "nextAction": "Conciliar con historial, cotejar hora y obtener foto con autorización explícita para video. Incorporar lote central al estar disponible.",
   "batches": [
     [
@@ -208,6 +208,68 @@
         "feedDate": "2026-12-28T18:42:05+00:00",
         "pageReturned": true,
         "sourceExcerpt": "L50: Hyundai is making a few changes to 【39†its 2027 EV lineup】, including adding the high-performance IONIQ 6 N, minor updates to the ",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente contraste de evento, fecha y activos autorizados"
+      }
+    ],
+    [
+      {
+        "url": "https://www.carscoops.com/2357868/toyota-celica-wrc-tokyo-auto-salon",
+        "locatedUrl": "https://www.carscoops.com/2357868/toyota-celica-wrc-tokyo-auto-salon/",
+        "title": "Toyota's Celica WRC Car Is Launching Next Month",
+        "source": "Carscoops",
+        "feedDate": "2026-12-28T17:44:06+00:00",
+        "pageReturned": true,
+        "sourceExcerpt": "L48: The iconic Celica badge is finally roaring back to life on dirt and tarmac",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente contraste de evento, fecha y activos autorizados"
+      },
+      {
+        "url": "https://www.motor1.com/news/820203/romulus-predator-supercar-reborn-2027",
+        "locatedUrl": "https://www.motor1.com/news/820203/romulus-predator-supercar-reborn-2027/",
+        "title": "A Forgotten 1990s Supercar Is Coming Back With 1,200 Horsepower",
+        "source": "Motor1",
+        "feedDate": "2026-12-28T16:00:00+00:00",
+        "pageReturned": true,
+        "sourceExcerpt": "L23:   * [Input] (https://twitter.com/intent/tweet?url=https%3A%2F%2Fwww.motor1.com%2Fnews%2F820203%2Fromulus-predator-supercar-reborn-",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente contraste de evento, fecha y activos autorizados"
+      },
+      {
+        "url": "https://electrek.co/2026/12/28/volkswagens-next-affordable-ev-spotted-images",
+        "locatedUrl": "https://electrek.co/2026/12/28/volkswagens-next-affordable-ev-spotted-images/",
+        "title": "Volkswagen’s next affordable EV has just been spotted for the first time [Images]",
+        "source": "Electrek",
+        "feedDate": "2026-12-28T17:36:16+00:00",
+        "pageReturned": true,
+        "sourceExcerpt": "L43: # Volkswagen’s next affordable EV has just been spotted for the first time [Images]",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente contraste de evento, fecha y activos autorizados"
+      },
+      {
+        "url": "https://www.motor1.com/news/820200/porsche-911-big-changes-2027",
+        "locatedUrl": "https://www.motor1.com/news/820200/porsche-911-big-changes-2027/",
+        "title": "Porsche Has Big Plans For The 911, With Three New Models Coming In 2027: Report",
+        "source": "Motor1",
+        "feedDate": "2026-12-28T14:56:35+00:00",
+        "pageReturned": true,
+        "sourceExcerpt": "L9: ## Porsche reportedly has three new 911 variants planned for 2027, including big changes for the GT3 RS.",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente contraste de evento, fecha y activos autorizados"
+      },
+      {
+        "url": "https://electrek.co/2026/12/28/tesla-ai4-self-driving-computer-backup-patents",
+        "locatedUrl": "https://electrek.co/2026/12/28/tesla-ai4-self-driving-computer-backup-patents/",
+        "title": "Tesla still doesn’t know how much compute self-driving needs",
+        "source": "Electrek",
+        "feedDate": "2026-12-28T16:51:36+00:00",
+        "pageReturned": true,
+        "sourceExcerpt": "L74: And after a Cybercab crash this month, the app was marking parts of the new map as 【54†“service blocked.”】",
         "approved": false,
         "photoRightsVerified": false,
         "reason": "Pendiente contraste de evento, fecha y activos autorizados"
