@@ -9,6 +9,52 @@
   "approved": false,
   "photoRightsVerified": false,
   "logoVerified": false,
-  "nextCandidateIndex": 0,
-  "nextAction": "Conciliar historial y contrastar el lote del descubrimiento; completar derechos antes de selección."
+  "nextCandidateIndex": 5,
+  "nextAction": "Conciliar historial y contrastar el lote del descubrimiento; completar derechos antes de selección.",
+  "firstBatch": [
+    {
+      "url": "https://www.noticiascaracol.com/mundo/lo-que-ha-dicho-donald-trump-sobre-ataque-de-estados-unidos-a-cuba-y-la-advertencia-que-lanzo-rg10",
+      "source": "Noticias Caracol",
+      "approved": false,
+      "photoRightsVerified": false,
+      "locatedUrl": "https://www.noticiascaracol.com/mundo/lo-que-ha-dicho-donald-trump-sobre-ataque-de-estados-unidos-a-cuba-y-la-advertencia-que-lanzo-rg10",
+      "evidence": "L154: El presidente de Estados Unidos, 【59†Donald Trump】, aseguró en una entrevista con el periódico New York Times que la decisión de atacar 【60†Cuba】 fue \"fácil\" y que ",
+      "result": "Pendiente cotejo de fecha, hechos y activos"
+    },
+    {
+      "url": "https://www.noticiascaracol.com/mundo/trump-dice-que-ee-uu-lanzo-ataque-de-precision-contra-cuba-y-que-destruyo-armamento-ofensivo-rg10",
+      "source": "Noticias Caracol",
+      "approved": false,
+      "photoRightsVerified": false,
+      "locatedUrl": "https://www.noticiascaracol.com/mundo/trump-dice-que-ee-uu-lanzo-ataque-de-precision-contra-cuba-y-que-destruyo-armamento-ofensivo-rg10?_amp=true",
+      "evidence": "",
+      "result": "Pendiente cotejo de fecha, hechos y activos"
+    },
+    {
+      "url": "https://www.eltiempo.com/mundo/latinoamerica/presidente-donald-trump-afirma-que-estados-unidos-lanzo-un-ataque-de-precision-contra-cuba-3612190",
+      "source": "El Tiempo",
+      "approved": false,
+      "photoRightsVerified": false,
+      "result": "Original no localizado por título exacto"
+    },
+    {
+      "url": "https://elpais.com/internacional/2026-12-28/trump-asegura-que-ee-uu-ha-atacado-cuba.html",
+      "source": "El País",
+      "approved": false,
+      "photoRightsVerified": false,
+      "locatedUrl": "https://elpais.com/internacional/2026-12-28/trump-asegura-que-ee-uu-ha-atacado-cuba.html?outputType=amp",
+      "evidence": "L43: El presidente estadounidense, Donald Trump, ha anunciado en su red social, Truth, que Estados Unidos ha lanzado un “ataque de precisión” contra Cuba para “eliminar s",
+      "result": "Pendiente cotejo de fecha, hechos y activos"
+    },
+    {
+      "url": "https://www.aljazeera.com/sports/2026/12/28/patrick-mahomes-inspires-kansas-city-chiefs-win-over-san-francisco-49ers?traffic_source=rss",
+      "source": "Al Jazeera",
+      "approved": false,
+      "photoRightsVerified": false,
+      "locatedUrl": "https://www.aljazeera.com/sports/2026/12/28/patrick-mahomes-inspires-kansas-city-chiefs-win-over-san-francisco-49ers",
+      "evidence": "L37: # Patrick Mahomes inspires Kansas City Chiefs’ win over San Francisco 49ers L38: ",
+      "result": "Pendiente cotejo de fecha, hechos y activos"
+    }
+  ],
+  "assetReview": "Sin licencia, binario y logo comprobados en este lote"
 }
