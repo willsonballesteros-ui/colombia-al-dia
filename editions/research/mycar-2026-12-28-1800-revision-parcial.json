@@ -24,6 +24,70 @@
       "approved": false
     }
   ],
-  "nextCandidateIndex": 0,
-  "nextAction": "Conciliar con historial, cotejar hora y obtener foto con autorización explícita para video. Incorporar lote central al estar disponible."
+  "nextCandidateIndex": 5,
+  "nextAction": "Conciliar con historial, cotejar hora y obtener foto con autorización explícita para video. Incorporar lote central al estar disponible.",
+  "batches": [
+    [
+      {
+        "url": "https://www.carscoops.com/2353934/nissan-z-tokyo-auto-salon",
+        "locatedUrl": "https://www.carscoops.com/2353934/nissan-z-tokyo-auto-salon",
+        "title": "Nissan Heads To The Tokyo Auto Show With The Perfect Fairlady Z",
+        "source": "Carscoops",
+        "feedDate": "2026-12-28T21:00:00+00:00",
+        "pageReturned": false,
+        "sourceExcerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Contenido del original pendiente"
+      },
+      {
+        "url": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/facultades-extraordinarias-le-permiten-al-presidente-de-la-espriella-cerrar-y-fusionar-corporaciones-autonomas-regionales-car-3612369",
+        "locatedUrl": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/facultades-extraordinarias-le-permiten-al-presidente-de-la-espriella-cerrar-y-fusionar-corporaciones-autonomas-regionales-car-3612369",
+        "title": "¿Facultades extraordinarias le permiten al presidente De La Espriella cerrar y fusionar corporaciones autónomas regionales (CAR)?",
+        "source": "El Tiempo",
+        "feedDate": "2026-12-28T20:22:46+00:00",
+        "pageReturned": false,
+        "sourceExcerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Sin relación automotriz acreditada"
+      },
+      {
+        "url": "https://electrek.co/2026/12/28/chevys-bigger-electric-suv-could-be-running-out-of-time",
+        "locatedUrl": "https://electrek.co/2026/12/28/chevys-bigger-electric-suv-could-be-running-out-of-time/?extended-comments=1",
+        "title": "Chevy’s bigger electric SUV could be running out of time",
+        "source": "Electrek",
+        "feedDate": "2026-12-28T20:22:21+00:00",
+        "pageReturned": true,
+        "sourceExcerpt": "L54: When Chevy introduced it in 2023, the Blazer EV was expected to bring the brand into the heart of the competitive midsize electric",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente contraste de evento, fecha y activos autorizados"
+      },
+      {
+        "url": "https://www.motor1.com/news/820243/bugatti-veyron-frank-heyl-custom-instagram-videos",
+        "locatedUrl": "https://www.motor1.com/reviews/513536/easy-auto-ship-reviews/",
+        "title": "Bugatti's Design Boss Has Been Showing Off His Custom Veyron. It's Gorgeous",
+        "source": "Motor1",
+        "feedDate": "2026-12-28T20:03:59+00:00",
+        "pageReturned": true,
+        "sourceExcerpt": "L104: 【37† Lexus buyers are very old. The majority also earn less than the average luxury buyer. 】",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente contraste de evento, fecha y activos autorizados"
+      },
+      {
+        "url": "https://insideevs.com/news/820235/sales-leapmotor-one-million-china",
+        "locatedUrl": "https://insideevs.com/ccw-rebuild-diesel-buses-to-electric/",
+        "title": "Leapmotor Was A Tiny Chinese Startup. Now It Has A Partnership With Stellantis And A Million Annual Sales",
+        "source": "InsideEVs",
+        "feedDate": "2026-12-28T19:22:55+00:00",
+        "pageReturned": true,
+        "sourceExcerpt": "L171: All News Charging Autonomous Vehicles Sales Manufacturing / Production Battery Tech Range / Efficiency Pricing Software Repair / ",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente contraste de evento, fecha y activos autorizados"
+      }
+    ]
+  ]
 }
