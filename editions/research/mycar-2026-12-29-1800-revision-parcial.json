@@ -15,7 +15,7 @@
       "approved": false
     }
   ],
-  "nextCandidateIndex": 10,
+  "nextCandidateIndex": 15,
   "batches": [
     [
       {
@@ -145,6 +145,73 @@
         "dateFromFeed": "2026-12-29T17:25:08+00:00",
         "pageReturned": true,
         "excerpt": "L51: BMW might have finally cracked the luxury EV formula. Its 【35†new iX3】 is off to an impressive start, outselling luxury ",
+        "urlInOrbiunoArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      }
+    ],
+    [
+      {
+        "url": "https://insideevs.com/news/819953/tesla-cybercabs-take-over-austin",
+        "locatedUrl": "https://insideevs.com/news/819953/tesla-cybercabs-take-over-austin/",
+        "title": "The Tesla Cybercab Won Me Over. But It Still Makes Me Uneasy",
+        "source": "InsideEVs",
+        "dateFromFeed": "2026-12-29T17:09:06+00:00",
+        "pageReturned": true,
+        "excerpt": "L34: Outside a bar in Austin recently, I watched a steady stream of Tesla Cybercabs drop off and pick up young crowds in the ",
+        "urlInOrbiunoArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.carscoops.com/2359071/2026-cadillac-escalde-esv-review",
+        "locatedUrl": "https://www.carscoops.com/2359071/2026-cadillac-escalde-esv-review/",
+        "title": "2026 Cadillac Escalade ESV Is A Bombardier For The Ground",
+        "source": "Carscoops",
+        "dateFromFeed": "2026-12-29T17:30:02+00:00",
+        "pageReturned": true,
+        "excerpt": "L57: I've never purchased a private jet. But I've flown on a few throughout my life, and I can't help but compare the Cadilla",
+        "urlInOrbiunoArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.motor1.com/news/820349/most-popular-car-colors-2026",
+        "locatedUrl": "https://www.motor1.com/news/820349/most-popular-car-colors-2026/",
+        "title": "Americans Have Officially Given Up On Colorful Cars",
+        "source": "Motor1",
+        "dateFromFeed": "2026-12-29T15:57:46+00:00",
+        "pageReturned": true,
+        "excerpt": "L30: Ever look around a parking lot and wonder why every car is either black, gray, or white? You're not imagining things. A ",
+        "urlInOrbiunoArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.carscoops.com/2358573/50-years-f-series-ford-best-selling-truck",
+        "locatedUrl": "https://www.carscoops.com/2358573/50-years-f-series-ford-best-selling-truck/",
+        "title": "Ford F-Series Celebrates 50 Years As America's Best-Selling Pickup",
+        "source": "Carscoops",
+        "dateFromFeed": "2026-12-29T11:00:00+00:00",
+        "pageReturned": true,
+        "excerpt": "L48: Ford's pickup keeps its crown, but a crosstown rival has a case to make",
+        "urlInOrbiunoArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.aljazeera.com/economy/2026/12/29/us-expands-tesla-door-handle-probe-to-almost-all-vehicles-in-the-country?traffic_source=rss",
+        "locatedUrl": "https://www.aljazeera.com/news",
+        "title": "US expands Tesla door handle probe to almost all vehicles in the country",
+        "source": "Al Jazeera",
+        "dateFromFeed": "2026-12-29T18:48:27+00:00",
+        "pageReturned": true,
+        "excerpt": "L109: The statement, signed by each country’s top diplomat, signals deepening ties amid growing global uncertainty.",
         "urlInOrbiunoArchive": false,
         "approved": false,
         "photoRightsVerified": false,
