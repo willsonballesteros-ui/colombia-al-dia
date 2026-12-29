@@ -15,7 +15,7 @@
       "approved": false
     }
   ],
-  "nextCandidateIndex": 10,
+  "nextCandidateIndex": 15,
   "batches": [
     [
       {
@@ -149,6 +149,73 @@
         "approved": false,
         "photoRightsVerified": false,
         "reason": "Original y contenido por acreditar"
+      }
+    ],
+    [
+      {
+        "url": "https://www.infobae.com/colombia/2026/12/29/movilidad-en-bogota-en-vivo-hoy-29-de-diciembre-la-salida-de-la-calle-80-y-la-calle-13-presentan-alto-flujo-vehicular",
+        "locatedUrl": "https://www.infobae.com/colombia/2026/12/29/movilidad-en-bogota-en-vivo-hoy-29-de-diciembre-la-salida-de-la-calle-80-y-la-calle-13-presentan-alto-flujo-vehicular/?outputType=amp-type",
+        "title": "Movilidad en Bogotá en VIVO hoy, 29 de diciembre: habilitan la avenida Boyacá tras cierre por choque en Ciudad Bolívar",
+        "source": "Infobae Colombia",
+        "dateFromFeed": "2026-12-29T21:04:42+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInOrbiunoArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://es.euronews.com/video/2026/12/29/festival-de-los-osos-danzantes-en-rumania-pieles-reales-y-rito-ancestral",
+        "locatedUrl": "https://es.euronews.com/video/2026/12/29/festival-de-los-osos-danzantes-en-rumania-pieles-reales-y-rito-ancestral",
+        "title": "Festival de los Osos Danzantes en Rumanía: pieles reales y rito ancestral",
+        "source": "Euronews",
+        "dateFromFeed": "2026-12-29T21:02:31+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInOrbiunoArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.carscoops.com/2359448/gm-carjackers-driven-police-station",
+        "locatedUrl": "https://www.carscoops.com/?p=1672628",
+        "title": "GM Wants Carjackers To Find Themselves Being Driven To A Police Station",
+        "source": "Carscoops",
+        "dateFromFeed": "2026-12-29T21:00:00+00:00",
+        "pageReturned": true,
+        "excerpt": "L77: As automakers work more with hands-off driving, an easy, and useful hands-off service would be escorting a potential cri",
+        "urlInOrbiunoArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.eltiempo.com/unidad-investigativa/que-se-sabe-del-escolta-que-recibio-el-mayor-numero-de-disparos-en-atentado-al-periodista-jose-antonio-hurtado-en-arauca-3612597",
+        "locatedUrl": "https://www.eltiempo.com/unidad-investigativa/que-se-sabe-del-escolta-que-recibio-el-mayor-numero-de-disparos-en-atentado-al-periodista-jose-antonio-hurtado-en-arauca-3612597",
+        "title": "¿Qué se sabe del escolta que recibió el mayor número de disparos en atentado al periodista José Antonio Hurtado, en Arauca?",
+        "source": "El Tiempo",
+        "dateFromFeed": "2026-12-29T20:52:13+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInOrbiunoArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-a-white-man-is-fighting-to-keep-a-caribbean-island-black?traffic_source=rss",
+        "locatedUrl": "https://www.aljazeera.com/?t=1793409253",
+        "title": "Why a white man is fighting to keep a Caribbean island Black",
+        "source": "Al Jazeera",
+        "dateFromFeed": "2026-12-29T20:45:22+00:00",
+        "pageReturned": true,
+        "excerpt": "L143: Border clashes raise fears that Sudan’s war could draw Ethiopia and other regional powers into a wider confrontation.",
+        "urlInOrbiunoArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
       }
     ]
   ]
