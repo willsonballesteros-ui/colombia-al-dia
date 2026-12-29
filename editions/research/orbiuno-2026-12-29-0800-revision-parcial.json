@@ -13,7 +13,7 @@
       "approved": false
     }
   ],
-  "nextCandidateIndex": 5,
+  "nextCandidateIndex": 10,
   "nextAction": "Contrastar historial y localizar foto autorizada; comenzar lote central desde índice 0.",
   "batches": [
     [
@@ -71,6 +71,68 @@
         "title": "Hiam Abbass and Sofia Asir Reunite for Gaza-Set Sci-Fi ‘Song of the Birds’ (EXCLUSIVE)",
         "source": "Variety",
         "dateFromFeed": "2026-12-29T11:11:49+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      }
+    ],
+    [
+      {
+        "url": "https://es.euronews.com/2026/12/29/un-minuto-para-perder-los-ahorros-de-toda-una-vida-asi-combate-tailandia-las-redes-de-esta",
+        "locatedUrl": "https://es.euronews.com/2026/12/29/un-minuto-para-perder-los-ahorros-de-toda-una-vida-asi-combate-tailandia-las-redes-de-esta",
+        "title": "Un minuto para perder los ahorros de toda una vida: así combate Tailandia las redes de estafas en Internet",
+        "source": "Euronews",
+        "dateFromFeed": "2026-12-29T11:01:44+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://insideevs.com/news/819748/volkswagen-id-up-every1-ev-name-official",
+        "locatedUrl": "https://insideevs.com/news/819748/volkswagen-id-up-every1-ev-name-official",
+        "title": "Volkswagen ID. Up: VW’s $22,000 EV With Rivian Software Has A Name",
+        "source": "InsideEVs",
+        "dateFromFeed": "2026-12-29T11:00:00+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.carscoops.com/2358573/50-years-f-series-ford-best-selling-truck",
+        "locatedUrl": "https://www.carscoops.com/2358573/50-years-f-series-ford-best-selling-truck",
+        "title": "Ford F-Series Celebrates 50 Years As America's Best-Selling Pickup",
+        "source": "Carscoops",
+        "dateFromFeed": "2026-12-29T11:00:00+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Contrastar como único evento de ventas Ford con el otro titular F-Series."
+      },
+      {
+        "url": "https://www.motor1.com/news/820237/ford-fseries-best-selling-truck-2026",
+        "locatedUrl": "https://www.motor1.com/news/820237/ford-fseries-best-selling-truck-2026",
+        "title": "Ford F-Series Is Still America's Best-Selling Truck After 50 Years",
+        "source": "Motor1",
+        "dateFromFeed": "2026-12-29T11:00:00+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Contrastar como único evento de ventas Ford con el otro titular F-Series."
+      },
+      {
+        "url": "https://www.scientificamerican.com/article/a-telescope-that-films-the-sky-just-kick-started-a-new-era-of-astronomy",
+        "locatedUrl": "https://www.scientificamerican.com/article/a-telescope-that-films-the-sky-just-kick-started-a-new-era-of-astronomy",
+        "title": "A telescope that films the sky just kick-started a new era of astronomy",
+        "source": "Scientific American",
+        "dateFromFeed": "2026-12-29T11:00:00+00:00",
         "pageReturned": false,
         "excerpt": "",
         "approved": false,
