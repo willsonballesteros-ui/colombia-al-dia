@@ -15,5 +15,74 @@
       "approved": false
     }
   ],
-  "nextCandidateIndex": 0
+  "nextCandidateIndex": 5,
+  "batches": [
+    [
+      {
+        "url": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract",
+        "locatedUrl": "https://www.nasa.gov/news-release/page/603/",
+        "title": "NASA Awards Program Analysis, Support Services Contract",
+        "source": "NASA",
+        "dateFromFeed": "2026-12-29T21:05:59+00:00",
+        "pageReturned": true,
+        "excerpt": "L246: NASA’s Glenn Research Center will share in the action at the Cleveland National Air Show, Aug. 30- Sept.1 at Burke…",
+        "urlInOrbiunoArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.pbs.org/newshour/education/surging-healthcare-costs-force-schools-to-hike-teachers-premiums-and-cut-positions",
+        "locatedUrl": "https://www.pbs.org/newshour/education/surging-healthcare-costs-force-schools-to-hike-teachers-premiums-and-cut-positions",
+        "title": "Surging healthcare costs force schools to hike teachers' premiums and cut positions",
+        "source": "PBS News",
+        "dateFromFeed": "2026-12-29T20:59:01+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInOrbiunoArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.npr.org/2026/12/29/nx-s1-6095121/spacewalk-to-replace-faulty-pump-on-iss-successful",
+        "locatedUrl": "https://www.npr.org/2026/12/29/nx-s1-6095121/spacewalk-to-replace-faulty-pump-on-iss-successful",
+        "title": "Spacewalk to replace faulty pump on ISS successful",
+        "source": "NPR",
+        "dateFromFeed": "2026-12-29T20:40:14+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInOrbiunoArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.eltiempo.com/bogota/recorrido-de-inauguracion-por-el-transmicable-de-san-cristobal-3612583",
+        "locatedUrl": "https://www.eltiempo.com/bogota/recorrido-de-inauguracion-por-el-transmicable-de-san-cristobal-3612583",
+        "title": "Recorrido de inauguración por el TransMicable de San Cristóbal",
+        "source": "El Tiempo",
+        "dateFromFeed": "2026-12-29T20:09:28+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInOrbiunoArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://cambiocolombia.com/contenido-patrocinado/articulo/2026/12/del-desafio-de-la-reconstruccion-a-la-oportunidad-de-crecer-la-apuesta-empresarial-del-valle-del-cauca",
+        "locatedUrl": "https://cambiocolombia.com/contenido-patrocinado/articulo/2026/12/del-desafio-de-la-reconstruccion-a-la-oportunidad-de-crecer-la-apuesta-empresarial-del-valle-del-cauca",
+        "title": "Del desafío de la reconstrucción a la oportunidad de crecer: la apuesta empresarial del Valle del Cauca",
+        "source": "Cambio Colombia",
+        "dateFromFeed": "2026-12-29T19:30:35+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInOrbiunoArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      }
+    ]
+  ]
 }
