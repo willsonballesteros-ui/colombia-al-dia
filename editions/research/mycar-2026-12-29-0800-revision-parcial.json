@@ -13,7 +13,7 @@
       "approved": false
     }
   ],
-  "nextCandidateIndex": 25,
+  "nextCandidateIndex": 30,
   "nextAction": "Contrastar historial y localizar foto autorizada; comenzar lote central desde índice 0.",
   "batches": [
     [
@@ -324,6 +324,68 @@
         "approved": false,
         "photoRightsVerified": false,
         "reason": "Original y contenido por acreditar"
+      }
+    ],
+    [
+      {
+        "url": "https://www.carscoops.com/2353934/nissan-z-tokyo-auto-salon",
+        "locatedUrl": "https://www.carscoops.com/2353934/nissan-z-tokyo-auto-salon",
+        "title": "Nissan Heads To The Tokyo Auto Show With The Perfect Fairlady Z",
+        "source": "Carscoops",
+        "dateFromFeed": "2026-12-28T21:00:00+00:00",
+        "pageReturned": true,
+        "excerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://electrek.co/2026/12/28/anker-s4-4k-triple-laser-solar-4-cam-kit",
+        "locatedUrl": "https://electrek.co/2026/12/28/anker-s4-4k-triple-laser-solar-4-cam-kit",
+        "title": "Anker S4 4K triple-laser solar 4-cam kit + display hits $1,140 low ($510 off), SOLIX 1,024Wh Gen2 power station $530, more",
+        "source": "Electrek",
+        "dateFromFeed": "2026-12-28T19:00:00+00:00",
+        "pageReturned": true,
+        "excerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.carscoops.com/2358104/deadly-gases-ford-escape-bronco-sport-recall",
+        "locatedUrl": "https://www.carscoops.com/2358104/deadly-gases-ford-escape-bronco-sport-recall",
+        "title": "Deadly Gases Could Seep Into Ford Escape And Bronco Sport, Even As They're Being Driven",
+        "source": "Carscoops",
+        "dateFromFeed": "2026-12-28T20:04:34+00:00",
+        "pageReturned": true,
+        "excerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://electrek.co/2026/12/28/hyundai-ioniq-9-60k-starting-price-fanciest-trim-costs-less",
+        "locatedUrl": "https://electrek.co/2026/12/28/hyundai-ioniq-9-60k-starting-price-fanciest-trim-costs-less",
+        "title": "The Hyundai IONIQ 9 keeps its $60K starting price, but its fanciest trim costs less",
+        "source": "Electrek",
+        "dateFromFeed": "2026-12-28T18:42:05+00:00",
+        "pageReturned": true,
+        "excerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.motor1.com/news/820243/bugatti-veyron-frank-heyl-custom-instagram-videos",
+        "locatedUrl": "https://www.motor1.com/",
+        "title": "Bugatti's Design Boss Has Been Showing Off His Custom Veyron. It's Gorgeous",
+        "source": "Motor1",
+        "dateFromFeed": "2026-12-28T20:03:59+00:00",
+        "pageReturned": true,
+        "excerpt": "L217: The legendary designer has completed the first shakedown test of his new Kode28, which debuts at Pebble Beach in 2027.",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar historial, fecha y activos."
       }
     ]
   ]
