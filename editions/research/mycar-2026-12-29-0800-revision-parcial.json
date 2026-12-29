@@ -13,7 +13,7 @@
       "approved": false
     }
   ],
-  "nextCandidateIndex": 10,
+  "nextCandidateIndex": 15,
   "nextAction": "Contrastar historial y localizar foto autorizada; comenzar lote central desde índice 0.",
   "batches": [
     [
@@ -135,6 +135,68 @@
         "dateFromFeed": "2026-12-29T08:25:09+00:00",
         "pageReturned": true,
         "excerpt": "L139: Reports point to July 2027 production for the sixth-generation Kia Sportage, with hybrid tech expected but U.S. launch timin",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar historial, fecha y activos."
+      }
+    ],
+    [
+      {
+        "url": "https://electrek.co/2026/12/28/patent-drawings-may-show-the-next-ferrari-ev-and-it-is-nothing-like-the-luce",
+        "locatedUrl": "https://electrek.co/2026/12/28/patent-drawings-may-show-the-next-ferrari-ev-and-it-is-nothing-like-the-luce/",
+        "title": "Patent drawings may show the next Ferrari EV – and it is NOTHING like the Luce",
+        "source": "Electrek",
+        "dateFromFeed": "2026-12-29T01:58:50+00:00",
+        "pageReturned": true,
+        "excerpt": "L52: New patent drawings have emerged in Vietnam showing what could be a new Ferrari hypercar just in time for the Italian automak",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar historial, fecha y activos."
+      },
+      {
+        "url": "https://www.carscoops.com/2358553/fiat-teases-small-car-brussels-motor-show-2027",
+        "locatedUrl": "https://www.carscoops.com/2358553/fiat-teases-small-car-brussels-motor-show-2027/",
+        "title": "Fiat Teases Yet Another Small Car For Brussels Debut",
+        "source": "Carscoops",
+        "dateFromFeed": "2026-12-29T05:59:31+00:00",
+        "pageReturned": true,
+        "excerpt": "L57: Motor shows don't have the same appeal as in the old days, but they still host a few interesting debuts. Stellantis will unve",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar historial, fecha y activos."
+      },
+      {
+        "url": "https://www.motor1.com/news/820260/bmw-electric-i1-plans-timeline",
+        "locatedUrl": "https://www.motor1.com/",
+        "title": "BMW Could Unveil Its New Electric i1 At The 2027 Munich Motor Show",
+        "source": "Motor1",
+        "dateFromFeed": "2026-12-29T07:35:52+00:00",
+        "pageReturned": true,
+        "excerpt": "L6: From affordable coupes to high-performance sedans, here are all 18 new vehicles you can still buy with a manual transmission i",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar historial, fecha y activos."
+      },
+      {
+        "url": "https://www.carscoops.com/2358541/toyota-could-supply-nissan-hybrids",
+        "locatedUrl": "https://www.carscoops.com/2358541/toyota-could-supply-nissan-hybrids/",
+        "title": "Toyota Could Supply Long-Time Rival Nissan With Its Hybrids: Report",
+        "source": "Carscoops",
+        "dateFromFeed": "2026-12-29T05:06:22+00:00",
+        "pageReturned": true,
+        "excerpt": "L48: The two rivals could team up, but Toyota has already pushed back on one part of the report",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar historial, fecha y activos."
+      },
+      {
+        "url": "https://www.motor1.com/news/820255/toyota-corolla-contest-video-reveal",
+        "locatedUrl": "https://www.motor1.com/",
+        "title": "Is This Our First Glimpse Of The Next Toyota Corolla?",
+        "source": "Motor1",
+        "dateFromFeed": "2026-12-29T07:01:55+00:00",
+        "pageReturned": true,
+        "excerpt": "L6: From affordable coupes to high-performance sedans, here are all 18 new vehicles you can still buy with a manual transmission i",
         "approved": false,
         "photoRightsVerified": false,
         "reason": "Pendiente cotejar historial, fecha y activos."
