@@ -13,7 +13,7 @@
       "approved": false
     }
   ],
-  "nextCandidateIndex": 15,
+  "nextCandidateIndex": 20,
   "nextAction": "Contrastar historial y localizar foto autorizada; comenzar lote central desde índice 0.",
   "batches": [
     [
@@ -200,6 +200,68 @@
         "approved": false,
         "photoRightsVerified": false,
         "reason": "Pendiente cotejar historial, fecha y activos."
+      }
+    ],
+    [
+      {
+        "url": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/facultades-extraordinarias-le-permiten-al-presidente-de-la-espriella-cerrar-y-fusionar-corporaciones-autonomas-regionales-car-3612369",
+        "locatedUrl": "https://www.eltiempo.com/politica/abelardo-de-la-espriella/facultades-extraordinarias-le-permiten-al-presidente-de-la-espriella-cerrar-y-fusionar-corporaciones-autonomas-regionales-car-3612369",
+        "title": "¿Facultades extraordinarias le permiten al presidente De La Espriella cerrar y fusionar corporaciones autónomas regionales (CAR)?",
+        "source": "El Tiempo",
+        "dateFromFeed": "2026-12-28T20:22:46+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://electrek.co/2026/12/28/genesis-gv70-ev-beats-epa-range-can-it-keep-up-with-luxury-rivals",
+        "locatedUrl": "https://electrek.co/2026/12/28/genesis-gv70-ev-beats-epa-range-can-it-keep-up-with-luxury-rivals",
+        "title": "The Genesis GV70 EV beat its EPA range, but how does it fare against luxury rivals?",
+        "source": "Electrek",
+        "dateFromFeed": "2026-12-28T22:19:11+00:00",
+        "pageReturned": true,
+        "excerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/el-expediente-detras-del-polemico-bombardeo-a-la-carretera-de-el-naya-cauca-se-habia-ordenado-su-inhabilitacion-3612248",
+        "locatedUrl": "https://www.eltiempo.com/justicia/conflicto-y-narcotrafico/el-expediente-detras-del-polemico-bombardeo-a-la-carretera-de-el-naya-cauca-se-habia-ordenado-su-inhabilitacion-3612248",
+        "title": "El expediente detrás del bombardeo a la carretera de las disidencias de las Farc entre Cauca y Valle: CAR había ordenado su inhabilitación",
+        "source": "El Tiempo",
+        "dateFromFeed": "2026-12-28T14:41:25+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://electrek.co/2026/12/28/chevys-bigger-electric-suv-could-be-running-out-of-time",
+        "locatedUrl": "https://electrek.co/2026/12/28/chevys-bigger-electric-suv-could-be-running-out-of-time",
+        "title": "Chevy’s bigger electric SUV could be running out of time",
+        "source": "Electrek",
+        "dateFromFeed": "2026-12-28T20:22:21+00:00",
+        "pageReturned": true,
+        "excerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.carscoops.com/2353920/m55-rs-type-b-dodge-challenger-clone",
+        "locatedUrl": "https://www.carscoops.com/2353920/m55-rs-type-b-dodge-challenger-clone",
+        "title": "Only 10 Drivers Will Get This Manual Honda Civic In A Blacked-Out Dodge Challenger Suit",
+        "source": "Carscoops",
+        "dateFromFeed": "2026-12-28T23:00:00+00:00",
+        "pageReturned": true,
+        "excerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
       }
     ]
   ]
