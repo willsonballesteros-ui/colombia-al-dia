@@ -388,5 +388,13 @@
         "reason": "Pendiente cotejar historial, fecha y activos."
       }
     ]
+  ],
+  "assetRejections": [
+    {
+      "candidate": "First Tesla Cybercab 'Customer' Takes Delivery Of Car He Can't Drive",
+      "asset": "File:Tesla Cybercab July 2025 (54693064262).jpg",
+      "reason": "La ficha local asocia el nombre de Commons a una foto Unsplash de Josh Sorenson del interior de Model Y. No reutilizar esa asociación ni atribuirle el contexto de la entrega.",
+      "approved": false
+    }
   ]
 }
