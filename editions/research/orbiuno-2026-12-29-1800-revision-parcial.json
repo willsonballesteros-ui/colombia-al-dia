@@ -15,7 +15,7 @@
       "approved": false
     }
   ],
-  "nextCandidateIndex": 5,
+  "nextCandidateIndex": 10,
   "batches": [
     [
       {
@@ -77,6 +77,73 @@
         "source": "Cambio Colombia",
         "dateFromFeed": "2026-12-29T19:30:35+00:00",
         "pageReturned": false,
+        "excerpt": "",
+        "urlInOrbiunoArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      }
+    ],
+    [
+      {
+        "url": "https://www.noticiascaracol.com/entretenimiento/violeta-hija-de-lucas-arnau-recibio-el-alta-de-la-uci-neonatal-y-ya-esta-en-casa-lo-logramos-so35",
+        "locatedUrl": "https://www.noticiascaracol.com/ahora%C2%A0?00000172-aa83-ddb3-a972-eabf5ead0000-page=5",
+        "title": "Violeta, hija de Lucas Arnau, recibió el alta de la UCI neonatal y ya está en casa: \"Lo logramos\"",
+        "source": "Noticias Caracol",
+        "dateFromFeed": "2026-12-29T16:58:09+00:00",
+        "pageReturned": true,
+        "excerpt": "",
+        "urlInOrbiunoArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.infobae.com/colombia/2026/12/29/sinuano-dia-resultados-de-hoy-martes-29-de-diciembre-ganadores-del-ultimo-sorteo",
+        "locatedUrl": "https://www.infobae.com/colombia/2026/12/29/sinuano-dia-resultados-de-hoy-martes-29-de-diciembre-ganadores-del-ultimo-sorteo/",
+        "title": "Sinuano Día resultados de hoy martes 29 de diciembre: ganadores del último sorteo",
+        "source": "Infobae Colombia",
+        "dateFromFeed": "2026-12-29T20:14:29+00:00",
+        "pageReturned": true,
+        "excerpt": "L52: El sorteo Sinuano Día, con profundas raíces y extensa participación en el departamento de Córdoba y la región Caribe, ma",
+        "urlInOrbiunoArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.infobae.com/colombia/2026/12/29/chontico-dia-resultados-de-hoy-martes-29-de-diciembre-esta-fue-la-jugada-ganadora",
+        "locatedUrl": "https://www.infobae.com/colombia/2026/12/29/chontico-dia-resultados-de-hoy-martes-29-de-diciembre-esta-fue-la-jugada-ganadora/",
+        "title": "Chontico Día resultados de hoy martes 29 de diciembre, esta fue la jugada ganadora",
+        "source": "Infobae Colombia",
+        "dateFromFeed": "2026-12-29T20:13:37+00:00",
+        "pageReturned": true,
+        "excerpt": "L54: Su formato sencillo y las numerosas oportunidades de premio la han posicionado como una de las favoritas. Los sorteos se",
+        "urlInOrbiunoArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.theguardian.com/football/live/2026/dec/29/everton-v-manchester-city-premier-league-live",
+        "locatedUrl": "https://www.theguardian.com/football/live/2026/dec/29/everton-v-manchester-city-premier-league-live",
+        "title": "Everton v Manchester City: Premier League – live",
+        "source": "The Guardian",
+        "dateFromFeed": "2026-12-29T20:59:23+00:00",
+        "pageReturned": true,
+        "excerpt": "L61: Everton's Carlos Alcaraz (centre) goes close with a header. Photograph: Jon Super/AP",
+        "urlInOrbiunoArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.noticiascaracol.com/mundo/que-esta-pasando-en-cuba-alina-fernandez-hija-de-fidel-castro-hablo-sobre-el-futuro-de-la-isla-rg10",
+        "locatedUrl": "https://www.noticiascaracol.com/autor/juan-roberto-vargas",
+        "title": "¿Qué está pasando en Cuba? Alina Fernández, hija de Fidel Castro, habló sobre el futuro de la isla",
+        "source": "Noticias Caracol",
+        "dateFromFeed": "2026-12-29T21:09:29+00:00",
+        "pageReturned": true,
         "excerpt": "",
         "urlInOrbiunoArchive": false,
         "approved": false,
