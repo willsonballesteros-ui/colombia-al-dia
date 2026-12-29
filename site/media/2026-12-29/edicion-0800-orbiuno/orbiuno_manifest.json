@@ -1,0 +1,103 @@
+{
+  "brand": "orbiuno",
+  "edition": "2026-12-29",
+  "slot": "08:00",
+  "newsCount": 6,
+  "video": "ORBIUNO_2026-12-29_0800_6_NOTICIAS.mp4",
+  "duration": 48.769229,
+  "sha256": "04cae4ef7917d303d64ccb7d0c6aa16c5e13ef01d7ad31a6fa2cfe6116d99e1d",
+  "photoCredits": [
+    {
+      "file": "foto-01.jpg",
+      "title": "Bogotà - skyline.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bogot%C3%A0_-_skyline.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "AlMo18",
+      "context": "Panorámica de edificios en Bogotá, fotografía de archivo de 2023. No muestra proyectos aprobados bajo la nueva norma. Imagen redimensionada.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/Bogot%C3%A0_-_skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-02.jpg",
+      "title": "Modulo Bibliolabs - Medellin.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Modulo_Bibliolabs_-_Medellin.jpg",
+      "license": "CC BY-SA 2.5",
+      "author": "SajoR",
+      "context": "Módulo Bibliolabs en la Fiesta del Libro y la Cultura de Medellín de 2016. Archivo ilustrativo de un programa bibliotecario, no de las actividades de 2026.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Modulo_Bibliolabs_-_Medellin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-03.jpg",
+      "title": "New houses, with solar panels - geograph.org.uk - 2956188.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:New_houses,_with_solar_panels_-_geograph.org.uk_-_2956188.jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Peter Barr",
+      "context": "Viviendas con paneles solares en tejados del Reino Unido. Fotografía de archivo, no de instalaciones realizadas en 2026.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/75/New_houses%2C_with_solar_panels_-_geograph.org.uk_-_2956188.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-04.jpg",
+      "title": "Artemis 1 SLS Rollout.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Artemis_1_SLS_Rollout.jpg",
+      "license": "Public domain",
+      "author": "Joel Kowsky / NASA",
+      "context": "Traslado del lanzador Artemis I en marzo de 2022; fotografía de archivo de NASA, no del conjunto Artemis III de diciembre de 2026.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Artemis_1_SLS_Rollout.jpg",
+      "modified": true
+    },
+    {
+      "file": "foto-05.jpg",
+      "title": "Luis Díaz, LFC; May 2022.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Luis_D%C3%ADaz,_LFC%3B_May_2022.jpg",
+      "license": "CC0",
+      "author": "Pete",
+      "context": "Luis Díaz en una celebración de Liverpool de mayo de 2022; es una fotografía de archivo del futbolista, no del partido Bayern-París.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/80/Luis_D%C3%ADaz%2C_LFC%3B_May_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-06.jpg",
+      "title": "Studio Headphones.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Studio_Headphones.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Melissa Ursula Dawn Goldsmith",
+      "context": "Auriculares de estudio, fotografía de archivo ilustrativa de producción musical; no muestra a los artistas ni es una portada de disco.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://commons.wikimedia.org/wiki/Special:Redirect/file/Studio_Headphones.jpg",
+      "modified": true
+    }
+  ],
+  "voice": "es-CO-SalomeNeural",
+  "voiceSpeed": 1.25,
+  "sourceUrls": [
+    "https://bogota.gov.co/mi-ciudad/planeacion/2026-12/bogota-expide-normativa-para-construccion-edificios-de-mas-de-12-pisos",
+    "https://www.medellin.gov.co/es/sala-de-prensa/noticias/medellin-cierra-el-ano-entre-libros-cultura-y-comunidad-estos-son-los-textos-favoritos-en-las-bibliotecas-publicas/",
+    "https://www.gov.uk/government/news/a-greener-and-more-resilient-britain-in-2026-new-bathing-waters-record-rooftop-solar-and-flood-defences",
+    "https://www.nasa.gov/blogs/missions/2026/12/28/artemis-iii-sls-short-stack-arrives-at-pad-for-tanking-test/",
+    "https://www.theguardian.com/football/2026/dec/28/goals-of-the-year-2026-mazy-dribbles-world-cup-wonders-and-a-75-yard-golazo",
+    "https://www.officialcharts.com/charts/official-r-n-b-uk-chart/20261228/rnbchart/"
+  ],
+  "imagesCount": 6,
+  "logosCount": 6,
+  "sourceLabelsCount": 6,
+  "audioSegments": 7,
+  "openingSpeech": false,
+  "openingCover": true,
+  "openingCoverDuration": 1.5,
+  "fullNewsAudioFiles": 6,
+  "published": false,
+  "qa": "media_licenses_and_render_verified"
+}
