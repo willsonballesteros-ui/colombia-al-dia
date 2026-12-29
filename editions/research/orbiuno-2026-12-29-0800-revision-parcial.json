@@ -13,7 +13,7 @@
       "approved": false
     }
   ],
-  "nextCandidateIndex": 25,
+  "nextCandidateIndex": 30,
   "nextAction": "Contrastar historial y localizar foto autorizada; comenzar lote central desde índice 0.",
   "batches": [
     [
@@ -319,6 +319,68 @@
         "title": "In Memoriam 2026: The Musicians We Lost",
         "source": "NPR",
         "dateFromFeed": "2026-12-29T10:00:00+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      }
+    ],
+    [
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/29/fight-submit-or-rise-up-what-are-cubas-options-after-us-attack?traffic_source=rss",
+        "locatedUrl": "https://www.aljazeera.com/news/2026/12/29/fight-submit-or-rise-up-what-are-cubas-options-after-us-attack",
+        "title": "Fight, submit or rise up? What are Cuba’s options after US attack?",
+        "source": "Al Jazeera",
+        "dateFromFeed": "2026-12-29T10:41:31+00:00",
+        "pageReturned": true,
+        "excerpt": "L107: Beyond claiming that Cuba has acquired some “sophisticated” weapons that the US does not want it to have, Trump has not publ",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar historial, fecha y activos."
+      },
+      {
+        "url": "https://www.eltiempo.com/colombia/otras-ciudades/rescatan-a-mujer-secuestrada-durante-21-dias-en-zona-rural-de-entrerrios-antioquia-captores-exigian-1-000-millones-a-su-familia-por-liberarla-3612429",
+        "locatedUrl": "https://www.eltiempo.com/colombia/otras-ciudades/rescatan-a-mujer-secuestrada-durante-21-dias-en-zona-rural-de-entrerrios-antioquia-captores-exigian-1-000-millones-a-su-familia-por-liberarla-3612429",
+        "title": "Rescatan a mujer que estuvo secuestrada durante 21 días en zona rural de Entrerríos, Antioquia: captores exigían $1.000 millones a su familia",
+        "source": "El Tiempo",
+        "dateFromFeed": "2026-12-29T07:11:46+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.eltiempo.com/cultura/gente/ambulancia-llevaba-a-una-paciente-con-muerte-cerebral-y-tras-coger-un-hueco-ella-se-recupero-comenzo-a-respirar-normalmente-de-nuevo-3612290",
+        "locatedUrl": "https://www.eltiempo.com/cultura/gente/ambulancia-llevaba-a-una-paciente-con-muerte-cerebral-y-tras-coger-un-hueco-ella-se-recupero-comenzo-a-respirar-normalmente-de-nuevo-3612290",
+        "title": "Ambulancia llevaba a una paciente con muerte cerebral y, tras coger un hueco, ella se recuperó: 'Comenzó a respirar normalmente de nuevo'",
+        "source": "El Tiempo",
+        "dateFromFeed": "2026-12-28T17:28:04+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://es.euronews.com/2026/12/29/supremo-desestima-recurso-vox-pp-ratifica-victoria-psoe-melilla-elecciones",
+        "locatedUrl": "https://es.euronews.com/2026/12/29/supremo-desestima-recurso-vox-pp-ratifica-victoria-psoe-melilla-elecciones",
+        "title": "El Supremo desestima el recurso de Vox y ratifica la victoria electoral del PSOE en Melilla",
+        "source": "Euronews",
+        "dateFromFeed": "2026-12-29T10:23:52+00:00",
+        "pageReturned": true,
+        "excerpt": "L286: El líder del partido Vox, Santiago Abascal, se marcha tras una rueda de prensa el día después de las elecciones generales de",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar historial, fecha y activos."
+      },
+      {
+        "url": "https://www.infobae.com/colombia/2026/12/29/resultado-super-astro-luna-hoy-numero-ganador-del-lunes-28-de-diciembre",
+        "locatedUrl": "https://www.infobae.com/colombia/2026/12/29/resultado-super-astro-luna-hoy-numero-ganador-del-lunes-28-de-diciembre/",
+        "title": "Resultado Super Astro Luna HOY: número ganador del lunes 28 de diciembre",
+        "source": "Infobae Colombia",
+        "dateFromFeed": "2026-12-29T04:21:29+00:00",
         "pageReturned": false,
         "excerpt": "",
         "approved": false,
