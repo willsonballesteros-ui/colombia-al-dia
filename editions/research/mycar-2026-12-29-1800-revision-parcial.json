@@ -15,7 +15,7 @@
       "approved": false
     }
   ],
-  "nextCandidateIndex": 20,
+  "nextCandidateIndex": 25,
   "batches": [
     [
       {
@@ -279,6 +279,73 @@
         "dateFromFeed": "2026-12-29T13:00:00+00:00",
         "pageReturned": true,
         "excerpt": "L175: Bugatti Found A Clever Way To Hide The Tourbillon's Entire Sound System",
+        "urlInOrbiunoArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      }
+    ],
+    [
+      {
+        "url": "https://www.infobae.com/colombia/2026/12/29/sicarios-dispararon-contra-el-periodista-jose-antonio-hurtado-director-de-kapital-stereo-en-colombia-el-atentado-dejo-dos-personas-heridas",
+        "locatedUrl": "https://www.infobae.com/colombia/2026/12/29/sicarios-dispararon-contra-el-periodista-jose-antonio-hurtado-director-de-kapital-stereo-en-colombia-el-atentado-dejo-dos-personas-heridas/",
+        "title": "Sicarios dispararon contra el periodista José Antonio Hurtado, director de Kapital Stereo, en Colombia: una persona murió y el vehículo recibió 22 disparos",
+        "source": "Infobae Colombia",
+        "dateFromFeed": "2026-12-29T17:48:47+00:00",
+        "pageReturned": true,
+        "excerpt": "L53: A las 7:00 a. m. del martes 29 de diciembre de 2026, el periodista José Antonio Hurtado Zocadagüí, director de la emisor",
+        "urlInOrbiunoArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://insideevs.com/news/819748/volkswagen-id-up-every1-ev-name-official",
+        "locatedUrl": "https://insideevs.com/news/819748/volkswagen-id-up-every1-ev-name-official/",
+        "title": "Volkswagen ID. Up: VW’s $22,000 EV With Rivian Software Has A Name",
+        "source": "InsideEVs",
+        "dateFromFeed": "2026-12-29T11:00:00+00:00",
+        "pageReturned": true,
+        "excerpt": "L37: The German car maker released a single teaser photo of the new car, but it’s not hard to imagine how it will look. Volks",
+        "urlInOrbiunoArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.carscoops.com/2358565/first-tesla-cybercab-delivery",
+        "locatedUrl": "https://www.carscoops.com/?p=2322646",
+        "title": "First Tesla Cybercab 'Customer' Takes Delivery Of Car He Can't Drive",
+        "source": "Carscoops",
+        "dateFromFeed": "2026-12-29T07:07:05+00:00",
+        "pageReturned": true,
+        "excerpt": "L52: Ford is working on a new global, work-focused smaller and more affordable truck, perhaps similar to the Fathom.",
+        "urlInOrbiunoArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.motor1.com/news/820315/volkswagen-id-up-electric-city",
+        "locatedUrl": "https://www.motor1.com/news/820315/volkswagen-id-up-electric-city/",
+        "title": "Volkswagen's New Budget EV Brings Back A Familiar Name",
+        "source": "Motor1",
+        "dateFromFeed": "2026-12-29T11:57:16+00:00",
+        "pageReturned": true,
+        "excerpt": "L30: Volkswagen just turned a concept car into a confirmed nameplate, and the name is one American buyers already know won't ",
+        "urlInOrbiunoArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.motor1.com/news/820310/suzuki-hayabusa-concept-history",
+        "locatedUrl": "https://www.motor1.com/news/820310/suzuki-hayabusa-concept-history/",
+        "title": "The Suzuki Hayabusa Prototype Was A 1,200-Pound Gullwing Sports Car",
+        "source": "Motor1",
+        "dateFromFeed": "2026-12-29T11:35:00+00:00",
+        "pageReturned": true,
+        "excerpt": "L56: The engine was mounted behind the front axle, sending power to the rear wheels. Weight distribution was an even 50:50 be",
         "urlInOrbiunoArchive": false,
         "approved": false,
         "photoRightsVerified": false,
