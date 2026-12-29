@@ -13,7 +13,7 @@
       "approved": false
     }
   ],
-  "nextCandidateIndex": 5,
+  "nextCandidateIndex": 10,
   "nextAction": "Contrastar historial y localizar foto autorizada; comenzar lote central desde índice 0.",
   "batches": [
     [
@@ -73,6 +73,68 @@
         "dateFromFeed": "2026-12-29T10:00:00+00:00",
         "pageReturned": true,
         "excerpt": "L66: This contest entry might show us the next-generation Toyota Corolla, but too many questions remain to convince us this is the",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar historial, fecha y activos."
+      }
+    ],
+    [
+      {
+        "url": "https://www.motor1.com/news/820291/koenigsegg-sadairs-spear-lap-record",
+        "locatedUrl": "https://www.motor1.com/",
+        "title": "Koenigsegg Sadair’s Spear Sets New Top Gear Lap Record, Beating The Valkyrie",
+        "source": "Motor1",
+        "dateFromFeed": "2026-12-29T09:55:00+00:00",
+        "pageReturned": true,
+        "excerpt": "L130: The hypercar clocks a 1:08.8 lap with The Stig, edging the Aston Martin Valkyrie and setting a new road-legal benchmark.",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar historial, fecha y activos."
+      },
+      {
+        "url": "https://insideevs.com/news/820257/waymo-pennsilvania-philadelphia-pittsburgh-next",
+        "locatedUrl": "https://insideevs.com/news/archive/2026/12/",
+        "title": "Waymo Is Bringing Its Driverless Taxis to Pennsylvania. Winter Weather Will Be the Real Test",
+        "source": "InsideEVs",
+        "dateFromFeed": "2026-12-29T07:10:25+00:00",
+        "pageReturned": true,
+        "excerpt": "L117: Toyota Says Its 621-Mile Solid-State EV Battery Is On Track For 2027 Or 2028",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar historial, fecha y activos."
+      },
+      {
+        "url": "https://www.carscoops.com/2358565/first-tesla-cybercab-delivery",
+        "locatedUrl": "https://www.carscoops.com/?p=2322646",
+        "title": "First Tesla Cybercab 'Customer' Takes Delivery Of Car He Can't Drive",
+        "source": "Carscoops",
+        "dateFromFeed": "2026-12-29T07:07:05+00:00",
+        "pageReturned": true,
+        "excerpt": "L52: Tesla delivered its first Cybercab to a private buyer just before Christmas. The $29,990 EV comes with a monthly fee and some",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar historial, fecha y activos."
+      },
+      {
+        "url": "https://www.motor1.com/news/820284/kia-sportage-redesign-timing",
+        "locatedUrl": "https://www.motor1.com/news/820284/kia-sportage-redesign-timing",
+        "title": "Kia's Compact SUV Could Already Be Getting A Major Overhaul",
+        "source": "Motor1",
+        "dateFromFeed": "2026-12-29T09:10:50+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.motor1.com/news/820277/mitsubishi-pajero-phev-4wd",
+        "locatedUrl": "https://www.motor1.com/",
+        "title": "Mitsubishi Considering Pajero PHEV With Proper Mechanical 4WD",
+        "source": "Motor1",
+        "dateFromFeed": "2026-12-29T08:25:09+00:00",
+        "pageReturned": true,
+        "excerpt": "L139: Reports point to July 2027 production for the sixth-generation Kia Sportage, with hybrid tech expected but U.S. launch timin",
         "approved": false,
         "photoRightsVerified": false,
         "reason": "Pendiente cotejar historial, fecha y activos."
