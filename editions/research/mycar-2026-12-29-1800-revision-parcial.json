@@ -15,7 +15,7 @@
       "approved": false
     }
   ],
-  "nextCandidateIndex": 15,
+  "nextCandidateIndex": 20,
   "batches": [
     [
       {
@@ -212,6 +212,73 @@
         "dateFromFeed": "2026-12-29T18:48:27+00:00",
         "pageReturned": true,
         "excerpt": "L109: The statement, signed by each country’s top diplomat, signals deepening ties amid growing global uncertainty.",
+        "urlInOrbiunoArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      }
+    ],
+    [
+      {
+        "url": "https://www.motor1.com/news/820340/new-nissan-versa-still-available-2026",
+        "locatedUrl": "https://www.motor1.com/news/820340/new-nissan-versa-still-available-2026/",
+        "title": "Hurry, You Can Still Buy A New Nissan Versa For Under $20,000",
+        "source": "Motor1",
+        "dateFromFeed": "2026-12-29T15:06:42+00:00",
+        "pageReturned": true,
+        "excerpt": "L34: As we all know, cheap new cars are practically dead in the US. With monthly payments reaching record highs and vehicle p",
+        "urlInOrbiunoArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://electrek.co/2026/12/29/tesla-cybercab-order-agreement-resale-ban-buyback",
+        "locatedUrl": "https://electrek.co/2026/12/29/tesla-cybercab-order-agreement-resale-ban-buyback/?extended-comments=1",
+        "title": "Tesla bans Cybercab resale without its OK, but can buy it back anytime",
+        "source": "Electrek",
+        "dateFromFeed": "2026-12-29T15:00:15+00:00",
+        "pageReturned": true,
+        "excerpt": "L51: You can buy a Tesla Cybercab for $29,990, but you can’t sell it without Tesla’s written permission. Break that rule and ",
+        "urlInOrbiunoArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://electrek.co/2026/12/29/volkswagen-brings-back-familiar-name-for-new-affordable-ev-with-rivian-tech",
+        "locatedUrl": "https://electrek.co/2026/12/29/volkswagen-brings-back-familiar-name-for-new-affordable-ev-with-rivian-tech/",
+        "title": "Volkswagen brings back a familiar name for its new affordable EV with Rivian tech",
+        "source": "Electrek",
+        "dateFromFeed": "2026-12-29T14:57:26+00:00",
+        "pageReturned": true,
+        "excerpt": "L54: It’s official. Volkswagen confirmed on Tuesday that its upcoming entry-level EV will be called the ID. Up, reviving a na",
+        "urlInOrbiunoArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://electrek.co/2026/12/29/nhtsa-tesla-door-handle-probe-3-7-million-cars",
+        "locatedUrl": "https://electrek.co/2026/12/29/nhtsa-tesla-door-handle-probe-3-7-million-cars/",
+        "title": "NHTSA expands Tesla door handle probe to 3.7M cars, nearly every Tesla",
+        "source": "Electrek",
+        "dateFromFeed": "2026-12-29T14:14:55+00:00",
+        "pageReturned": true,
+        "excerpt": "L51: NHTSA has expanded its investigation into Tesla’s electronic door handles from 174,290 cars to an estimated 3.7 million.",
+        "urlInOrbiunoArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.motor1.com/news/820319/lexus-es-350h-quietest-2026",
+        "locatedUrl": "https://www.motor1.com/",
+        "title": "The Quietest Car Tested In 2026 Wasn't An EV",
+        "source": "Motor1",
+        "dateFromFeed": "2026-12-29T13:00:00+00:00",
+        "pageReturned": true,
+        "excerpt": "L175: Bugatti Found A Clever Way To Hide The Tourbillon's Entire Sound System",
         "urlInOrbiunoArchive": false,
         "approved": false,
         "photoRightsVerified": false,
