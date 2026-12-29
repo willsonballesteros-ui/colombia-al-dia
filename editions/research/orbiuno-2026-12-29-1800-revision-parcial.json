@@ -15,7 +15,7 @@
       "approved": false
     }
   ],
-  "nextCandidateIndex": 15,
+  "nextCandidateIndex": 20,
   "batches": [
     [
       {
@@ -212,6 +212,73 @@
         "dateFromFeed": "2026-12-29T20:45:22+00:00",
         "pageReturned": true,
         "excerpt": "L143: Border clashes raise fears that Sudan’s war could draw Ethiopia and other regional powers into a wider confrontation.",
+        "urlInOrbiunoArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      }
+    ],
+    [
+      {
+        "url": "https://www.billboard.com/music/rb-hip-hop/lil-wayne-hollywood-star-walk-of-fame-2027-reaction-1236302294",
+        "locatedUrl": "https://www.billboard.com/music/rb-hip-hop/lil-wayne-hollywood-star-walk-of-fame-2027-reaction-1236302294",
+        "title": "Lil Wayne Set to Receive First Hollywood Walk of Fame Star of 2027",
+        "source": "Billboard",
+        "dateFromFeed": "2026-12-29T20:43:41+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInOrbiunoArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+        "locatedUrl": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+        "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+        "source": "BBC",
+        "dateFromFeed": "2026-12-29T20:40:58+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInOrbiunoArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://variety.com/2026/film/news/necessary-foundation-applications-lgbtq-filmmaker-grants-1236985316",
+        "locatedUrl": "https://variety.com/2026/film/news/necessary-foundation-applications-lgbtq-filmmaker-grants-1236985316",
+        "title": "The Necessary Foundation Opens Applications for Inaugural LGBTQ+ Filmmaker Grants (EXCLUSIVE)",
+        "source": "Variety",
+        "dateFromFeed": "2026-12-29T17:30:00+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInOrbiunoArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://insideevs.com/news/820364/3000-byd-flash-charging-china",
+        "locatedUrl": "https://insideevs.com/news/820364/3000-byd-flash-charging-china",
+        "title": "BYD's Megawatt EV Charging Network Is Expanding At Breakneck Speed",
+        "source": "InsideEVs",
+        "dateFromFeed": "2026-12-29T20:31:54+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInOrbiunoArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.motor1.com/news/820371/fiat-panda-4x4-p4nd4-restomod",
+        "locatedUrl": "https://www.motor1.com/news/",
+        "title": "This Fiat Panda 4x4 Restomod Is The Tiny Off-Roader Of Our Dreams",
+        "source": "Motor1",
+        "dateFromFeed": "2026-12-29T20:29:18+00:00",
+        "pageReturned": true,
+        "excerpt": "L182: The Italian-built restomod features locking front and rear differentials, upgraded suspension, and up to 100 horsepower",
         "urlInOrbiunoArchive": false,
         "approved": false,
         "photoRightsVerified": false,
