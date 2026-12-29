@@ -13,7 +13,7 @@
       "approved": false
     }
   ],
-  "nextCandidateIndex": 15,
+  "nextCandidateIndex": 20,
   "nextAction": "Contrastar historial y localizar foto autorizada; comenzar lote central desde índice 0.",
   "batches": [
     [
@@ -196,6 +196,68 @@
         "source": "The Guardian",
         "dateFromFeed": "2026-12-29T10:00:47+00:00",
         "pageReturned": true,
+        "excerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      }
+    ],
+    [
+      {
+        "url": "https://www.npr.org/2026/12/29/nx-s1-6093904/trump-presidential-library-foundation-donations-scrutiny",
+        "locatedUrl": "https://www.npr.org/2026/12/29/nx-s1-6093904/trump-presidential-library-foundation-donations-scrutiny",
+        "title": "Red Cross deal renews scrutiny over Trump's presidential library foundation donations",
+        "source": "NPR",
+        "dateFromFeed": "2026-12-29T10:00:00+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.eltiempo.com/economia/canacol-no-logra-aval-de-la-supersociedades-para-terminar-contratos-de-gas-con-corex-y-petromil-3612373",
+        "locatedUrl": "https://www.eltiempo.com/economia/canacol-no-logra-aval-de-la-supersociedades-para-terminar-contratos-de-gas-con-corex-y-petromil-3612373",
+        "title": "Canacol no logra aval de la Supersociedades para terminar contratos de gas para Cerro Matoso y Petromil",
+        "source": "El Tiempo",
+        "dateFromFeed": "2026-12-28T22:22:04+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.eltiempo.com/colombia/santander/temblor-hoy-en-colombia-sismo-de-magnitud-4-4-en-los-santos-santander-la-madrugada-del-martes-29-de-diciembre-epicentro-profundidad-y-detalles-3612431",
+        "locatedUrl": "https://www.eltiempo.com/colombia/santander/temblor-hoy-en-colombia-sismo-de-magnitud-4-4-en-los-santos-santander-la-madrugada-del-martes-29-de-diciembre-epicentro-profundidad-y-detalles-3612431",
+        "title": "Temblor hoy en Colombia | Sismo de magnitud 4,4 en Los Santos, Santander, la madrugada del martes 29 de diciembre: epicentro, profundidad y detalles",
+        "source": "El Tiempo",
+        "dateFromFeed": "2026-12-29T09:30:21+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://es.euronews.com/2026/12/29/trump-amenaza-nuevos-ataques-cuba-condena-internacional",
+        "locatedUrl": "https://es.euronews.com/2026/12/29/trump-amenaza-nuevos-ataques-cuba-condena-internacional",
+        "title": "Trump amenaza con ir hasta el final en Cuba mientras el régimen de Díaz-Canel se niega a ceder",
+        "source": "Euronews",
+        "dateFromFeed": "2026-12-29T11:00:07+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.aljazeera.com/opinions/2026/12/29/the-cuba-attack-a-desperate-attempt-to-distract?traffic_source=rss",
+        "locatedUrl": "https://www.aljazeera.com/opinions/2026/12/29/the-cuba-attack-a-desperate-attempt-to-distract?traffic_source=rss",
+        "title": "The Cuba attack: A desperate attempt to distract",
+        "source": "Al Jazeera",
+        "dateFromFeed": "2026-12-29T10:53:42+00:00",
+        "pageReturned": false,
         "excerpt": "",
         "approved": false,
         "photoRightsVerified": false,
