@@ -13,7 +13,7 @@
       "approved": false
     }
   ],
-  "nextCandidateIndex": 20,
+  "nextCandidateIndex": 25,
   "nextAction": "Contrastar historial y localizar foto autorizada; comenzar lote central desde índice 0.",
   "batches": [
     [
@@ -257,6 +257,68 @@
         "title": "Only 10 Drivers Will Get This Manual Honda Civic In A Blacked-Out Dodge Challenger Suit",
         "source": "Carscoops",
         "dateFromFeed": "2026-12-28T23:00:00+00:00",
+        "pageReturned": true,
+        "excerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      }
+    ],
+    [
+      {
+        "url": "https://insideevs.com/news/820235/sales-leapmotor-one-million-china",
+        "locatedUrl": "https://insideevs.com/news/820235/sales-leapmotor-one-million-china",
+        "title": "Leapmotor Was A Tiny Chinese Startup. Now It Has A Partnership With Stellantis And A Million Annual Sales",
+        "source": "InsideEVs",
+        "dateFromFeed": "2026-12-28T19:22:55+00:00",
+        "pageReturned": true,
+        "excerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://electrek.co/2026/12/28/ireland-just-broke-its-wind-power-record-but-theres-a-catch",
+        "locatedUrl": "https://electrek.co/2026/12/28/ireland-just-broke-its-wind-power-record-but-theres-a-catch",
+        "title": "Ireland just broke its wind power record – but there’s a catch",
+        "source": "Electrek",
+        "dateFromFeed": "2026-12-28T20:20:12+00:00",
+        "pageReturned": true,
+        "excerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.carscoops.com/2358427/porsche-918-carrera-gt-959-auction",
+        "locatedUrl": "https://www.carscoops.com/2358427/porsche-918-carrera-gt-959-auction",
+        "title": "This Trio Of Porsche Halo Cars Are A Little Late For Halloween",
+        "source": "Carscoops",
+        "dateFromFeed": "2026-12-28T22:34:22+00:00",
+        "pageReturned": true,
+        "excerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://electrek.co/2026/12/28/uk-largest-offshore-wind-turbines-just-came-online",
+        "locatedUrl": "https://electrek.co/2026/12/28/uk-largest-offshore-wind-turbines-just-came-online",
+        "title": "The UK’s largest offshore wind turbines just came online",
+        "source": "Electrek",
+        "dateFromFeed": "2026-12-28T19:33:41+00:00",
+        "pageReturned": true,
+        "excerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://insideevs.com/news/820219/byd-us-needs-more-ev-competition",
+        "locatedUrl": "https://insideevs.com/news/820219/byd-us-needs-more-ev-competition",
+        "title": "BYD Exec Says The U.S. EV Market Needs More Competition, Not Protection",
+        "source": "InsideEVs",
+        "dateFromFeed": "2026-12-28T17:55:20+00:00",
         "pageReturned": true,
         "excerpt": "",
         "approved": false,
