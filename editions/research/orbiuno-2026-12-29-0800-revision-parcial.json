@@ -13,7 +13,7 @@
       "approved": false
     }
   ],
-  "nextCandidateIndex": 10,
+  "nextCandidateIndex": 15,
   "nextAction": "Contrastar historial y localizar foto autorizada; comenzar lote central desde índice 0.",
   "batches": [
     [
@@ -134,6 +134,68 @@
         "source": "Scientific American",
         "dateFromFeed": "2026-12-29T11:00:00+00:00",
         "pageReturned": false,
+        "excerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      }
+    ],
+    [
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger?traffic_source=rss",
+        "locatedUrl": "https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger?traffic_source=rss",
+        "title": "Gaza tents flooded as officials warn storm poses ‘extreme danger’",
+        "source": "Al Jazeera",
+        "dateFromFeed": "2026-12-29T10:59:24+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.noticiascaracol.com/mundo/china-alerta-que-ataques-de-ee-uu-a-cuba-podrian-socavar-la-paz-en-america-latina-y-el-caribe-cb20",
+        "locatedUrl": "https://www.noticiascaracol.com/mundo/china-alerta-que-ataques-de-ee-uu-a-cuba-podrian-socavar-la-paz-en-america-latina-y-el-caribe-cb20",
+        "title": "China alerta que ataques de EE. UU. a Cuba podrían socavar la paz en América Latina y el Caribe",
+        "source": "Noticias Caracol",
+        "dateFromFeed": "2026-12-29T10:42:27+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.infobae.com/colombia/2026/12/29/gobierno-y-arroceros-acuerdan-cinco-medidas-para-reducir-costos-y-mejorar-la-produccion-de-arroz-en-colombia",
+        "locatedUrl": "https://www.infobae.com/colombia/ultimas-noticias/",
+        "title": "Gobierno y arroceros acuerdan cinco medidas para reducir costos y mejorar la producción de arroz en Colombia",
+        "source": "Infobae Colombia",
+        "dateFromFeed": "2026-12-29T05:56:46+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.infobae.com/colombia/2026/12/29/medellin-registra-menos-de-300-homicidios-por-primera-vez-en-50-anos-mientras-las-muertes-viales-superan-esa-cifra",
+        "locatedUrl": "https://www.infobae.com/colombia/2026/12/29/medellin-registra-menos-de-300-homicidios-por-primera-vez-en-50-anos-mientras-las-muertes-viales-superan-esa-cifra",
+        "title": "Medellín registra menos de 300 homicidios por primera vez en 50 años, mientras las muertes viales superan esa cifra",
+        "source": "Infobae Colombia",
+        "dateFromFeed": "2026-12-29T10:01:21+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.theguardian.com/lifeandstyle/2026/dec/29/the-resolution-i-kept-i-dedicated-a-year-to-fun-and-discovered-something-important",
+        "locatedUrl": "https://www.theguardian.com/lifeandstyle/2026/dec/29/the-resolution-i-kept-i-dedicated-a-year-to-fun-and-discovered-something-important",
+        "title": "The resolution I kept: I dedicated a year to fun – and discovered something important",
+        "source": "The Guardian",
+        "dateFromFeed": "2026-12-29T10:00:47+00:00",
+        "pageReturned": true,
         "excerpt": "",
         "approved": false,
         "photoRightsVerified": false,
