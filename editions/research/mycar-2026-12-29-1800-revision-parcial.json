@@ -15,7 +15,7 @@
       "approved": false
     }
   ],
-  "nextCandidateIndex": 25,
+  "nextCandidateIndex": 30,
   "batches": [
     [
       {
@@ -346,6 +346,73 @@
         "dateFromFeed": "2026-12-29T11:35:00+00:00",
         "pageReturned": true,
         "excerpt": "L56: The engine was mounted behind the front axle, sending power to the rear wheels. Weight distribution was an even 50:50 be",
+        "urlInOrbiunoArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      }
+    ],
+    [
+      {
+        "url": "https://www.carscoops.com/2358553/fiat-teases-small-car-brussels-motor-show-2027",
+        "locatedUrl": "https://www.carscoops.com/2358553/fiat-teases-small-car-brussels-motor-show-2027/",
+        "title": "Fiat Teases Yet Another Small Car For Brussels Debut",
+        "source": "Carscoops",
+        "dateFromFeed": "2026-12-29T05:59:31+00:00",
+        "pageReturned": true,
+        "excerpt": "L57: Motor shows don't have the same appeal as in the old days, but they still host a few interesting debuts. Stellantis will",
+        "urlInOrbiunoArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.carscoops.com/2357752/porsche-boxster-electric-launch",
+        "locatedUrl": "https://www.carscoops.com/2357752/porsche-boxster-electric-launch/",
+        "title": "Porsche Set To Unwrap Its Electric Boxster February 23",
+        "source": "Carscoops",
+        "dateFromFeed": "2026-12-29T10:00:00+00:00",
+        "pageReturned": true,
+        "excerpt": "L57: The all-electric Porsche 718 Boxster has been a long time coming. In the works for several years, the new compact, elect",
+        "urlInOrbiunoArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.motor1.com/news/820237/ford-fseries-best-selling-truck-2026",
+        "locatedUrl": "https://www.motor1.com/news/820237/ford-fseries-best-selling-truck-2026/",
+        "title": "Ford F-Series Is Still America's Best-Selling Truck After 50 Years",
+        "source": "Motor1",
+        "dateFromFeed": "2026-12-29T11:00:00+00:00",
+        "pageReturned": true,
+        "excerpt": "L34: It should come as no surprise that Ford has extended one of America's longest-running sales streaks. The F-Series will f",
+        "urlInOrbiunoArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.motor1.com/news/820302/ram-airbag-recall-trucks",
+        "locatedUrl": "https://www.motor1.com/news/820302/ram-airbag-recall-trucks/",
+        "title": "Ram Recalls Over 62,000 Trucks Over Potentially Rupturing Airbags",
+        "source": "Motor1",
+        "dateFromFeed": "2026-12-29T10:45:32+00:00",
+        "pageReturned": true,
+        "excerpt": "L28: Stellantis has filed a new 62,874-truck recall with federal safety regulators over side-curtain airbag inflators that ma",
+        "urlInOrbiunoArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://insideevs.com/news/820257/waymo-pennsilvania-philadelphia-pittsburgh-next",
+        "locatedUrl": "https://insideevs.com/news/820257/waymo-pennsilvania-philadelphia-pittsburgh-next/",
+        "title": "Waymo Is Bringing Its Driverless Taxis to Pennsylvania. Winter Weather Will Be the Real Test",
+        "source": "InsideEVs",
+        "dateFromFeed": "2026-12-29T07:10:25+00:00",
+        "pageReturned": true,
+        "excerpt": "L35: Waymo, 【8†the biggest player in the American driverless taxi industry】, is preparing to deploy its autonomous cabs in Pe",
         "urlInOrbiunoArchive": false,
         "approved": false,
         "photoRightsVerified": false,
