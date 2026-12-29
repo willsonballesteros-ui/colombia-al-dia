@@ -13,6 +13,70 @@
       "approved": false
     }
   ],
-  "nextCandidateIndex": 0,
-  "nextAction": "Contrastar historial y localizar foto autorizada; comenzar lote central desde índice 0."
+  "nextCandidateIndex": 5,
+  "nextAction": "Contrastar historial y localizar foto autorizada; comenzar lote central desde índice 0.",
+  "batches": [
+    [
+      {
+        "url": "https://insideevs.com/news/819748/volkswagen-id-up-every1-ev-name-official",
+        "locatedUrl": "https://insideevs.com/news/819748/volkswagen-id-up-every1-ev-name-official",
+        "title": "Volkswagen ID. Up: VW’s $22,000 EV With Rivian Software Has A Name",
+        "source": "InsideEVs",
+        "dateFromFeed": "2026-12-29T11:00:00+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.carscoops.com/2358573/50-years-f-series-ford-best-selling-truck",
+        "locatedUrl": "https://www.carscoops.com/2358573/50-years-f-series-ford-best-selling-truck",
+        "title": "Ford F-Series Celebrates 50 Years As America's Best-Selling Pickup",
+        "source": "Carscoops",
+        "dateFromFeed": "2026-12-29T11:00:00+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Contrastar como único evento de ventas Ford con el otro titular F-Series."
+      },
+      {
+        "url": "https://www.motor1.com/news/820237/ford-fseries-best-selling-truck-2026",
+        "locatedUrl": "https://www.motor1.com/news/820237/ford-fseries-best-selling-truck-2026",
+        "title": "Ford F-Series Is Still America's Best-Selling Truck After 50 Years",
+        "source": "Motor1",
+        "dateFromFeed": "2026-12-29T11:00:00+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Contrastar como único evento de ventas Ford con el otro titular F-Series."
+      },
+      {
+        "url": "https://www.motor1.com/news/820302/ram-airbag-recall-trucks",
+        "locatedUrl": "https://www.motor1.com/news/820302/ram-airbag-recall-trucks",
+        "title": "Ram Recalls Over 62,000 Trucks Over Potentially Rupturing Airbags",
+        "source": "Motor1",
+        "dateFromFeed": "2026-12-29T10:45:32+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.carscoops.com/2357752/porsche-boxster-electric-launch",
+        "locatedUrl": "https://www.carscoops.com/?p=2320000",
+        "title": "Porsche Set To Unwrap Its Electric Boxster February 23",
+        "source": "Carscoops",
+        "dateFromFeed": "2026-12-29T10:00:00+00:00",
+        "pageReturned": true,
+        "excerpt": "L66: This contest entry might show us the next-generation Toyota Corolla, but too many questions remain to convince us this is the",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar historial, fecha y activos."
+      }
+    ]
+  ]
 }
