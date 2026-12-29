@@ -419,5 +419,14 @@
         "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
       }
     ]
-  ]
+  ],
+  "assetCheck": {
+    "candidate": "https://insideevs.com/news/820364/3000-byd-flash-charging-china",
+    "source": "https://upload.wikimedia.org/wikipedia/commons/e/e6/BYD_Flash_Charging_in_Guilin_1.jpg",
+    "manifestDate": "2026-12-27",
+    "previousPhotoHash": "57f5173152e0c0fae6d6675b1900ab812d2fd73abaf8df22566c45577ecae897",
+    "downloadHash": "f8fe805aca0062755c3f7fe6cb0c35393e77aa42bf8b7228462af586e3744534",
+    "approved": false,
+    "next": "Comparar con binario procesado del manifiesto; no atribuir el hash anterior a la descarga. Comprobar también novedad frente al despliegue del 27."
+  }
 }
