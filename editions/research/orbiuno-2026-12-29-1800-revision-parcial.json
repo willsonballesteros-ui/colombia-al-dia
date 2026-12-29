@@ -15,7 +15,7 @@
       "approved": false
     }
   ],
-  "nextCandidateIndex": 25,
+  "nextCandidateIndex": 30,
   "batches": [
     [
       {
@@ -344,6 +344,73 @@
         "title": "Cobalto, níquel y otros recursos naturales: ¿la riqueza que persigue Trump en Cuba?",
         "source": "France 24",
         "dateFromFeed": "2026-12-29T19:53:11+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInOrbiunoArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      }
+    ],
+    [
+      {
+        "url": "https://www.eltiempo.com/deportes/futbol-colombiano/independiente-medellin-se-quedo-sin-presidente-daniel-ossa-presento-su-carta-de-renuncia-3612580",
+        "locatedUrl": "https://www.eltiempo.com/deportes/futbol-colombiano/independiente-medellin-se-quedo-sin-presidente-daniel-ossa-presento-su-carta-de-renuncia-3612580",
+        "title": "Independiente Medellín se quedó sin presidente: Daniel Ossa presentó su carta de renuncia",
+        "source": "El Tiempo",
+        "dateFromFeed": "2026-12-29T19:52:03+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInOrbiunoArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.eltiempo.com/justicia/investigacion/atentado-contra-periodista-en-arauca-eleva-a-446-las-agresiones-contra-la-prensa-en-colombia-en-3612578",
+        "locatedUrl": "https://www.eltiempo.com/justicia/investigacion/atentado-contra-periodista-en-arauca-eleva-a-446-las-agresiones-contra-la-prensa-en-colombia-en-3612578",
+        "title": "Atentado contra periodista en Arauca eleva a 446 las agresiones contra la prensa en Colombia en 2026",
+        "source": "El Tiempo",
+        "dateFromFeed": "2026-12-29T19:48:44+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInOrbiunoArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://elpais.com/america/2026-12-29/la-onu-escenifica-el-aislamiento-internacional-de-trump-en-su-ataque-a-cuba.html",
+        "locatedUrl": "https://elpais.com/america/2026-12-29/la-onu-escenifica-el-aislamiento-internacional-de-trump-en-su-ataque-a-cuba.html",
+        "title": "La ONU escenifica el aislamiento internacional de Trump en su ataque a Cuba",
+        "source": "El País",
+        "dateFromFeed": "2026-12-29T19:20:19+00:00",
+        "pageReturned": true,
+        "excerpt": "L68: Han bastado unas pocas horas para que Donald Trump compruebe lo solo que está en el mundo en su justificación 【35†del at",
+        "urlInOrbiunoArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://variety.com/2026/biz/news/inside-making-of-being-heumann-casting-directors-bernard-telsey-adam-caldwell-ruth-madeley-1236976110",
+        "locatedUrl": "https://variety.com/2026/biz/news/inside-making-of-being-heumann-casting-directors-bernard-telsey-adam-caldwell-ruth-madeley-1236976110",
+        "title": "A Record-Breaking Cast and a Whole Lot of Chutzpah: Inside the Making of ‘Being Heumann’",
+        "source": "Variety",
+        "dateFromFeed": "2026-12-29T17:00:00+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInOrbiunoArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.eltiempo.com/cultura/gente/los-tres-signos-del-zodiaco-que-recibiran-el-2027-con-oportunidades-de-exito-amor-y-prosperidad-3612576",
+        "locatedUrl": "https://www.eltiempo.com/cultura/gente/los-tres-signos-del-zodiaco-que-recibiran-el-2027-con-oportunidades-de-exito-amor-y-prosperidad-3612576",
+        "title": "Los tres signos del zodiaco que recibirán el 2027 con oportunidades de éxito, amor y prosperidad",
+        "source": "El Tiempo",
+        "dateFromFeed": "2026-12-29T19:16:05+00:00",
         "pageReturned": false,
         "excerpt": "",
         "urlInOrbiunoArchive": false,
