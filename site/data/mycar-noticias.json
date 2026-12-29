@@ -5,6 +5,82 @@
   "updated_date": "2026-12-29",
   "editions": [
     {
+      "edition_id": "MYCAR-2026-12-29-0800",
+      "date": "2026-12-29",
+      "slot": "08:00",
+      "title": "Bogotá inicia el montaje de vigas del puente de la calle 100 con carrera Séptima",
+      "video_url": "https://colombia-al-dia.pages.dev/media/2026-12-29/edicion-0800-mycar/MYCAR_2026-12-29_0800_5_NOTICIAS.mp4",
+      "edition_url": "https://colombia-al-dia.pages.dev/mycar-2026-12-29-0800.html",
+      "instagram_url": null,
+      "items": [
+        {
+          "title": "Bogotá inicia el montaje de vigas del puente de la calle 100 con carrera Séptima",
+          "summary": "El IDU instaló cuatro de las 32 vigas previstas para el nuevo puente y reportó un avance del 12 % en la estructura.",
+          "source": "Portal Bogotá",
+          "source_url": "https://bogota.gov.co/mi-ciudad/movilidad/2026-12/inicio-izaje-vigas-puente-de-calle-100-con-carrera-septima-en-bogota",
+          "image_file_title": "Bogotá Calle 100 entre 11 y 15.JPG",
+          "photo_credit": "Felipe Restrepo Acosta",
+          "photo_license": "CC BY-SA 3.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Bogot%C3%A1_Calle_100_entre_11_y_15.JPG",
+          "photo_context": "Archivo: calle 100 entre carreras 11 y 15, Bogotá, 2013; no corresponde al izaje. Foto: Felipe Restrepo Acosta / CC BY-SA 3.0 (redimensionada).",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-29/edicion-0800-mycar/mycar-noticia-01.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-29/edicion-0800-mycar/foto-mycar-01.jpg"
+        },
+        {
+          "title": "Ford anuncia medio siglo de liderazgo de su familia F-Series en Estados Unidos",
+          "summary": "La marca estadounidense reporta el hito para toda su familia F-Series, incluida la gama Super Duty.",
+          "source": "CarScoops",
+          "source_url": "https://www.carscoops.com/2358573/50-years-f-series-ford-best-selling-truck/",
+          "image_file_title": "2022 Ford F-150 Lightning.jpg",
+          "photo_credit": "Calreyn88",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:2022_Ford_F-150_Lightning.jpg",
+          "photo_context": "Archivo: Ford F-150 Lightning de 2022; representa la familia F-Series, no todas las versiones contabilizadas. Foto: Calreyn88 / CC BY-SA 4.0 (redimensionada).",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-29/edicion-0800-mycar/mycar-noticia-02.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-29/edicion-0800-mycar/foto-mycar-02.jpg"
+        },
+        {
+          "title": "Hyundai mantiene el precio inicial del Ioniq 9 modelo 2027 en Estados Unidos",
+          "summary": "La gama estadounidense mantiene un precio base de USD 60.605 con destino; el nuevo acabado Black Ink parte de USD 77.140.",
+          "source": "Electrek",
+          "source_url": "https://electrek.co/2026/12/28/hyundai-ioniq-9-60k-starting-price-fanciest-trim-costs-less/",
+          "image_file_title": "Hyundai Ioniq 9 001.jpg",
+          "photo_credit": "JustAnotherCarDesigner",
+          "photo_license": "CC0 1.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Hyundai_Ioniq_9_001.jpg",
+          "photo_context": "Archivo: Hyundai Ioniq 9 fotografiado en 2025; no es el acabado Black Ink anunciado. Foto: JustAnotherCarDesigner / CC0 1.0 (redimensionada).",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-29/edicion-0800-mycar/mycar-noticia-03.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-29/edicion-0800-mycar/foto-mycar-03.jpg"
+        },
+        {
+          "title": "Leapmotor comunica que alcanzó el millón de vehículos vendidos en 2026",
+          "summary": "La fabricante china comunicó su hito anual; su objetivo declarado para 2027 es llegar a 1,4 millones de unidades.",
+          "source": "InsideEVs",
+          "source_url": "https://insideevs.com/news/820235/sales-leapmotor-one-million-china/",
+          "image_file_title": "2025 Leapmotor B10 Design.jpg",
+          "photo_credit": "Chanokchon",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:2025_Leapmotor_B10_Design.jpg",
+          "photo_context": "Archivo: Leapmotor B10 Design de 2025, fotografiado en Tailandia; no corresponde a la producción española ni al anuncio. Foto: Chanokchon / CC BY-SA 4.0 (redimensionada).",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-29/edicion-0800-mycar/mycar-noticia-04.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-29/edicion-0800-mycar/foto-mycar-04.jpg"
+        },
+        {
+          "title": "Un video de Toyota vuelve a mostrar pistas del próximo Corolla",
+          "summary": "Una maqueta que aparece en Toyota Director’s Cut guarda similitudes con el concepto presentado en Japón en 2025.",
+          "source": "Electrek",
+          "source_url": "https://electrek.co/2026/12/28/toyota-reveals-closer-look-at-next-corolla-video/",
+          "image_file_title": "2025 Toyota Corolla Concept.jpg",
+          "photo_credit": "TTTNIS",
+          "photo_license": "CC0 1.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:2025_Toyota_Corolla_Concept.jpg",
+          "photo_context": "Archivo: Corolla Concept exhibido en Japón en 2025; no es la nueva maqueta ni un producto definitivo. Foto: TTTNIS / CC0 1.0 (redimensionada).",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-29/edicion-0800-mycar/mycar-noticia-05.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-29/edicion-0800-mycar/foto-mycar-05.jpg"
+        }
+      ]
+    },
+    {
       "edition_id": "MYCAR-2026-12-27-1800",
       "date": "2026-12-27",
       "slot": "18:00",

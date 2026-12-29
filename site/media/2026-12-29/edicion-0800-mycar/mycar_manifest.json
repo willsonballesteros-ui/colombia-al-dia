@@ -1,0 +1,90 @@
+{
+  "brand": "mycar",
+  "edition": "2026-12-29",
+  "slot": "08:00",
+  "newsCount": 5,
+  "video": "MYCAR_2026-12-29_0800_5_NOTICIAS.mp4",
+  "duration": 48.338254,
+  "sha256": "b5055b02374a4416814cc7a4d7fb4cea66262877f7a144324f449c06e1cc8f94",
+  "photoCredits": [
+    {
+      "file": "foto-01.jpg",
+      "title": "Bogotá Calle 100 entre 11 y 15.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Bogot%C3%A1_Calle_100_entre_11_y_15.JPG",
+      "license": "CC BY-SA 3.0",
+      "author": "Felipe Restrepo Acosta",
+      "context": "Archivo: calle 100 entre carreras 11 y 15, Bogotá, 2013; no corresponde al izaje. Foto: Felipe Restrepo Acosta / CC BY-SA 3.0 (redimensionada).",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Bogot%C3%A1_Calle_100_entre_11_y_15.JPG",
+      "modified": true
+    },
+    {
+      "file": "foto-02.jpg",
+      "title": "2022 Ford F-150 Lightning.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:2022_Ford_F-150_Lightning.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Calreyn88",
+      "context": "Archivo: Ford F-150 Lightning de 2022; representa la familia F-Series, no todas las versiones contabilizadas. Foto: Calreyn88 / CC BY-SA 4.0 (redimensionada).",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/2022_Ford_F-150_Lightning.jpg",
+      "modified": true
+    },
+    {
+      "file": "foto-03.jpg",
+      "title": "Hyundai Ioniq 9 001.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Hyundai_Ioniq_9_001.jpg",
+      "license": "CC0 1.0",
+      "author": "JustAnotherCarDesigner",
+      "context": "Archivo: Hyundai Ioniq 9 fotografiado en 2025; no es el acabado Black Ink anunciado. Foto: JustAnotherCarDesigner / CC0 1.0 (redimensionada).",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/51/Hyundai_Ioniq_9_001.jpg",
+      "modified": true
+    },
+    {
+      "file": "foto-04.jpg",
+      "title": "2025 Leapmotor B10 Design.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:2025_Leapmotor_B10_Design.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Chanokchon",
+      "context": "Archivo: Leapmotor B10 Design de 2025, fotografiado en Tailandia; no corresponde a la producción española ni al anuncio. Foto: Chanokchon / CC BY-SA 4.0 (redimensionada).",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ce/2025_Leapmotor_B10_Design.jpg",
+      "modified": true
+    },
+    {
+      "file": "foto-05.jpg",
+      "title": "2025 Toyota Corolla Concept.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:2025_Toyota_Corolla_Concept.jpg",
+      "license": "CC0 1.0",
+      "author": "TTTNIS",
+      "context": "Archivo: Corolla Concept exhibido en Japón en 2025; no es la nueva maqueta ni un producto definitivo. Foto: TTTNIS / CC0 1.0 (redimensionada).",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2b/2025_Toyota_Corolla_Concept.jpg",
+      "modified": true
+    }
+  ],
+  "voice": "es-CO-SalomeNeural",
+  "voiceSpeed": 1.25,
+  "sourceUrls": [
+    "https://bogota.gov.co/mi-ciudad/movilidad/2026-12/inicio-izaje-vigas-puente-de-calle-100-con-carrera-septima-en-bogota",
+    "https://www.carscoops.com/2358573/50-years-f-series-ford-best-selling-truck/",
+    "https://electrek.co/2026/12/28/hyundai-ioniq-9-60k-starting-price-fanciest-trim-costs-less/",
+    "https://insideevs.com/news/820235/sales-leapmotor-one-million-china/",
+    "https://electrek.co/2026/12/28/toyota-reveals-closer-look-at-next-corolla-video/"
+  ],
+  "imagesCount": 5,
+  "logosCount": 5,
+  "sourceLabelsCount": 5,
+  "audioSegments": 6,
+  "openingSpeech": false,
+  "openingCover": true,
+  "openingCoverDuration": 1.5,
+  "fullNewsAudioFiles": 5,
+  "published": false,
+  "qa": "media_licenses_and_render_verified"
+}
