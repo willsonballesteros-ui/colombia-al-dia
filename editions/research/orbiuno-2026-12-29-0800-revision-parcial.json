@@ -13,6 +13,70 @@
       "approved": false
     }
   ],
-  "nextCandidateIndex": 0,
-  "nextAction": "Contrastar historial y localizar foto autorizada; comenzar lote central desde índice 0."
+  "nextCandidateIndex": 5,
+  "nextAction": "Contrastar historial y localizar foto autorizada; comenzar lote central desde índice 0.",
+  "batches": [
+    [
+      {
+        "url": "https://www.motor1.com/news/820291/koenigsegg-sadairs-spear-lap-record",
+        "locatedUrl": "https://www.motor1.com/news/820291/koenigsegg-sadairs-spear-lap-record",
+        "title": "Koenigsegg Sadair’s Spear Sets New Top Gear Lap Record, Beating The Valkyrie",
+        "source": "Motor1",
+        "dateFromFeed": "2026-12-29T09:55:00+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://insideevs.com/news/820257/waymo-pennsilvania-philadelphia-pittsburgh-next",
+        "locatedUrl": "https://insideevs.com/news/archive/2026/12/",
+        "title": "Waymo Is Bringing Its Driverless Taxis to Pennsylvania. Winter Weather Will Be the Real Test",
+        "source": "InsideEVs",
+        "dateFromFeed": "2026-12-29T07:10:25+00:00",
+        "pageReturned": true,
+        "excerpt": "L100: How Much Charging Time Do You Need For A 1,000-Mile Winter Road Trip? Not Much, Apparently",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar historial, fecha y activos."
+      },
+      {
+        "url": "https://www.eltiempo.com/economia/finanzas-personales/loteria-del-tolima-del-lunes-28-de-diciembre-de-2026-conozca-el-resultado-numero-ganador-y-premios-del-sorteo-de-hoy-3612409",
+        "locatedUrl": "https://www.eltiempo.com/economia/finanzas-personales/loteria-del-tolima-del-lunes-28-de-diciembre-de-2026-conozca-el-resultado-numero-ganador-y-premios-del-sorteo-de-hoy-3612409",
+        "title": "Lotería del Tolima del lunes 28 de diciembre de 2026: conozca el resultado, número ganador y premios del sorteo de hoy",
+        "source": "El Tiempo",
+        "dateFromFeed": "2026-12-29T01:16:06+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.theguardian.com/sport/live/2026/dec/29/south-africa-v-england-second-mens-cricket-test-day-four-live",
+        "locatedUrl": "https://www.theguardian.com/sport/live/2026/dec/29/south-africa-v-england-second-mens-cricket-test-day-four-live",
+        "title": "South Africa set England target of 409 to win second men’s cricket Test, day four – live",
+        "source": "The Guardian",
+        "dateFromFeed": "2026-12-29T11:15:33+00:00",
+        "pageReturned": true,
+        "excerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://variety.com/2026/film/global/hiam-abbass-sofia-asir-gaza-sci-fi-song-of-the-birds-1236985458",
+        "locatedUrl": "https://variety.com/2026/film/global/hiam-abbass-sofia-asir-gaza-sci-fi-song-of-the-birds-1236985458",
+        "title": "Hiam Abbass and Sofia Asir Reunite for Gaza-Set Sci-Fi ‘Song of the Birds’ (EXCLUSIVE)",
+        "source": "Variety",
+        "dateFromFeed": "2026-12-29T11:11:49+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      }
+    ]
+  ]
 }
