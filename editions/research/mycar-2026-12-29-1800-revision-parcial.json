@@ -15,5 +15,74 @@
       "approved": false
     }
   ],
-  "nextCandidateIndex": 0
+  "nextCandidateIndex": 5,
+  "batches": [
+    [
+      {
+        "url": "https://www.carscoops.com/2359448/gm-carjackers-driven-police-station",
+        "locatedUrl": "https://www.carscoops.com/?p=1672628",
+        "title": "GM Wants Carjackers To Find Themselves Being Driven To A Police Station",
+        "source": "Carscoops",
+        "dateFromFeed": "2026-12-29T21:00:00+00:00",
+        "pageReturned": true,
+        "excerpt": "L77: As automakers work more with hands-off driving, an easy, and useful hands-off service would be escorting a potential cri",
+        "urlInOrbiunoArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://insideevs.com/news/820364/3000-byd-flash-charging-china",
+        "locatedUrl": "https://insideevs.com/news/820364/3000-byd-flash-charging-china",
+        "title": "BYD's Megawatt EV Charging Network Is Expanding At Breakneck Speed",
+        "source": "InsideEVs",
+        "dateFromFeed": "2026-12-29T20:31:54+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInOrbiunoArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.motor1.com/news/820371/fiat-panda-4x4-p4nd4-restomod",
+        "locatedUrl": "https://www.motor1.com/news/",
+        "title": "This Fiat Panda 4x4 Restomod Is The Tiny Off-Roader Of Our Dreams",
+        "source": "Motor1",
+        "dateFromFeed": "2026-12-29T20:29:18+00:00",
+        "pageReturned": true,
+        "excerpt": "L173: The Italian-built restomod features locking front and rear differentials, upgraded suspension, and up to 100 horsepower",
+        "urlInOrbiunoArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://electrek.co/2026/12/29/lucid-offering-up-to-16000-off-gravity-ev-deals-wont-return-in-2027",
+        "locatedUrl": "https://electrek.co/?trk=article-ssr-frontend-pulse_little-text-block",
+        "title": "Lucid is offering up to $16,000 off the Gravity, but these EV deals won’t return in 2027",
+        "source": "Electrek",
+        "dateFromFeed": "2026-12-29T19:02:01+00:00",
+        "pageReturned": true,
+        "excerpt": "L158: New patent drawings have emerged in Vietnam showing what could be a new Ferrari hypercar just in time for the Italian a",
+        "urlInOrbiunoArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.carscoops.com/2359338/custom-pajero-patrol-land-cruiser-gx-tokyo",
+        "locatedUrl": "https://www.carscoops.com/?p=27492",
+        "title": "Jaos Previews Custom Pajero, Patrol, Land Cruiser, And GX Ahead Of Tokyo Debut",
+        "source": "Carscoops",
+        "dateFromFeed": "2026-12-29T19:49:28+00:00",
+        "pageReturned": true,
+        "excerpt": "L77: As automakers work more with hands-off driving, an easy, and useful hands-off service would be escorting a potential cri",
+        "urlInOrbiunoArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      }
+    ]
+  ]
 }
