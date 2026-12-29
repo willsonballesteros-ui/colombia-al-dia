@@ -15,7 +15,7 @@
       "approved": false
     }
   ],
-  "nextCandidateIndex": 5,
+  "nextCandidateIndex": 10,
   "batches": [
     [
       {
@@ -78,6 +78,73 @@
         "dateFromFeed": "2026-12-29T19:49:28+00:00",
         "pageReturned": true,
         "excerpt": "L77: As automakers work more with hands-off driving, an easy, and useful hands-off service would be escorting a potential cri",
+        "urlInOrbiunoArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      }
+    ],
+    [
+      {
+        "url": "https://electrek.co/2026/12/29/ego-24-inch-two-stage-cordless-snow-blower",
+        "locatedUrl": "https://electrek.co/2026/12/29/ego-24-inch-two-stage-cordless-snow-blower/",
+        "title": "EGO 24-inch two-stage cordless snow blower hits $1,499 low + others from $299, 48V 14-inch Greenworks chainsaw kit $179, more",
+        "source": "Electrek",
+        "dateFromFeed": "2026-12-29T19:00:00+00:00",
+        "pageReturned": true,
+        "excerpt": "L49: Our penultimate Green Deals edition for 2026 is focusing on tool deals, starting with the roundup of EGO snow clearing s",
+        "urlInOrbiunoArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Oferta de jardinería sin novedad automotriz"
+      },
+      {
+        "url": "https://insideevs.com/news/820354/tesla-door-handle-probe-expanded",
+        "locatedUrl": "https://insideevs.com/tag/electric-vehicles/",
+        "title": "The Investigation Into Tesla's Door Handles Now Covers Nearly Every Tesla Sold In America",
+        "source": "InsideEVs",
+        "dateFromFeed": "2026-12-29T18:41:00+00:00",
+        "pageReturned": true,
+        "excerpt": "L50: The Onstar AI Assistant comes first to the 2027 Cadillac Lyriq, followed by the 2027 Chevrolet Silverado and GMC Sierra ",
+        "urlInOrbiunoArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.carscoops.com/2357850/slate-auto-truck-production-started",
+        "locatedUrl": "https://www.carscoops.com/?p=3290313",
+        "title": "Believe It Or Not, Slate Has Actually Started Production Of Its Truck",
+        "source": "Carscoops",
+        "dateFromFeed": "2026-12-29T19:00:00+00:00",
+        "pageReturned": true,
+        "excerpt": "L159: Dodge slashed the typical development timeline by more than half to get the 2027 Charger SRT into NASCAR. Will rapid de",
+        "urlInOrbiunoArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.motor1.com/news/820357/tuned-mustang-gtd-1111-horsepower",
+        "locatedUrl": "https://www.motor1.com/news/820357/tuned-mustang-gtd-1111-horsepower/",
+        "title": "This Mustang GTD Makes More Power Than A Bugatti",
+        "source": "Motor1",
+        "dateFromFeed": "2026-12-29T16:58:04+00:00",
+        "pageReturned": true,
+        "excerpt": "L34: The Ford Mustang GTD is already one of the most powerful, most ridiculous vehicles on the planet. Its supercharged 5.2-l",
+        "urlInOrbiunoArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://electrek.co/2026/12/29/bmw-luxury-ev-hit-sales",
+        "locatedUrl": "https://electrek.co/2026/12/29/bmw-luxury-ev-hit-sales/",
+        "title": "BMW may have a luxury EV hit on its hands, and the sales numbers back it up",
+        "source": "Electrek",
+        "dateFromFeed": "2026-12-29T17:25:08+00:00",
+        "pageReturned": true,
+        "excerpt": "L51: BMW might have finally cracked the luxury EV formula. Its 【35†new iX3】 is off to an impressive start, outselling luxury ",
         "urlInOrbiunoArchive": false,
         "approved": false,
         "photoRightsVerified": false,
