@@ -15,7 +15,7 @@
       "approved": false
     }
   ],
-  "nextCandidateIndex": 20,
+  "nextCandidateIndex": 25,
   "batches": [
     [
       {
@@ -283,6 +283,73 @@
         "approved": false,
         "photoRightsVerified": false,
         "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      }
+    ],
+    [
+      {
+        "url": "https://www.noticiascaracol.com/mundo/la-onu-condena-agresion-de-estados-unidos-a-cuba-mientras-trump-mantiene-la-presion-contra-la-isla-cb20",
+        "locatedUrl": "https://www.noticiascaracol.com/mundo/que-esta-pasando-en-cuba-alina-fernandez-hija-de-fidel-castro-hablo-sobre-el-futuro-de-la-isla-rg10",
+        "title": "La ONU condena agresión de Estados Unidos a Cuba mientras Trump mantiene la presión",
+        "source": "Noticias Caracol",
+        "dateFromFeed": "2026-12-29T20:17:08+00:00",
+        "pageReturned": true,
+        "excerpt": "L152: La situación de Cuba, marcada por dificultades económicas, problemas de abastecimiento y una prolongada crisis social, ",
+        "urlInOrbiunoArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://variety.com/2026/tv/news/emily-in-paris-ratings-final-season-netflix-top-10-1236985597",
+        "locatedUrl": "https://variety.com/2026/tv/news/emily-in-paris-ratings-final-season-netflix-top-10-1236985597",
+        "title": "‘Emily in Paris’ Ratings: Final Season Dominates Netflix Top 10 in Christmas Week Debut",
+        "source": "Variety",
+        "dateFromFeed": "2026-12-29T20:15:10+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInOrbiunoArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.noticiascaracol.com/politica/de-la-espriella-firma-23-nuevas-extradiciones-un-exalcalde-y-cabecillas-entre-los-procesados-rg10",
+        "locatedUrl": "https://www.noticiascaracol.com/autor/juan-roberto-vargas",
+        "title": "De la Espriella firma 23 nuevas extradiciones: un exalcalde y cabecillas entre los procesados",
+        "source": "Noticias Caracol",
+        "dateFromFeed": "2026-12-29T20:01:02+00:00",
+        "pageReturned": true,
+        "excerpt": "",
+        "urlInOrbiunoArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.npr.org/2026/12/29/nx-s1-6090087/turkey-cave-paintings-mining-art",
+        "locatedUrl": "https://www.npr.org/2026/12/29/nx-s1-6090087/turkey-cave-paintings-mining-art",
+        "title": "8,000-year-old cave art under threat from mining boom in Turkey",
+        "source": "NPR",
+        "dateFromFeed": "2026-12-29T20:01:21+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInOrbiunoArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261229-cobalto-n%C3%ADquel-y-otros-recursos-naturales-la-riqueza-que-persigue-trump-en-cuba",
+        "locatedUrl": "https://www.france24.com/es/am%C3%A9rica-latina/20261229-cobalto-n%C3%ADquel-y-otros-recursos-naturales-la-riqueza-que-persigue-trump-en-cuba",
+        "title": "Cobalto, níquel y otros recursos naturales: ¿la riqueza que persigue Trump en Cuba?",
+        "source": "France 24",
+        "dateFromFeed": "2026-12-29T19:53:11+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInOrbiunoArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
       }
     ]
   ]
