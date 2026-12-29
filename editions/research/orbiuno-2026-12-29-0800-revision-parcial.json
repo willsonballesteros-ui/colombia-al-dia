@@ -13,7 +13,7 @@
       "approved": false
     }
   ],
-  "nextCandidateIndex": 20,
+  "nextCandidateIndex": 25,
   "nextAction": "Contrastar historial y localizar foto autorizada; comenzar lote central desde índice 0.",
   "batches": [
     [
@@ -257,6 +257,68 @@
         "title": "The Cuba attack: A desperate attempt to distract",
         "source": "Al Jazeera",
         "dateFromFeed": "2026-12-29T10:53:42+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      }
+    ],
+    [
+      {
+        "url": "https://www.motor1.com/news/820302/ram-airbag-recall-trucks",
+        "locatedUrl": "https://www.motor1.com/news/820302/ram-airbag-recall-trucks",
+        "title": "Ram Recalls Over 62,000 Trucks Over Potentially Rupturing Airbags",
+        "source": "Motor1",
+        "dateFromFeed": "2026-12-29T10:45:32+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.noticiascaracol.com/mundo/un-ano-de-presion-creciente-de-ee-uu-a-cuba-hasta-el-ataque-de-precision-en-la-habana-cb20",
+        "locatedUrl": "https://www.noticiascaracol.com/mundo/un-ano-de-presion-creciente-de-ee-uu-a-cuba-hasta-el-ataque-de-precision-en-la-habana-cb20",
+        "title": "Un año de presión creciente de EE.UU. a Cuba hasta el \"ataque de precisión\" en La Habana",
+        "source": "Noticias Caracol",
+        "dateFromFeed": "2026-12-28T20:01:17+00:00",
+        "pageReturned": true,
+        "excerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://variety.com/2026/film/news/macaulay-culkin-catherine-ohara-home-alone-reunion-1236985450",
+        "locatedUrl": "https://variety.com/2026/film/news/macaulay-culkin-catherine-ohara-home-alone-reunion-1236985450",
+        "title": "Macaulay Culkin Says He and Catherine O’Hara Had ‘Lost Track’ of Each Other Before His Walk of Fame Ceremony, But They Began ‘Talking About Doing Some Stuff Together’",
+        "source": "Variety",
+        "dateFromFeed": "2026-12-29T10:20:20+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.carscoops.com/2357752/porsche-boxster-electric-launch",
+        "locatedUrl": "https://www.carscoops.com/?p=3341654",
+        "title": "Porsche Set To Unwrap Its Electric Boxster February 23",
+        "source": "Carscoops",
+        "dateFromFeed": "2026-12-29T10:00:00+00:00",
+        "pageReturned": true,
+        "excerpt": "L66: This contest entry might show us the next-generation Toyota Corolla, but too many questions remain to convince us this is the",
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar historial, fecha y activos."
+      },
+      {
+        "url": "https://www.npr.org/2026/12/29/g-s1-158938/in-memoriam-2026-the-musicians-we-lost",
+        "locatedUrl": "https://www.npr.org/2026/12/29/g-s1-158938/in-memoriam-2026-the-musicians-we-lost",
+        "title": "In Memoriam 2026: The Musicians We Lost",
+        "source": "NPR",
+        "dateFromFeed": "2026-12-29T10:00:00+00:00",
         "pageReturned": false,
         "excerpt": "",
         "approved": false,
