@@ -25,7 +25,7 @@
       "logoVerified": false
     }
   ],
-  "nextCandidateIndex": 15,
+  "nextCandidateIndex": 20,
   "batches": [
     [
       {
@@ -226,6 +226,73 @@
         "approved": false,
         "photoRightsVerified": false,
         "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      }
+    ],
+    [
+      {
+        "url": "https://variety.com/2026/film/global/timothee-chalamet-dune-part-three-behind-the-scenes-video-1236985448",
+        "locatedUrl": "https://variety.com/2026/film/global/timothee-chalamet-dune-part-three-behind-the-scenes-video-1236985448",
+        "title": "Timothée Chalamet Says ‘People Are Yearning for Great Movies Made Real,’ in Promotional Behind-the-Scenes Video for ‘Dune: Part Three’ (EXCLUSIVE)",
+        "source": "Variety",
+        "dateFromFeed": "2026-12-30T10:16:36+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.aljazeera.com/sports/2026/12/30/andreeva-wins-in-south-korea-as-tennis-stars-balance-burnout-and-big-money?traffic_source=rss",
+        "locatedUrl": "https://www.aljazeera.com/sports/2026/12/30/andreeva-wins-in-south-korea-as-tennis-stars-balance-burnout-and-big-money",
+        "title": "Andreeva wins in South Korea as tennis stars balance burnout and big money",
+        "source": "Al Jazeera",
+        "dateFromFeed": "2026-12-30T08:23:15+00:00",
+        "pageReturned": true,
+        "excerpt": "L39: Top women’s players talk to Al Jazeera about the pressures and rivalries that will shape the 2027 season",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.infobae.com/colombia/2026/12/30/declarar-desierto-el-proceso-de-compra-de-aeronaves-del-ejercito-podria-dejar-una-necesidad-publica-sin-atender-hasta-mitad-de-2027",
+        "locatedUrl": "https://www.infobae.com/colombia/2026/12/30/declarar-desierto-el-proceso-de-compra-de-aeronaves-del-ejercito-podria-dejar-una-necesidad-publica-sin-atender-hasta-mitad-de-2027/?outputType=amp-type",
+        "title": "Declarar desierto el proceso de compra de aeronaves del Ejército podría dejar una necesidad pública sin atender hasta mitad de 2027",
+        "source": "Infobae Colombia",
+        "dateFromFeed": "2026-12-30T10:08:30+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/30/dune-to-show-in-china-after-premiere-cancelled-over-dalai-lama-row?traffic_source=rss",
+        "locatedUrl": "https://www.aljazeera.com/news/2026/12/30/dune-to-show-in-china-after-premiere-cancelled-over-dalai-lama-row",
+        "title": "Dune to show in China after premiere cancelled over Dalai Lama row",
+        "source": "Al Jazeera",
+        "dateFromFeed": "2026-12-30T08:07:37+00:00",
+        "pageReturned": true,
+        "excerpt": "L49: The Chinese premiere of Dune Part 3 was cancelled after its costume designer said a robe used in the movie was inspired ",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.eltiempo.com/economia/sectores/son-suficientes-las-medidas-del-gobierno-para-amortiguar-el-impacto-del-acuerdo-comercial-con-estados-unidos-para-arroceros-y-ganaderos-3612591",
+        "locatedUrl": "https://www.eltiempo.com/economia/sectores/son-suficientes-las-medidas-del-gobierno-para-amortiguar-el-impacto-del-acuerdo-comercial-con-estados-unidos-para-arroceros-y-ganaderos-3612591",
+        "title": "¿Son suficientes las medidas del Gobierno para amortiguar el impacto del acuerdo comercial con Estados Unidos para arroceros y ganaderos?",
+        "source": "El Tiempo",
+        "dateFromFeed": "2026-12-29T20:58:11+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
       }
     ]
   ]
