@@ -1,0 +1,29 @@
+{
+  "brand": "ORBIUNO",
+  "editionDate": "2026-12-30",
+  "editionSlot": "08:00",
+  "supplemental": [
+    {
+      "url": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/mantenimiento-grama-estadio-techo-bogota-para-el-futbol-profesional",
+      "facts": "IDRD interviene la grama híbrida y ajusta la altura del césped antes del torneo.",
+      "photoSource": "https://commons.wikimedia.org/wiki/File:Estadio_Metropolitano_de_Techo_3.jpg",
+      "photoAuthor": "MrMatz07",
+      "photoLicense": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "taken": "2026-05-17",
+      "context": "Archivo de la sede; no ilustra trabajos de diciembre.",
+      "binary": "HTTP 403; no se obtuvo SHA ni se verificó visualmente. Sustituir fotografía.",
+      "originalOpened": true,
+      "approved": false,
+      "logoVerified": false
+    },
+    {
+      "url": "https://bogota.gov.co/mi-ciudad/educacion/2026-12/fechas-de-inicio-de-clases-en-colegios-distritales-en-bogota-para-2027",
+      "facts": "Portal Bogotá indica inicio de clases el 25 de enero y 40 semanas lectivas. Resolución 1230 de octubre; enlace PDF no accesible. Evaluar si hay novedad.",
+      "originalOpened": true,
+      "approved": false,
+      "logoVerified": false
+    }
+  ],
+  "nextCandidateIndex": 0
+}
