@@ -1,0 +1,103 @@
+{
+  "brand": "orbiuno",
+  "edition": "2026-12-30",
+  "slot": "18:00",
+  "newsCount": 6,
+  "video": "ORBIUNO_2026-12-30_1800_6_NOTICIAS.mp4",
+  "duration": 47.897234,
+  "sha256": "101da6c9d7f709ee5242f9be356d3d29e994a03b0c873d552d5d225ae287a641",
+  "photoCredits": [
+    {
+      "file": "foto-01.jpg",
+      "title": "Viaducto Línea 1 en Portal Américas.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Viaducto_L%C3%ADnea_1_en_Portal_Am%C3%A9ricas.jpg",
+      "license": "CC0 1.0",
+      "author": "ShijiKamio",
+      "context": "Viaducto del Metro de Bogotá visto desde el Portal Américas en junio de 2026. Archivo; no muestra el tren 27 ni su llegada. Imagen redimensionada.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/66/Viaducto_L%C3%ADnea_1_en_Portal_Am%C3%A9ricas.jpg",
+      "modified": true
+    },
+    {
+      "file": "foto-02.jpg",
+      "title": "Home Office, 2 Marsham Street, London.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Home_Office,_2_Marsham_Street,_London.jpg",
+      "license": "CC BY-SA 2.0",
+      "author": "Steph Gray",
+      "context": "Archivo de la sede del Home Office británico en Londres en 2010; no muestra la central telefónica ni la aplicación. Imagen redimensionada; se conserva CC BY-SA 2.0.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Home_Office%2C_2_Marsham_Street%2C_London.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "modified": true
+    },
+    {
+      "file": "foto-03.jpg",
+      "title": "Medellín-aerial view.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Medell%C3%ADn-aerial_view.jpg",
+      "license": "CC BY 2.0",
+      "author": "Luis Perez",
+      "context": "Panorámica del centro de Medellín, fotografía de mayo de 2009. Archivo de la ciudad; no muestra los viajes de promoción de 2026. Imagen redimensionada.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/Medell%C3%ADn-aerial_view.jpg",
+      "modified": true
+    },
+    {
+      "file": "foto-04.jpg",
+      "title": "Artemis 1 SLS Rollout.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Artemis_1_SLS_Rollout.jpg",
+      "license": "Public domain",
+      "author": "Joel Kowsky / NASA",
+      "context": "Traslado del lanzador Artemis I en marzo de 2022, misión relacionada con evaluaciones premiadas; archivo NASA, no fotografía de la ceremonia de 2026. Imagen redimensionada.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Artemis_1_SLS_Rollout.jpg",
+      "modified": true
+    },
+    {
+      "file": "foto-05.jpg",
+      "title": "Port Talbot Steelworks, Luftbild.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Port_Talbot_Steelworks,_Luftbild.jpg",
+      "license": "CC BY 2.0",
+      "author": "Clint Budd",
+      "context": "Vista aérea de la acería de Port Talbot (Gales) en abril de 2023. Archivo; no muestra el progreso del nuevo horno en 2026. Imagen redimensionada.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/50/Port_Talbot_Steelworks%2C_Luftbild.jpg",
+      "modified": true
+    },
+    {
+      "file": "foto-06.jpg",
+      "title": "ISS062-E-40353: Lake Skadar",
+      "source": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/",
+      "license": "Public domain",
+      "author": "NASA / ISS Crew Earth Observations Facility, Earth Science and Remote Sensing Unit, Johnson Space Center",
+      "context": "Fotografía de la tripulación de la Expedición 62 captada el 21 de febrero de 2020, republicada por NASA el 30 de diciembre de 2026. Imagen redimensionada; no es una observación del día.",
+      "rightsVerified": true,
+      "imageType": "archival_relevant_photo",
+      "originalUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--two/countdowntwo_iss062e040353_lrg.jpg?fit=clip&h=1200&w=1200",
+      "modified": true
+    }
+  ],
+  "voice": "es-CO-SalomeNeural",
+  "voiceSpeed": 1.25,
+  "sourceUrls": [
+    "https://bogota.gov.co/mi-ciudad/movilidad/2026-12/ya-esta-en-colombia-el-tren-numero-27-de-linea-1-del-metro-de-bogota",
+    "https://www.gov.uk/algorithmic-transparency-records/home-office-101-natural-language-switchboard",
+    "https://www.medellin.gov.co/es/sala-de-prensa/noticias/medellin-lleva-sus-experiencias-turisticas-al-mundo-con-viajes-de-familiarizacion-prensa-y-creadores-de-contenido/",
+    "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
+    "https://www.gov.uk/government/news/standing-up-for-wales-welsh-secretary-stephen-kinnock-looks-ahead-to-2027",
+    "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/"
+  ],
+  "imagesCount": 6,
+  "logosCount": 6,
+  "sourceLabelsCount": 6,
+  "audioSegments": 7,
+  "openingSpeech": false,
+  "openingCover": true,
+  "openingCoverDuration": 1.5,
+  "fullNewsAudioFiles": 6,
+  "published": false,
+  "qa": "media_licenses_and_render_verified"
+}

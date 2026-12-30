@@ -1,6 +1,6 @@
 {
   "brand": "ORBIUNO | Colombia al Día",
-  "editionDate": "2026-12-29",
+  "editionDate": "2026-12-30",
   "editedAtBogota": "2026-11-15T10:11:03-05:00",
   "siteVersion": "3.0",
   "disclaimer": "El portal presenta resúmenes originales con enlaces a fuentes públicas. Los hechos se atribuyen a sus emisores; denuncias y hallazgos preliminares no equivalen a condenas.",
@@ -43516,6 +43516,252 @@
       "instagramReelOrder": 6,
       "audioIsFullPublisherArticle": false,
       "audioFullTextEs": "El Departamento de Trabajo y Pensiones del Reino Unido informó que, desde que puso en línea su servicio de certificación de prestaciones en septiembre de 2025, se han registrado alrededor de un millón de descargas. El documento permite a quienes reciben algunas ayudas demostrar su condición ante organizaciones y empresas.\n\nEl certificado puede facilitar el acceso a descuentos específicos en servicios como la electricidad, la conectividad y determinados impuestos municipales. La modernización elimina la necesidad de desplazarse o llamar en muchas de las solicitudes habituales.\n\nLa cifra difundida se refiere a usos acumulados del servicio, no a una verificación individual de descuentos efectivamente concedidos. Cada proveedor mantiene sus requisitos y decide si corresponde aplicar la ayuda. El informe describe un trámite británico y no implica que las mismas condiciones existan en Colombia."
+    },
+    {
+      "id": "orbiuno-20261230-1800-1",
+      "date": "2026-12-30",
+      "editionSlot": "18:00",
+      "priority": 1,
+      "title": "Bogotá ya tiene en Colombia 27 de los 30 trenes de su Metro",
+      "category": "Colombia",
+      "level": "Noticia verificada · enfoque constructivo",
+      "sources": [
+        {
+          "name": "Portal Bogotá",
+          "url": "https://bogota.gov.co/mi-ciudad/movilidad/2026-12/ya-esta-en-colombia-el-tren-numero-27-de-linea-1-del-metro-de-bogota"
+        }
+      ],
+      "summary": "El tren número 27 de la Línea 1 llegó al país; quedan tres por recibir y la operación comercial se proyecta para marzo de 2028.",
+      "executiveSummary": "El tren número 27 de la Línea 1 llegó al país; quedan tres por recibir y la operación comercial se proyecta para marzo de 2028.",
+      "reelLine": "Llegó a Colombia el tren veintisiete del Metro de Bogotá. La flota estará compuesta por treinta trenes automáticos.",
+      "verification": "editorial_verified",
+      "sourceLanguage": "es",
+      "originalArticleTextEs": "La Empresa Metro de Bogotá informó este miércoles que el tren número 27 de la primera línea ya se encuentra en Colombia. El vehículo deberá trasladarse al patio taller del proyecto, ubicado en Bosa. Según el alcalde Carlos Fernando Galán, los tres trenes que faltan deben completar su llegada durante los primeros meses de 2027.\n\nCada unidad tiene seis vagones y una longitud total de 134 metros. La capacidad anunciada es de hasta 1.800 personas por tren. La operación se ha diseñado para funcionar de manera automatizada, con control manual disponible para determinadas contingencias y maniobras de mantenimiento.\n\nEl Distrito calcula que el recorrido desde Bosa hasta el punto de la avenida Caracas con calle 72 tomará alrededor de 27 minutos cuando el sistema preste servicio comercial. La fecha prevista de entrada en operación es marzo de 2028. La recepción de este tren es un avance de la flota, no el inicio de la operación con pasajeros.",
+      "originalArticleByline": "Redacción ORBIUNO",
+      "originalArticleSourceUrls": [
+        "https://bogota.gov.co/mi-ciudad/movilidad/2026-12/ya-esta-en-colombia-el-tren-numero-27-de-linea-1-del-metro-de-bogota"
+      ],
+      "originalArticleReviewed": true,
+      "originalArticleReviewStatus": "aprobada",
+      "originalArticleIsPublisherVerbatim": false,
+      "originalArticleIsOwnWork": true,
+      "imageType": "licensed_archival_photo",
+      "imageRightsVerified": true,
+      "imageUrl": "./media/2026-12-30/edicion-1800-orbiuno/foto-orbiuno-01.jpg",
+      "imageCredit": "ShijiKamio",
+      "imageLicense": "CC0 1.0",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Viaducto_L%C3%ADnea_1_en_Portal_Am%C3%A9ricas.jpg",
+      "imageCaption": "Viaducto del Metro de Bogotá visto desde el Portal Américas en junio de 2026. Archivo; no muestra el tren 27 ni su llegada. Imagen redimensionada.",
+      "imageAlt": "Viaducto del Metro de Bogotá visto desde el Portal Américas en junio de 2026. Archivo; no muestra el tren 27 ni su llegada. Imagen redimensionada.",
+      "photoMatchReviewed": true,
+      "instagramReelOrder": 1,
+      "audioIsFullPublisherArticle": false,
+      "audioFullTextEs": "La Empresa Metro de Bogotá informó este miércoles que el tren número 27 de la primera línea ya se encuentra en Colombia. El vehículo deberá trasladarse al patio taller del proyecto, ubicado en Bosa. Según el alcalde Carlos Fernando Galán, los tres trenes que faltan deben completar su llegada durante los primeros meses de 2027.\n\nCada unidad tiene seis vagones y una longitud total de 134 metros. La capacidad anunciada es de hasta 1.800 personas por tren. La operación se ha diseñado para funcionar de manera automatizada, con control manual disponible para determinadas contingencias y maniobras de mantenimiento.\n\nEl Distrito calcula que el recorrido desde Bosa hasta el punto de la avenida Caracas con calle 72 tomará alrededor de 27 minutos cuando el sistema preste servicio comercial. La fecha prevista de entrada en operación es marzo de 2028. La recepción de este tren es un avance de la flota, no el inicio de la operación con pasajeros."
+    },
+    {
+      "id": "orbiuno-20261230-1800-2",
+      "date": "2026-12-30",
+      "editionSlot": "18:00",
+      "priority": 2,
+      "title": "Reino Unido documenta un sistema de lenguaje natural para llamadas no urgentes",
+      "category": "Tecnología",
+      "level": "Noticia verificada · enfoque constructivo",
+      "sources": [
+        {
+          "name": "Home Office",
+          "url": "https://www.gov.uk/algorithmic-transparency-records/home-office-101-natural-language-switchboard"
+        }
+      ],
+      "summary": "La ficha pública del sistema 101 explica cómo clasifica el motivo de la llamada, sus proveedores y las condiciones de tratamiento de las transcripciones.",
+      "executiveSummary": "La ficha pública del sistema 101 explica cómo clasifica el motivo de la llamada, sus proveedores y las condiciones de tratamiento de las transcripciones.",
+      "reelLine": "El Reino Unido prueba cómo dirigir llamadas policiales no urgentes con procesamiento del lenguaje natural, con reglas publicadas sobre el uso de datos.",
+      "verification": "editorial_verified",
+      "sourceLanguage": "es",
+      "originalArticleTextEs": "El Gobierno británico publicó el 30 de diciembre el registro de transparencia de un sistema que analiza el lenguaje de las llamadas al número 101, utilizado para situaciones policiales no urgentes. La herramienta se encuentra en fase de prueba pública y pretende orientar a quien busca ayuda de una entidad diferente a la policía.\n\nEl sistema solicita al interlocutor que explique brevemente por qué está llamando. Compara esa intervención con ejemplos previamente definidos para encontrar el tipo de consulta. La ficha describe una función de encaminamiento, no la resolución automática de denuncias ni la sustitución de los canales de emergencia.\n\nEl documento identifica a Vodafone como proveedor contratado y a Google y Cisco entre los participantes técnicos. También explica que Google procesa el audio para obtener una transcripción y que conserva esta última durante 14 días, sin autorización contractual para reutilizarla en entrenamiento de modelos. Publicar estas condiciones permite examinar el funcionamiento del servicio y las responsabilidades de sus operadores.",
+      "originalArticleByline": "Redacción ORBIUNO",
+      "originalArticleSourceUrls": [
+        "https://www.gov.uk/algorithmic-transparency-records/home-office-101-natural-language-switchboard"
+      ],
+      "originalArticleReviewed": true,
+      "originalArticleReviewStatus": "aprobada",
+      "originalArticleIsPublisherVerbatim": false,
+      "originalArticleIsOwnWork": true,
+      "imageType": "licensed_archival_photo",
+      "imageRightsVerified": true,
+      "imageUrl": "./media/2026-12-30/edicion-1800-orbiuno/foto-orbiuno-02.jpg",
+      "imageCredit": "Steph Gray",
+      "imageLicense": "CC BY-SA 2.0",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Home_Office,_2_Marsham_Street,_London.jpg",
+      "imageCaption": "Archivo de la sede del Home Office británico en Londres en 2010; no muestra la central telefónica ni la aplicación. Imagen redimensionada; se conserva CC BY-SA 2.0.",
+      "imageAlt": "Archivo de la sede del Home Office británico en Londres en 2010; no muestra la central telefónica ni la aplicación. Imagen redimensionada; se conserva CC BY-SA 2.0.",
+      "photoMatchReviewed": true,
+      "instagramReelOrder": 2,
+      "audioIsFullPublisherArticle": false,
+      "audioFullTextEs": "El Gobierno británico publicó el 30 de diciembre el registro de transparencia de un sistema que analiza el lenguaje de las llamadas al número 101, utilizado para situaciones policiales no urgentes. La herramienta se encuentra en fase de prueba pública y pretende orientar a quien busca ayuda de una entidad diferente a la policía.\n\nEl sistema solicita al interlocutor que explique brevemente por qué está llamando. Compara esa intervención con ejemplos previamente definidos para encontrar el tipo de consulta. La ficha describe una función de encaminamiento, no la resolución automática de denuncias ni la sustitución de los canales de emergencia.\n\nEl documento identifica a Vodafone como proveedor contratado y a Google y Cisco entre los participantes técnicos. También explica que Google procesa el audio para obtener una transcripción y que conserva esta última durante 14 días, sin autorización contractual para reutilizarla en entrenamiento de modelos. Publicar estas condiciones permite examinar el funcionamiento del servicio y las responsabilidades de sus operadores."
+    },
+    {
+      "id": "orbiuno-20261230-1800-3",
+      "date": "2026-12-30",
+      "editionSlot": "18:00",
+      "priority": 3,
+      "title": "Medellín amplía su promoción turística con creadores de seis países",
+      "category": "Economía",
+      "level": "Noticia verificada · enfoque constructivo",
+      "sources": [
+        {
+          "name": "Alcaldía de Medellín",
+          "url": "https://www.medellin.gov.co/es/sala-de-prensa/noticias/medellin-lleva-sus-experiencias-turisticas-al-mundo-con-viajes-de-familiarizacion-prensa-y-creadores-de-contenido/"
+        }
+      ],
+      "summary": "Un balance distrital destaca viajes de promoción con profesionales del turismo y contenidos digitales para difundir la oferta local en nuevos mercados.",
+      "executiveSummary": "Un balance distrital destaca viajes de promoción con profesionales del turismo y contenidos digitales para difundir la oferta local en nuevos mercados.",
+      "reelLine": "Medellín conecta sus experiencias comunitarias con operadores turísticos, prensa y creadores de contenido de seis países.",
+      "verification": "editorial_verified",
+      "sourceLanguage": "es",
+      "originalArticleTextEs": "Medellín presentó este miércoles el balance de una estrategia que invita a operadores de viajes, periodistas y creadores digitales a conocer experiencias turísticas directamente en los barrios y corregimientos. La Secretaría de Turismo y Entretenimiento trabaja con el Greater Medellín Convention & Visitors Bureau para acercar la oferta local a quienes la pueden promocionar o comercializar en otros lugares.\n\nSegún el Distrito, entre enero y julio de 2026 se organizaron seis viajes de familiarización y cuatro de prensa. En septiembre, una actividad desarrollada con Despegar reunió a creadores procedentes de Argentina, Brasil, Chile, Colombia, México y Perú. Las experiencias incluyen gastronomía, arte urbano y tradiciones locales.\n\nPara diciembre se programaron iniciativas dirigidas al mercado español y a compradores especializados de Canadá y Estados Unidos. El comunicado presenta dichas agendas como acciones previstas y no confirma por sí solo su ejecución completa. El objetivo es aumentar la presencia internacional de los servicios ofrecidos por empresas, guías, artistas y comunidades de Medellín.",
+      "originalArticleByline": "Redacción ORBIUNO",
+      "originalArticleSourceUrls": [
+        "https://www.medellin.gov.co/es/sala-de-prensa/noticias/medellin-lleva-sus-experiencias-turisticas-al-mundo-con-viajes-de-familiarizacion-prensa-y-creadores-de-contenido/"
+      ],
+      "originalArticleReviewed": true,
+      "originalArticleReviewStatus": "aprobada",
+      "originalArticleIsPublisherVerbatim": false,
+      "originalArticleIsOwnWork": true,
+      "imageType": "licensed_archival_photo",
+      "imageRightsVerified": true,
+      "imageUrl": "./media/2026-12-30/edicion-1800-orbiuno/foto-orbiuno-03.jpg",
+      "imageCredit": "Luis Perez",
+      "imageLicense": "CC BY 2.0",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Medell%C3%ADn-aerial_view.jpg",
+      "imageCaption": "Panorámica del centro de Medellín, fotografía de mayo de 2009. Archivo de la ciudad; no muestra los viajes de promoción de 2026. Imagen redimensionada.",
+      "imageAlt": "Panorámica del centro de Medellín, fotografía de mayo de 2009. Archivo de la ciudad; no muestra los viajes de promoción de 2026. Imagen redimensionada.",
+      "photoMatchReviewed": true,
+      "instagramReelOrder": 3,
+      "audioIsFullPublisherArticle": false,
+      "audioFullTextEs": "Medellín presentó este miércoles el balance de una estrategia que invita a operadores de viajes, periodistas y creadores digitales a conocer experiencias turísticas directamente en los barrios y corregimientos. La Secretaría de Turismo y Entretenimiento trabaja con el Greater Medellín Convention & Visitors Bureau para acercar la oferta local a quienes la pueden promocionar o comercializar en otros lugares.\n\nSegún el Distrito, entre enero y julio de 2026 se organizaron seis viajes de familiarización y cuatro de prensa. En septiembre, una actividad desarrollada con Despegar reunió a creadores procedentes de Argentina, Brasil, Chile, Colombia, México y Perú. Las experiencias incluyen gastronomía, arte urbano y tradiciones locales.\n\nPara diciembre se programaron iniciativas dirigidas al mercado español y a compradores especializados de Canadá y Estados Unidos. El comunicado presenta dichas agendas como acciones previstas y no confirma por sí solo su ejecución completa. El objetivo es aumentar la presencia internacional de los servicios ofrecidos por empresas, guías, artistas y comunidades de Medellín."
+    },
+    {
+      "id": "orbiuno-20261230-1800-4",
+      "date": "2026-12-30",
+      "editionSlot": "18:00",
+      "priority": 4,
+      "title": "NASA reconoce innovaciones para proteger futuras misiones espaciales",
+      "category": "Ciencia",
+      "level": "Noticia verificada · enfoque constructivo",
+      "sources": [
+        {
+          "name": "NASA",
+          "url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/"
+        }
+      ],
+      "summary": "El Centro de Ingeniería y Seguridad anunció sus reconocimientos de 2026 a proyectos de evaluación y prevención de riesgos en la exploración espacial.",
+      "executiveSummary": "El Centro de Ingeniería y Seguridad anunció sus reconocimientos de 2026 a proyectos de evaluación y prevención de riesgos en la exploración espacial.",
+      "reelLine": "La NASA reconoce avances en análisis orbital, trajes espaciales y simulación de misiones Artemis. Son innovaciones para aumentar la seguridad.",
+      "verification": "editorial_verified",
+      "sourceLanguage": "es",
+      "originalArticleTextEs": "El Centro de Ingeniería y Seguridad de la NASA dio a conocer su lista de reconocimientos de 2026. Entre los trabajos premiados hay desarrollos orientados a anticipar riesgos de ingeniería y respaldar decisiones en distintos programas espaciales. Los galardones incluyen liderazgo, excelencia técnica, trabajo administrativo y proyectos colectivos.\n\nLa publicación destaca el trabajo de Paul Tartabini en la evaluación de simulaciones para Artemis. También reconoce las investigaciones de Andrew Funk relacionadas con la resistencia de materiales de los trajes espaciales, y los análisis de Abram Aguilar y Jeremy Petersen para disminuir la incertidumbre sobre la evolución de las órbitas y la disposición de equipos.\n\nOtros grupos fueron reconocidos por su apoyo técnico durante Artemis II y por evaluar materiales textiles para ambientes con mayores concentraciones de oxígeno. Estos premios describen contribuciones realizadas, no anuncian el lanzamiento de una nueva nave ni certifican que todos los desarrollos estén listos para una misión futura.",
+      "originalArticleByline": "Redacción ORBIUNO",
+      "originalArticleSourceUrls": [
+        "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/"
+      ],
+      "originalArticleReviewed": true,
+      "originalArticleReviewStatus": "aprobada",
+      "originalArticleIsPublisherVerbatim": false,
+      "originalArticleIsOwnWork": true,
+      "imageType": "licensed_archival_photo",
+      "imageRightsVerified": true,
+      "imageUrl": "./media/2026-12-30/edicion-1800-orbiuno/foto-orbiuno-04.jpg",
+      "imageCredit": "Joel Kowsky / NASA",
+      "imageLicense": "Public domain",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Artemis_1_SLS_Rollout.jpg",
+      "imageCaption": "Traslado del lanzador Artemis I en marzo de 2022, misión relacionada con evaluaciones premiadas; archivo NASA, no fotografía de la ceremonia de 2026. Imagen redimensionada.",
+      "imageAlt": "Traslado del lanzador Artemis I en marzo de 2022, misión relacionada con evaluaciones premiadas; archivo NASA, no fotografía de la ceremonia de 2026. Imagen redimensionada.",
+      "photoMatchReviewed": true,
+      "instagramReelOrder": 4,
+      "audioIsFullPublisherArticle": false,
+      "audioFullTextEs": "El Centro de Ingeniería y Seguridad de la NASA dio a conocer su lista de reconocimientos de 2026. Entre los trabajos premiados hay desarrollos orientados a anticipar riesgos de ingeniería y respaldar decisiones en distintos programas espaciales. Los galardones incluyen liderazgo, excelencia técnica, trabajo administrativo y proyectos colectivos.\n\nLa publicación destaca el trabajo de Paul Tartabini en la evaluación de simulaciones para Artemis. También reconoce las investigaciones de Andrew Funk relacionadas con la resistencia de materiales de los trajes espaciales, y los análisis de Abram Aguilar y Jeremy Petersen para disminuir la incertidumbre sobre la evolución de las órbitas y la disposición de equipos.\n\nOtros grupos fueron reconocidos por su apoyo técnico durante Artemis II y por evaluar materiales textiles para ambientes con mayores concentraciones de oxígeno. Estos premios describen contribuciones realizadas, no anuncian el lanzamiento de una nueva nave ni certifican que todos los desarrollos estén listos para una misión futura."
+    },
+    {
+      "id": "orbiuno-20261230-1800-5",
+      "date": "2026-12-30",
+      "editionSlot": "18:00",
+      "priority": 5,
+      "title": "Gales amplía su cobertura 4G multired y su transición industrial",
+      "category": "Economía",
+      "level": "Noticia verificada · enfoque constructivo",
+      "sources": [
+        {
+          "name": "Gobierno del Reino Unido",
+          "url": "https://www.gov.uk/government/news/standing-up-for-wales-welsh-secretary-stephen-kinnock-looks-ahead-to-2027"
+        }
+      ],
+      "summary": "El Gobierno británico presentó un balance con avances de conectividad y apoyo a la transición de la acería de Port Talbot.",
+      "executiveSummary": "El Gobierno británico presentó un balance con avances de conectividad y apoyo a la transición de la acería de Port Talbot.",
+      "reelLine": "Gales reporta cobertura cuatro ge de los principales operadores móviles en el setenta y nueve por ciento de su territorio y avanza hacia una industria más limpia.",
+      "verification": "editorial_verified",
+      "sourceLanguage": "es",
+      "originalArticleTextEs": "El secretario británico para Gales, Stephen Kinnock, presentó un balance de fin de año sobre conectividad, empleo y renovación industrial. El comunicado gubernamental informa que la cobertura 4G disponible desde todos los principales operadores simultáneamente pasó del 57 al 79 por ciento del territorio galés desde el inicio del programa correspondiente.\n\nEn Port Talbot sigue en construcción un horno de arco eléctrico de Tata Steel, parte de los cambios en la producción siderúrgica de la región. La junta de transición ayuda a coordinar el apoyo estatal a las comunidades relacionadas con esa actividad. Según el anuncio, dicho apoyo suma 102 millones de libras y continuará en 2027.\n\nEl Gobierno también estima que su garantía de empleo facilitará 3.500 plazas remuneradas para jóvenes galeses entre 2026 y 2029. Son cifras y proyecciones del Ejecutivo, publicadas el 30 de diciembre. No significan que todas las inversiones industriales o las oportunidades de trabajo se encuentren ejecutadas.",
+      "originalArticleByline": "Redacción ORBIUNO",
+      "originalArticleSourceUrls": [
+        "https://www.gov.uk/government/news/standing-up-for-wales-welsh-secretary-stephen-kinnock-looks-ahead-to-2027"
+      ],
+      "originalArticleReviewed": true,
+      "originalArticleReviewStatus": "aprobada",
+      "originalArticleIsPublisherVerbatim": false,
+      "originalArticleIsOwnWork": true,
+      "imageType": "licensed_archival_photo",
+      "imageRightsVerified": true,
+      "imageUrl": "./media/2026-12-30/edicion-1800-orbiuno/foto-orbiuno-05.jpg",
+      "imageCredit": "Clint Budd",
+      "imageLicense": "CC BY 2.0",
+      "imageSourceUrl": "https://commons.wikimedia.org/wiki/File:Port_Talbot_Steelworks,_Luftbild.jpg",
+      "imageCaption": "Vista aérea de la acería de Port Talbot (Gales) en abril de 2023. Archivo; no muestra el progreso del nuevo horno en 2026. Imagen redimensionada.",
+      "imageAlt": "Vista aérea de la acería de Port Talbot (Gales) en abril de 2023. Archivo; no muestra el progreso del nuevo horno en 2026. Imagen redimensionada.",
+      "photoMatchReviewed": true,
+      "instagramReelOrder": 5,
+      "audioIsFullPublisherArticle": false,
+      "audioFullTextEs": "El secretario británico para Gales, Stephen Kinnock, presentó un balance de fin de año sobre conectividad, empleo y renovación industrial. El comunicado gubernamental informa que la cobertura 4G disponible desde todos los principales operadores simultáneamente pasó del 57 al 79 por ciento del territorio galés desde el inicio del programa correspondiente.\n\nEn Port Talbot sigue en construcción un horno de arco eléctrico de Tata Steel, parte de los cambios en la producción siderúrgica de la región. La junta de transición ayuda a coordinar el apoyo estatal a las comunidades relacionadas con esa actividad. Según el anuncio, dicho apoyo suma 102 millones de libras y continuará en 2027.\n\nEl Gobierno también estima que su garantía de empleo facilitará 3.500 plazas remuneradas para jóvenes galeses entre 2026 y 2029. Son cifras y proyecciones del Ejecutivo, publicadas el 30 de diciembre. No significan que todas las inversiones industriales o las oportunidades de trabajo se encuentren ejecutadas."
+    },
+    {
+      "id": "orbiuno-20261230-1800-6",
+      "date": "2026-12-30",
+      "editionSlot": "18:00",
+      "priority": 6,
+      "title": "Una imagen desde el espacio encuentra un número dos en un lago balcánico",
+      "category": "Naturaleza",
+      "level": "Noticia verificada · enfoque constructivo",
+      "sources": [
+        {
+          "name": "NASA Earth Observatory",
+          "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/"
+        }
+      ],
+      "summary": "La imagen del día del 30 de diciembre recupera una fotografía de la Estación Espacial Internacional tomada en 2020 sobre Montenegro y Albania.",
+      "executiveSummary": "La imagen del día del 30 de diciembre recupera una fotografía de la Estación Espacial Internacional tomada en 2020 sobre Montenegro y Albania.",
+      "reelLine": "Y una curiosidad: la NASA recuperó una imagen del lago Skadar, donde los sedimentos dibujan un dos natural visto desde el espacio.",
+      "verification": "editorial_verified",
+      "sourceLanguage": "es",
+      "originalArticleTextEs": "El Observatorio de la Tierra de la NASA eligió para su cuenta regresiva hacia 2027 una fotografía tomada por un astronauta de la Estación Espacial Internacional. En ella se ven vetas de sedimentos de distintos colores que, al mezclarse en el lago Skadar, recuerdan la forma del número dos. El lago está situado entre Montenegro y Albania.\n\nLa agencia explica que la imagen fue captada el 21 de febrero de 2020 desde la estación, y parte del material ya había sido publicado en mayo de ese año. Por tanto, el anuncio de hoy recupera una imagen de archivo y no documenta una nueva observación del lago en diciembre de 2026.\n\nSegún la explicación científica, el remolino probablemente se relaciona con materiales transportados por escorrentías y ríos que desembocan en el lago. La NASA destaca que las fotografías de astronautas ayudan a observar fenómenos naturales y sirven a quienes estudian el planeta. La imagen ilustra cómo el movimiento del agua puede revelar estructuras sorprendentes a gran escala.",
+      "originalArticleByline": "Redacción ORBIUNO",
+      "originalArticleSourceUrls": [
+        "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/"
+      ],
+      "originalArticleReviewed": true,
+      "originalArticleReviewStatus": "aprobada",
+      "originalArticleIsPublisherVerbatim": false,
+      "originalArticleIsOwnWork": true,
+      "imageType": "licensed_archival_photo",
+      "imageRightsVerified": true,
+      "imageUrl": "./media/2026-12-30/edicion-1800-orbiuno/foto-orbiuno-06.jpg",
+      "imageCredit": "NASA / ISS Crew Earth Observations Facility, Earth Science and Remote Sensing Unit, Johnson Space Center",
+      "imageLicense": "Public domain",
+      "imageSourceUrl": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/",
+      "imageCaption": "Fotografía de la tripulación de la Expedición 62 captada el 21 de febrero de 2020, republicada por NASA el 30 de diciembre de 2026. Imagen redimensionada; no es una observación del día.",
+      "imageAlt": "Fotografía de la tripulación de la Expedición 62 captada el 21 de febrero de 2020, republicada por NASA el 30 de diciembre de 2026. Imagen redimensionada; no es una observación del día.",
+      "photoMatchReviewed": true,
+      "instagramReelOrder": 6,
+      "audioIsFullPublisherArticle": false,
+      "audioFullTextEs": "El Observatorio de la Tierra de la NASA eligió para su cuenta regresiva hacia 2027 una fotografía tomada por un astronauta de la Estación Espacial Internacional. En ella se ven vetas de sedimentos de distintos colores que, al mezclarse en el lago Skadar, recuerdan la forma del número dos. El lago está situado entre Montenegro y Albania.\n\nLa agencia explica que la imagen fue captada el 21 de febrero de 2020 desde la estación, y parte del material ya había sido publicado en mayo de ese año. Por tanto, el anuncio de hoy recupera una imagen de archivo y no documenta una nueva observación del lago en diciembre de 2026.\n\nSegún la explicación científica, el remolino probablemente se relaciona con materiales transportados por escorrentías y ríos que desembocan en el lago. La NASA destaca que las fotografías de astronautas ayudan a observar fenómenos naturales y sirven a quienes estudian el planeta. La imagen ilustra cómo el movimiento del agua puede revelar estructuras sorprendentes a gran escala."
     }
   ],
   "autoSyncCheckedAtBogota": "2026-12-28T17:25-05:00",
