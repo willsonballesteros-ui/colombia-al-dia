@@ -12,7 +12,7 @@
       "logoVerified": false
     }
   ],
-  "nextCandidateIndex": 15,
+  "nextCandidateIndex": 20,
   "batches": [
     [
       {
@@ -213,6 +213,73 @@
         "approved": false,
         "photoRightsVerified": false,
         "reason": "Original y contenido por acreditar"
+      }
+    ],
+    [
+      {
+        "url": "https://www.carscoops.com/2359537/jay-leno-czinger-21c",
+        "locatedUrl": "https://www.carscoops.com/2359537/jay-leno-czinger-21c",
+        "title": "Jay Leno Just Took Delivery Of This Green Carbon Fiber Czinger",
+        "source": "Carscoops",
+        "dateFromFeed": "2026-12-29T22:24:45+00:00",
+        "pageReturned": true,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://electrek.co/2026/12/29/china-is-using-7300-tons-of-molten-salt-to-make-room-for-wind-and-solar",
+        "locatedUrl": "https://electrek.co/2026/12/29/china-is-using-7300-tons-of-molten-salt-to-make-room-for-wind-and-solar",
+        "title": "China is using 7,300 tons of molten salt to make room for wind and solar",
+        "source": "Electrek",
+        "dateFromFeed": "2026-12-29T23:03:57+00:00",
+        "pageReturned": true,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://electrek.co/2026/12/29/bmw-raises-ix5s-range-to-456-miles-putting-electric-suv-ahead-of-lucid",
+        "locatedUrl": "https://electrek.co/2026/12/29/bmw-raises-ix5s-range-to-456-miles-putting-electric-suv-ahead-of-lucid",
+        "title": "BMW raises the iX5’s range to 456 miles, putting its electric SUV ahead of Lucid",
+        "source": "Electrek",
+        "dateFromFeed": "2026-12-29T21:16:37+00:00",
+        "pageReturned": true,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.carscoops.com/2359448/gm-carjackers-driven-police-station",
+        "locatedUrl": "https://www.carscoops.com/2359448/gm-carjackers-driven-police-station",
+        "title": "GM Wants Carjackers To Find Themselves Being Driven To A Police Station",
+        "source": "Carscoops",
+        "dateFromFeed": "2026-12-29T21:00:00+00:00",
+        "pageReturned": true,
+        "excerpt": "L43: GM Wants Carjackers To Find Themselves Being Driven To A Police Station",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.motor1.com/news/820371/fiat-panda-4x4-p4nd4-restomod",
+        "locatedUrl": "https://www.motor1.com/news/820371/fiat-panda-4x4-p4nd4-restomod",
+        "title": "This Fiat Panda 4x4 Restomod Is The Tiny Off-Roader Of Our Dreams",
+        "source": "Motor1",
+        "dateFromFeed": "2026-12-29T20:29:18+00:00",
+        "pageReturned": true,
+        "excerpt": "L34: The Fiat Panda 4x4 was revolutionary when it debuted in 1983. It was a small, affordable European car with genuine off-r",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
       }
     ]
   ]
