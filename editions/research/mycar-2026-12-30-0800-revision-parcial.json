@@ -12,5 +12,74 @@
       "logoVerified": false
     }
   ],
-  "nextCandidateIndex": 0
+  "nextCandidateIndex": 5,
+  "batches": [
+    [
+      {
+        "url": "https://www.carscoops.com/2359708/porsche-modern-930-whaletail-pdk-manual",
+        "locatedUrl": "https://www.carscoops.com/2359708/porsche-modern-930-whaletail-pdk-manual/",
+        "title": "Porsche May Build A Modern 930 'Whaletail' With A PDK Manual: Report",
+        "source": "Carscoops",
+        "dateFromFeed": "2026-12-30T11:00:00+00:00",
+        "pageReturned": true,
+        "excerpt": "L48: Porsche's tribute to the first 911 Turbo could borrow a trick from Ferrari",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://insideevs.com/news/820431/eu-mandatory-fast-charger-card",
+        "locatedUrl": "https://insideevs.com/news/820431/eu-mandatory-fast-charger-card/",
+        "title": "Europe Is Finally Fixing One Of The Most Annoying Things About EV Charging",
+        "source": "InsideEVs",
+        "dateFromFeed": "2026-12-30T10:56:40+00:00",
+        "pageReturned": true,
+        "excerpt": "L33: There’s a whole category of apps on my phone whose sole purpose is to let me pay companies that sell electricity for use",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.motor1.com/news/820436/ford-mustang-gt-prototype-testing",
+        "locatedUrl": "https://www.motor1.com/news/820436/ford-mustang-gt-prototype-testing/",
+        "title": "Ford Mustang GT Could Get Another 5.0-Liter V8 Update",
+        "source": "Motor1",
+        "dateFromFeed": "2026-12-30T10:40:00+00:00",
+        "pageReturned": true,
+        "excerpt": "L34: A Ford Mustang GT prototype turned up on Ford's Dearborn campus this month. Nobody's saying why it's there.",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.motor1.com/news/820429/john-cena-honda-civic-type",
+        "locatedUrl": "https://www.motor1.com/news/820429/john-cena-honda-civic-type/",
+        "title": "John Cena Visits Honda And Gets A Sneak Peek At What’s Coming Next",
+        "source": "Motor1",
+        "dateFromFeed": "2026-12-30T09:30:00+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://insideevs.com/news/820425/stellantis-exits-starplus-battery-joint-venture-samsung-sdi-indiana",
+        "locatedUrl": "https://insideevs.com/news/820425/stellantis-exits-starplus-battery-joint-venture-samsung-sdi-indiana/",
+        "title": "Stellantis Pulls Out Of Two U.S. Battery Plants, Leaving Samsung SDI In Full Control",
+        "source": "InsideEVs",
+        "dateFromFeed": "2026-12-30T09:14:42+00:00",
+        "pageReturned": true,
+        "excerpt": "L35: The car manufacturer said it has reached an agreement under which Samsung SDI, the other half of the StarPlus Energy joi",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      }
+    ]
+  ]
 }
