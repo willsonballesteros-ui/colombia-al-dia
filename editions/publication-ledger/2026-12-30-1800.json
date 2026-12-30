@@ -1,14 +1,19 @@
 {
   "edition": "2026-12-30-1800",
   "orbiuno": {
-    "state": "publishing",
+    "state": "published_via_web",
+    "publication_confirmed": true,
     "edition_key": "ORBIUNO-2026-12-30-1800",
+    "platform": "instagram",
     "account": "@resumen.noticias",
     "publisher": "Instagram web (Meta)",
-    "run": "native-web-recovery-52863287385",
+    "permalink": "https://www.instagram.com/reel/Dhl2y2FspyS/",
+    "url": "https://www.instagram.com/reel/Dhl2y2FspyS/",
+    "shortcode": "Dhl2y2FspyS",
+    "id": null,
+    "confirmed_at": "2026-12-30T23:42:20.720Z",
     "sha256": "101da6c9d7f709ee5242f9be356d3d29e994a03b0c873d552d5d225ae287a641",
-    "reservation_verified_account": true,
-    "reservation_verified_no_duplicate": true,
-    "reserved_at": "2026-12-30T23:38:49.201Z"
+    "confirmed_by": "Instagram displayed Your reel has been shared; profile then showed the reel first. Opened it; account, exact edition key, six-source caption and Original audio verified. No Facebook share for this reel.",
+    "reconciliation_note": "Do not POST again. Native Meta API numeric media ID still requires authorized read-only reconciliation. This explicit prior receipt blocks a new reservation."
   }
 }
