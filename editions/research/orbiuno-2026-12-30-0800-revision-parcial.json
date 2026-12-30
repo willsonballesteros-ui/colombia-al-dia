@@ -25,7 +25,7 @@
       "logoVerified": false
     }
   ],
-  "nextCandidateIndex": 20,
+  "nextCandidateIndex": 25,
   "batches": [
     [
       {
@@ -287,6 +287,73 @@
         "title": "¿Son suficientes las medidas del Gobierno para amortiguar el impacto del acuerdo comercial con Estados Unidos para arroceros y ganaderos?",
         "source": "El Tiempo",
         "dateFromFeed": "2026-12-29T20:58:11+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      }
+    ],
+    [
+      {
+        "url": "https://www.scientificamerican.com/article/how-the-super-el-nino-will-define-2027",
+        "locatedUrl": "https://www.scientificamerican.com/article/how-the-super-el-nino-will-define-2027",
+        "title": "How the super El Niño will define 2027",
+        "source": "Scientific American",
+        "dateFromFeed": "2026-12-30T11:00:00+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz?traffic_source=rss",
+        "locatedUrl": "https://www.aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz",
+        "title": "Why Iran has warned South Korea over naval operations near Hormuz",
+        "source": "Al Jazeera",
+        "dateFromFeed": "2026-12-30T10:49:17+00:00",
+        "pageReturned": true,
+        "excerpt": "L46: Iran warns that South Korea will face ‘consequences’ for expanding naval operations to areas nearer its shores.",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://es.euronews.com/2026/12/30/lituania-busca-recomponer-sus-lazos-con-china-pese-a-las-tensiones-por-taiwan",
+        "locatedUrl": "https://es.euronews.com/ultimas-noticias",
+        "title": "Lituania asume la Presidencia de la UE con un dilema diplomático: acercarse a China sin alejarse de Taiwán",
+        "source": "Euronews",
+        "dateFromFeed": "2026-12-30T10:40:40+00:00",
+        "pageReturned": true,
+        "excerpt": "L338: A punto de asumir la presidencia del Consejo de la UE, Lituania busca normalizar sus relaciones diplomáticas con China ",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.eltiempo.com/colombia/otras-ciudades/ataque-con-drones-contra-tropas-en-amalfi-antioquia-dejo-soldado-profesional-muerto-y-dos-uniformados-heridos-ejercito-senala-presunto-responsable-3612679",
+        "locatedUrl": "https://www.eltiempo.com/colombia/otras-ciudades/ataque-con-drones-contra-tropas-en-amalfi-antioquia-dejo-soldado-profesional-muerto-y-dos-uniformados-heridos-ejercito-senala-presunto-responsable-3612679",
+        "title": "Ataque con drones contra tropas en Amalfi, Antioquia, dejó soldado profesional muerto y dos uniformados heridos: Ejército señala presunto responsable",
+        "source": "El Tiempo",
+        "dateFromFeed": "2026-12-30T08:39:57+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.bbc.co.uk/news/articles/cm1dd4z990keo?at_medium=RSS&at_campaign=rss",
+        "locatedUrl": "https://www.bbc.co.uk/news/articles/cm1dd4z990keo?at_medium=RSS&at_campaign=rss",
+        "title": "'Giant of Northern Soul' Russ Winstanley dies",
+        "source": "BBC",
+        "dateFromFeed": "2026-12-30T08:32:08+00:00",
         "pageReturned": false,
         "excerpt": "",
         "urlInBrandArchive": false,
