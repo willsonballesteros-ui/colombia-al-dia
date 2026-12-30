@@ -12,7 +12,7 @@
       "logoVerified": false
     }
   ],
-  "nextCandidateIndex": 20,
+  "nextCandidateIndex": 25,
   "batches": [
     [
       {
@@ -276,6 +276,73 @@
         "dateFromFeed": "2026-12-29T20:29:18+00:00",
         "pageReturned": true,
         "excerpt": "L34: The Fiat Panda 4x4 was revolutionary when it debuted in 1983. It was a small, affordable European car with genuine off-r",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      }
+    ],
+    [
+      {
+        "url": "https://insideevs.com/news/820364/3000-byd-flash-charging-china",
+        "locatedUrl": "https://insideevs.com/news/820364/3000-byd-flash-charging-china",
+        "title": "BYD's Megawatt EV Charging Network Is Expanding At Breakneck Speed",
+        "source": "InsideEVs",
+        "dateFromFeed": "2026-12-29T20:31:54+00:00",
+        "pageReturned": true,
+        "excerpt": "L36: EVs that could recharge in about the same amount of time it takes to refill a gas tank seemed like a far-off idea until ",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.carscoops.com/2359338/custom-pajero-patrol-land-cruiser-gx-tokyo",
+        "locatedUrl": "https://www.carscoops.com/2359338/custom-pajero-patrol-land-cruiser-gx-tokyo",
+        "title": "Jaos Previews Custom Pajero, Patrol, Land Cruiser, And GX Ahead Of Tokyo Debut",
+        "source": "Carscoops",
+        "dateFromFeed": "2026-12-29T19:49:28+00:00",
+        "pageReturned": true,
+        "excerpt": "L43: Jaos Previews Custom Pajero, Patrol, Land Cruiser, And GX Ahead Of Tokyo Debut",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://electrek.co/2026/12/29/lucid-offering-up-to-16000-off-gravity-ev-deals-wont-return-in-2027",
+        "locatedUrl": "https://electrek.co/2026/12/29/lucid-offering-up-to-16000-off-gravity-ev-deals-wont-return-in-2027",
+        "title": "Lucid is offering up to $16,000 off the Gravity, but these EV deals won’t return in 2027",
+        "source": "Electrek",
+        "dateFromFeed": "2026-12-29T19:02:01+00:00",
+        "pageReturned": true,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://electrek.co/2026/12/29/ego-24-inch-two-stage-cordless-snow-blower",
+        "locatedUrl": "https://electrek.co/2026/12/29/ego-24-inch-two-stage-cordless-snow-blower",
+        "title": "EGO 24-inch two-stage cordless snow blower hits $1,499 low + others from $299, 48V 14-inch Greenworks chainsaw kit $179, more",
+        "source": "Electrek",
+        "dateFromFeed": "2026-12-29T19:00:00+00:00",
+        "pageReturned": true,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.carscoops.com/2357850/slate-auto-truck-production-started",
+        "locatedUrl": "https://www.carscoops.com/2357850/slate-auto-truck-production-started",
+        "title": "Believe It Or Not, Slate Has Actually Started Production Of Its Truck",
+        "source": "Carscoops",
+        "dateFromFeed": "2026-12-29T19:00:00+00:00",
+        "pageReturned": true,
+        "excerpt": "L48: Unfortunately the manual roll-down window for its target delivery date is nearly closed",
         "urlInBrandArchive": false,
         "approved": false,
         "photoRightsVerified": false,
