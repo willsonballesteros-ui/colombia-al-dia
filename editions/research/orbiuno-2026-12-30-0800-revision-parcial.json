@@ -25,7 +25,7 @@
       "logoVerified": false
     }
   ],
-  "nextCandidateIndex": 10,
+  "nextCandidateIndex": 15,
   "batches": [
     [
       {
@@ -159,6 +159,73 @@
         "approved": false,
         "photoRightsVerified": false,
         "reason": "Original y contenido por acreditar"
+      }
+    ],
+    [
+      {
+        "url": "https://www.eltiempo.com/colombia/cali/que-viene-para-narino-tras-la-declaratoria-de-calamidad-publica-por-el-avance-del-mar-en-la-costa-pacifica-de-la-region-las-acciones-por-la-erosion-3612640",
+        "locatedUrl": "https://www.eltiempo.com/colombia/cali/que-viene-para-narino-tras-la-declaratoria-de-calamidad-publica-por-el-avance-del-mar-en-la-costa-pacifica-de-la-region-las-acciones-por-la-erosion-3612640",
+        "title": "¿Qué viene para Nariño tras la declaratoria de calamidad pública por el avance del mar en la costa Pacífica de la región? Las acciones por la erosión",
+        "source": "El Tiempo",
+        "dateFromFeed": "2026-12-29T23:49:06+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://es.euronews.com/video/2026/12/30/ensayan-la-lluvia-de-confeti-en-times-square-antes-de-nochevieja",
+        "locatedUrl": "https://es.euronews.com/video/2026/12/30/ensayan-la-lluvia-de-confeti-en-times-square-antes-de-nochevieja",
+        "title": "Times Square ensaya su tradicional lluvia de confeti para despedir el año",
+        "source": "Euronews",
+        "dateFromFeed": "2026-12-30T10:47:45+00:00",
+        "pageReturned": true,
+        "excerpt": "L295: Los organizadores de la Nochevieja probaron el confeti en Times Square, en Nueva York, este martes 29 de diciembre de 2",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship",
+        "locatedUrl": "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship",
+        "title": "Five moments that defined the U.S.-Cuba relationship",
+        "source": "NPR",
+        "dateFromFeed": "2026-12-30T10:45:00+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.eltiempo.com/deportes/futbol-internacional/duran-le-gana-el-duelo-a-suarez-benfica-se-impuso-en-el-derbi-de-lisboa-ante-el-sporting-3612636",
+        "locatedUrl": "https://www.eltiempo.com/deportes/futbol-internacional/duran-le-gana-el-duelo-a-suarez-benfica-se-impuso-en-el-derbi-de-lisboa-ante-el-sporting-3612636",
+        "title": "Durán le gana el duelo a Suárez: Benfica se impuso en el derbi de Lisboa ante el Sporting",
+        "source": "El Tiempo",
+        "dateFromFeed": "2026-12-29T23:32:23+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.motor1.com/news/820436/ford-mustang-gt-prototype-testing",
+        "locatedUrl": "https://www.motor1.com/news/820436/ford-mustang-gt-prototype-testing/",
+        "title": "Ford Mustang GT Could Get Another 5.0-Liter V8 Update",
+        "source": "Motor1",
+        "dateFromFeed": "2026-12-30T10:40:00+00:00",
+        "pageReturned": true,
+        "excerpt": "L34: A Ford Mustang GT prototype turned up on Ford's Dearborn campus this month. Nobody's saying why it's there.",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
       }
     ]
   ]
