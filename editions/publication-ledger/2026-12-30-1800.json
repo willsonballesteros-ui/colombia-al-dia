@@ -1,0 +1,14 @@
+{
+  "edition": "2026-12-30-1800",
+  "orbiuno": {
+    "state": "publishing",
+    "edition_key": "ORBIUNO-2026-12-30-1800",
+    "account": "@resumen.noticias",
+    "publisher": "Instagram web (Meta)",
+    "run": "native-web-recovery-52863287385",
+    "sha256": "101da6c9d7f709ee5242f9be356d3d29e994a03b0c873d552d5d225ae287a641",
+    "reservation_verified_account": true,
+    "reservation_verified_no_duplicate": true,
+    "reserved_at": "2026-12-30T23:38:49.201Z"
+  }
+}
