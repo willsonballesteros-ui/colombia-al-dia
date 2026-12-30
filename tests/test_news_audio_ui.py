@@ -1,4 +1,5 @@
 """Regresión del diseño ultra-compacto y lectura por voz nativa."""
+import html
 import json
 import re
 import unittest
@@ -32,7 +33,33 @@ class NewsAudioUITests(unittest.TestCase):
         self.assertNotIn("POR QUÉ IMPORTA", first)
         self.assertNotIn("QUÉ SIGUE", first)
         for item in expected:
-            self.assertIn(item.get("executiveSummary") or item.get("summary"), first)
+            # HTML contiene entidades (p. ej. R&amp;B), mientras que el
+            # usuario debe leer exactamente el resumen original en su tarjeta.
+            card_id = html.escape(str(item["id"]), quote=True)
+            card = re.search(r'<article id="' + re.escape('noticia-' + card_id) +
+                             r'"[^>]*>(.*?)</article>', first, flags=re.S)
+            self.assertIsNotNone(card, item["id"])
+            preview = re.search(r'<p class="news-preview">(.*?)</p>',
+                                card.group(1), flags=re.S)
+            self.assertIsNotNone(preview, item["id"])
+            summary = item.get("executiveSummary") or item.get("summary") or ""
+            self.assertEqual(html.unescape(preview.group(1)), summary, item["id"])
+            self.assertEqual(preview.group(1), html.escape(summary, quote=True), item["id"])
+
+    def test_preview_preserves_special_characters_without_injecting_markup(self):
+        from copy import deepcopy
+        from scripts.prepare_site import article_html
+        item = deepcopy(next(n for n in self.data["news"]
+                             if n.get("verification") == "editorial_verified"
+                             and any(str(s.get("url", "")).startswith("https://")
+                                     for s in n.get("sources", []))))
+        item["executiveSummary"] = 'R&B, "cita", <texto> y O\'Connor.'
+        rendered = article_html(item)
+        preview = re.search(r'<p class="news-preview">(.*?)</p>', rendered, flags=re.S)
+        self.assertIsNotNone(preview)
+        self.assertEqual(html.unescape(preview.group(1)), item["executiveSummary"])
+        self.assertEqual(preview.group(1), html.escape(item["executiveSummary"], quote=True))
+        self.assertNotIn("<texto>", rendered)
 
     def test_homepage_defaults_to_ten_verified_stories(self):
         self.assertIn("selectedDate='today'", self.page)
