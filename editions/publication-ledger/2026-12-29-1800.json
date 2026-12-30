@@ -1,0 +1,19 @@
+{
+  "edition": "2026-12-29-1800",
+  "orbiuno": {
+    "state": "published_via_web",
+    "publication_confirmed": true,
+    "edition_key": "ORBIUNO-2026-12-29-1800",
+    "platform": "instagram",
+    "account": "@resumen.noticias",
+    "publisher": "Instagram web (Meta)",
+    "permalink": "https://www.instagram.com/reel/Dhk7Kv_vMfr/",
+    "url": "https://www.instagram.com/reel/Dhk7Kv_vMfr/",
+    "shortcode": "Dhk7Kv_vMfr",
+    "id": null,
+    "confirmed_at": "2026-12-30T15:01:52Z",
+    "sha256": "c80fdc19e9b7f7da2915f4733255e96a5c5cace51b940ee1ef354f663c67e869",
+    "confirmed_by": "Instagram displayed Your reel has been shared and profile showed the reel with the exact edition key; opened permalink and verified caption and account.",
+    "reconciliation_note": "Do not POST again. Native Meta API numeric media ID still requires authorized read-only reconciliation. This explicit prior receipt blocks a new reservation."
+  }
+}
