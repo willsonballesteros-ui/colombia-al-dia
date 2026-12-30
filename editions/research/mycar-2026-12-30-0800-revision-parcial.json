@@ -12,7 +12,7 @@
       "logoVerified": false
     }
   ],
-  "nextCandidateIndex": 5,
+  "nextCandidateIndex": 10,
   "batches": [
     [
       {
@@ -75,6 +75,73 @@
         "dateFromFeed": "2026-12-30T09:14:42+00:00",
         "pageReturned": true,
         "excerpt": "L35: The car manufacturer said it has reached an agreement under which Samsung SDI, the other half of the StarPlus Energy joi",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      }
+    ],
+    [
+      {
+        "url": "https://insideevs.com/news/820414/tesla-cybercab-top-speed-limited-weather",
+        "locatedUrl": "https://insideevs.com/news/820414/tesla-cybercab-top-speed-limited-weather",
+        "title": "The Tesla Cybercab Tops Out At 50 MPH, New Owner Claims",
+        "source": "InsideEVs",
+        "dateFromFeed": "2026-12-30T08:41:51+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.carscoops.com/2359696/tesla-cybercab-resale-ban",
+        "locatedUrl": "https://www.carscoops.com/2359696/tesla-cybercab-resale-ban/",
+        "title": "Tesla Bans Cybercab Resales Under Threat Of A $50,000 Fine",
+        "source": "Carscoops",
+        "dateFromFeed": "2026-12-30T06:03:15+00:00",
+        "pageReturned": true,
+        "excerpt": "L58: The document reveals that Cybercab owners are not allowed to \"sell, transfer, assign, or encumber\" the self-driving two-",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.motor1.com/news/820390/tesla-door-handle-probe-models",
+        "locatedUrl": "https://www.motor1.com/rss/google/news/",
+        "title": "Tesla Faces Major Door Handle Probe As NHTSA Targets Nearly Every Model",
+        "source": "Motor1",
+        "dateFromFeed": "2026-12-30T06:50:00+00:00",
+        "pageReturned": true,
+        "excerpt": "L70: NHTSA just turned a Model Y complaint file into a problem for nearly every Tesla on US roads. On December 26, 2026, the ",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://insideevs.com/news/820403/porsche-718-debut-date-gts-confirmed",
+        "locatedUrl": "https://insideevs.com/news/820403/porsche-718-debut-date-gts-confirmed/",
+        "title": "The Electric Porsche 718 Has A Debut Date, And Its Top Trim Will Be Called GTS",
+        "source": "InsideEVs",
+        "dateFromFeed": "2026-12-30T07:52:21+00:00",
+        "pageReturned": true,
+        "excerpt": "L36: It’s been a long time coming, but 【8†Porsche】 has finally put a date on the debut of its upcoming EV-only entry-level sp",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://electrek.co/2026/12/29/300-xcmg-autonomous-battery-swapping-haul-trucks-get-trucks-to-work",
+        "locatedUrl": "https://electrek.co/2026/12/29/300-xcmg-autonomous-battery-swapping-haul-trucks-get-trucks-to-work/",
+        "title": "300 XCMG autonomous, battery-swapping haul trucks get trucks to work",
+        "source": "Electrek",
+        "dateFromFeed": "2026-12-30T01:47:41+00:00",
+        "pageReturned": true,
+        "excerpt": "L53: Over 300 driverless, battery-electric haul trucks are currently hard at work in China’s Yimin open-pit mine, where autom",
         "urlInBrandArchive": false,
         "approved": false,
         "photoRightsVerified": false,
