@@ -12,7 +12,7 @@
       "logoVerified": false
     }
   ],
-  "nextCandidateIndex": 10,
+  "nextCandidateIndex": 15,
   "batches": [
     [
       {
@@ -146,6 +146,73 @@
         "approved": false,
         "photoRightsVerified": false,
         "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      }
+    ],
+    [
+      {
+        "url": "https://insideevs.com/news/820269/cabless-electric-mining-truck-battery-swap-6-minutes",
+        "locatedUrl": "https://insideevs.com/news/820269/cabless-electric-mining-truck-battery-swap-6-minutes/",
+        "title": "This Huge Cabless Electric Mining Truck Can Swap Its Battery In Six Minutes",
+        "source": "InsideEVs",
+        "dateFromFeed": "2026-12-30T06:15:04+00:00",
+        "pageReturned": true,
+        "excerpt": "L35: Battery swapping hasn’t really taken off anywhere in the world except China, where companies like 【8†Nio】 have made a co",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://electrek.co/2026/12/29/stihl-first-ever-electric-snow-blower-clears-a-10-car-driveway-on-a-single-charge",
+        "locatedUrl": "https://electrek.co/2026/12/29/stihl-first-ever-electric-snow-blower-clears-a-10-car-driveway-on-a-single-charge/?extended-comments=1",
+        "title": "First-ever STIHL electric snow blower clears a 10 car driveway on a single charge",
+        "source": "Electrek",
+        "dateFromFeed": "2026-12-30T01:08:20+00:00",
+        "pageReturned": true,
+        "excerpt": "L51: As if to prove there’s no business like snow business the lawncare experts at STIHL are expanding their lineup with the ",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/us-mother-arrested-for-leaving-baby-alone-in-car-while-shopping?traffic_source=rss",
+        "locatedUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/30/us-mother-arrested-for-leaving-baby-alone-in-car-while-shopping",
+        "title": "US mother arrested for leaving baby alone in car while shopping",
+        "source": "Al Jazeera",
+        "dateFromFeed": "2026-12-30T07:40:23+00:00",
+        "pageReturned": true,
+        "excerpt": "L54: A mother was arrested in Florida after a passer-by alerted authorities to an infant left alone in a locked, running car ",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.carscoops.com/2359624/purple-porsche-911-s-t-bat-auction",
+        "locatedUrl": "https://www.carscoops.com/2359624/purple-porsche-911-s-t-bat-auction/",
+        "title": "Not Even Purple And Pink Paint Stopped This Porsche 911 S/T From Selling For Almost $800k",
+        "source": "Carscoops",
+        "dateFromFeed": "2026-12-30T00:12:24+00:00",
+        "pageReturned": true,
+        "excerpt": "L43: Not Even Purple And Pink Paint Stopped This Porsche 911 S/T From Selling For Almost $800k",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://electrek.co/2026/12/29/byd-brings-free-tesla-fsd-style-tech-to-3-million-cars-even-its-10k-ev",
+        "locatedUrl": "https://electrek.co/2026/12/29/byd-brings-free-tesla-fsd-style-tech-to-3-million-cars-even-its-10k-ev",
+        "title": "BYD brings free Tesla FSD-style tech to 3 million cars, even its $10K EV. See it in action",
+        "source": "Electrek",
+        "dateFromFeed": "2026-12-29T23:11:24+00:00",
+        "pageReturned": true,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
       }
     ]
   ]
