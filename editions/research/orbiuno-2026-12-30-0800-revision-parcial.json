@@ -25,5 +25,74 @@
       "logoVerified": false
     }
   ],
-  "nextCandidateIndex": 0
+  "nextCandidateIndex": 5,
+  "batches": [
+    [
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return?traffic_source=rss",
+        "locatedUrl": "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return",
+        "title": "Bangladesh launches security crackdown after Sheikh Hasina’s failed return",
+        "source": "Al Jazeera",
+        "dateFromFeed": "2026-12-30T10:53:25+00:00",
+        "pageReturned": true,
+        "excerpt": "L49: Authorities say the operation is aimed at eliminating ‘terrorism’ after former PM’s attempted return triggered violent c",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.infobae.com/colombia/2026/12/30/resultado-sinuano-noche-hoy-29-de-diciembre",
+        "locatedUrl": "https://www.infobae.com/colombia/2026/12/23/resultado-sinuano-noche-hoy-22-de-diciembre/?outputType=amp-type",
+        "title": "Sinuano Noche: Resultado y números ganadores del sorteo de este martes 29 de diciembre 2026",
+        "source": "Infobae Colombia",
+        "dateFromFeed": "2026-12-30T10:08:01+00:00",
+        "pageReturned": true,
+        "excerpt": "L27: Los números ganadores de Sinuano Noche cambian y le llevan buena suerte a una nueva persona. (Jesús Avilés/Infobae)",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.infobae.com/colombia/2026/12/30/loteria-de-la-cruz-roja-martes-29-de-diciembre-resultados-ganadores-del-ultimo-sorteo",
+        "locatedUrl": "https://www.infobae.com/colombia/2026/12/30/loteria-de-la-cruz-roja-martes-29-de-diciembre-resultados-ganadores-del-ultimo-sorteo/",
+        "title": "Lotería de la Cruz Roja martes 29 de diciembre: resultados ganadores del último sorteo",
+        "source": "Infobae Colombia",
+        "dateFromFeed": "2026-12-30T10:05:52+00:00",
+        "pageReturned": true,
+        "excerpt": "L52: La Lotería de la Cruz Roja dio a conocer los resultados ganadores de su más reciente sorteo llevado a cabo este martes 2",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.lasillavacia.com/silla-nacional/lo-mejor-del-periodismo-de-la-silla-vacia-en-2026",
+        "locatedUrl": "https://www.lasillavacia.com/silla-nacional/lo-mejor-de-la-silla/",
+        "title": "Lo mejor del periodismo de La Silla Vacía en 2026",
+        "source": "La Silla Vacía",
+        "dateFromFeed": "2026-12-30T06:04:00+00:00",
+        "pageReturned": true,
+        "excerpt": "L138: No fue lo más leido del año, pero estas son las historias que más nos gustaron en la redacción.",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://es.euronews.com/2026/12/30/la-bolsa-de-bulgaria-supera-a-wall-street-y-las-europeas-brillan-en-2026",
+        "locatedUrl": "https://es.euronews.com/ultimas-noticias",
+        "title": "La sorpresa bursátil de 2026: Bulgaria casi duplica su valor y multiplica por 12 las ganancias de Wall Street",
+        "source": "Euronews",
+        "dateFromFeed": "2026-12-30T09:49:59+00:00",
+        "pageReturned": true,
+        "excerpt": "L303: ¿Qué historias de viajes despertaron más interés en 2026? 'Euronews Travel' repasa un año en el que el astroturismo, la",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      }
+    ]
+  ]
 }
