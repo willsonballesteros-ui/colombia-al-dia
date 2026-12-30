@@ -25,7 +25,7 @@
       "logoVerified": false
     }
   ],
-  "nextCandidateIndex": 25,
+  "nextCandidateIndex": 30,
   "batches": [
     [
       {
@@ -354,6 +354,73 @@
         "title": "'Giant of Northern Soul' Russ Winstanley dies",
         "source": "BBC",
         "dateFromFeed": "2026-12-30T08:32:08+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      }
+    ],
+    [
+      {
+        "url": "https://www.infobae.com/colombia/2026/12/30/resultado-super-astro-luna-hoy-numero-ganador-del-martes-29-de-diciembre",
+        "locatedUrl": "https://www.infobae.com/colombia/",
+        "title": "Super Astro Luna hoy, martes 29 de diciembre de 2026: revisa el número y signo ganador",
+        "source": "Infobae Colombia",
+        "dateFromFeed": "2026-12-30T05:23:51+00:00",
+        "pageReturned": true,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://cambiocolombia.com/poder/articulo/2026/12/papa-pitufo-expedientes-colombiana-de-aduanas-dian-denuncias-2011",
+        "locatedUrl": "https://cambiocolombia.com/poder/articulo/2026/12/papa-pitufo-expedientes-colombiana-de-aduanas-dian-denuncias-2011",
+        "title": "‘Papá Pitufo’: los expedientes de una de las empresas de su entramado financiero que la DIAN denunció desde el 2011",
+        "source": "Cambio Colombia",
+        "dateFromFeed": "2026-12-30T10:00:00+00:00",
+        "pageReturned": true,
+        "excerpt": "L30: El 4 de noviembre del 2011, a las 8:42 de la mañana, la Fiscalía recibió en Medellín una denuncia de funcionarios de la ",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.npr.org/2026/12/30/g-s1-157064/solutions-fixes-problems-fertilizer-healthcare-glasses",
+        "locatedUrl": "https://www.npr.org/2026/12/30/g-s1-157064/solutions-fixes-problems-fertilizer-healthcare-glasses",
+        "title": "Fish, post offices and DIY fertilizer are part of the solution in 2026",
+        "source": "NPR",
+        "dateFromFeed": "2026-12-30T10:00:00+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.npr.org/2026/12/30/nx-s1-6088981/ncpc-new-years-meeting-lawsuit-trump-construction",
+        "locatedUrl": "https://www.npr.org/2026/12/30/nx-s1-6088981/ncpc-new-years-meeting-lawsuit-trump-construction",
+        "title": "A Trump-friendly planning panel wants to greenlight his projects on New Year's Eve",
+        "source": "NPR",
+        "dateFromFeed": "2026-12-30T10:00:00+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.eltiempo.com/cultura/recetas/cena-de-fin-de-ano-2026-es-mejor-prepararla-en-casa-o-pedir-un-domicilio-3612565",
+        "locatedUrl": "https://www.eltiempo.com/cultura/recetas/cena-de-fin-de-ano-2026-es-mejor-prepararla-en-casa-o-pedir-un-domicilio-3612565",
+        "title": "Cena de fin de año 2026: ¿es mejor prepararla en casa o pedir un domicilio?",
+        "source": "El Tiempo",
+        "dateFromFeed": "2026-12-29T19:01:00+00:00",
         "pageReturned": false,
         "excerpt": "",
         "urlInBrandArchive": false,
