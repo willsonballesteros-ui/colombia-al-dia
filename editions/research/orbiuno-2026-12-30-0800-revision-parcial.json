@@ -25,7 +25,7 @@
       "logoVerified": false
     }
   ],
-  "nextCandidateIndex": 5,
+  "nextCandidateIndex": 10,
   "batches": [
     [
       {
@@ -92,6 +92,73 @@
         "approved": false,
         "photoRightsVerified": false,
         "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      }
+    ],
+    [
+      {
+        "url": "https://www.theguardian.com/sport/2026/dec/30/the-alternative-2026-sports-awards-quotes-gaffes-and-animal-cameos",
+        "locatedUrl": "https://www.theguardian.com/sport/2026/dec/30/the-alternative-2026-sports-awards-quotes-gaffes-and-animal-cameos",
+        "title": "The alternative 2026 sports awards: quotes, gaffes and animal cameos",
+        "source": "The Guardian",
+        "dateFromFeed": "2026-12-30T06:00:14+00:00",
+        "pageReturned": true,
+        "excerpt": "L51: The best and worst of 2026 – featuring Manchester City’s budget, 53 red cards and a duck who met the president",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://cambiocolombia.com/imaginar-la-democracia/articulo/2026/10/murio-la-democracia-en-barranquilla-2132",
+        "locatedUrl": "https://cambiocolombia.com/imaginar-la-democracia/articulo/2026/10/murio-la-democracia-en-barranquilla-2132",
+        "title": "¿Murió la democracia en ‘Barranquilla 2132’?",
+        "source": "Cambio Colombia",
+        "dateFromFeed": "2026-12-30T11:00:00+00:00",
+        "pageReturned": true,
+        "excerpt": "L17: Entre la promesa democrática y la tentación de una sociedad perfectamente organizada, esta novela escrita en Barranquill",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.carscoops.com/2359708/porsche-modern-930-whaletail-pdk-manual",
+        "locatedUrl": "https://www.carscoops.com/2359708/porsche-modern-930-whaletail-pdk-manual/",
+        "title": "Porsche May Build A Modern 930 'Whaletail' With A PDK Manual: Report",
+        "source": "Carscoops",
+        "dateFromFeed": "2026-12-30T11:00:00+00:00",
+        "pageReturned": true,
+        "excerpt": "L48: Porsche's tribute to the first 911 Turbo could borrow a trick from Ferrari",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.scientificamerican.com/podcast/episode/what-the-biggest-science-stories-of-2026-were-and-what-they-mean-for-2027",
+        "locatedUrl": "https://www.scientificamerican.com/podcast/episode/what-the-biggest-science-stories-of-2026-were-and-what-they-mean-for-2027",
+        "title": "What the biggest science stories of 2026 were, and what they mean for 2027",
+        "source": "Scientific American",
+        "dateFromFeed": "2026-12-30T11:00:00+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://insideevs.com/news/820431/eu-mandatory-fast-charger-card",
+        "locatedUrl": "https://insideevs.com/news/820431/eu-mandatory-fast-charger-card",
+        "title": "Europe Is Finally Fixing One Of The Most Annoying Things About EV Charging",
+        "source": "InsideEVs",
+        "dateFromFeed": "2026-12-30T10:56:40+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
       }
     ]
   ]
