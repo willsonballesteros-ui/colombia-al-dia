@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-30",
+  "slot": "1800",
+  "observedAt": "2026-12-30T18:56:35.500571-05:00",
+  "attempts": {},
+  "brands": {
+    "orbiuno": {
+      "newsCount": 6,
+      "editorial": "PRODUCED",
+      "media": "APPROVED",
+      "web": "VERIFIED",
+      "instagram": "RECONCILE",
+      "facebook": "UNCONFIRMED",
+      "tiktok": "UNCONFIRMED",
+      "sha256": "101da6c9d7f709ee5242f9be356d3d29e994a03b0c873d552d5d225ae287a641",
+      "webProof": {
+        "sha256": "101da6c9d7f709ee5242f9be356d3d29e994a03b0c873d552d5d225ae287a641",
+        "resources": 20,
+        "url": "https://colombia-al-dia.pages.dev/orbiuno-2026-12-30-1800.html",
+        "verifiedAt": "2026-12-30T18:56:38.163652-05:00"
+      },
+      "instagramClosed": false
+    },
+    "mycar": {
+      "newsCount": 5,
+      "editorial": "PRODUCED",
+      "media": "APPROVED",
+      "web": "VERIFIED",
+      "instagram": "EXTERNAL_SCHEDULE_UNVERIFIED",
+      "facebook": "UNCONFIRMED",
+      "tiktok": "UNCONFIRMED",
+      "sha256": "2a086fec2a30ce68ff521f81b21df4dabe7778e7d38880587eb55de7022b4157",
+      "webProof": {
+        "sha256": "2a086fec2a30ce68ff521f81b21df4dabe7778e7d38880587eb55de7022b4157",
+        "resources": 17,
+        "url": "https://colombia-al-dia.pages.dev/mycar-2026-12-30-1800.html",
+        "verifiedAt": "2026-12-30T18:56:40.583899-05:00",
+        "readerPortal": "https://busco-autos.pages.dev/noticias/",
+        "feedEditionId": "MYCAR-2026-12-30-1800"
+      },
+      "instagramClosed": false
+    }
+  },
+  "actions": [],
+  "recoveryRequests": [
+    {
+      "brand": "orbiuno",
+      "stage": "PUBLICATION_RECONCILIATION",
+      "state": "OPEN",
+      "reason": "RECONCILE",
+      "instruction": "Check actual account, receipts, web QA and exclusive reservation; use only authorized publisher; never retry uncertain POST."
+    },
+    {
+      "brand": "mycar",
+      "stage": "PUBLICATION_RECONCILIATION",
+      "state": "OPEN",
+      "reason": "EXTERNAL_SCHEDULE_UNVERIFIED",
+      "instruction": "Check actual account, receipts, web QA and exclusive reservation; use only authorized publisher; never retry uncertain POST."
+    }
+  ],
+  "sourceCount": 95,
+  "sourcesWithCandidates": 21,
+  "lastAttempts": {},
+  "retryCooldown": {},
+  "instagramClosed": false,
+  "deferred": {}
+}
