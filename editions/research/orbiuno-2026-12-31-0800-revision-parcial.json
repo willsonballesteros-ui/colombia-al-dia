@@ -1,0 +1,32 @@
+{
+  "brand": "ORBIUNO",
+  "editionDate": "2026-12-31",
+  "editionSlot": "08:00",
+  "supplemental": [
+    {
+      "url": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/horarios-sendero-peatonal-de-monserrate-el-fin-de-ano-y-ano-nuevo",
+      "facts": "Sendero de Monserrate: ascenso 05–13, descenso hasta 16. Foto de archivo identificada, Mónica Alejandra Ortiz, 30/03/2014, CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:Entrada_sendero_peatonal_al_cerro_de_Monserrate_en_Bogot%C3%A1,_Colombia..JPG . Descarga HTTP 403; sustituir. Sin SHA.",
+      "source": "Portal Bogotá",
+      "originalOpened": true,
+      "approved": false,
+      "logoVerified": false
+    },
+    {
+      "url": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/encuesta-patrimonio-cultural-bogota-2025-resultados-muestra-idpc",
+      "facts": "Análisis divulgado el 30 de encuesta 2025: 69,4 % de encuestados. Pendiente cotejar muestra y novedad.",
+      "source": "Portal Bogotá",
+      "originalOpened": true,
+      "approved": false,
+      "logoVerified": false
+    },
+    {
+      "url": "https://bogota.gov.co/mi-ciudad/movilidad/2026-12/ya-esta-en-colombia-el-tren-numero-27-de-linea-1-del-metro-de-bogota",
+      "facts": "Llegada a Colombia del tren 27 de 30. El traslado al patio de Bosa seguía pendiente. Imagen de red social sin licencia acreditada.",
+      "source": "Portal Bogotá",
+      "originalOpened": true,
+      "approved": false,
+      "logoVerified": false
+    }
+  ],
+  "nextCandidateIndex": 0
+}
