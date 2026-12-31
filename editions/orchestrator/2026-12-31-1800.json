@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-31",
+  "slot": "1800",
+  "observedAt": "2026-12-31T18:55:34.960695-05:00",
+  "attempts": {},
+  "brands": {
+    "orbiuno": {
+      "newsCount": 6,
+      "editorial": "REVIEW_REQUIRED_OR_RESERVES_EXHAUSTED",
+      "media": "PENDING",
+      "web": "UNCONFIRMED",
+      "instagram": "NOT_SENT",
+      "facebook": "UNCONFIRMED",
+      "tiktok": "UNCONFIRMED",
+      "reviewedCandidates": 0,
+      "instagramClosed": false
+    },
+    "mycar": {
+      "newsCount": 5,
+      "editorial": "PRODUCED",
+      "media": "APPROVED",
+      "web": "VERIFIED",
+      "instagram": "EXTERNAL_SCHEDULE_UNVERIFIED",
+      "facebook": "UNCONFIRMED",
+      "tiktok": "UNCONFIRMED",
+      "sha256": "ab637160bac564c19e023ab5f050e874e0d75bf64e109b8b0f79e94f3537e821",
+      "webProof": {
+        "sha256": "ab637160bac564c19e023ab5f050e874e0d75bf64e109b8b0f79e94f3537e821",
+        "resources": 17,
+        "url": "https://colombia-al-dia.pages.dev/mycar-2026-12-31-1800.html",
+        "verifiedAt": "2026-12-31T18:55:37.680107-05:00",
+        "readerPortal": "https://busco-autos.pages.dev/noticias/",
+        "feedEditionId": "MYCAR-2026-12-31-1800"
+      },
+      "instagramClosed": false
+    }
+  },
+  "actions": [],
+  "recoveryRequests": [
+    {
+      "brand": "orbiuno",
+      "stage": "EDITORIAL_REVIEW",
+      "state": "OPEN",
+      "candidatePath": "editions/research/2026-12-31-1800-candidates.json",
+      "outputPath": "editions/research/orbiuno-2026-12-31-1800-ready.json",
+      "minimumReviewed": 6,
+      "reserveTarget": 3,
+      "instruction": "Review original articles and licensed photographs; skip rejected candidates, use other sources; never auto-approve RSS."
+    },
+    {
+      "brand": "mycar",
+      "stage": "PUBLICATION_RECONCILIATION",
+      "state": "OPEN",
+      "reason": "EXTERNAL_SCHEDULE_UNVERIFIED",
+      "instruction": "Check actual account, receipts, web QA and exclusive reservation; use only authorized publisher; never retry uncertain POST."
+    }
+  ],
+  "sourceCount": 95,
+  "sourcesWithCandidates": 24,
+  "lastAttempts": {},
+  "retryCooldown": {},
+  "instagramClosed": false,
+  "deferred": {}
+}
