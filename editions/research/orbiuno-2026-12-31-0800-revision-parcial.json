@@ -28,7 +28,7 @@
       "logoVerified": false
     }
   ],
-  "nextCandidateIndex": 15,
+  "nextCandidateIndex": 20,
   "batches": [
     [
       {
@@ -225,6 +225,73 @@
         "dateFromFeed": "2026-12-31T10:31:39+00:00",
         "pageReturned": true,
         "excerpt": "L1: Ford says it is still building vehicles on its own engineering, and it is pointing to a new Bronco as proof. The automake",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      }
+    ],
+    [
+      {
+        "url": "https://www.carscoops.com/2357665/2026-bmw-m135-review",
+        "locatedUrl": "https://www.carscoops.com/2357665/2026-bmw-m135-review/",
+        "title": "The BMW M135 May Have Gone Soft, But It's Still Fun",
+        "source": "Carscoops",
+        "dateFromFeed": "2026-12-31T10:00:00+00:00",
+        "pageReturned": true,
+        "excerpt": "L88: The engine is lacking in the character department. Obviously, it was never going to be as exciting as the old N55 or B58",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.lasillavacia.com/red-de-expertos/intervencionismo-y-violacion-de-la-soberania-en-cuba",
+        "locatedUrl": "https://www.lasillavacia.com/red-de-expertos/red-de-derecho-constitucional/estados-unidos-contra-cuba-el-regreso-de-la-ley-del-mas-fuerte/",
+        "title": "Intervencionismo y violación de la soberanía en Cuba",
+        "source": "La Silla Vacía",
+        "dateFromFeed": "2026-12-31T09:47:06+00:00",
+        "pageReturned": true,
+        "excerpt": "L148: Estos antecedentes, reconocidos incluso por los propios archivos históricos del Gobierno estadounidense, evidencian una",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://insideevs.com/news/820562/trump-signs-chinese-car-ban-2042",
+        "locatedUrl": "https://insideevs.com/news/820562/trump-signs-chinese-car-ban-2042/",
+        "title": "Trump Signs Law Banning Chinese Cars In The U.S. Until At Least 2042",
+        "source": "InsideEVs",
+        "dateFromFeed": "2026-12-31T09:45:09+00:00",
+        "pageReturned": true,
+        "excerpt": "L35: President Donald Trump officially banned Chinese cars from being sold in the United States through at least 2042, after ",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Agrupar coberturas del mismo acto y consultar texto oficial; no contar por separado."
+      },
+      {
+        "url": "https://www.infobae.com/colombia/2026/12/31/resultado-chontico-noche-numeros-ganadores-del-ultimo-sorteo-hoy-miercoles-30-de-diciembre-de-2026",
+        "locatedUrl": "https://www.infobae.com/colombia/",
+        "title": "Sorteo Chontico Noche hoy, miércoles 30 de diciembre de 2026: verifica aquí el resultado ganador",
+        "source": "Infobae Colombia",
+        "dateFromFeed": "2026-12-31T05:53:36+00:00",
+        "pageReturned": true,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://cambiocolombia.com/colombia-pais-reformas-tributarias-impuestos",
+        "locatedUrl": "https://cambiocolombia.com/colombia-pais-reformas-tributarias-impuestos",
+        "title": "Colombia, el país de las reformas tributarias: ¿por qué los impuestos nunca son suficientes?",
+        "source": "Cambio Colombia",
+        "dateFromFeed": "2026-12-31T09:30:00+00:00",
+        "pageReturned": true,
+        "excerpt": "L30: Colombia es conocido por tramitar una reforma tributaria, en promedio, cada dos años, y se ha vuelto costumbre y paisaje",
         "urlInBrandArchive": false,
         "approved": false,
         "photoRightsVerified": false,
