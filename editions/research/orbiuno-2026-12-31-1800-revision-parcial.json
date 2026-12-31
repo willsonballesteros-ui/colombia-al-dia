@@ -1,0 +1,44 @@
+{
+  "brand": "ORBIUNO",
+  "editionDate": "2026-12-31",
+  "editionSlot": "18:00",
+  "supplemental": [
+    {
+      "url": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/filarmonica-de-bogota-una-historia-que-seguira-sonando-en-el-2027",
+      "facts": "Página inaccesible; buscar original por titular.",
+      "source": "Portal Bogotá",
+      "originalOpened": false,
+      "approved": false,
+      "photoRightsVerified": false,
+      "logoVerified": false
+    },
+    {
+      "url": "https://bogota.gov.co/mi-ciudad/cultura-recreacion-y-deporte/2026-12/filbo-2027-y-sharjah-de-emiratos-arabes-unidos-pais-invitado-de-honor",
+      "facts": "Página inaccesible; buscar original por titular.",
+      "source": "Portal Bogotá",
+      "originalOpened": false,
+      "approved": false,
+      "photoRightsVerified": false,
+      "logoVerified": false
+    },
+    {
+      "url": "https://bogota.gov.co/mi-ciudad/desarrollo-economico/2026-12/cena-de-ano-nuevo-en-bogota-compra-en-las-plazas-de-mercado",
+      "facts": "IPES invitó a visitar 18 plazas distritales para compras de fin de año. Foto de vendedora acreditada al IPES, sin autorización audiovisual verificada.",
+      "source": "Portal Bogotá",
+      "originalOpened": true,
+      "approved": false,
+      "photoRightsVerified": false,
+      "logoVerified": false
+    },
+    {
+      "url": "https://bogota.gov.co/mi-ciudad/ambiente/2026-12/bogota-invita-reportar-casos-de-animales-afectados-por-polvora",
+      "facts": "Campaña de protección animal: el recurso del IDPYBA es una gráfica con texto, no una fotografía de un hecho. Sustituir.",
+      "source": "Portal Bogotá",
+      "originalOpened": true,
+      "approved": false,
+      "photoRightsVerified": false,
+      "logoVerified": false
+    }
+  ],
+  "nextCandidateIndex": 0
+}
