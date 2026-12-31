@@ -12,7 +12,7 @@
       "logoVerified": false
     }
   ],
-  "nextCandidateIndex": 20,
+  "nextCandidateIndex": 25,
   "batches": [
     [
       {
@@ -276,6 +276,73 @@
         "dateFromFeed": "2026-12-30T18:53:44+00:00",
         "pageReturned": true,
         "excerpt": "L35: It's a weird time to be running a Chinese auto company. On the one hand, the entire world is melting down over the world",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      }
+    ],
+    [
+      {
+        "url": "https://electrek.co/2026/12/30/ev-predictions-2027-china-90-percent-ford-fathom-rivian-r2",
+        "locatedUrl": "https://electrek.co/2026/12/30/ev-predictions-2027-china-90-percent-ford-fathom-rivian-r2",
+        "title": "EV predictions for 2027: China nears 90%, US bets on Ford and Rivian",
+        "source": "Electrek",
+        "dateFromFeed": "2026-12-30T20:16:08+00:00",
+        "pageReturned": true,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.motor1.com/news/820519/carlex-mercedes-amg-g63-icon-bleu",
+        "locatedUrl": "https://www.motor1.com/news/820519/carlex-mercedes-amg-g63-icon-bleu",
+        "title": "This Retro Mercedes G-Wagen Costs More Than $700,000",
+        "source": "Motor1",
+        "dateFromFeed": "2026-12-30T20:00:00+00:00",
+        "pageReturned": true,
+        "excerpt": "L34: There are plenty of restomods out there. But have you heard of a \"retromod?\" That's when a company takes a modern car an",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://electrek.co/2026/12/30/toyotas-next-yaris-affordable-ev",
+        "locatedUrl": "https://electrek.co/2026/12/30/toyotas-next-yaris-affordable-ev",
+        "title": "Toyota’s next Yaris could become an affordable EV",
+        "source": "Electrek",
+        "dateFromFeed": "2026-12-30T20:13:05+00:00",
+        "pageReturned": true,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.carscoops.com/2360059/kia-sportage-kona-report",
+        "locatedUrl": "https://www.carscoops.com/2360059/kia-sportage-kona-report",
+        "title": "Next-Gen Kia Sportage And Hyundai Kona Lead A Massive 2027 Product Blitz",
+        "source": "Carscoops",
+        "dateFromFeed": "2026-12-30T16:34:10+00:00",
+        "pageReturned": true,
+        "excerpt": "L43: Next-Gen Kia Sportage And Hyundai Kona Lead A Massive 2027 Product Blitz",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.motor1.com/news/820407/renault-range-extender-plans-small",
+        "locatedUrl": "https://www.motor1.com/news/820407/renault-range-extender-plans-small",
+        "title": "Renault Rules Out Range Extenders For Its Smallest EVs",
+        "source": "Motor1",
+        "dateFromFeed": "2026-12-30T19:00:00+00:00",
+        "pageReturned": true,
+        "excerpt": "L32: Renault's smallest EVs aren't getting range-extender powertrains, even as the brand's CEO opens the door to the technolo",
         "urlInBrandArchive": false,
         "approved": false,
         "photoRightsVerified": false,
