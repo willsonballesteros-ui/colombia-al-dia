@@ -12,7 +12,7 @@
       "logoVerified": false
     }
   ],
-  "nextCandidateIndex": 10,
+  "nextCandidateIndex": 15,
   "batches": [
     [
       {
@@ -146,6 +146,73 @@
         "approved": false,
         "photoRightsVerified": false,
         "reason": "Original y contenido por acreditar"
+      }
+    ],
+    [
+      {
+        "url": "https://electrek.co/2026/12/30/china-just-rolled-out-a-massive-25-mw-offshore-wind-turbine",
+        "locatedUrl": "https://electrek.co/2026/12/30/china-just-rolled-out-a-massive-25-mw-offshore-wind-turbine",
+        "title": "China just rolled out a massive 25 MW offshore wind turbine",
+        "source": "Electrek",
+        "dateFromFeed": "2026-12-30T23:13:41+00:00",
+        "pageReturned": true,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.carscoops.com/2360388/bmw-m3-wagon-conversion-99000",
+        "locatedUrl": "https://www.carscoops.com/2360388/bmw-m3-wagon-conversion-99000",
+        "title": "Should Anyone Pay $99K For This BMW M3 Wagon Conversion?",
+        "source": "Carscoops",
+        "dateFromFeed": "2026-12-30T20:34:12+00:00",
+        "pageReturned": true,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://electrek.co/2026/12/30/byd-to-put-300-of-its-5-minute-ev-flash-chargers-across-spain-by-2028",
+        "locatedUrl": "https://electrek.co/2026/12/30/byd-to-put-300-of-its-5-minute-ev-flash-chargers-across-spain-by-2028",
+        "title": "BYD to put 300 of its 5 minute EV flash chargers across Spain by 2028",
+        "source": "Electrek",
+        "dateFromFeed": "2026-12-30T22:33:44+00:00",
+        "pageReturned": true,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.carscoops.com/2359729/koenigsegg-regera-mazda-miata-swap",
+        "locatedUrl": "https://www.carscoops.com/2359729/koenigsegg-regera-mazda-miata-swap",
+        "title": "This YouTuber Is Building A Mazda Miata With A Koenigsegg V8",
+        "source": "Carscoops",
+        "dateFromFeed": "2026-12-30T20:00:00+00:00",
+        "pageReturned": true,
+        "excerpt": "L48: The donor hypercar had a rough life, and the choice of Miata is no accident",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://electrek.co/2026/12/30/podcast-our-predictions-in-electrification-in-2027",
+        "locatedUrl": "https://electrek.co/2026/12/30/podcast-our-predictions-in-electrification-in-2027",
+        "title": "Podcast: our predictions in electrification in 2027",
+        "source": "Electrek",
+        "dateFromFeed": "2026-12-30T22:07:08+00:00",
+        "pageReturned": true,
+        "excerpt": "L49: On the 【38†Electrek Podcast】, we discuss the most popular news in the world of sustainable transport and energy. In this",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
       }
     ]
   ]
