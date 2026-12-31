@@ -28,7 +28,7 @@
       "logoVerified": false
     }
   ],
-  "nextCandidateIndex": 5,
+  "nextCandidateIndex": 10,
   "batches": [
     [
       {
@@ -95,6 +95,73 @@
         "approved": false,
         "photoRightsVerified": false,
         "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      }
+    ],
+    [
+      {
+        "url": "https://www.eltiempo.com/cultura/gente/estos-fueron-los-hallazgos-arqueologicos-mas-sorprendentes-de-2026-descubrimientos-que-reescriben-la-historia-de-antiguas-civilizaciones-3612873",
+        "locatedUrl": "https://www.eltiempo.com/cultura/gente/estos-fueron-los-hallazgos-arqueologicos-mas-sorprendentes-de-2026-descubrimientos-que-reescriben-la-historia-de-antiguas-civilizaciones-3612873",
+        "title": "Estos fueron los hallazgos arqueológicos más sorprendentes de 2026: descubrimientos que reescriben la historia de antiguas civilizaciones",
+        "source": "El Tiempo",
+        "dateFromFeed": "2026-12-31T00:31:41+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://es.euronews.com/2026/12/31/al-menos-23-muertos-y-26-heridos-al-caer-un-autobus-turistico-por-un-barranco-en-turquia",
+        "locatedUrl": "https://es.euronews.com/2026/12/31/al-menos-23-muertos-y-26-heridos-al-caer-un-autobus-turistico-por-un-barranco-en-turquia",
+        "title": "Al menos 23 muertos y 26 heridos al caer un autobús turístico por un barranco en Turquía",
+        "source": "Euronews",
+        "dateFromFeed": "2026-12-31T11:19:44+00:00",
+        "pageReturned": true,
+        "excerpt": "L296: En el distrito de Tortum de Erzurum, en el noreste de Turquía, en la región de Anatolia Oriental, en la madrugada de es",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://variety.com/2026/film/global/spanish-box-office-2026-la-bola-negra-1236986832",
+        "locatedUrl": "https://variety.com/2026/film/global/spanish-box-office-2026-la-bola-negra-1236986832",
+        "title": "Spanish Box Office Soars 35% in 2026, Led by ‘La Bola Negra’ but Also Thanks to a Broad Range of Hits",
+        "source": "Variety",
+        "dateFromFeed": "2026-12-31T11:14:07+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
+        "locatedUrl": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
+        "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
+        "source": "NPR",
+        "dateFromFeed": "2026-12-31T11:13:35+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.eltiempo.com/economia/empresas/cerro-matoso-espera-recuperar-el-suministro-de-gas-mientras-canacol-tiene-hasta-enero-para-lograr-acuerdos-3612874",
+        "locatedUrl": "https://www.eltiempo.com/economia/empresas/cerro-matoso-espera-recuperar-el-suministro-de-gas-mientras-canacol-tiene-hasta-enero-para-lograr-acuerdos-3612874",
+        "title": "Cerro Matoso espera recuperar el suministro de gas mientras Canacol tiene hasta enero para lograr acuerdos",
+        "source": "El Tiempo",
+        "dateFromFeed": "2026-12-31T00:09:26+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
       }
     ]
   ]
