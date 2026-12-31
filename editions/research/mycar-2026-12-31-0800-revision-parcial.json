@@ -12,7 +12,7 @@
       "logoVerified": false
     }
   ],
-  "nextCandidateIndex": 25,
+  "nextCandidateIndex": 30,
   "batches": [
     [
       {
@@ -347,6 +347,73 @@
         "approved": false,
         "photoRightsVerified": false,
         "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      }
+    ],
+    [
+      {
+        "url": "https://insideevs.com/news/820363/top-ev-battery-trends-2026",
+        "locatedUrl": "https://insideevs.com/news/820363/top-ev-battery-trends-2026",
+        "title": "The Top Five EV Battery Trends That Defined 2026",
+        "source": "InsideEVs",
+        "dateFromFeed": "2026-12-30T16:47:34+00:00",
+        "pageReturned": true,
+        "excerpt": "L30: Batteries are at the center of an industrial renaissance, helping the world move towards a cleaner future and away from ",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://electrek.co/2026/12/30/ecoflow-final-2026-flash-sale-power-stations-and-alternator-charger",
+        "locatedUrl": "https://electrek.co/2026/12/30/ecoflow-final-2026-flash-sale-power-stations-and-alternator-charger",
+        "title": "EcoFlow’s final 2026 flash sale cuts $1,183 off power stations and alternator charger, Worx 2-in-1 chainsaw + polesaw low, more",
+        "source": "Electrek",
+        "dateFromFeed": "2026-12-30T19:00:00+00:00",
+        "pageReturned": true,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.motor1.com/news/820415/jaos-tokyo-suv-builds",
+        "locatedUrl": "https://www.motor1.com/news/820415/jaos-tokyo-suv-builds",
+        "title": "Five Japanese SUVs Are Getting Major Off-Road Upgrades For Tokyo",
+        "source": "Motor1",
+        "dateFromFeed": "2026-12-30T18:00:00+00:00",
+        "pageReturned": true,
+        "excerpt": "L30: Jaos has previewed five custom SUV builds ahead of Tokyo Auto Salon 2027. The Japanese aftermarket specialist released o",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://insideevs.com/news/820497/mercedes-amg-gt-suv-charging",
+        "locatedUrl": "https://insideevs.com/news/820497/mercedes-amg-gt-suv-charging",
+        "title": "Mercedes’ New Electric SUV Blew Past Its Official Charging Speed Rating",
+        "source": "InsideEVs",
+        "dateFromFeed": "2026-12-30T16:26:18+00:00",
+        "pageReturned": true,
+        "excerpt": "L33: On paper, Mercedes-AMG's new electric SUV is already a charging champion, boasting a 【8†710-kilowatt rating】 that blows ",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://electrek.co/2026/12/30/fords-fiesta-st-comeback-electric-hot-hatch",
+        "locatedUrl": "https://electrek.co/2026/12/30/fords-fiesta-st-comeback-electric-hot-hatch",
+        "title": "Ford’s Fiesta ST could make a comeback as an electric hot hatch",
+        "source": "Electrek",
+        "dateFromFeed": "2026-12-30T17:59:56+00:00",
+        "pageReturned": true,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
       }
     ]
   ]
