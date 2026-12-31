@@ -417,5 +417,11 @@
         "reason": "Original y contenido por acreditar"
       }
     ]
-  ]
+  ],
+  "primarySourceReview": {
+    "url": "https://api.nhtsa.gov/recalls/campaignNumber?campaignNumber=26V825000",
+    "candidate": "https://www.motor1.com/news/820571/hyundai-recall-26v825-models",
+    "decision": "Excluir como novedad del día. NHTSA recibió el reporte el 16/12/2026 y habilitó consulta de VIN el 21/12. Son 14.801 unidades potencialmente afectadas en EE.UU.; no hay hecho nuevo del 31 acreditado.",
+    "approved": false
+  }
 }
