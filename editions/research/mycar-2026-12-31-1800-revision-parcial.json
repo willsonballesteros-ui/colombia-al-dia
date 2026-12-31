@@ -13,7 +13,7 @@
       "logoVerified": false
     }
   ],
-  "nextCandidateIndex": 20,
+  "nextCandidateIndex": 25,
   "batches": [
     [
       {
@@ -277,6 +277,73 @@
         "dateFromFeed": "2026-12-31T17:45:41+00:00",
         "pageReturned": true,
         "excerpt": "L52: La Policía Nacional descartó la presencia de elementos explosivos en una motocicleta abandonada en la vía Girardot-Tocai",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      }
+    ],
+    [
+      {
+        "url": "https://insideevs.com/news/820562/trump-signs-chinese-car-ban-2042",
+        "locatedUrl": "https://insideevs.com/news/820562/trump-signs-chinese-car-ban-2042/",
+        "title": "Trump Signs Law Banning Chinese Cars In The U.S. Until At Least 2042",
+        "source": "InsideEVs",
+        "dateFromFeed": "2026-12-31T09:45:09+00:00",
+        "pageReturned": true,
+        "excerpt": "L35: President Donald Trump officially banned Chinese cars from being sold in the United States through at least 2042, after ",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.carscoops.com/2357665/2026-bmw-m135-review",
+        "locatedUrl": "https://www.carscoops.com/2357665/2026-bmw-m135-review/",
+        "title": "The BMW M135 May Have Gone Soft, But It's Still Fun",
+        "source": "Carscoops",
+        "dateFromFeed": "2026-12-31T10:00:00+00:00",
+        "pageReturned": true,
+        "excerpt": "L88: The engine is lacking in the character department. Obviously, it was never going to be as exciting as the old N55 or B58",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.motor1.com/news/820575/ford-mustang-cobra-timeline-dates",
+        "locatedUrl": "https://www.motor1.com/news/820575/ford-mustang-cobra-timeline-dates/",
+        "title": "New Mustang Cobra: Ford Drops Two Conflicting Clues About Its Arrival",
+        "source": "Motor1",
+        "dateFromFeed": "2026-12-31T12:40:12+00:00",
+        "pageReturned": true,
+        "excerpt": "L34: Ford's Mustang page just added the Cobra nameplate back into the lineup, and it cannot make up its mind about when the c",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+        "locatedUrl": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+        "title": "Why has the US banned Chinese cars?",
+        "source": "BBC",
+        "dateFromFeed": "2026-12-31T15:16:36+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://insideevs.com/news/820548/tesla-model-3-highland-track-wheel-pack",
+        "locatedUrl": "https://insideevs.com/news/820548/tesla-model-3-highland-track-wheel-pack/",
+        "title": "Tesla Is Now Selling A Track-Optimized Wheel Option For The Refreshed Model 3 Performance",
+        "source": "InsideEVs",
+        "dateFromFeed": "2026-12-31T07:20:39+00:00",
+        "pageReturned": true,
+        "excerpt": "L35: The 【8†Tesla Model 3 Performance】 was and still is one of the best sporty sedans out there, capable of holding its own a",
         "urlInBrandArchive": false,
         "approved": false,
         "photoRightsVerified": false,
