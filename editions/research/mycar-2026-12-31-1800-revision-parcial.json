@@ -13,7 +13,7 @@
       "logoVerified": false
     }
   ],
-  "nextCandidateIndex": 5,
+  "nextCandidateIndex": 10,
   "batches": [
     [
       {
@@ -76,6 +76,73 @@
         "dateFromFeed": "2026-12-31T18:00:00+00:00",
         "pageReturned": true,
         "excerpt": "L55: The rear lower control arm connects the wheel to the body and keeps the suspension geometry in place. Hyundai's recall r",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      }
+    ],
+    [
+      {
+        "url": "https://electrek.co/2026/12/31/these-were-the-coolest-wildest-and-strangest-non-car-electric-vehicles-i-tested-this-year",
+        "locatedUrl": "https://electrek.co/2026/12/31/these-were-the-coolest-wildest-and-strangest-non-car-electric-vehicles-i-tested-this-year/",
+        "title": "These were the coolest, wildest, and strangest non-car electric vehicles I tested this year",
+        "source": "Electrek",
+        "dateFromFeed": "2026-12-31T13:55:47+00:00",
+        "pageReturned": true,
+        "excerpt": "L50: Electric vehicles extend so far beyond just electric cars. As someone who has become known around the internet for testi",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://insideevs.com/news/820541/tesla-china-one-million-cars",
+        "locatedUrl": "https://insideevs.com/news/820541/tesla-china-one-million-cars/",
+        "title": "Tesla Is Now Building Over A Million Cars Per Year In China",
+        "source": "InsideEVs",
+        "dateFromFeed": "2026-12-31T15:46:38+00:00",
+        "pageReturned": true,
+        "excerpt": "L36: Tesla's Gigafactory in Shanghai has been putting in work this year. Record-breaking work, even. In fact, Tesla said on W",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.pbs.org/newshour/politics/trump-signs-bill-banning-chinese-autos-from-u-s-for-at-least-15-years-handing-a-win-to-u-s-automakers",
+        "locatedUrl": "https://www.pbs.org/newshour/politics/trump-signs-bill-banning-chinese-autos-from-u-s-for-at-least-15-years-handing-a-win-to-u-s-automakers",
+        "title": "Trump signs bill banning Chinese autos from U.S. for at least 15 years, handing a win to U.S. automakers",
+        "source": "PBS News",
+        "dateFromFeed": "2026-12-31T17:46:35+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Evento ya detectado en la franja AM. Exigir novedad verificable."
+      },
+      {
+        "url": "https://www.motor1.com/news/820581/frank-stephenson-not-impressed-slate-truck-design",
+        "locatedUrl": "https://www.motor1.com/news/820581/frank-stephenson-not-impressed-slate-truck-design/",
+        "title": "'Where's The Design?' McLaren's Former Design Boss Isn't Impressed By Slate",
+        "source": "Motor1",
+        "dateFromFeed": "2026-12-31T16:00:00+00:00",
+        "pageReturned": true,
+        "excerpt": "L32: Frank Stephenson knows a thing or two about good automotive design. He's had a hand in creating some of the most recogni",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://electrek.co/2026/12/31/money-talks-this-electric-truck-fleet-is-saving-35-for-every-100-miles-driven",
+        "locatedUrl": "https://electrek.co/2026/12/31/money-talks-this-electric-truck-fleet-is-saving-35-for-every-100-miles-driven/?extended-comments=1",
+        "title": "MONEY TALKS: this electric truck fleet is saving $35 for every 100 miles driven",
+        "source": "Electrek",
+        "dateFromFeed": "2026-12-31T13:52:56+00:00",
+        "pageReturned": true,
+        "excerpt": "L52: Spanish logistics operator Transbernal has already logged 850,000 km (~530,000 miles) across its seven Mercedes eActros ",
         "urlInBrandArchive": false,
         "approved": false,
         "photoRightsVerified": false,
