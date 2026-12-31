@@ -13,5 +13,74 @@
       "logoVerified": false
     }
   ],
-  "nextCandidateIndex": 0
+  "nextCandidateIndex": 5,
+  "batches": [
+    [
+      {
+        "url": "https://www.carscoops.com/2359987/cosworth-expect-engines-decades",
+        "locatedUrl": "https://www.carscoops.com/2359987/cosworth-expect-engines-decades/",
+        "title": "Cosworth Expects To Keep Building Bespoke Engines For 'Many Decades'",
+        "source": "Carscoops",
+        "dateFromFeed": "2026-12-31T21:00:00+00:00",
+        "pageReturned": true,
+        "excerpt": "L57: The internal combustion engine is alive and well. While some had assumed that the industry's ongoing shift to EVs, coupl",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.motor1.com/news/820590/bmw-designers-revived-neue-klasse-name",
+        "locatedUrl": "https://www.motor1.com/",
+        "title": "BMW Designers, Not Marketing, Were Behind The Return Of 'Neue Klasse'",
+        "source": "Motor1",
+        "dateFromFeed": "2026-12-31T21:00:00+00:00",
+        "pageReturned": true,
+        "excerpt": "L101: BMW design chief Adrian van Hooydonk explains why the team brought back a name that defined a turning point in the comp",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://insideevs.com/news/820589/ev-charging-improves-in-2027",
+        "locatedUrl": "https://insideevs.com/news/820589/ev-charging-improves-in-2027/",
+        "title": "EV Charging Is Set To Improve In A Big Way In 2027. Here’s How",
+        "source": "InsideEVs",
+        "dateFromFeed": "2026-12-31T19:24:47+00:00",
+        "pageReturned": true,
+        "excerpt": "L33: Their focus now appears to have shifted on quality over quantity. Charger deployments in the U.S. actually 【8†slowed dow",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.carscoops.com/2360092/chery-arrizo-7-sale-china-10000",
+        "locatedUrl": "https://www.carscoops.com/?p=3290313",
+        "title": "Chery's Audi Fastback Impersonator Goes On Sale In China For $10K",
+        "source": "Carscoops",
+        "dateFromFeed": "2026-12-31T19:00:00+00:00",
+        "pageReturned": true,
+        "excerpt": "L77: As automakers work more with hands-off driving, an easy, and useful hands-off service would be escorting a potential cri",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.motor1.com/news/820571/hyundai-recall-26v825-models",
+        "locatedUrl": "https://www.motor1.com/news/820571/hyundai-recall-26v825-models/",
+        "title": "Hyundai Recalls Nearly 15,000 Vehicles Over Cracking Suspension Parts",
+        "source": "Motor1",
+        "dateFromFeed": "2026-12-31T18:00:00+00:00",
+        "pageReturned": true,
+        "excerpt": "L55: The rear lower control arm connects the wheel to the body and keeps the suspension geometry in place. Hyundai's recall r",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      }
+    ]
+  ]
 }
