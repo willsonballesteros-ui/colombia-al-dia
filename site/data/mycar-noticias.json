@@ -5,6 +5,82 @@
   "updated_date": "2026-12-31",
   "editions": [
     {
+      "edition_id": "MYCAR-2026-12-31-1800",
+      "date": "2026-12-31",
+      "slot": "18:00",
+      "title": "Bogotá prevé cerca de dos millones de desplazamientos de Año Nuevo",
+      "video_url": "https://colombia-al-dia.pages.dev/media/2026-12-31/edicion-1800-mycar/MYCAR_2026-12-31_1800_5_NOTICIAS.mp4",
+      "edition_url": "https://colombia-al-dia.pages.dev/mycar-2026-12-31-1800.html",
+      "instagram_url": null,
+      "items": [
+        {
+          "title": "Bogotá prevé cerca de dos millones de desplazamientos de Año Nuevo",
+          "summary": "El Distrito anticipa 887.328 salidas y 952.222 entradas, con controles en los principales accesos a la capital.",
+          "source": "Portal Bogotá",
+          "source_url": "https://bogota.gov.co/mi-ciudad/movilidad/2026-12/plan-exodo-y-retorno-en-bogota-medidas-establecidas-para-ano-nuevo",
+          "image_file_title": "Bogota Traffic Jam.JPG",
+          "photo_credit": "Tokota",
+          "photo_license": "CC BY 3.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Bogota_Traffic_Jam.JPG",
+          "photo_context": "Archivo: Tránsito de Bogotá, archivo 2019; no corresponde al operativo de Año Nuevo de 2027. Foto: Tokota / CC BY 3.0 (redimensionada).",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-31/edicion-1800-mycar/mycar-noticia-01.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-31/edicion-1800-mycar/foto-mycar-01.jpg"
+        },
+        {
+          "title": "Tesla alcanza el millón de vehículos fabricados en Shanghái en 2026",
+          "summary": "El registro de producción anunciado el miércoles 30 llega cuando las ventas locales retroceden y las exportaciones cobran mayor relevancia.",
+          "source": "InsideEVs",
+          "source_url": "https://insideevs.com/news/820541/tesla-china-one-million-cars/",
+          "image_file_title": "Tesla Gigafactory Shanghai aerial view 01.png",
+          "photo_credit": "China News Service",
+          "photo_license": "CC BY 3.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Tesla_Gigafactory_Shanghai_aerial_view_01.png",
+          "photo_context": "Archivo: Vista aérea de la fábrica Tesla en Shanghái, archivo 2023; no corresponde al vehículo número un millón. Foto: China News Service / CC BY 3.0 (redimensionada).",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-31/edicion-1800-mycar/mycar-noticia-02.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-31/edicion-1800-mycar/foto-mycar-02.jpg"
+        },
+        {
+          "title": "Transportadora española mide el ahorro de siete camiones eléctricos",
+          "summary": "Transbernal compara los gastos energéticos de sus eActros 600 con los de la flota diésel; el resultado depende de recorridos y tarifas.",
+          "source": "Electrek",
+          "source_url": "https://electrek.co/2026/12/31/money-talks-this-electric-truck-fleet-is-saving-35-for-every-100-miles-driven/",
+          "image_file_title": "Mercedes-Benz eActros 600, Frankfurt am Main (P1032695).jpg",
+          "photo_credit": "Matti Blume",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_eActros_600,_Frankfurt_am_Main_(P1032695).jpg",
+          "photo_context": "Archivo: Mercedes-Benz eActros 600 fotografiado en Frankfurt, archivo 2024; no pertenece a Transbernal. Foto: Matti Blume / CC BY-SA 4.0 (redimensionada).",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-31/edicion-1800-mycar/mycar-noticia-03.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-31/edicion-1800-mycar/foto-mycar-03.jpg"
+        },
+        {
+          "title": "Cosworth prevé mantener los motores de combustión de alto rendimiento",
+          "summary": "Su director Bruce Wood explicó que el fabricante está invirtiendo en ingeniería para adaptar estos motores a futuras exigencias ambientales.",
+          "source": "CarScoops",
+          "source_url": "https://www.carscoops.com/2359987/cosworth-expect-engines-decades/",
+          "image_file_title": "Ford Cosworth YB engine (2015-01-01) 02.jpg",
+          "photo_credit": "OSX",
+          "photo_license": "Public domain",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Ford_Cosworth_YB_engine_(2015-01-01)_02.jpg",
+          "photo_context": "Archivo: Motor Ford Cosworth YB, archivo 2015; ejemplo histórico, no uno de los motores nuevos. Foto: OSX / Public domain (redimensionada).",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-31/edicion-1800-mycar/mycar-noticia-04.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-31/edicion-1800-mycar/foto-mycar-04.jpg"
+        },
+        {
+          "title": "Reportan posibles reglas de venta inicial del Honda Civic Type R HRC",
+          "summary": "Motor1 cita posibles reglas de asignación en Japón, mientras Honda todavía no confirma el precio ni los volúmenes finales.",
+          "source": "Motor1",
+          "source_url": "https://www.motor1.com/news/820572/honda-civic-typer-hrc-production-numbers/",
+          "image_file_title": "Honda CIVIC TYPE R (6BA-FL5) front.jpg",
+          "photo_credit": "Tokumeigakarinoaoshima",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Honda_CIVIC_TYPE_R_(6BA-FL5)_front.jpg",
+          "photo_context": "Archivo: Honda Civic Type R FL5 fotografiado en 2022; no es el modelo HRC que se presentará en 2027. Foto: Tokumeigakarinoaoshima / CC BY-SA 4.0 (redimensionada).",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2026-12-31/edicion-1800-mycar/mycar-noticia-05.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2026-12-31/edicion-1800-mycar/foto-mycar-05.jpg"
+        }
+      ]
+    },
+    {
       "edition_id": "MYCAR-2026-12-30-1800",
       "date": "2026-12-30",
       "slot": "18:00",
