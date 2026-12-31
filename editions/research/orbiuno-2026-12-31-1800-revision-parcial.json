@@ -40,7 +40,7 @@
       "logoVerified": false
     }
   ],
-  "nextCandidateIndex": 20,
+  "nextCandidateIndex": 25,
   "batches": [
     [
       {
@@ -304,6 +304,73 @@
         "dateFromFeed": "2026-12-31T20:56:00+00:00",
         "pageReturned": true,
         "excerpt": "L53: Justice Alexandre de Moraes denies request to reduce the sentence from 27 years to 22 under a new law.",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      }
+    ],
+    [
+      {
+        "url": "https://www.france24.com/es/europa/20261231-elecciones-a-la-vista-balance-de-sus-mandatos-lo-que-hay-que-recordar-de-los-%C3%BAltimos-deseos-de-macron",
+        "locatedUrl": "https://www.france24.com/es/europa/20261231-elecciones-a-la-vista-balance-de-sus-mandatos-lo-que-hay-que-recordar-de-los-%C3%BAltimos-deseos-de-macron",
+        "title": "Elecciones a la vista, balance de sus mandatos: lo que hay que recordar de los últimos deseos de Macron",
+        "source": "France 24",
+        "dateFromFeed": "2026-12-31T20:44:04+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://es.euronews.com/2026/12/31/hong-kong-2027-mayor-espectaculo-fuegos-artificiales-historia-drones-ano-nuevo",
+        "locatedUrl": "https://es.euronews.com/2026/12/31/hong-kong-2027-mayor-espectaculo-fuegos-artificiales-historia-drones-ano-nuevo",
+        "title": "Hong Kong recibe 2027 con el mayor espectáculo de fuegos artificiales de su historia",
+        "source": "Euronews",
+        "dateFromFeed": "2026-12-31T20:32:27+00:00",
+        "pageReturned": true,
+        "excerpt": "L288: Los fuegos artificiales estallan sobre el puerto Victoria para celebrar el inicio de 2027 en Tsim Sha Tsui, Hong Kong, ",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.eltiempo.com/colombia/otras-ciudades/servicio-geologico-registro-mas-de-35-000-temblores-en-2026-en-colombia-y-reporto-en-promedio-97-sismos-al-dia-estas-fueron-las-zonas-mas-activas-3613050",
+        "locatedUrl": "https://www.eltiempo.com/colombia/otras-ciudades/servicio-geologico-registro-mas-de-35-000-temblores-en-2026-en-colombia-y-reporto-en-promedio-97-sismos-al-dia-estas-fueron-las-zonas-mas-activas-3613050",
+        "title": "Servicio Geológico identificó más de 35.000 temblores en 2026 en Colombia y registró en promedio 97 sismos al día; estas fueron las zonas más activas",
+        "source": "El Tiempo",
+        "dateFromFeed": "2026-12-31T20:19:52+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.infobae.com/colombia/2026/12/31/chontico-dia-resultados-de-hoy-jueves-31-de-diciembre-esta-fue-la-jugada-ganadora",
+        "locatedUrl": "https://www.infobae.com/colombia/2026/12/31/chontico-dia-resultados-de-hoy-jueves-31-de-diciembre-esta-fue-la-jugada-ganadora/",
+        "title": "Chontico Día resultados de hoy jueves 31 de diciembre, esta fue la jugada ganadora",
+        "source": "Infobae Colombia",
+        "dateFromFeed": "2026-12-31T18:58:50+00:00",
+        "pageReturned": true,
+        "excerpt": "L51: La lotería del Chontico Día, que ‘gana tempranito y cobra rapidito’, dejó hoy cientos de ganadores en Cali y el área met",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.noticiascaracol.com/mundo/diaz-canel-presidente-de-cuba-dice-que-es-posible-un-dialogo-respetuoso-con-ee-uu-cb20",
+        "locatedUrl": "https://www.noticiascaracol.com/mundo/diaz-canel-presidente-de-cuba-dice-que-es-posible-un-dialogo-respetuoso-con-ee-uu-cb20?_amp=true",
+        "title": "Díaz-Canel, presidente de Cuba, dice que es posible un \"diálogo respetuoso\" con EE. UU.",
+        "source": "Noticias Caracol",
+        "dateFromFeed": "2026-12-31T19:41:58+00:00",
+        "pageReturned": true,
+        "excerpt": "L40: El presidente de Cuba, 【7†Miguel Díaz-Canel】 , defendió este jueves 31 de diciembre \"un diálogo respetuoso\" y \"sin injer",
         "urlInBrandArchive": false,
         "approved": false,
         "photoRightsVerified": false,
