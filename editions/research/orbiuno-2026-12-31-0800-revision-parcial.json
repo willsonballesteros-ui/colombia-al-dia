@@ -28,7 +28,7 @@
       "logoVerified": false
     }
   ],
-  "nextCandidateIndex": 20,
+  "nextCandidateIndex": 25,
   "batches": [
     [
       {
@@ -296,6 +296,73 @@
         "approved": false,
         "photoRightsVerified": false,
         "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      }
+    ],
+    [
+      {
+        "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+        "locatedUrl": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+        "title": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
+        "source": "BBC",
+        "dateFromFeed": "2026-12-31T11:19:18+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://es.euronews.com/2026/12/31/trump-estudia-una-nueva-oleada-de-ataques-contra-iran-segun-medios-estadounidenses",
+        "locatedUrl": "https://es.euronews.com/programs/internacionales?p=7",
+        "title": "Trump estudia una nueva oleada de ataques contra Irán",
+        "source": "Euronews",
+        "dateFromFeed": "2026-12-31T11:07:37+00:00",
+        "pageReturned": true,
+        "excerpt": "L711: El presidente de EE UU, Donald Trump, dijo que el piloto de un F-16 fue rescatado y se encuentra \"en muy buen estado\" t",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://variety.com/2026/tv/global/emily-in-paris-production-designer-anne-seibel-darren-star-1236985276",
+        "locatedUrl": "https://variety.com/2026/tv/global/emily-in-paris-production-designer-anne-seibel-darren-star-1236985276",
+        "title": "From ‘Midnight in Paris’ to ‘Emily in Paris,’ How Production Designer Anne Seibel Helped Create Hollywood’s Fantasy of the French Capital",
+        "source": "Variety",
+        "dateFromFeed": "2026-12-31T11:04:18+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.bbc.co.uk/sport/football/articles/cjlyyzd6nl5lo?at_medium=RSS&at_campaign=rss",
+        "locatedUrl": "https://www.bbc.co.uk/sport/football/articles/cjlyyzd6nl5lo?at_medium=RSS&at_campaign=rss",
+        "title": "Maguire penalty award at Arsenal was incorrect - panel",
+        "source": "BBC",
+        "dateFromFeed": "2026-12-31T10:02:13+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.noticiascaracol.com/colombia/recuperan-apartamento-de-medellin-habria-sido-ocupado-ilegalmente-por-hermano-de-daniel-quintero-rg10",
+        "locatedUrl": "https://www.noticiascaracol.com/colombia/recuperan-apartamento-de-medellin-habria-sido-ocupado-ilegalmente-por-hermano-de-daniel-quintero-rg10",
+        "title": "Recuperan apartamento de Medellín que habría sido ocupado ilegalmente por hermano de Daniel Quintero",
+        "source": "Noticias Caracol",
+        "dateFromFeed": "2026-12-30T20:33:28+00:00",
+        "pageReturned": true,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
       }
     ]
   ]
