@@ -40,7 +40,7 @@
       "logoVerified": false
     }
   ],
-  "nextCandidateIndex": 10,
+  "nextCandidateIndex": 15,
   "batches": [
     [
       {
@@ -174,6 +174,73 @@
         "approved": false,
         "photoRightsVerified": false,
         "reason": "Evento ya detectado en la franja AM. Exigir novedad verificable."
+      }
+    ],
+    [
+      {
+        "url": "https://variety.com/2026/biz/news/media-stocks-2026-netflix-skydance-disney-1236986996",
+        "locatedUrl": "https://variety.com/2026/biz/news/media-stocks-2026-netflix-skydance-disney-1236986996",
+        "title": "Media Stocks 2026 Winners & Losers: Netflix and Skydance Stumble, Disney Climbs, Lionsgate and Starz Soar, and More",
+        "source": "Variety",
+        "dateFromFeed": "2026-12-31T19:03:32+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.eltiempo.com/colombia/otras-ciudades/identifican-a-jovenes-senalados-de-lanzar-cachorros-vivos-al-mar-en-cartagena-alcalde-se-pronuncio-este-caso-no-quedara-impune-3612932",
+        "locatedUrl": "https://www.eltiempo.com/colombia/otras-ciudades/identifican-a-jovenes-senalados-de-lanzar-cachorros-vivos-al-mar-en-cartagena-alcalde-se-pronuncio-este-caso-no-quedara-impune-3612932",
+        "title": "Rescatan a cachorro que jóvenes lanzaron al mar en Cartagena; alcalde advirtió: 'No bastará un video ofreciendo disculpas'",
+        "source": "El Tiempo",
+        "dateFromFeed": "2026-12-31T12:03:20+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.eltiempo.com/colombia/otras-ciudades/jovenes-que-lanzaron-perritos-al-mar-en-cartagena-grabaron-nuevo-video-pidiendo-disculpas-prometemos-que-los-vamos-a-cuidar-3612924",
+        "locatedUrl": "https://www.eltiempo.com/colombia/otras-ciudades/jovenes-que-lanzaron-perritos-al-mar-en-cartagena-grabaron-nuevo-video-pidiendo-disculpas-prometemos-que-los-vamos-a-cuidar-3612924",
+        "title": "Jóvenes que lanzaron perritos al mar en Cartagena grabaron nuevo video pidiendo disculpas: 'Prometemos que los vamos a cuidar'",
+        "source": "El Tiempo",
+        "dateFromFeed": "2026-12-31T11:53:35+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.infobae.com/colombia/2026/12/31/sinuano-dia-resultados-de-hoy-jueves-31-de-diciembre-ganadores-del-ultimo-sorteo",
+        "locatedUrl": "https://www.infobae.com/colombia/2026/12/31/sinuano-dia-resultados-de-hoy-jueves-31-de-diciembre-ganadores-del-ultimo-sorteo/",
+        "title": "Sinuano Día resultados de hoy jueves 31 de diciembre: ganadores del último sorteo",
+        "source": "Infobae Colombia",
+        "dateFromFeed": "2026-12-31T19:59:18+00:00",
+        "pageReturned": true,
+        "excerpt": "L52: El sorteo Sinuano Día, con profundas raíces y extensa participación en el departamento de Córdoba y la región Caribe, ma",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.noticiascaracol.com/colombia/indignacion-en-cartagena-por-jovenes-que-arrojaron-cachorros-al-mar-fueron-aprehendidos-rg10",
+        "locatedUrl": "https://www.noticiascaracol.com/colombia/indignacion-en-cartagena-por-jovenes-que-arrojaron-cachorros-al-mar-fueron-aprehendidos-rg10",
+        "title": "Indignación en Cartagena por jóvenes que arrojaron cachorros al mar: fueron aprehendidos",
+        "source": "Noticias Caracol",
+        "dateFromFeed": "2026-12-31T21:10:13+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
       }
     ]
   ]
