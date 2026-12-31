@@ -432,5 +432,12 @@
         "reason": "Original y contenido por acreditar"
       }
     ]
-  ]
+  ],
+  "assetRejection": {
+    "url": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
+    "publishedAt": "2026-12-31",
+    "credit": "Steven Madow",
+    "finding": "NASA atribuye crédito y copyright al fotógrafo. La imagen reúne 27 lanzamientos observados desde Orlando; no se verificó licencia para video. Excluir esa foto.",
+    "approved": false
+  }
 }
