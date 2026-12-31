@@ -28,5 +28,74 @@
       "logoVerified": false
     }
   ],
-  "nextCandidateIndex": 0
+  "nextCandidateIndex": 5,
+  "batches": [
+    [
+      {
+        "url": "https://www.infobae.com/colombia/2026/12/31/baloto-y-revancha-numeros-ganadores-del-miercoles-30-de-diciembre",
+        "locatedUrl": "https://www.infobae.com/colombia/2026/12/31/baloto-y-revancha-numeros-ganadores-del-miercoles-30-de-diciembre/",
+        "title": "Resultado del Baloto y Revancha HOY: números ganadores del miércoles 30 de diciembre de 2026",
+        "source": "Infobae Colombia",
+        "dateFromFeed": "2026-12-31T10:00:24+00:00",
+        "pageReturned": true,
+        "excerpt": "L52: La lotería de Baloto publicó los números ganadores de su último sorteo celebrado este miércoles 30 de diciembre de 2026.",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://cambiocolombia.com/salud-y-bienestar/articulo/2026/12/colombia-cierra-2026-con-dificultades-para-llevar-los-avances-en-salud-publica-a-las-regiones",
+        "locatedUrl": "https://cambiocolombia.com/salud-y-bienestar/articulo/2026/12/colombia-cierra-2026-con-dificultades-para-llevar-los-avances-en-salud-publica-a-las-regiones",
+        "title": "Colombia cierra el 2026 con dificultades para llevar los avances en salud pública a las regiones",
+        "source": "Cambio Colombia",
+        "dateFromFeed": "2026-12-31T08:00:00+00:00",
+        "pageReturned": true,
+        "excerpt": "L24: Aunque Colombia ha fortalecido el marco legal para garantizar la salud como un derecho fundamental, persisten las brecha",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches",
+        "locatedUrl": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
+        "title": "APOD: 2026 December 31 – A Year of Launches",
+        "source": "NASA",
+        "dateFromFeed": "2026-12-31T05:05:00+00:00",
+        "pageReturned": true,
+        "excerpt": "L243: Explanation: Tonight there will be celebrations and 【162†fireworks】 shows in many parts of the world. A professional di",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.eltiempo.com/opinion/columnistas/mejor-hecho-que-perfecto-3612883",
+        "locatedUrl": "https://www.eltiempo.com/opinion/columnistas/mejor-hecho-que-perfecto-3612883",
+        "title": "Mejor hecho que perfecto",
+        "source": "El Tiempo",
+        "dateFromFeed": "2026-12-31T03:01:00+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://es.euronews.com/2026/12/31/crece-la-presion-para-prohibir-la-purpurina-de-plastico-por-su-impacto-en-los-oceanos",
+        "locatedUrl": "https://es.euronews.com/2026/12/31/crece-la-presion-para-prohibir-la-purpurina-de-plastico-por-su-impacto-en-los-oceanos",
+        "title": "Crece la presión para prohibir la purpurina de plástico por su impacto en los océanos",
+        "source": "Euronews",
+        "dateFromFeed": "2026-12-31T09:31:55+00:00",
+        "pageReturned": true,
+        "excerpt": "L312: Sin embargo, las normas no abarcan la purpurina fijada de forma permanente en los productos o sobre ellos. Gran Bretaña",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      }
+    ]
+  ]
 }
