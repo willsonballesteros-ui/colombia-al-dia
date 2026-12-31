@@ -13,7 +13,7 @@
       "logoVerified": false
     }
   ],
-  "nextCandidateIndex": 25,
+  "nextCandidateIndex": 30,
   "batches": [
     [
       {
@@ -348,6 +348,73 @@
         "approved": false,
         "photoRightsVerified": false,
         "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      }
+    ],
+    [
+      {
+        "url": "https://www.motor1.com/news/820564/ford-europe-bronco-platform",
+        "locatedUrl": "https://www.motor1.com/",
+        "title": "Ford's New European Bronco Won't Share A Platform With Geely",
+        "source": "Motor1",
+        "dateFromFeed": "2026-12-31T10:31:39+00:00",
+        "pageReturned": true,
+        "excerpt": "L192: The 2027 TZ offers up to 402 horsepower, but its biggest selling point is how comfortably it carries passengers.",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+        "locatedUrl": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+        "title": "Trump signs legislation to ban Chinese cars from US market",
+        "source": "BBC",
+        "dateFromFeed": "2026-12-31T07:20:23+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.motor1.com/news/820547/connected-vehicle-security-act-ban",
+        "locatedUrl": "https://www.motor1.com/rss/google/news/",
+        "title": "It's Official: Chinese Cars Are Now Banned In The US Through 2042",
+        "source": "Motor1",
+        "dateFromFeed": "2026-12-31T06:45:00+00:00",
+        "pageReturned": true,
+        "excerpt": "L360: President Trump signed the Connected Vehicle Security Act on December 30, 2026, and the bill's reach stretches further ",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.motor1.com/news/820557/tesla-model-3-performance-track",
+        "locatedUrl": "https://www.motor1.com/news/820557/tesla-model-3-performance-track/",
+        "title": "Tesla Model 3 Performance Adds Sticky Pirelli Track Package For $4,950",
+        "source": "Motor1",
+        "dateFromFeed": "2026-12-31T08:30:26+00:00",
+        "pageReturned": true,
+        "excerpt": "L34: Tesla is charging Model 3 Performance owners $4,950 for a new way to lose their tire warranty on purpose. The automaker'",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://electrek.co/2026/12/30/china-just-rolled-out-a-massive-25-mw-offshore-wind-turbine",
+        "locatedUrl": "https://electrek.co/2026/12/30/china-just-rolled-out-a-massive-25-mw-offshore-wind-turbine",
+        "title": "China just rolled out a massive 25 MW offshore wind turbine",
+        "source": "Electrek",
+        "dateFromFeed": "2026-12-30T23:13:41+00:00",
+        "pageReturned": true,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
       }
     ]
   ]
