@@ -13,7 +13,7 @@
       "logoVerified": false
     }
   ],
-  "nextCandidateIndex": 15,
+  "nextCandidateIndex": 20,
   "batches": [
     [
       {
@@ -210,6 +210,73 @@
         "dateFromFeed": "2026-12-31T12:47:08+00:00",
         "pageReturned": true,
         "excerpt": "L51: If you listen to legacy auto executives and their buff book pundits, you’d think Stellantis’ latest sales slump was enti",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      }
+    ],
+    [
+      {
+        "url": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss",
+        "locatedUrl": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss",
+        "title": "Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list",
+        "source": "BBC",
+        "dateFromFeed": "2026-12-31T18:12:13+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike?traffic_source=rss",
+        "locatedUrl": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike",
+        "title": "Cuba deploys military vehicle in Havana after US strike",
+        "source": "Al Jazeera",
+        "dateFromFeed": "2026-12-31T18:16:35+00:00",
+        "pageReturned": true,
+        "excerpt": "L51: Cuban soldiers and an armoured vehicle were seen in Havana’s Revolution Square after a US strike on a naval shipyard.",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.motor1.com/news/820572/honda-civic-typer-hrc-production-numbers",
+        "locatedUrl": "https://www.motor1.com/news/820572/honda-civic-typer-hrc-production-numbers/",
+        "title": "Honda's Hardcore Civic Type R Might Not Be As Exclusive As You'd Think",
+        "source": "Motor1",
+        "dateFromFeed": "2026-12-31T14:00:00+00:00",
+        "pageReturned": true,
+        "excerpt": "L34: Honda is bringing its most hardcore Civic Type R to the US, and it sounds like the car will be more than just a rare sho",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.bbc.co.uk/news/articles/cw4gg93z1dvmo?at_medium=RSS&at_campaign=rss",
+        "locatedUrl": "https://www.bbc.co.uk/news/articles/cw4gg93z1dvmo?at_medium=RSS&at_campaign=rss",
+        "title": "Teen dies and eight in hospital after Dudley car and bus crash",
+        "source": "BBC",
+        "dateFromFeed": "2026-12-31T18:24:35+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.infobae.com/colombia/2026/12/31/caos-en-la-movilidad-en-la-via-girardot-tocaima-fue-culpa-de-un-motociclista-borracho-que-dejo-el-vehiculo-tidado-en-la-via-autoridades-descartaron-explosivos-cerca-al-peaje-pubenza",
+        "locatedUrl": "https://www.infobae.com/colombia/2026/12/31/caos-en-la-movilidad-en-la-via-girardot-tocaima-fue-culpa-de-un-motociclista-borracho-que-dejo-el-vehiculo-tidado-en-la-via-autoridades-descartaron-explosivos-cerca-al-peaje-pubenza/",
+        "title": "Caos en la movilidad en la vía Girardot-Tocaima fue culpa de un motociclista borracho que dejó el vehículo tirado en la vía: autoridades descartaron explosivos cerca al peaje Pubenza",
+        "source": "Infobae Colombia",
+        "dateFromFeed": "2026-12-31T17:45:41+00:00",
+        "pageReturned": true,
+        "excerpt": "L52: La Policía Nacional descartó la presencia de elementos explosivos en una motocicleta abandonada en la vía Girardot-Tocai",
         "urlInBrandArchive": false,
         "approved": false,
         "photoRightsVerified": false,
