@@ -40,7 +40,7 @@
       "logoVerified": false
     }
   ],
-  "nextCandidateIndex": 5,
+  "nextCandidateIndex": 10,
   "batches": [
     [
       {
@@ -107,6 +107,73 @@
         "approved": false,
         "photoRightsVerified": false,
         "reason": "Original y contenido por acreditar"
+      }
+    ],
+    [
+      {
+        "url": "https://www.noticiascaracol.com/golcaracol/futbol-colombiano/quien-fue-el-mejor-entrenador-del-futbol-colombiano-en-2026-segun-el-pais-de-uruguay-so35",
+        "locatedUrl": "https://www.noticiascaracol.com/golcaracol/futbol-colombiano/quien-fue-el-mejor-entrenador-del-futbol-colombiano-en-2026-segun-el-pais-de-uruguay-so35",
+        "title": "¿Quién fue el mejor entrenador del fútbol colombiano en 2026, según 'El País de Uruguay'?",
+        "source": "Noticias Caracol",
+        "dateFromFeed": "2026-12-31T15:53:35+00:00",
+        "pageReturned": true,
+        "excerpt": "L136: En lo que respecta al fútbol colombiano, el uruguayo Pablo Repetto fue elegido como el mejor director técnico del año, ",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.noticiascaracol.com/golcaracol/los-mejores-jugadores-de-cada-liga-de-sudamerica-en-2026-no-hay-ningun-colombiano-cb20",
+        "locatedUrl": "https://www.noticiascaracol.com/golcaracol/los-mejores-jugadores-de-cada-liga-de-sudamerica-en-2026-no-hay-ningun-colombiano-cb20",
+        "title": "Los mejores jugadores de cada Liga de Sudamérica en 2026; no hay ningún colombiano",
+        "source": "Noticias Caracol",
+        "dateFromFeed": "2026-12-31T15:39:46+00:00",
+        "pageReturned": true,
+        "excerpt": "L126: Leandro Paredes, figura de Boca Juniors para la final de Copa Sudamericana.",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://variety.com/2026/film/news/the-odyssey-ensemble-performance-award-palm-springs-1236987060",
+        "locatedUrl": "https://variety.com/2026/film/news/the-odyssey-ensemble-performance-award-palm-springs-1236987060",
+        "title": "Palm Springs Film Awards: Emily Blunt to Present ‘The Odyssey’ Ensemble Performance Award to Elliot Page, Jon Bernthal and More (EXCLUSIVE)",
+        "source": "Variety",
+        "dateFromFeed": "2026-12-31T20:00:00+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.eltiempo.com/deportes/futbol-internacional/leandro-paredes-capitan-de-boca-juniors-gano-el-premio-como-nuevo-rey-de-america-franco-fagundez-elegido-el-mejor-jugador-en-colombia-3612936",
+        "locatedUrl": "https://www.eltiempo.com/deportes/futbol-internacional/leandro-paredes-capitan-de-boca-juniors-gano-el-premio-como-nuevo-rey-de-america-franco-fagundez-elegido-el-mejor-jugador-en-colombia-3612936",
+        "title": "Leandro Paredes, capitán de Boca Juniors, ganó el premio como nuevo Rey de América: Franco Fagúndez, elegido el mejor jugador en Colombia",
+        "source": "El Tiempo",
+        "dateFromFeed": "2026-12-31T12:33:03+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.pbs.org/newshour/politics/trump-signs-bill-banning-chinese-autos-from-u-s-for-at-least-15-years-handing-a-win-to-u-s-automakers",
+        "locatedUrl": "https://www.pbs.org/newshour/politics/trump-signs-bill-banning-chinese-autos-from-u-s-for-at-least-15-years-handing-a-win-to-u-s-automakers",
+        "title": "Trump signs bill banning Chinese autos from U.S. for at least 15 years, handing a win to U.S. automakers",
+        "source": "PBS News",
+        "dateFromFeed": "2026-12-31T17:46:35+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Evento ya detectado en la franja AM. Exigir novedad verificable."
       }
     ]
   ]
