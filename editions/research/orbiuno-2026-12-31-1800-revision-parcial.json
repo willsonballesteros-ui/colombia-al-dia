@@ -40,7 +40,7 @@
       "logoVerified": false
     }
   ],
-  "nextCandidateIndex": 25,
+  "nextCandidateIndex": 30,
   "batches": [
     [
       {
@@ -375,6 +375,73 @@
         "approved": false,
         "photoRightsVerified": false,
         "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      }
+    ],
+    [
+      {
+        "url": "https://insideevs.com/news/820589/ev-charging-improves-in-2027",
+        "locatedUrl": "https://insideevs.com/news/820589/ev-charging-improves-in-2027/",
+        "title": "EV Charging Is Set To Improve In A Big Way In 2027. Here’s How",
+        "source": "InsideEVs",
+        "dateFromFeed": "2026-12-31T19:24:47+00:00",
+        "pageReturned": true,
+        "excerpt": "L33: Their focus now appears to have shifted on quality over quantity. Charger deployments in the U.S. actually 【8†slowed dow",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.noticiascaracol.com/mundo/papa-leon-xiv-despide-el-2026-con-un-llamado-a-la-solidaridad-y-la-justicia-el-camino-de-la-paz-so35",
+        "locatedUrl": "https://www.noticiascaracol.com/noticias?00000172-0643-da9a-a1fe-274725b90000-page=29&00000172-8584-db7d-a37e-cd8c97e40000-page=2&00000172-858a-d277-a9f3-f7dbd21b0000-page=50",
+        "title": "Papa León XIV despide el 2026 con un llamado a la solidaridad y la justicia: \"El camino de la paz\"",
+        "source": "Noticias Caracol",
+        "dateFromFeed": "2026-12-31T19:18:49+00:00",
+        "pageReturned": true,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.infobae.com/colombia/2026/12/31/movilidad-en-bogota-este-31-de-diciembre-en-vivo-problemas-en-la-salida-de-viajeros-en-el-puente-de-fin-de-ano-por-los-principales-corredores-viales",
+        "locatedUrl": "https://www.infobae.com/colombia/2026/12/31/movilidad-en-bogota-este-31-de-diciembre-en-vivo-problemas-en-la-salida-de-viajeros-en-el-puente-de-fin-de-ano-por-los-principales-corredores-viales/?outputType=amp-type",
+        "title": "Movilidad en Bogotá este 31 de diciembre EN VIVO: problemas en la salida de viajeros en el puente de fin de año por los principales corredores viales",
+        "source": "Infobae Colombia",
+        "dateFromFeed": "2026-12-31T21:01:29+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.npr.org/2026/12/31/nx-s1-6044802/kids-books-2026",
+        "locatedUrl": "https://www.npr.org/2026/12/31/nx-s1-6044802/kids-books-2026",
+        "title": "12 picture books to keep your kids busy during winter break",
+        "source": "NPR",
+        "dateFromFeed": "2026-12-31T12:00:00+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.billboard.com/music/music-news/lana-del-rey-stove-youve-got-a-friend-albums-tracklists-1236415708",
+        "locatedUrl": "https://www.billboard.com/music/music-news/lana-del-rey-stove-youve-got-a-friend-albums-tracklists-1236415708",
+        "title": "Lana Del Rey Announces New Albums ‘Stove’ & ‘You’ve Got a Friend’: See the Tracklists",
+        "source": "Billboard",
+        "dateFromFeed": "2026-12-31T20:54:43+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
       }
     ]
   ]
