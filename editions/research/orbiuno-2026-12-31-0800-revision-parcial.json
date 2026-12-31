@@ -28,7 +28,7 @@
       "logoVerified": false
     }
   ],
-  "nextCandidateIndex": 10,
+  "nextCandidateIndex": 15,
   "batches": [
     [
       {
@@ -162,6 +162,73 @@
         "approved": false,
         "photoRightsVerified": false,
         "reason": "Original y contenido por acreditar"
+      }
+    ],
+    [
+      {
+        "url": "https://www.aljazeera.com/video/by-the-numbers-3/2026/12/31/what-happened-to-the-year-of-peacemaking?traffic_source=rss",
+        "locatedUrl": "https://www.aljazeera.com/video/by-the-numbers-3/2026/12/31/what-happened-to-the-year-of-peacemaking",
+        "title": "What happened to the year of peacemaking?",
+        "source": "Al Jazeera",
+        "dateFromFeed": "2026-12-31T11:01:45+00:00",
+        "pageReturned": true,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.eltiempo.com/deportes/futbol-internacional/manchester-united-respira-en-la-premier-vencio-2-0-a-sunderland-y-cerro-2026-lejos-del-descenso-3612861",
+        "locatedUrl": "https://www.eltiempo.com/deportes/futbol-internacional/manchester-united-respira-en-la-premier-vencio-2-0-a-sunderland-y-cerro-2026-lejos-del-descenso-3612861",
+        "title": "Manchester United respira en la Premier: venció 2-0 a Sunderland y cerró 2026 lejos del descenso",
+        "source": "El Tiempo",
+        "dateFromFeed": "2026-12-30T23:32:03+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.eltiempo.com/mundo/ano-nuevo-2027-asi-reciben-el-nuevo-ano-los-paises-del-mundo-con-celebraciones-fuegos-artificiales-y-espectaculos-en-diferentes-ciudades-3612921",
+        "locatedUrl": "https://www.eltiempo.com/mundo/ano-nuevo-2027-asi-reciben-el-nuevo-ano-los-paises-del-mundo-con-celebraciones-fuegos-artificiales-y-espectaculos-en-diferentes-ciudades-3612921",
+        "title": "Año Nuevo 2027: así reciben el nuevo año los países del mundo con celebraciones, fuegos artificiales y espectáculos en diferentes ciudades",
+        "source": "El Tiempo",
+        "dateFromFeed": "2026-12-31T10:36:48+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://electrek.co/2026/12/30/china-just-rolled-out-a-massive-25-mw-offshore-wind-turbine",
+        "locatedUrl": "https://electrek.co/2026/12/30/china-just-rolled-out-a-massive-25-mw-offshore-wind-turbine",
+        "title": "China just rolled out a massive 25 MW offshore wind turbine",
+        "source": "Electrek",
+        "dateFromFeed": "2026-12-30T23:13:41+00:00",
+        "pageReturned": true,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.motor1.com/news/820564/ford-europe-bronco-platform",
+        "locatedUrl": "https://www.motor1.com/rss/google/news/",
+        "title": "Ford Won't Abandon Its Own Platforms Despite Renault And Geely Partnerships",
+        "source": "Motor1",
+        "dateFromFeed": "2026-12-31T10:31:39+00:00",
+        "pageReturned": true,
+        "excerpt": "L1: Ford says it is still building vehicles on its own engineering, and it is pointing to a new Bronco as proof. The automake",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
       }
     ]
   ]
