@@ -12,7 +12,7 @@
       "logoVerified": false
     }
   ],
-  "nextCandidateIndex": 15,
+  "nextCandidateIndex": 20,
   "batches": [
     [
       {
@@ -209,6 +209,73 @@
         "dateFromFeed": "2026-12-30T22:07:08+00:00",
         "pageReturned": true,
         "excerpt": "L49: On the 【38†Electrek Podcast】, we discuss the most popular news in the world of sustainable transport and energy. In this",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      }
+    ],
+    [
+      {
+        "url": "https://insideevs.com/news/820517/tesla-cybercab-first-owner-impressions",
+        "locatedUrl": "https://insideevs.com/news/820517/tesla-cybercab-first-owner-impressions",
+        "title": "The Tesla Cybercab's First Owners Are Discovering The Limits Of A Self-Driving Car",
+        "source": "InsideEVs",
+        "dateFromFeed": "2026-12-30T20:52:10+00:00",
+        "pageReturned": true,
+        "excerpt": "L37: Tesla's first Cybercabs are 【8†now in the hands of real owners】. These robotaxis are owned by real people and, no, they ",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://electrek.co/2026/12/30/genesis-gv90-draws-1500-orders-20-days-half-140k-coach-door-version",
+        "locatedUrl": "https://electrek.co/2026/12/30/genesis-gv90-draws-1500-orders-20-days-half-140k-coach-door-version",
+        "title": "Genesis GV90 draws 1,500 orders in 20 days, half want the $140K coach door version",
+        "source": "Electrek",
+        "dateFromFeed": "2026-12-30T22:00:00+00:00",
+        "pageReturned": true,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.carscoops.com/2360323/fueleconomy-dot-gov-down",
+        "locatedUrl": "https://www.carscoops.com/2360323/fueleconomy-dot-gov-down",
+        "title": "Why The Heck Is FuelEconomy.gov Still Down?",
+        "source": "Carscoops",
+        "dateFromFeed": "2026-12-30T19:50:06+00:00",
+        "pageReturned": true,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.motor1.com/news/820453/2027-range-rover-recall-suspension",
+        "locatedUrl": "https://www.motor1.com/news/820453/2027-range-rover-recall-suspension",
+        "title": "Land Rover Recalls 15,000 Luxury SUVs Over A Rear Suspension Problem",
+        "source": "Motor1",
+        "dateFromFeed": "2026-12-30T21:00:00+00:00",
+        "pageReturned": true,
+        "excerpt": "L30: Land Rover has opened a new recall, and this one involves the rear suspension. NHTSA campaign 26V830 covers 15,107 examp",
+        "urlInBrandArchive": true,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "URL ya presente en archivo"
+      },
+      {
+        "url": "https://insideevs.com/news/820525/china-new-ev-incentive-2027",
+        "locatedUrl": "https://insideevs.com/news/820525/china-new-ev-incentive-2027",
+        "title": "China's Car Market Is Crashing. Now, It's Bringing An EV Incentive Back",
+        "source": "InsideEVs",
+        "dateFromFeed": "2026-12-30T18:53:44+00:00",
+        "pageReturned": true,
+        "excerpt": "L35: It's a weird time to be running a Chinese auto company. On the one hand, the entire world is melting down over the world",
         "urlInBrandArchive": false,
         "approved": false,
         "photoRightsVerified": false,
