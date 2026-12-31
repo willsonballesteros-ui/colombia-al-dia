@@ -13,7 +13,7 @@
       "logoVerified": false
     }
   ],
-  "nextCandidateIndex": 10,
+  "nextCandidateIndex": 15,
   "batches": [
     [
       {
@@ -143,6 +143,73 @@
         "dateFromFeed": "2026-12-31T13:52:56+00:00",
         "pageReturned": true,
         "excerpt": "L52: Spanish logistics operator Transbernal has already logged 850,000 km (~530,000 miles) across its seven Mercedes eActros ",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      }
+    ],
+    [
+      {
+        "url": "https://www.motor1.com/news/820549/vintage-modern-big-sky-suv",
+        "locatedUrl": "https://www.motor1.com/rss/google/news/",
+        "title": "This $260K Off-Road SUV Looks Vintage, But It's Brand-New",
+        "source": "Motor1",
+        "dateFromFeed": "2026-12-31T14:30:00+00:00",
+        "pageReturned": true,
+        "excerpt": "L99: It's all fair criticism from a designer with Stephenson's experience, especially considering how much of Slate's identit",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.carscoops.com/2360587/2027-dodge-charger-r-t-two-door-review",
+        "locatedUrl": "https://www.carscoops.com/2360587/2027-dodge-charger-r-t-two-door-review/",
+        "title": "I'd Buy The Two-Door Dodge Charger, But Living With It Takes More Work",
+        "source": "Carscoops",
+        "dateFromFeed": "2026-12-31T13:00:00+00:00",
+        "pageReturned": true,
+        "excerpt": "L78: So you've made it into the car without dinging any doors and you've successfully seated passengers in the rear of the ca",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
+        "locatedUrl": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
+        "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+        "source": "BBC",
+        "dateFromFeed": "2026-12-31T17:09:13+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears?traffic_source=rss",
+        "locatedUrl": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears",
+        "title": "Trump signs law targeting Chinese vehicle technology over US security fears",
+        "source": "Al Jazeera",
+        "dateFromFeed": "2026-12-31T18:20:35+00:00",
+        "pageReturned": true,
+        "excerpt": "L44: The new legislation expands restrictions on foreign involvement in the US auto industry, drawing criticism from Beijing.",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://electrek.co/2026/12/31/stellantis-wants-to-blame-evs-the-truth-is-nobody-wants-anything-they-make",
+        "locatedUrl": "https://electrek.co/2026/12/31/stellantis-wants-to-blame-evs-the-truth-is-nobody-wants-anything-they-make/",
+        "title": "Stellantis wants to blame EVs, the truth is nobody wants ANYTHING they make",
+        "source": "Electrek",
+        "dateFromFeed": "2026-12-31T12:47:08+00:00",
+        "pageReturned": true,
+        "excerpt": "L51: If you listen to legacy auto executives and their buff book pundits, you’d think Stellantis’ latest sales slump was enti",
         "urlInBrandArchive": false,
         "approved": false,
         "photoRightsVerified": false,
