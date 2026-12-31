@@ -12,5 +12,74 @@
       "logoVerified": false
     }
   ],
-  "nextCandidateIndex": 0
+  "nextCandidateIndex": 5,
+  "batches": [
+    [
+      {
+        "url": "https://www.motor1.com/news/820564/ford-europe-bronco-platform",
+        "locatedUrl": "https://www.motor1.com/news/820564/ford-europe-bronco-platform/",
+        "title": "Ford Won't Abandon Its Own Platforms Despite Renault And Geely Partnerships",
+        "source": "Motor1",
+        "dateFromFeed": "2026-12-31T10:31:39+00:00",
+        "pageReturned": true,
+        "excerpt": "L28: Ford says it is still building vehicles on its own engineering, and it is pointing to a new Bronco as proof. The automak",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.carscoops.com/2357665/2026-bmw-m135-review",
+        "locatedUrl": "https://www.carscoops.com/2357665/2026-bmw-m135-review/",
+        "title": "The BMW M135 May Have Gone Soft, But It's Still Fun",
+        "source": "Carscoops",
+        "dateFromFeed": "2026-12-31T10:00:00+00:00",
+        "pageReturned": true,
+        "excerpt": "L88: The engine is lacking in the character department. Obviously, it was never going to be as exciting as the old N55 or B58",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://insideevs.com/news/820562/trump-signs-chinese-car-ban-2042",
+        "locatedUrl": "https://insideevs.com/news/820562/trump-signs-chinese-car-ban-2042/",
+        "title": "Trump Signs Law Banning Chinese Cars In The U.S. Until At Least 2042",
+        "source": "InsideEVs",
+        "dateFromFeed": "2026-12-31T09:45:09+00:00",
+        "pageReturned": true,
+        "excerpt": "L35: President Donald Trump officially banned Chinese cars from being sold in the United States through at least 2042, after ",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Agrupar coberturas del mismo acto y consultar texto oficial; no contar por separado."
+      },
+      {
+        "url": "https://www.motor1.com/news/820557/tesla-model-3-performance-track",
+        "locatedUrl": "https://www.motor1.com/reviews/409686/add-my-girlfriend-to-car-insurance/",
+        "title": "Tesla Model 3 Performance Adds Sticky Pirelli Track Package For $4,950",
+        "source": "Motor1",
+        "dateFromFeed": "2026-12-31T08:30:26+00:00",
+        "pageReturned": true,
+        "excerpt": "L112: The Honda Civic blends performance with efficiency, while the Mazda3 delivers a more premium experience. Which one make",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Comparar evento paquete de ruedas Tesla; contar una sola novedad."
+      },
+      {
+        "url": "https://insideevs.com/news/820548/tesla-model-3-highland-track-wheel-pack",
+        "locatedUrl": "https://insideevs.com/about/",
+        "title": "Tesla Is Now Selling A Track-Optimized Wheel Option For The Refreshed Model 3 Performance",
+        "source": "InsideEVs",
+        "dateFromFeed": "2026-12-31T07:20:39+00:00",
+        "pageReturned": true,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Comparar evento paquete de ruedas Tesla; contar una sola novedad."
+      }
+    ]
+  ]
 }
