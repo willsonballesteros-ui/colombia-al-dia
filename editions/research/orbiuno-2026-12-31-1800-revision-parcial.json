@@ -40,7 +40,7 @@
       "logoVerified": false
     }
   ],
-  "nextCandidateIndex": 15,
+  "nextCandidateIndex": 20,
   "batches": [
     [
       {
@@ -241,6 +241,73 @@
         "approved": false,
         "photoRightsVerified": false,
         "reason": "Original y contenido por acreditar"
+      }
+    ],
+    [
+      {
+        "url": "https://www.infobae.com/colombia/2026/12/31/un-influencer-era-el-cabecilla-de-una-red-cibercriminal-estafaban-con-el-pago-del-soat-el-pico-y-placa-solidario-y-los-recibos-de-servicios-publicos",
+        "locatedUrl": "https://www.infobae.com/colombia/2026/12/31/un-influencer-era-el-cabecilla-de-una-red-cibercriminal-estafaban-con-el-pago-del-soat-el-pico-y-placa-solidario-y-los-recibos-de-servicios-publicos/",
+        "title": "Un ‘influencer’ era el cabecilla de una red cibercriminal: estafaban con el pago del SOAT, el Pico y Placa solidario y los recibos de servicios públicos",
+        "source": "Infobae Colombia",
+        "dateFromFeed": "2026-12-31T21:03:41+00:00",
+        "pageReturned": true,
+        "excerpt": "L49: La modalidad habría dejado más de 2.657 afectados en diferentes regiones del país (Dijín e Interpol/Policía Nacional)",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://variety.com/2026/shopping/news/andy-cohen-anderson-cooper-new-years-special-stream-live-1236987191",
+        "locatedUrl": "https://variety.com/2026/shopping/news/andy-cohen-anderson-cooper-new-years-special-stream-live-1236987191",
+        "title": "Anderson Cooper and Andy Cohen’s New Year’s Eve Special: How to Watch the CNN Countdown Live Online",
+        "source": "Variety",
+        "dateFromFeed": "2026-12-31T21:00:00+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.carscoops.com/2359987/cosworth-expect-engines-decades",
+        "locatedUrl": "https://www.carscoops.com/2359987/cosworth-expect-engines-decades/",
+        "title": "Cosworth Expects To Keep Building Bespoke Engines For 'Many Decades'",
+        "source": "Carscoops",
+        "dateFromFeed": "2026-12-31T21:00:00+00:00",
+        "pageReturned": true,
+        "excerpt": "L57: The internal combustion engine is alive and well. While some had assumed that the industry's ongoing shift to EVs, coupl",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.motor1.com/news/820590/bmw-designers-revived-neue-klasse-name",
+        "locatedUrl": "https://www.motor1.com/",
+        "title": "BMW Designers, Not Marketing, Were Behind The Return Of 'Neue Klasse'",
+        "source": "Motor1",
+        "dateFromFeed": "2026-12-31T21:00:00+00:00",
+        "pageReturned": true,
+        "excerpt": "L101: BMW design chief Adrian van Hooydonk explains why the team brought back a name that defined a turning point in the comp",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet?traffic_source=rss",
+        "locatedUrl": "https://www.aljazeera.com/tag/politics/?cb=23876",
+        "title": "Lula excludes former environment minister from new cabinet",
+        "source": "Al Jazeera",
+        "dateFromFeed": "2026-12-31T20:56:00+00:00",
+        "pageReturned": true,
+        "excerpt": "L53: Justice Alexandre de Moraes denies request to reduce the sentence from 27 years to 22 under a new law.",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
       }
     ]
   ]
