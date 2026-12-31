@@ -28,7 +28,7 @@
       "logoVerified": false
     }
   ],
-  "nextCandidateIndex": 25,
+  "nextCandidateIndex": 30,
   "batches": [
     [
       {
@@ -358,6 +358,73 @@
         "source": "Noticias Caracol",
         "dateFromFeed": "2026-12-30T20:33:28+00:00",
         "pageReturned": true,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      }
+    ],
+    [
+      {
+        "url": "https://www.eltiempo.com/cultura/cine-y-tv/diego-giraldo-el-colombiano-detras-de-las-voces-que-todos-reconocen-nominado-a-cinco-premios-internacionales-3612834",
+        "locatedUrl": "https://www.eltiempo.com/cultura/cine-y-tv/diego-giraldo-el-colombiano-detras-de-las-voces-que-todos-reconocen-nominado-a-cinco-premios-internacionales-3612834",
+        "title": "Diego Giraldo, el colombiano detrás de las voces que todos reconocen, nominado a cinco premios internacionales",
+        "source": "El Tiempo",
+        "dateFromFeed": "2026-12-30T20:27:23+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.noticiascaracol.com/estilo-de-vida/los-10-mejores-agueros-de-ano-nuevo-en-colombia-para-atraer-prosperidad-amor-y-buena-suerte-en-2027-so35",
+        "locatedUrl": "https://www.noticiascaracol.com/estilo-de-vida/los-10-mejores-agueros-de-ano-nuevo-en-colombia-para-atraer-prosperidad-amor-y-buena-suerte-en-2027-so35",
+        "title": "Los 10 mejores agüeros de Año Nuevo en Colombia para atraer prosperidad, amor y buena suerte en 2027",
+        "source": "Noticias Caracol",
+        "dateFromFeed": "2026-12-30T20:13:14+00:00",
+        "pageReturned": true,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.aljazeera.com/gallery/2026/12/31/photos-new-year-2027-celebrations-around-the-world?traffic_source=rss",
+        "locatedUrl": "https://www.aljazeera.com/gallery/2026/12/31/photos-new-year-2027-celebrations-around-the-world",
+        "title": "Photos: New Year 2027 celebrations around the world",
+        "source": "Al Jazeera",
+        "dateFromFeed": "2026-12-31T10:38:07+00:00",
+        "pageReturned": true,
+        "excerpt": "L54: People across the globe are welcoming 2027 with brilliant bursts of colour in the night sky, dazzling light shows and li",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://variety.com/2026/tv/news/netflix-chinese-sci-fi-drama-we-live-in-nanjing-youku-1236985991",
+        "locatedUrl": "https://variety.com/2026/tv/news/netflix-chinese-sci-fi-drama-we-live-in-nanjing-youku-1236985991",
+        "title": "Netflix Launches Chinese Sci-Fi Drama ‘We Live in Nanjing’ Day-and-Date With Youku Premiere",
+        "source": "Variety",
+        "dateFromFeed": "2026-12-31T05:00:00+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.npr.org/2026/12/31/nx-s1-6051003/50-wonderful-things-2026-movies-tv-books-sports",
+        "locatedUrl": "https://www.npr.org/2026/12/31/nx-s1-6051003/50-wonderful-things-2026-movies-tv-books-sports",
+        "title": "50 wonderful things from 2026",
+        "source": "NPR",
+        "dateFromFeed": "2026-12-31T10:00:00+00:00",
+        "pageReturned": false,
         "excerpt": "",
         "urlInBrandArchive": false,
         "approved": false,
