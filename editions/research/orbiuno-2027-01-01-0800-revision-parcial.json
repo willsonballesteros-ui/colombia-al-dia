@@ -419,5 +419,10 @@
         "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
       }
     ]
-  ]
+  ],
+  "primarySourceCheck": {
+    "source": "https://www.parquesnacionales.gov.co/sala-prensa/boletines/racionalizacion-de-tramites-2026-avances-y-retos-en-parques-nacionales/",
+    "note": "El boletín de la entidad informa once infografías, una por trámite. Falta verificar una foto autorizada y logo antes de aprobar.",
+    "approved": false
+  }
 }
