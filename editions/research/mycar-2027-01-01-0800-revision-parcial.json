@@ -15,5 +15,74 @@
       "logoVerified": false
     }
   ],
-  "nextCandidateIndex": 0
+  "nextCandidateIndex": 5,
+  "batches": [
+    [
+      {
+        "url": "https://www.carscoops.com/2360104/rocket-bunny-suzuki-kit-tokyo-auto-salon",
+        "locatedUrl": "https://www.carscoops.com/2360104/rocket-bunny-suzuki-kit-tokyo-auto-salon/",
+        "title": "Honey, I Shrunk The GT-R: Meet The Carbon Suzuki That Thinks It's A Skyline",
+        "source": "Carscoops",
+        "dateFromFeed": "2027-01-01T10:00:00+00:00",
+        "pageReturned": true,
+        "excerpt": "L43: Honey, I Shrunk The GT-R: Meet The Carbon Suzuki That Thinks It's A Skyline",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.motor1.com/news/820592/trump-canada-auto-tariff",
+        "locatedUrl": "https://www.motor1.com/news/820592/trump-canada-auto-tariff/",
+        "title": "Trump Signs 35 Percent Tariff On Canadian Cars As Trade War Escalates",
+        "source": "Motor1",
+        "dateFromFeed": "2027-01-01T07:25:55+00:00",
+        "pageReturned": true,
+        "excerpt": "L32: Donald Trump has signed an order raising the US tariff on Canadian vehicles and core auto parts to 35 percent, up from 2",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Agrupar por decisión arancelaria y contrastar texto oficial y fecha de vigencia."
+      },
+      {
+        "url": "https://www.theguardian.com/lifeandstyle/2027/jan/01/experience-new-year-trapped-overnight-cable-car-albuquerque",
+        "locatedUrl": "https://www.theguardian.com/lifeandstyle/2027/jan/01/experience-new-year-trapped-overnight-cable-car-albuquerque",
+        "title": "Experience: I spent new year trapped overnight in a cable car",
+        "source": "The Guardian",
+        "dateFromFeed": "2027-01-01T05:00:12+00:00",
+        "pageReturned": true,
+        "excerpt": "L51: A storm raged, people started joking about making wills – and we waited to be rescued",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Relato personal sobre teleférico, fuera de cobertura automotriz."
+      },
+      {
+        "url": "https://electrek.co/2026/12/31/cadillac-lyriq-v-2026-review",
+        "locatedUrl": "https://electrek.co/2026/12/31/cadillac-lyriq-v-2026-review/",
+        "title": "2026 Cadillac Lyriq-V review: The best Cadillac I’ve reviewed",
+        "source": "Electrek",
+        "dateFromFeed": "2027-01-01T00:08:33+00:00",
+        "pageReturned": true,
+        "excerpt": "L144: The suspension is on the firm side while still isolating you from the road quite well; you barely feel the rapid, small",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.carscoops.com/2357687/matt-leblanc-former-slantnose-porsche-sold-over-million",
+        "locatedUrl": "https://www.carscoops.com/2357687/matt-leblanc-former-slantnose-porsche-sold-over-million",
+        "title": "Matt LeBlanc's Former Slantnose Porsche Just Sold For $1.665 Million",
+        "source": "Carscoops",
+        "dateFromFeed": "2026-12-31T23:00:00+00:00",
+        "pageReturned": true,
+        "excerpt": "L48: The seller is \"doin'\" pretty well after a second auction made them an extra million dollars",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      }
+    ]
+  ]
 }
