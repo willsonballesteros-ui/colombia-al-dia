@@ -419,5 +419,10 @@
         "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
       }
     ]
-  ]
+  ],
+  "primarySourceCheck": {
+    "source": "https://bringatrailer.com/listing/1984-porsche-930-turbo-33/",
+    "note": "Descartado por antigüedad: el lote 278683 se vendió por USD 1.665.000 el 15 de diciembre de 2026, no el 1 de enero.",
+    "approved": false
+  }
 }
