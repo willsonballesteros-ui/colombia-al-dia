@@ -15,7 +15,7 @@
       "logoVerified": false
     }
   ],
-  "nextCandidateIndex": 10,
+  "nextCandidateIndex": 15,
   "batches": [
     [
       {
@@ -149,6 +149,73 @@
         "approved": false,
         "photoRightsVerified": false,
         "reason": "Original y contenido por acreditar"
+      }
+    ],
+    [
+      {
+        "url": "https://www.carscoops.com/2360104/rocket-bunny-suzuki-kit-tokyo-auto-salon",
+        "locatedUrl": "https://www.carscoops.com/2360104/rocket-bunny-suzuki-kit-tokyo-auto-salon/",
+        "title": "Honey, I Shrunk The GT-R: Meet The Carbon Suzuki That Thinks It's A Skyline",
+        "source": "Carscoops",
+        "dateFromFeed": "2027-01-01T10:00:00+00:00",
+        "pageReturned": true,
+        "excerpt": "L43: Honey, I Shrunk The GT-R: Meet The Carbon Suzuki That Thinks It's A Skyline",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.npr.org/2027/01/01/nx-s1-6095106/tv-2027-the-pitt-baywatch-neuromancer",
+        "locatedUrl": "https://www.npr.org/2027/01/01/nx-s1-6095106/tv-2027-the-pitt-baywatch-neuromancer",
+        "title": "A new 'Baywatch,' Season 3 of 'The Pitt' and more TV coming in January",
+        "source": "NPR",
+        "dateFromFeed": "2027-01-01T10:00:00+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.npr.org/2027/01/01/nx-s1-6097410/federal-planning-panel-approves-trumps-d-c-golf-course-plans",
+        "locatedUrl": "https://www.npr.org/2027/01/01/nx-s1-6097410/federal-planning-panel-approves-trumps-d-c-golf-course-plans",
+        "title": "Planning commission advances Trump projects in a marathon New Year's Eve meeting",
+        "source": "NPR",
+        "dateFromFeed": "2027-01-01T09:17:40+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.aljazeera.com/sports/2027/1/1/victor-wembanyama-san-antonio-spurs-charlotte-hornets-nba-basketball?traffic_source=rss",
+        "locatedUrl": "https://www.aljazeera.com/us-canada/",
+        "title": "Wembanyama makes San Antonio Spurs history in win over Charlotte Hornets",
+        "source": "Al Jazeera",
+        "dateFromFeed": "2027-01-01T07:19:03+00:00",
+        "pageReturned": true,
+        "excerpt": "L55: Cuba has stressed that the US should respect Havana’s sovereignty and international law.",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.infobae.com/colombia/2027/01/01/loteria-de-risaralda-resultados-del-premio-mayor-de-este-viernes-1-de-enero",
+        "locatedUrl": "https://www.infobae.com/colombia/2027/01/01/loteria-de-risaralda-resultados-del-premio-mayor-de-este-viernes-1-de-enero/",
+        "title": "Lotería de Risaralda: resultados del premio mayor de este viernes 1 de enero",
+        "source": "Infobae Colombia",
+        "dateFromFeed": "2027-01-01T06:01:29+00:00",
+        "pageReturned": true,
+        "excerpt": "L50: Los resultados de la Lotería de Risaralda ya están disponibles para consulta. Este tradicional sorteo, que ha estado pre",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
       }
     ]
   ]
