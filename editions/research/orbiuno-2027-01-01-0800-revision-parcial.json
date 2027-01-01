@@ -15,5 +15,74 @@
       "logoVerified": false
     }
   ],
-  "nextCandidateIndex": 0
+  "nextCandidateIndex": 5,
+  "batches": [
+    [
+      {
+        "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+        "locatedUrl": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+        "title": "Storm Eric brings snow and strong wind warnings for parts of UK",
+        "source": "BBC",
+        "dateFromFeed": "2027-01-01T10:15:18+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.infobae.com/colombia/2027/01/01/resultado-super-astro-luna-hoy-numero-ganador-del-jueves-31-de-diciembre",
+        "locatedUrl": "https://www.infobae.com/colombia/2026/12/29/super-astro-luna-hoy-domingo-27-de-diciembre-de-2026-revisa-el-numero-y-signo-ganador/?outputType=amp-type",
+        "title": "Super Astro Luna hoy, jueves 31 de diciembre de 2026: revisa el número y signo ganador",
+        "source": "Infobae Colombia",
+        "dateFromFeed": "2027-01-01T07:56:51+00:00",
+        "pageReturned": true,
+        "excerpt": "L27: Super Astro realiza dos sorteos al día con una combinación ganadora y un signo premiado. (Infobae)",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://es.euronews.com/video/2027/01/01/mas-de-2400-banistas-se-lanzan-al-helado-mar-del-norte-en-ano-nuevo-en-sondervig-dinamarca",
+        "locatedUrl": "https://es.euronews.com/live",
+        "title": "Más de 2.400 bañistas se lanzan al helado mar del Norte en Año Nuevo en Søndervig, Dinamarca",
+        "source": "Euronews",
+        "dateFromFeed": "2027-01-01T08:32:32+00:00",
+        "pageReturned": true,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.parquesnacionales.gov.co/sala-prensa/boletines/racionalizacion-de-tramites-2026-avances-y-retos-en-parques-nacionales",
+        "locatedUrl": "https://www.parquesnacionales.gov.co/sala-prensa/boletines/racionalizacion-de-tramites-2026-avances-y-retos-en-parques-nacionales/",
+        "title": "Racionalización de trámites 2026: avances y retos en Parques Nacionales",
+        "source": "Parques Nacionales",
+        "dateFromFeed": "2027-01-01T00:33:05+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://es.euronews.com/2027/01/01/rusia-apenas-ha-avanzado-en-el-frente-ucraniano-en-2026-segun-el-isw",
+        "locatedUrl": "https://es.euronews.com/2027/01/01/rusia-apenas-ha-avanzado-en-el-frente-ucraniano-en-2026-segun-el-isw",
+        "title": "Rusia apenas ha avanzado en el frente ucraniano en 2026, según el ISW",
+        "source": "Euronews",
+        "dateFromFeed": "2027-01-01T10:57:50+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      }
+    ]
+  ]
 }
