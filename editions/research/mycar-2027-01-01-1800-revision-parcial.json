@@ -13,5 +13,52 @@
       "logoVerified": false
     }
   ],
-  "nextCandidateIndex": 0
+  "nextCandidateIndex": 5,
+  "accessChecks": [
+    {
+      "source": "Infobae Colombia",
+      "url": "https://www.infobae.com/colombia/2027/01/01/movilidad-en-bogota-este-1-de-enero-en-vivo-accidentes-de-transito-afectan-la-movilidad-en-la-via-bogota-girardot",
+      "title": "Movilidad en Bogotá este 1 de enero en vivo: así se encuentra el tránsito de vehículos en las entradas y salidas de la ciudad",
+      "originalVerified": false,
+      "approved": false,
+      "reason": "URL directa inaccesible; búsqueda por titular realizada. Pendiente contrastar original y verificar activos.",
+      "permanent": false
+    },
+    {
+      "source": "Carscoops",
+      "url": "https://www.carscoops.com/2359158/audi-level-4-autonomy-germany",
+      "title": "Audi Has Approval To Start Level 4 Testing In Germany",
+      "originalVerified": false,
+      "approved": false,
+      "reason": "URL directa inaccesible; búsqueda por titular realizada. Pendiente contrastar original y verificar activos.",
+      "permanent": false
+    },
+    {
+      "source": "Motor1",
+      "url": "https://www.motor1.com/news/820594/mazda-cyberattack-dealership-systems",
+      "title": "Mazda Hit By Cyberattack Affecting More Than 10,000 Accounts",
+      "originalVerified": false,
+      "approved": false,
+      "reason": "URL directa inaccesible; búsqueda por titular realizada. Pendiente contrastar original y verificar activos.",
+      "permanent": false
+    },
+    {
+      "source": "El Tiempo",
+      "url": "https://www.eltiempo.com/economia/sectores/colombia-matriculo-358-795-vehiculos-nuevos-en-2026-y-supero-el-record-historico-que-mantenia-desde-3613131",
+      "title": "Colombia matriculó 358.795 vehículos nuevos en 2026 y superó el récord histórico que mantenía desde 2011",
+      "originalVerified": false,
+      "approved": false,
+      "reason": "URL directa inaccesible; búsqueda por titular realizada. Pendiente contrastar original y verificar activos.",
+      "permanent": false
+    },
+    {
+      "source": "Carscoops",
+      "url": "https://www.carscoops.com/2358846/bugatti-mistral-royale",
+      "title": "This One-Off Bugatti W16 Mistral Remembers A 1920s Icon",
+      "originalVerified": false,
+      "approved": false,
+      "reason": "URL directa inaccesible; búsqueda por titular realizada. Pendiente contrastar original y verificar activos.",
+      "permanent": false
+    }
+  ]
 }
