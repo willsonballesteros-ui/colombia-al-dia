@@ -15,7 +15,7 @@
       "logoVerified": false
     }
   ],
-  "nextCandidateIndex": 5,
+  "nextCandidateIndex": 10,
   "batches": [
     [
       {
@@ -82,6 +82,73 @@
         "approved": false,
         "photoRightsVerified": false,
         "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      }
+    ],
+    [
+      {
+        "url": "https://insideevs.com/news/820589/ev-charging-improves-in-2027",
+        "locatedUrl": "https://insideevs.com/news/820589/ev-charging-improves-in-2027",
+        "title": "EV Charging Is Set To Improve In A Big Way In 2027. Here’s How",
+        "source": "InsideEVs",
+        "dateFromFeed": "2026-12-31T19:24:47+00:00",
+        "pageReturned": true,
+        "excerpt": "L32: Your electric vehicle charging experience is on track to get better in 2027. Charging networks are continuing to invest ",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.carscoops.com/2359987/cosworth-expect-engines-decades",
+        "locatedUrl": "https://www.carscoops.com/2359987/cosworth-expect-engines-decades",
+        "title": "Cosworth Expects To Keep Building Bespoke Engines For 'Many Decades'",
+        "source": "Carscoops",
+        "dateFromFeed": "2026-12-31T21:00:00+00:00",
+        "pageReturned": true,
+        "excerpt": "",
+        "urlInBrandArchive": true,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "URL ya presente en archivo"
+      },
+      {
+        "url": "https://www.motor1.com/news/820590/bmw-designers-revived-neue-klasse-name",
+        "locatedUrl": "https://www.motor1.com/news/820590/bmw-designers-revived-neue-klasse-name",
+        "title": "BMW Designers, Not Marketing, Were Behind The Return Of 'Neue Klasse'",
+        "source": "Motor1",
+        "dateFromFeed": "2026-12-31T21:00:00+00:00",
+        "pageReturned": true,
+        "excerpt": "L30: BMW's Neue Klasse lineup represents a major turning point for the automaker. It ushers the German brand into a new era w",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/tesla-showcases-humanoids-amid-growing-fears-over-ai-related-job-losseds?traffic_source=rss",
+        "locatedUrl": "https://www.aljazeera.com/video/newsfeed/2027/1/1/tesla-showcases-humanoids-amid-growing-fears-over-ai-related-job-losseds",
+        "title": "Tesla showcases humanoids amid growing fears over AI-related job losseds",
+        "source": "Al Jazeera",
+        "dateFromFeed": "2027-01-01T05:17:12+00:00",
+        "pageReturned": true,
+        "excerpt": "L49: Tesla showcases humanoid robots amid growing fears over AI-related job losses",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent",
+        "locatedUrl": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent",
+        "title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
+        "source": "NPR",
+        "dateFromFeed": "2026-12-31T22:50:49+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Agrupar por decisión arancelaria y contrastar texto oficial y fecha de vigencia."
       }
     ]
   ]
