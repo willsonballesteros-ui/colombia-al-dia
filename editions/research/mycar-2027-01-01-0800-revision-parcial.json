@@ -15,7 +15,7 @@
       "logoVerified": false
     }
   ],
-  "nextCandidateIndex": 10,
+  "nextCandidateIndex": 15,
   "batches": [
     [
       {
@@ -149,6 +149,73 @@
         "approved": false,
         "photoRightsVerified": false,
         "reason": "Agrupar por decisión arancelaria y contrastar texto oficial y fecha de vigencia."
+      }
+    ],
+    [
+      {
+        "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+        "locatedUrl": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+        "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+        "source": "BBC",
+        "dateFromFeed": "2027-01-01T04:10:27+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Agrupar por decisión arancelaria y contrastar texto oficial y fecha de vigencia."
+      },
+      {
+        "url": "https://www.carscoops.com/2360092/chery-arrizo-7-sale-china-10000",
+        "locatedUrl": "https://www.carscoops.com/2360092/chery-arrizo-7-sale-china-10000",
+        "title": "Chery's Audi Fastback Impersonator Goes On Sale In China For $10K",
+        "source": "Carscoops",
+        "dateFromFeed": "2026-12-31T19:00:00+00:00",
+        "pageReturned": true,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://insideevs.com/news/820541/tesla-china-one-million-cars",
+        "locatedUrl": "https://insideevs.com/news/820541/tesla-china-one-million-cars",
+        "title": "Tesla Is Now Building Over A Million Cars Per Year In China",
+        "source": "InsideEVs",
+        "dateFromFeed": "2026-12-31T15:46:38+00:00",
+        "pageReturned": true,
+        "excerpt": "L36: Tesla's Gigafactory in Shanghai has been putting in work this year. Record-breaking work, even. In fact, Tesla said on W",
+        "urlInBrandArchive": true,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "URL ya presente en archivo"
+      },
+      {
+        "url": "https://www.motor1.com/news/820571/hyundai-recall-26v825-models",
+        "locatedUrl": "https://www.motor1.com/news/820571/hyundai-recall-26v825-models",
+        "title": "Hyundai Recalls Nearly 15,000 Vehicles Over Cracking Suspension Parts",
+        "source": "Motor1",
+        "dateFromFeed": "2026-12-31T18:00:00+00:00",
+        "pageReturned": true,
+        "excerpt": "L30: Hyundai is recalling nearly 15,000 vehicles because a suspension part in the rear can crack and eventually break apart. ",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://electrek.co/2026/12/31/these-were-the-coolest-wildest-and-strangest-non-car-electric-vehicles-i-tested-this-year",
+        "locatedUrl": "https://electrek.co/2026/12/31/these-were-the-coolest-wildest-and-strangest-non-car-electric-vehicles-i-tested-this-year",
+        "title": "These were the coolest, wildest, and strangest non-car electric vehicles I tested this year",
+        "source": "Electrek",
+        "dateFromFeed": "2026-12-31T13:55:47+00:00",
+        "pageReturned": true,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
       }
     ]
   ]
