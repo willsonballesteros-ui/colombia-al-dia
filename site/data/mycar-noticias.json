@@ -5,6 +5,82 @@
   "updated_date": "2027-01-01",
   "editions": [
     {
+      "edition_id": "MYCAR-2027-01-01-0800",
+      "date": "2027-01-01",
+      "slot": "08:00",
+      "title": "Bogotá fija plazos de pago del impuesto vehicular 2027",
+      "video_url": "https://colombia-al-dia.pages.dev/media/2027-01-01/edicion-0800-mycar/MYCAR_2027-01-01_0800_5_NOTICIAS.mp4",
+      "edition_url": "https://colombia-al-dia.pages.dev/mycar-2027-01-01-0800.html",
+      "instagram_url": null,
+      "items": [
+        {
+          "title": "Bogotá fija plazos de pago del impuesto vehicular 2027",
+          "summary": "La ciudad también habilita la opción de pago en dos cuotas para quienes presenten la declaración inicial dentro del calendario.",
+          "source": "Portal Bogotá",
+          "source_url": "https://bogota.gov.co/mi-ciudad/hacienda/2026-12/calendario-tributario-2027-en-bogota-fechas-de-pago-y-descuentos",
+          "image_file_title": "Bogotá Calle 100 entre 11 y 15.JPG",
+          "photo_credit": "Felipe Restrepo Acosta",
+          "photo_license": "CC BY-SA 3.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Bogot%C3%A1_Calle_100_entre_11_y_15.JPG",
+          "photo_context": "Archivo: calle 100 de Bogotá, 2013, fotografía ilustrativa de la circulación de carros. Felipe Restrepo Acosta / CC BY-SA 3.0 (redimensionada).",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2027-01-01/edicion-0800-mycar/mycar-noticia-01.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2027-01-01/edicion-0800-mycar/foto-mycar-01.jpg"
+        },
+        {
+          "title": "Estados Unidos prepara pilotos de recarga eléctrica de hasta 800 kW",
+          "summary": "El panorama de InsideEVs destaca proyectos de Electrify America, EVgo y otras redes; son planes, no instalaciones finalizadas.",
+          "source": "InsideEVs",
+          "source_url": "https://insideevs.com/news/820589/ev-charging-improves-in-2027/",
+          "image_file_title": "Electric Car charging.jpg",
+          "photo_credit": "KEACINADO",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Electric_Car_charging.jpg",
+          "photo_context": "Archivo: vehículo eléctrico conectado a un cargador en 2019; no es el equipo de 800 kW anunciado. KEACINADO / CC BY-SA 4.0 (redimensionada).",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2027-01-01/edicion-0800-mycar/mycar-noticia-02.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2027-01-01/edicion-0800-mycar/foto-mycar-02.jpg"
+        },
+        {
+          "title": "BMW explica por qué recuperó el nombre Neue Klasse",
+          "summary": "Una entrevista recogida por Motor1 relata cómo los diseñadores retomaron un nombre histórico para distinguir el cambio de arquitectura y lenguaje visual.",
+          "source": "Motor1",
+          "source_url": "https://www.motor1.com/news/820590/bmw-designers-revived-neue-klasse-name/",
+          "image_file_title": "BMW iX3 NA5 IAA 2025 DSC 1684.jpg",
+          "photo_credit": "Alexander-93",
+          "photo_license": "CC BY-SA 4.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:BMW_iX3_NA5_IAA_2025_DSC_1684.jpg",
+          "photo_context": "Archivo: BMW iX3 NA5 en la IAA 2025; ejemplo de la línea de diseño, no fotografía de la entrevista. Alexander-93 / CC BY-SA 4.0 (redimensionada).",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2027-01-01/edicion-0800-mycar/mycar-noticia-03.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2027-01-01/edicion-0800-mycar/foto-mycar-03.jpg"
+        },
+        {
+          "title": "Ford publica dos referencias distintas para el calendario del Mustang Cobra",
+          "summary": "No existe aún una aclaración de Ford sobre cuál será la disponibilidad comercial definitiva.",
+          "source": "Motor1",
+          "source_url": "https://www.motor1.com/news/820575/ford-mustang-cobra-timeline-dates/",
+          "image_file_title": "Black 2003-2004 Ford Mustang IV SVT Cobra.jpg",
+          "photo_credit": "CJ DUB",
+          "photo_license": "CC BY-SA 2.0 ca",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Black_2003-2004_Ford_Mustang_IV_SVT_Cobra.jpg",
+          "photo_context": "Archivo: Mustang SVT Cobra de 2003-2004, fotografía de archivo publicada en 2008; no representa el futuro Cobra. Foto: CJ DUB / CC BY-SA 2.0 ca (redimensionada).",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2027-01-01/edicion-0800-mycar/mycar-noticia-04.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2027-01-01/edicion-0800-mycar/foto-mycar-04.jpg"
+        },
+        {
+          "title": "Bogotá reporta 247 suspensiones a montallantas en 2026",
+          "summary": "El Distrito reportó controles por cobros excesivos y requisitos de operación; recomienda acudir a talleres confiables y utilizar canales oficiales de denuncia.",
+          "source": "Portal Bogotá",
+          "source_url": "https://bogota.gov.co/mi-ciudad/seguridad/2027-01/247-montallantas-suspendidos-en-bogota-por-irregularidades",
+          "image_file_title": "Bogota Traffic Jam.JPG",
+          "photo_credit": "Tokota",
+          "photo_license": "CC BY 3.0",
+          "photo_page": "https://commons.wikimedia.org/wiki/File:Bogota_Traffic_Jam.JPG",
+          "photo_context": "Archivo: tránsito de Bogotá, 2019; fotografía ilustrativa sin relación con los locales investigados. Tokota / CC BY 3.0 (redimensionada).",
+          "audio_url": "https://colombia-al-dia.pages.dev/media/2027-01-01/edicion-0800-mycar/mycar-noticia-05.mp3",
+          "image_url": "https://colombia-al-dia.pages.dev/media/2027-01-01/edicion-0800-mycar/foto-mycar-05.jpg"
+        }
+      ]
+    },
+    {
       "edition_id": "MYCAR-2026-12-31-1800",
       "date": "2026-12-31",
       "slot": "18:00",
