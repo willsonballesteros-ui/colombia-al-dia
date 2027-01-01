@@ -15,7 +15,7 @@
       "logoVerified": false
     }
   ],
-  "nextCandidateIndex": 15,
+  "nextCandidateIndex": 20,
   "batches": [
     [
       {
@@ -216,6 +216,73 @@
         "approved": false,
         "photoRightsVerified": false,
         "reason": "Original y contenido por acreditar"
+      }
+    ],
+    [
+      {
+        "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+        "locatedUrl": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+        "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+        "source": "The Guardian",
+        "dateFromFeed": "2026-12-31T23:20:27+00:00",
+        "pageReturned": true,
+        "excerpt": "L42: The White House said the move came in reaction to ‘actions taken by Canada ⁠that undermine the national security of the ",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Agrupar por decisión arancelaria y contrastar texto oficial y fecha de vigencia."
+      },
+      {
+        "url": "https://electrek.co/2026/12/31/money-talks-this-electric-truck-fleet-is-saving-35-for-every-100-miles-driven",
+        "locatedUrl": "https://electrek.co/2026/12/31/money-talks-this-electric-truck-fleet-is-saving-35-for-every-100-miles-driven",
+        "title": "MONEY TALKS: this electric truck fleet is saving $35 for every 100 miles driven",
+        "source": "Electrek",
+        "dateFromFeed": "2026-12-31T13:52:56+00:00",
+        "pageReturned": true,
+        "excerpt": "",
+        "urlInBrandArchive": true,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "URL ya presente en archivo"
+      },
+      {
+        "url": "https://www.motor1.com/news/820581/frank-stephenson-not-impressed-slate-truck-design",
+        "locatedUrl": "https://www.motor1.com/news/820581/frank-stephenson-not-impressed-slate-truck-design",
+        "title": "'Where's The Design?' McLaren's Former Design Boss Isn't Impressed By Slate",
+        "source": "Motor1",
+        "dateFromFeed": "2026-12-31T16:00:00+00:00",
+        "pageReturned": true,
+        "excerpt": "L32: Frank Stephenson knows a thing or two about good automotive design. He's had a hand in creating some of the most recogni",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://electrek.co/2026/12/31/stellantis-wants-to-blame-evs-the-truth-is-nobody-wants-anything-they-make",
+        "locatedUrl": "https://electrek.co/2026/12/31/stellantis-wants-to-blame-evs-the-truth-is-nobody-wants-anything-they-make",
+        "title": "Stellantis wants to blame EVs, the truth is nobody wants ANYTHING they make",
+        "source": "Electrek",
+        "dateFromFeed": "2026-12-31T12:47:08+00:00",
+        "pageReturned": true,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.motor1.com/news/820549/vintage-modern-big-sky-suv",
+        "locatedUrl": "https://www.motor1.com/news/820549/vintage-modern-big-sky-suv",
+        "title": "This $260K Off-Road SUV Looks Vintage, But It's Brand-New",
+        "source": "Motor1",
+        "dateFromFeed": "2026-12-31T14:30:00+00:00",
+        "pageReturned": true,
+        "excerpt": "L34: Vintage Modern has opened reservations for an SUV that looks like it rolled out of a 1970s Ford dealership. The Big Sky ",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
       }
     ]
   ]
