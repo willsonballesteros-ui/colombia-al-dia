@@ -15,7 +15,7 @@
       "logoVerified": false
     }
   ],
-  "nextCandidateIndex": 15,
+  "nextCandidateIndex": 20,
   "batches": [
     [
       {
@@ -212,6 +212,73 @@
         "dateFromFeed": "2027-01-01T06:01:29+00:00",
         "pageReturned": true,
         "excerpt": "L50: Los resultados de la Lotería de Risaralda ya están disponibles para consulta. Este tradicional sorteo, que ha estado pre",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      }
+    ],
+    [
+      {
+        "url": "https://www.eltiempo.com/colombia/otras-ciudades/abelardo-de-la-espriella-anuncio-bombardeo-contra-objetivos-narcoterroristas-en-la-guajira-esto-se-sabe-de-la-operacion-3613099",
+        "locatedUrl": "https://www.eltiempo.com/colombia/otras-ciudades/abelardo-de-la-espriella-anuncio-bombardeo-contra-objetivos-narcoterroristas-en-la-guajira-esto-se-sabe-de-la-operacion-3613099",
+        "title": "Presidente Abelardo De La Espriella anunció bombardeo contra objetivos narcoterroristas en La Guajira: esto se sabe de la operación",
+        "source": "El Tiempo",
+        "dateFromFeed": "2027-01-01T09:09:51+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.eltiempo.com/economia/finanzas-personales/gana-entre-5-y-6-7-millones-asi-cambiaran-los-descuentos-de-nomina-y-los-impuestos-que-pagara-en-3613065",
+        "locatedUrl": "https://www.eltiempo.com/economia/finanzas-personales/gana-entre-5-y-6-7-millones-asi-cambiaran-los-descuentos-de-nomina-y-los-impuestos-que-pagara-en-3613065",
+        "title": "¿Gana entre $5 y $6,7 millones? Así cambiarán los descuentos de nómina y los impuestos que pagará en 2027",
+        "source": "El Tiempo",
+        "dateFromFeed": "2026-12-31T20:47:47+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://es.euronews.com/2027/01/01/la-demanda-global-de-chips-de-ia-impulsa-el-mayor-auge-exportador-de-corea-del-sur-en-53-a",
+        "locatedUrl": "https://es.euronews.com/",
+        "title": "La demanda global de chips de IA impulsa el mayor auge exportador de Corea del Sur en 53 años",
+        "source": "Euronews",
+        "dateFromFeed": "2027-01-01T10:55:01+00:00",
+        "pageReturned": true,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.eltiempo.com/colombia/medellin/alerta-en-antioquia-se-agotan-las-reservas-de-sangre-y-el-hospital-san-vicente-fundacion-lanza-llamado-de-urgencia-para-salvar-vidas-3613063",
+        "locatedUrl": "https://www.eltiempo.com/colombia/medellin/alerta-en-antioquia-se-agotan-las-reservas-de-sangre-y-el-hospital-san-vicente-fundacion-lanza-llamado-de-urgencia-para-salvar-vidas-3613063",
+        "title": "Alerta en Antioquia: se agotan las reservas de sangre y el Hospital San Vicente Fundación lanza llamado de urgencia para salvar vidas",
+        "source": "El Tiempo",
+        "dateFromFeed": "2026-12-31T20:38:39+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.infobae.com/colombia/2027/01/01/gobernador-de-antioquia-pidio-ampliar-cobertura-de-sistemas-antidrones-tras-ataque-que-dejo-dos-militares-muertos-en-segovia",
+        "locatedUrl": "https://www.infobae.com/tag/caluse/",
+        "title": "Gobernador de Antioquia pidió ampliar cobertura de sistemas antidrones tras ataque que dejó dos militares muertos en Segovia",
+        "source": "Infobae Colombia",
+        "dateFromFeed": "2027-01-01T08:41:59+00:00",
+        "pageReturned": true,
+        "excerpt": "L66: Redacción【26†Contacto comercial†mediakit.infobae.com】【27†Media Kit†mediakit.infobae.com】【28†Empleo†www.linkedin.com】",
         "urlInBrandArchive": false,
         "approved": false,
         "photoRightsVerified": false,
