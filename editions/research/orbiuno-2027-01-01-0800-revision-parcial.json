@@ -15,7 +15,7 @@
       "logoVerified": false
     }
   ],
-  "nextCandidateIndex": 5,
+  "nextCandidateIndex": 10,
   "batches": [
     [
       {
@@ -76,6 +76,73 @@
         "title": "Rusia apenas ha avanzado en el frente ucraniano en 2026, según el ISW",
         "source": "Euronews",
         "dateFromFeed": "2027-01-01T10:57:50+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      }
+    ],
+    [
+      {
+        "url": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia?traffic_source=rss",
+        "locatedUrl": "https://www.aljazeera.com/?t=1794083912",
+        "title": "Ukraine reports six civilians killed during new year truce with Russia",
+        "source": "Al Jazeera",
+        "dateFromFeed": "2027-01-01T10:43:59+00:00",
+        "pageReturned": true,
+        "excerpt": "L70: Experts say Cuba likely possesses some capability to disrupt shipping lanes but lacks the will to do so.",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+        "locatedUrl": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+        "title": "Energy bills rise for millions as price cap jumps by 26%",
+        "source": "BBC",
+        "dateFromFeed": "2027-01-01T10:43:50+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.noticiascaracol.com/golcaracol/mas-deportes/victor-wembanyama-batio-un-record-de-los-spurs-en-pleno-fin-de-ano-fue-en-el-triunfo-ante-charlotte-rg10",
+        "locatedUrl": "https://www.noticiascaracol.com/golcaracol/mas-deportes/victor-wembanyama-batio-un-record-de-los-spurs-en-pleno-fin-de-ano-fue-en-el-triunfo-ante-charlotte-rg10",
+        "title": "Víctor Wembanyama batió un récord de los Spurs en pleno fin de año; fue en el triunfo ante Charlotte",
+        "source": "Noticias Caracol",
+        "dateFromFeed": "2026-12-31T23:28:55+00:00",
+        "pageReturned": true,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.theguardian.com/football/live/2027/jan/01/transfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live",
+        "locatedUrl": "https://www.theguardian.com/football/live/2027/jan/01/transfer-window-opens-full-efl-programme-premier-league-news-and-more-football-live",
+        "title": "Transfer window opens, JJ Gabriel ‘fulfilling dream’ by joining Real Madrid: football news – live",
+        "source": "The Guardian",
+        "dateFromFeed": "2027-01-01T11:17:54+00:00",
+        "pageReturned": true,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://cambiocolombia.com/economia/articulo/2026/12/ranking-salarios-minimos-america-latina-aumento-colombia-2027-empleo-inflacion",
+        "locatedUrl": "https://cambiocolombia.com/economia/articulo/2026/12/ranking-salarios-minimos-america-latina-aumento-colombia-2027-empleo-inflacion",
+        "title": "Así queda Colombia en el ranking de salarios mínimos de América Latina en el 2027: quinta, pegada a Guatemala y Chile",
+        "source": "Cambio Colombia",
+        "dateFromFeed": "2027-01-01T10:00:00+00:00",
         "pageReturned": false,
         "excerpt": "",
         "urlInBrandArchive": false,
