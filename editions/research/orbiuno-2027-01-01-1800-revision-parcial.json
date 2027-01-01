@@ -13,5 +13,52 @@
       "logoVerified": false
     }
   ],
-  "nextCandidateIndex": 0
+  "nextCandidateIndex": 5,
+  "accessChecks": [
+    {
+      "source": "El Tiempo",
+      "url": "https://www.eltiempo.com/cultura/musica-y-libros/shakira-rompe-un-record-historico-su-gira-supera-los-565-millones-de-dolares-en-recaudo-3613154",
+      "title": "Shakira rompe un récord histórico: su gira supera los 565 millones de dólares en recaudo",
+      "originalVerified": false,
+      "approved": false,
+      "reason": "URL directa inaccesible; búsqueda por titular realizada. Pendiente contrastar original y verificar activos.",
+      "permanent": false
+    },
+    {
+      "source": "El Tiempo",
+      "url": "https://www.eltiempo.com/economia/sectores/colombia-matriculo-358-795-vehiculos-nuevos-en-2026-y-supero-el-record-historico-que-mantenia-desde-3613131",
+      "title": "Colombia matriculó 358.795 vehículos nuevos en 2026 y superó el récord histórico que mantenía desde 2011",
+      "originalVerified": false,
+      "approved": false,
+      "reason": "URL directa inaccesible; búsqueda por titular realizada. Pendiente contrastar original y verificar activos.",
+      "permanent": false
+    },
+    {
+      "source": "El Tiempo",
+      "url": "https://www.eltiempo.com/cultura/luto-en-el-periodismo-colombiano-murio-la-nena-arrazola-3613119",
+      "title": "Murió ‘La Nena’ Arrázola: periodista de ‘Los Informantes’ y ganadora de varios premios Simón Bolívar",
+      "originalVerified": false,
+      "approved": false,
+      "reason": "URL directa inaccesible; búsqueda por titular realizada. Pendiente contrastar original y verificar activos.",
+      "permanent": false
+    },
+    {
+      "source": "Infobae Colombia",
+      "url": "https://www.infobae.com/colombia/2027/01/01/obra-inspirada-en-la-polemica-de-la-directora-del-icbf-carolina-restrepo-con-la-palabra-ninas-fue-la-ganadora-del-desfile-de-munecos-de-ano-viejo-del-carnaval-de-negros-y-blancos-en-pasto-desbienestar-familiar",
+      "title": "Obra inspirada en la polémica de la directora del Icbf Carolina Restrepo con la palabra “niñas” fue la ganadora del Desfile de muñecos de año viejo del carnaval de Negros y Blancos en Pasto: “Desbienestar familiar”",
+      "originalVerified": false,
+      "approved": false,
+      "reason": "URL directa inaccesible; búsqueda por titular realizada. Pendiente contrastar original y verificar activos.",
+      "permanent": false
+    },
+    {
+      "source": "Euronews",
+      "url": "https://es.euronews.com/2027/01/01/una-posible-quinta-fuerza-de-la-naturaleza-vinculada-a-la-materia-oscura",
+      "title": "Descubren una posible quinta fuerza de la naturaleza vinculada a la materia oscura",
+      "originalVerified": false,
+      "approved": false,
+      "reason": "URL directa inaccesible; búsqueda por titular realizada. Pendiente contrastar original y verificar activos.",
+      "permanent": false
+    }
+  ]
 }
