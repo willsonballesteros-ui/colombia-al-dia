@@ -15,7 +15,7 @@
       "logoVerified": false
     }
   ],
-  "nextCandidateIndex": 20,
+  "nextCandidateIndex": 25,
   "batches": [
     [
       {
@@ -283,6 +283,73 @@
         "approved": false,
         "photoRightsVerified": false,
         "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      }
+    ],
+    [
+      {
+        "url": "https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want?traffic_source=rss",
+        "locatedUrl": "https://www.aljazeera.com/amp/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want",
+        "title": "Cuba ready for ‘serious’ US talks after attack: What do Havana, Trump want?",
+        "source": "Al Jazeera",
+        "dateFromFeed": "2027-01-01T10:37:01+00:00",
+        "pageReturned": true,
+        "excerpt": "L37: Cuba has stressed that the US should respect Havana’s sovereignty and international law.",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://cambiocolombia.com/liliana-villareal-nasa-artemis-ii-exploracion-lunar-colombia",
+        "locatedUrl": "https://cambiocolombia.com/liliana-villareal-nasa-artemis-ii-exploracion-lunar-colombia",
+        "title": "“Estamos creando un lugar para vivir en la Luna”, la ingeniera colombiana detrás de Artemis",
+        "source": "Cambio Colombia",
+        "dateFromFeed": "2027-01-01T10:00:00+00:00",
+        "pageReturned": true,
+        "excerpt": "L24: La ingeniera aeroespacial colombiana, que lideró las operaciones de recuperación de la misión Artemis II, habla en entre",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
+      },
+      {
+        "url": "https://www.eltiempo.com/mundo/asi-recibieron-el-2027-algunas-ciudades-del-mundo-imagenes-de-las-celebraciones-de-ano-nuevo-3613098",
+        "locatedUrl": "https://www.eltiempo.com/mundo/asi-recibieron-el-2027-algunas-ciudades-del-mundo-imagenes-de-las-celebraciones-de-ano-nuevo-3613098",
+        "title": "Así recibieron el 2027 algunas ciudades del mundo: imágenes de las celebraciones de Año Nuevo",
+        "source": "El Tiempo",
+        "dateFromFeed": "2027-01-01T07:56:41+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.eltiempo.com/colombia/medellin/fotos-del-apartamento-que-habria-ocupado-el-hermano-de-daniel-quintero-y-que-recupero-la-sae-en-medellin-estas-son-las-medidas-cautelares-que-tenia-3613052",
+        "locatedUrl": "https://www.eltiempo.com/colombia/medellin/fotos-del-apartamento-que-habria-ocupado-el-hermano-de-daniel-quintero-y-que-recupero-la-sae-en-medellin-estas-son-las-medidas-cautelares-que-tenia-3613052",
+        "title": "Fotos del apartamento que habría ocupado el hermano de Daniel Quintero y que recuperó la SAE en Medellín: estas son las medidas cautelares que tenía",
+        "source": "El Tiempo",
+        "dateFromFeed": "2026-12-31T18:36:28+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.eltiempo.com/salud/invima-lanzo-alerta-sanitaria-por-nueve-productos-capilares-que-se-venden-en-redes-sociales-en-colombia-hay-shampoo-tratamientos-exfoliantes-y-mas-3613004",
+        "locatedUrl": "https://www.eltiempo.com/salud/invima-lanzo-alerta-sanitaria-por-nueve-productos-capilares-que-se-venden-en-redes-sociales-en-colombia-hay-shampoo-tratamientos-exfoliantes-y-mas-3613004",
+        "title": "Invima lanzó alerta sanitaria por nueve productos capilares que se venden en redes sociales en Colombia: hay shampoo, tratamientos, exfoliantes y más",
+        "source": "El Tiempo",
+        "dateFromFeed": "2026-12-31T18:31:02+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
       }
     ]
   ]
