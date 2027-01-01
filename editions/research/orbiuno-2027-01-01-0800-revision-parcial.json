@@ -15,7 +15,7 @@
       "logoVerified": false
     }
   ],
-  "nextCandidateIndex": 25,
+  "nextCandidateIndex": 30,
   "batches": [
     [
       {
@@ -350,6 +350,73 @@
         "approved": false,
         "photoRightsVerified": false,
         "reason": "Original y contenido por acreditar"
+      }
+    ],
+    [
+      {
+        "url": "https://www.eltiempo.com/cultura/recetas/infusion-de-jengibre-y-canela-para-mejorar-la-digestion-y-no-sentir-pesadez-en-ano-nuevo-como-prepararla-3613048",
+        "locatedUrl": "https://www.eltiempo.com/cultura/recetas/infusion-de-jengibre-y-canela-para-mejorar-la-digestion-y-no-sentir-pesadez-en-ano-nuevo-como-prepararla-3613048",
+        "title": "Infusión de jengibre y canela para mejorar la digestión y no sentir pesadez en Año Nuevo: cómo prepararla",
+        "source": "El Tiempo",
+        "dateFromFeed": "2026-12-31T18:05:26+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.motor1.com/news/820592/trump-canada-auto-tariff",
+        "locatedUrl": "https://www.motor1.com/news/820592/trump-canada-auto-tariff/",
+        "title": "Trump Signs 35 Percent Tariff On Canadian Cars As Trade War Escalates",
+        "source": "Motor1",
+        "dateFromFeed": "2027-01-01T07:25:55+00:00",
+        "pageReturned": true,
+        "excerpt": "L32: Donald Trump has signed an order raising the US tariff on Canadian vehicles and core auto parts to 35 percent, up from 2",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Agrupar por decisión arancelaria y contrastar texto oficial y fecha de vigencia."
+      },
+      {
+        "url": "https://es.euronews.com/2027/01/01/la-ue-prohibe-el-gnl-ruso-un-golpe-historico-a-moscu-que-no-bajara-la-factura-de-la-luz",
+        "locatedUrl": "https://es.euronews.com/2027/01/01/la-ue-prohibe-el-gnl-ruso-un-golpe-historico-a-moscu-que-no-bajara-la-factura-de-la-luz",
+        "title": "La UE prohíbe el gas natural licuado ruso: un golpe relativo a Moscú que no bajará la factura de la luz",
+        "source": "Euronews",
+        "dateFromFeed": "2027-01-01T10:39:41+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.npr.org/2027/01/01/nx-s1-6087782/new-year-new-chapter",
+        "locatedUrl": "https://www.npr.org/2027/01/01/nx-s1-6087782/new-year-new-chapter",
+        "title": "New year, new chapter",
+        "source": "NPR",
+        "dateFromFeed": "2027-01-01T09:17:05+00:00",
+        "pageReturned": false,
+        "excerpt": "",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Original y contenido por acreditar"
+      },
+      {
+        "url": "https://www.aljazeera.com/news/2027/1/1/why-is-trump-invoking-a-cold-war-era-anti-communist-law-after-cuba-attack?traffic_source=rss",
+        "locatedUrl": "https://www.aljazeera.com/news/2027/1/1/why-is-trump-invoking-a-cold-war-era-anti-communist-law-after-cuba-attack",
+        "title": "Why is Trump invoking a Cold War-era anti-communist law after Cuba attack?",
+        "source": "Al Jazeera",
+        "dateFromFeed": "2027-01-01T10:31:00+00:00",
+        "pageReturned": true,
+        "excerpt": "L47: The Communist Control Act has rarely been used. Critics fear Trump might use it to target opponents on the left.",
+        "urlInBrandArchive": false,
+        "approved": false,
+        "photoRightsVerified": false,
+        "reason": "Pendiente cotejar evento, fecha del original, foto y logo."
       }
     ]
   ]
