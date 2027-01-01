@@ -1,0 +1,1507 @@
+{
+  "generatedAt": "2027-01-01T21:15:45.182927+00:00",
+  "method": "Recency and feed position proxy; no measured views or country quota",
+  "publicationAuthorized": false,
+  "sourcesAttempted": 95,
+  "sourcesWithCurrentCandidates": 23,
+  "sourceResults": [
+    {
+      "source": "AP",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Reuters",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "AFP",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "EFE",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "DPA",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Bloomberg",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Xinhua",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "TASS",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "BBC",
+      "count": 26,
+      "errors": []
+    },
+    {
+      "source": "CNN",
+      "count": 0,
+      "errors": [
+        "ValueError",
+        "URLError"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "count": 25,
+      "errors": []
+    },
+    {
+      "source": "France 24",
+      "count": 24,
+      "errors": []
+    },
+    {
+      "source": "DW",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "The New York Times",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "The Guardian",
+      "count": 39,
+      "errors": []
+    },
+    {
+      "source": "Financial Times",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "The Wall Street Journal",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "El País",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "El Tiempo",
+      "count": 74,
+      "errors": [
+        "ParseError"
+      ]
+    },
+    {
+      "source": "El Espectador",
+      "count": 0,
+      "errors": [
+        "TimeoutError"
+      ]
+    },
+    {
+      "source": "La República",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Portafolio",
+      "count": 0,
+      "errors": [
+        "ParseError"
+      ]
+    },
+    {
+      "source": "Caracol Radio",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Noticias Caracol",
+      "count": 29,
+      "errors": [
+        "ParseError"
+      ]
+    },
+    {
+      "source": "Noticias RCN",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Semana",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "El Colombiano",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "El Heraldo",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Vanguardia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "El País Cali",
+      "count": 0,
+      "errors": [
+        "ValueError"
+      ]
+    },
+    {
+      "source": "El Universal Cartagena",
+      "count": 0,
+      "errors": [
+        "ValueError"
+      ]
+    },
+    {
+      "source": "Cambio Colombia",
+      "count": 20,
+      "errors": []
+    },
+    {
+      "source": "La Silla Vacía",
+      "count": 2,
+      "errors": []
+    },
+    {
+      "source": "Colombiacheck",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Vorágine",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Forbes Colombia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Valora Analitik",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Infobae Colombia",
+      "count": 40,
+      "errors": []
+    },
+    {
+      "source": "Radio Nacional de Colombia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "RTVC Noticias",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Canal Capital",
+      "count": 5,
+      "errors": []
+    },
+    {
+      "source": "DANE",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Banco de la República",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "MinCiencias",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Ministerio de Educación",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Ministerio de Salud",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Ministerio de Ambiente",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "ProColombia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Parques Nacionales",
+      "count": 4,
+      "errors": []
+    },
+    {
+      "source": "IDEAM",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Instituto Humboldt",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "UNGRD",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "NASA",
+      "count": 14,
+      "errors": []
+    },
+    {
+      "source": "Agencia Espacial Europea",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "NOAA",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Noticias ONU",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "OMS",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "UNESCO",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "UNICEF",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "PNUD",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Nature",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Science",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Scientific American",
+      "count": 4,
+      "errors": []
+    },
+    {
+      "source": "National Geographic",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "The Conversation",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "MIT News",
+      "count": 1,
+      "errors": []
+    },
+    {
+      "source": "CSIC",
+      "count": 0,
+      "errors": [
+        "URLError"
+      ]
+    },
+    {
+      "source": "World Resources Institute",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "FIFA",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Comité Olímpico Internacional",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Unión Ciclista Internacional",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "ESPN Deportes",
+      "count": 0,
+      "errors": [
+        "ValueError"
+      ]
+    },
+    {
+      "source": "Variety",
+      "count": 20,
+      "errors": []
+    },
+    {
+      "source": "Billboard",
+      "count": 20,
+      "errors": []
+    },
+    {
+      "source": "Euronews",
+      "count": 40,
+      "errors": []
+    },
+    {
+      "source": "NPR",
+      "count": 20,
+      "errors": []
+    },
+    {
+      "source": "PBS News",
+      "count": 20,
+      "errors": []
+    },
+    {
+      "source": "The Economist",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Nikkei Asia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "ABC News Australia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Motor1",
+      "count": 13,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "InsideEVs",
+      "count": 6,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Electrek",
+      "count": 8,
+      "errors": []
+    },
+    {
+      "source": "Autocar",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Car and Driver",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Carscoops",
+      "count": 15,
+      "errors": []
+    },
+    {
+      "source": "Auto Express",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "El Carro Colombiano",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Autocosmos México",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Autocosmos Colombia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Stellantis Media",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Toyota Global",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Nissan Global",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "BMW PressClub",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Hyundai News",
+      "count": 0,
+      "errors": []
+    }
+  ],
+  "orbiuno": {
+    "target": 6,
+    "candidates": [
+      {
+        "title": "Shakira rompe un récord histórico: su gira supera los 565 millones de dólares en recaudo",
+        "url": "https://www.eltiempo.com/cultura/musica-y-libros/shakira-rompe-un-record-historico-su-gira-supera-los-565-millones-de-dolares-en-recaudo-3613154",
+        "source": "El Tiempo",
+        "publishedAt": "2027-01-01T20:37:15+00:00",
+        "ageHours": 0.64,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 98.55,
+        "rank": 1,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Colombia matriculó 358.795 vehículos nuevos en 2026 y superó el récord histórico que mantenía desde 2011",
+        "url": "https://www.eltiempo.com/economia/sectores/colombia-matriculo-358-795-vehiculos-nuevos-en-2026-y-supero-el-record-historico-que-mantenia-desde-3613131",
+        "source": "El Tiempo",
+        "publishedAt": "2027-01-01T17:17:41+00:00",
+        "ageHours": 3.97,
+        "position": 0,
+        "motor": true,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 91.61,
+        "rank": 2,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Murió ‘La Nena’ Arrázola: periodista de ‘Los Informantes’ y ganadora de varios premios Simón Bolívar",
+        "url": "https://www.eltiempo.com/cultura/luto-en-el-periodismo-colombiano-murio-la-nena-arrazola-3613119",
+        "source": "El Tiempo",
+        "publishedAt": "2027-01-01T16:06:23+00:00",
+        "ageHours": 5.16,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 89.36,
+        "rank": 3,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Obra inspirada en la polémica de la directora del Icbf Carolina Restrepo con la palabra “niñas” fue la ganadora del Desfile de muñecos de año viejo del carnaval de Negros y Blancos en Pasto: “Desbienestar familiar”",
+        "url": "https://www.infobae.com/colombia/2027/01/01/obra-inspirada-en-la-polemica-de-la-directora-del-icbf-carolina-restrepo-con-la-palabra-ninas-fue-la-ganadora-del-desfile-de-munecos-de-ano-viejo-del-carnaval-de-negros-y-blancos-en-pasto-desbienestar-familiar",
+        "source": "Infobae Colombia",
+        "publishedAt": "2027-01-01T20:22:15+00:00",
+        "ageHours": 0.89,
+        "position": 5,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 85.5,
+        "rank": 4,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Descubren una posible quinta fuerza de la naturaleza vinculada a la materia oscura",
+        "url": "https://es.euronews.com/2027/01/01/una-posible-quinta-fuerza-de-la-naturaleza-vinculada-a-la-materia-oscura",
+        "source": "Euronews",
+        "publishedAt": "2027-01-01T17:47:20+00:00",
+        "ageHours": 3.47,
+        "position": 2,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 85.45,
+        "rank": 5,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Movilidad en Bogotá este 1 de enero en vivo: así se encuentra el tránsito de vehículos en las entradas y salidas de la ciudad",
+        "url": "https://www.infobae.com/colombia/2027/01/01/movilidad-en-bogota-este-1-de-enero-en-vivo-accidentes-de-transito-afectan-la-movilidad-en-la-via-bogota-girardot",
+        "source": "Infobae Colombia",
+        "publishedAt": "2027-01-01T21:08:43+00:00",
+        "ageHours": 0.12,
+        "position": 0,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 79.73,
+        "rank": 6,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Fiesta de Reyes Magos 2027 en Bogotá: fechas, horarios y actividades en el barrio Egipto",
+        "url": "https://www.canalcapital.gov.co/actualidad/fiesta-reyes-magos-epifania-bogota-2027",
+        "source": "Canal Capital",
+        "publishedAt": "2027-01-01T21:00:00+00:00",
+        "ageHours": 0.26,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 79.41,
+        "rank": 7,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Audi Has Approval To Start Level 4 Testing In Germany",
+        "url": "https://www.carscoops.com/2359158/audi-level-4-autonomy-germany",
+        "source": "Carscoops",
+        "publishedAt": "2027-01-01T21:00:00+00:00",
+        "ageHours": 0.26,
+        "position": 0,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 79.41,
+        "rank": 8,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Mazda Hit By Cyberattack Affecting More Than 10,000 Accounts",
+        "url": "https://www.motor1.com/news/820594/mazda-cyberattack-dealership-systems",
+        "source": "Motor1",
+        "publishedAt": "2027-01-01T21:00:00+00:00",
+        "ageHours": 0.26,
+        "position": 0,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 79.41,
+        "rank": 9,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Suiza recuerda a las 41 víctimas del incendio en la discoteca Constellation un año después",
+        "url": "https://www.france24.com/es/video/20270101-suiza-recuerda-a-las-41-v%C3%ADctimas-del-incendio-en-la-discoteca-constellation-un-a%C3%B1o-despu%C3%A9s",
+        "source": "France 24",
+        "publishedAt": "2027-01-01T20:55:44+00:00",
+        "ageHours": 0.33,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 79.25,
+        "rank": 10,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Here’s What Anne Hathaway Said About a Potential Taylor Swift Collaboration",
+        "url": "https://www.billboard.com/music/music-news/anne-hathaway-taylor-swift-potential-collaboration-1236415929",
+        "source": "Billboard",
+        "publishedAt": "2027-01-01T20:49:29+00:00",
+        "ageHours": 0.44,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 79.0,
+        "rank": 11,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Pilas, hay cambios en el pico y placa de Cali para el primer semestre de 2027: así quedó la rotación",
+        "url": "https://www.noticiascaracol.com/colombia/pilas-hay-cambios-en-el-pico-y-placa-de-cali-para-el-primer-semestre-de-2027-asi-quedo-la-rotacion-so35",
+        "source": "Noticias Caracol",
+        "publishedAt": "2027-01-01T20:44:55+00:00",
+        "ageHours": 0.51,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 78.84,
+        "rank": 12,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Goma residents cling to hope for 2027 amid persistent insecurity",
+        "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/goma-residents-cling-to-hope-for-2027-amid-persistent-insecurity?traffic_source=rss",
+        "source": "Al Jazeera",
+        "publishedAt": "2027-01-01T20:41:10+00:00",
+        "ageHours": 0.58,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 78.69,
+        "rank": 13,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Trump signs a bill to tackle the repair backlog at national parks and forests",
+        "url": "https://www.pbs.org/newshour/nation/trump-signs-a-bill-to-tackle-the-repair-backlog-at-national-parks-and-forests",
+        "source": "PBS News",
+        "publishedAt": "2027-01-01T20:38:24+00:00",
+        "ageHours": 0.62,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 78.6,
+        "rank": 14,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Anne Hathaway on ‘The Odyssey’ Awards Buzz, What She Knows About ‘Devil Wears Prada 3’ and Adding Taylor Swift to Her Wish List of Directors",
+        "url": "https://variety.com/2027/film/features/anne-hathaway-the-odyssey-devil-wears-prada-3-taylor-swift-1236987303",
+        "source": "Variety",
+        "publishedAt": "2027-01-01T17:00:00+00:00",
+        "ageHours": 4.26,
+        "position": 5,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 78.55,
+        "rank": 15,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Así se prepara un caldo de costilla, uno de los mejores platos para lidiar con el ‘guayabo’ tras la celebración de Año Nuevo, según el portal gastronómico Taste Atlas",
+        "url": "https://www.infobae.com/colombia/2027/01/01/asi-se-prepara-un-caldo-de-costilla-uno-de-los-mejores-platos-para-lidiar-contra-el-guayabo-tras-la-celebracion-de-ano-nuevo-segun-el-portal-gastronomico-taste-atlas",
+        "source": "Infobae Colombia",
+        "publishedAt": "2027-01-01T19:11:06+00:00",
+        "ageHours": 2.08,
+        "position": 11,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 78.25,
+        "rank": 16,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Leeds United v Everton: Premier League – live",
+        "url": "https://www.theguardian.com/football/live/2027/jan/01/leeds-united-v-everton-premier-league-live-score-updates",
+        "source": "The Guardian",
+        "publishedAt": "2027-01-01T21:06:27+00:00",
+        "ageHours": 0.16,
+        "position": 31,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 78.11,
+        "rank": 17,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Conductor de la lancha en la que iba el portero Diógenes da testimonio y genera controversia: contradice versión y culpa a la esposa",
+        "url": "https://www.eltiempo.com/deportes/futbol-internacional/conductor-de-la-lancha-en-la-que-iba-el-portero-diogenes-da-testimonio-y-genera-controversia-contradice-version-y-culpa-a-la-esposa-3613153",
+        "source": "El Tiempo",
+        "publishedAt": "2027-01-01T20:21:56+00:00",
+        "ageHours": 0.9,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 77.98,
+        "rank": 18,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Ataque de abejas dejó cuatro personas lesionadas en el cerro de las Tres Cruces de Medellín: los bomberos acudieron a la emergencia",
+        "url": "https://www.eltiempo.com/colombia/medellin/ataque-de-abejas-dejo-cuatro-personas-lesionadas-en-el-cerro-de-las-tres-cruces-de-medellin-los-bomberos-acudieron-a-la-emergencia-3613151",
+        "source": "El Tiempo",
+        "publishedAt": "2027-01-01T20:14:57+00:00",
+        "ageHours": 1.01,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 77.73,
+        "rank": 19,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Incendio en la salida de Bogotá este 1 de enero: columna de humo se eleva en Soacha",
+        "url": "https://www.noticiascaracol.com/colombia/incendio-en-soacha-este-1-de-enero-columna-de-humo-se-eleva-en-zona-de-dificil-acceso-rg10",
+        "source": "Noticias Caracol",
+        "publishedAt": "2027-01-01T20:06:48+00:00",
+        "ageHours": 1.15,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 77.43,
+        "rank": 20,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "'La bola negra’ hace historia: ya es la segunda película española más taquillera de todos los tiempos",
+        "url": "https://www.eltiempo.com/cultura/cine-y-tv/la-bola-negra-hace-historia-ya-es-la-segunda-pelicula-espanola-mas-taquillera-de-todos-los-tiempos-3613152",
+        "source": "El Tiempo",
+        "publishedAt": "2027-01-01T20:06:00+00:00",
+        "ageHours": 1.16,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 77.4,
+        "rank": 21,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Atención: asciende a 72 el número de muertos y a 10 los desaparecidos tras avalanchas por fuerte tormenta invernal en el Himalaya",
+        "url": "https://www.eltiempo.com/mundo/asia/asciende-a-72-el-numero-de-muertos-por-avalanchas-en-cachemira-3613150",
+        "source": "El Tiempo",
+        "publishedAt": "2027-01-01T20:03:55+00:00",
+        "ageHours": 1.2,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 77.32,
+        "rank": 22,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Emergencia por incendio forestal en Soacha: nube de humo cubre varios sectores de Bogotá",
+        "url": "https://www.eltiempo.com/bogota/emergencia-por-incendio-forestal-en-soacha-nube-de-humo-cubre-varios-sectores-de-bogota-3613148",
+        "source": "El Tiempo",
+        "publishedAt": "2027-01-01T20:01:23+00:00",
+        "ageHours": 1.24,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 77.23,
+        "rank": 23,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Ataques israelíes en Gaza matan al menos a 18 palestinos en el primer día de 2027",
+        "url": "https://es.euronews.com/2027/01/01/ataques-israelies-en-gaza-matan-al-menos-a-18-palestinos-en-el-primer-dia-de-2027",
+        "source": "Euronews",
+        "publishedAt": "2027-01-01T19:57:09+00:00",
+        "ageHours": 1.31,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 77.08,
+        "rank": 24,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Por lanzar pólvora, ocasionaron el incendio de un apartamento durante la celebración de Año Nuevo en Ciudad Mallorquín, en Puerto Colombia, Atlántico",
+        "url": "https://www.infobae.com/colombia/2027/01/01/por-lanzar-polvora-ocasionaron-el-incendio-de-un-apartamento-durante-la-celebracion-de-ano-nuevo-en-ciudad-mallorquin-en-puerto-colombia-atlantico",
+        "source": "Infobae Colombia",
+        "publishedAt": "2027-01-01T18:46:15+00:00",
+        "ageHours": 2.49,
+        "position": 12,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 76.93,
+        "rank": 25,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Storm Eric brings snow and ice for parts of the UK",
+        "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "publishedAt": "2027-01-01T19:31:21+00:00",
+        "ageHours": 1.74,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 76.15,
+        "rank": 26,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Mark Rober on Hiring Jimmy Kimmel as a ‘Fart Sommelier’ in New Netflix Series ‘Schooled!’ and Keeping His Shows Authentic: ‘I’ll Never Run Out of Ideas’",
+        "url": "https://variety.com/2027/tv/global/mark-rober-schooled-jimmy-kimmel-netflix-interview-1236982744",
+        "source": "Variety",
+        "publishedAt": "2027-01-01T19:29:00+00:00",
+        "ageHours": 1.78,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 76.07,
+        "rank": 27,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "El UAE Team va por todo en 2027: nombró a Isaac del Toro jefe de filas en el Giro de Italia y la Milán-San Remo ante la ausencia de Tadej Pogacar",
+        "url": "https://www.eltiempo.com/deportes/ciclismo/el-uae-team-va-por-todo-en-2027-nombro-a-isaac-del-toro-jefe-de-filas-en-el-giro-de-italia-y-la-milan-san-remo-ante-la-ausencia-de-tadej-pogacar-3613147",
+        "source": "El Tiempo",
+        "publishedAt": "2027-01-01T19:23:35+00:00",
+        "ageHours": 1.87,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 75.88,
+        "rank": 28,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Al menos 29 presuntos paramilitares de las ACSN murieron en bombardeo del Gobierno en La Guajira",
+        "url": "https://www.noticiascaracol.com/colombia/al-menos-29-presuntos-paramilitares-de-las-acsn-murieron-en-bombardeo-del-gobierno-en-la-guajira-cb20",
+        "source": "Noticias Caracol",
+        "publishedAt": "2027-01-01T19:23:06+00:00",
+        "ageHours": 1.88,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 75.86,
+        "rank": 29,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "‘La Nena’ Arrázola, una vida entre noticias y grandes historias: convirtió su propio dolor en fortaleza y dejó huella en el periodismo",
+        "url": "https://www.infobae.com/colombia/2027/01/01/la-nena-arrazola-una-vida-entre-las-noticias-y-las-grandes-historias-convirtio-su-propio-dolor-en-fortaleza-y-dejo-huella-en-el-periodismo",
+        "source": "Infobae Colombia",
+        "publishedAt": "2027-01-01T21:07:26+00:00",
+        "ageHours": 0.14,
+        "position": 1,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 75.51,
+        "rank": 30,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      }
+    ]
+  },
+  "mycar": {
+    "target": 5,
+    "candidates": [
+      {
+        "title": "Movilidad en Bogotá este 1 de enero en vivo: así se encuentra el tránsito de vehículos en las entradas y salidas de la ciudad",
+        "url": "https://www.infobae.com/colombia/2027/01/01/movilidad-en-bogota-este-1-de-enero-en-vivo-accidentes-de-transito-afectan-la-movilidad-en-la-via-bogota-girardot",
+        "source": "Infobae Colombia",
+        "publishedAt": "2027-01-01T21:08:43+00:00",
+        "ageHours": 0.12,
+        "position": 0,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 79.73,
+        "rank": 1,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Audi Has Approval To Start Level 4 Testing In Germany",
+        "url": "https://www.carscoops.com/2359158/audi-level-4-autonomy-germany",
+        "source": "Carscoops",
+        "publishedAt": "2027-01-01T21:00:00+00:00",
+        "ageHours": 0.26,
+        "position": 0,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 79.41,
+        "rank": 2,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Mazda Hit By Cyberattack Affecting More Than 10,000 Accounts",
+        "url": "https://www.motor1.com/news/820594/mazda-cyberattack-dealership-systems",
+        "source": "Motor1",
+        "publishedAt": "2027-01-01T21:00:00+00:00",
+        "ageHours": 0.26,
+        "position": 0,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 79.41,
+        "rank": 3,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Colombia matriculó 358.795 vehículos nuevos en 2026 y superó el récord histórico que mantenía desde 2011",
+        "url": "https://www.eltiempo.com/economia/sectores/colombia-matriculo-358-795-vehiculos-nuevos-en-2026-y-supero-el-record-historico-que-mantenia-desde-3613131",
+        "source": "El Tiempo",
+        "publishedAt": "2027-01-01T17:17:41+00:00",
+        "ageHours": 3.97,
+        "position": 0,
+        "motor": true,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 71.61,
+        "rank": 4,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "This One-Off Bugatti W16 Mistral Remembers A 1920s Icon",
+        "url": "https://www.carscoops.com/2358846/bugatti-mistral-royale",
+        "source": "Carscoops",
+        "publishedAt": "2027-01-01T19:00:00+00:00",
+        "ageHours": 2.26,
+        "position": 1,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 70.89,
+        "rank": 5,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "China's Flying Car Dream Just Hit A Major Roadblock",
+        "url": "https://www.motor1.com/news/820595/xpeng-aridge-job-cuts-certification",
+        "source": "Motor1",
+        "publishedAt": "2027-01-01T19:00:00+00:00",
+        "ageHours": 2.26,
+        "position": 1,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 70.89,
+        "rank": 6,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Ohio Now Allows Direct Sales Of More EV Brands, But There’s a Catch",
+        "url": "https://insideevs.com/news/820588/ohio-direct-sales-ease-2027",
+        "source": "InsideEVs",
+        "publishedAt": "2027-01-01T15:00:00+00:00",
+        "ageHours": 6.26,
+        "position": 0,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 67.37,
+        "rank": 7,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
+        "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss",
+        "source": "Al Jazeera",
+        "publishedAt": "2027-01-01T19:23:44+00:00",
+        "ageHours": 1.87,
+        "position": 4,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 64.77,
+        "rank": 8,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Nigel Farage marries long-term partner Laure Ferrari",
+        "url": "https://www.bbc.co.uk/news/articles/c6pww7dl7ldgo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "publishedAt": "2027-01-01T19:33:30+00:00",
+        "ageHours": 1.7,
+        "position": 6,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 62.6,
+        "rank": 9,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Stellantis Is Selling Its Entire Stake In An Indiana Battery Venture For $812 Million",
+        "url": "https://www.carscoops.com/2361617/stellantis-selling-joint-venture-stake-battery-factory",
+        "source": "Carscoops",
+        "publishedAt": "2027-01-01T15:24:42+00:00",
+        "ageHours": 5.85,
+        "position": 2,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 60.96,
+        "rank": 10,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "BMW's iX3 Won This EV Range Test. But The Mercedes GLC Came Surprisingly Close",
+        "url": "https://insideevs.com/news/820533/glc-epa-ix3-range-test",
+        "source": "InsideEVs",
+        "publishedAt": "2027-01-01T13:00:00+00:00",
+        "ageHours": 8.26,
+        "position": 1,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 59.82,
+        "rank": 11,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Subaru Is Killing The Impreza In Japan After 35 Years",
+        "url": "https://www.motor1.com/news/820593/subaru-impreza-japan-production-end",
+        "source": "Motor1",
+        "publishedAt": "2027-01-01T13:00:00+00:00",
+        "ageHours": 8.26,
+        "position": 2,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 56.84,
+        "rank": 12,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Estos fueron los 20 carros más vendidos durante 2026 en Colombia: Tesla llegó al país pegando duro",
+        "url": "https://www.infobae.com/colombia/2027/01/01/estos-fueron-los-20-carros-mas-vendidos-durante-2026-en-colombia-tesla-llego-al-pais-pegando-duro",
+        "source": "Infobae Colombia",
+        "publishedAt": "2027-01-01T17:53:33+00:00",
+        "ageHours": 3.37,
+        "position": 19,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 53.0,
+        "rank": 13,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Honey, I Shrunk The GT-R: Meet The Carbon Suzuki That Thinks It's A Skyline",
+        "url": "https://www.carscoops.com/2360104/rocket-bunny-suzuki-kit-tokyo-auto-salon",
+        "source": "Carscoops",
+        "publishedAt": "2027-01-01T10:00:00+00:00",
+        "ageHours": 11.26,
+        "position": 3,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 50.03,
+        "rank": 14,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "2026 Cadillac Lyriq-V review: The best Cadillac I’ve reviewed",
+        "url": "https://electrek.co/2026/12/31/cadillac-lyriq-v-2026-review",
+        "source": "Electrek",
+        "publishedAt": "2027-01-01T00:08:33+00:00",
+        "ageHours": 21.12,
+        "position": 0,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 47.81,
+        "rank": 15,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Teen dies after car carrying seven people crashes",
+        "url": "https://www.bbc.co.uk/news/articles/cvzeeln1w4x8o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "publishedAt": "2027-01-01T12:26:53+00:00",
+        "ageHours": 8.81,
+        "position": 8,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 47.72,
+        "rank": 16,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Trump boosts tariff on autos from Canada to 35% in latest protectionist move",
+        "url": "https://www.pbs.org/newshour/world/trump-boosts-tariff-on-autos-from-canada-to-35-in-latest-protectionist-move",
+        "source": "PBS News",
+        "publishedAt": "2027-01-01T14:23:29+00:00",
+        "ageHours": 6.87,
+        "position": 15,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 47.56,
+        "rank": 17,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Trump Signs 35 Percent Tariff On Canadian Cars As Trade War Escalates",
+        "url": "https://www.motor1.com/news/820592/trump-canada-auto-tariff",
+        "source": "Motor1",
+        "publishedAt": "2027-01-01T07:25:55+00:00",
+        "ageHours": 13.83,
+        "position": 3,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 46.54,
+        "rank": 18,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Family rush to rescue coffin as floods sweep away funeral vehicle in Peru",
+        "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/family-rush-to-rescue-coffin-as-floods-sweep-away-funeral-vehicle-in-peru?traffic_source=rss",
+        "source": "Al Jazeera",
+        "publishedAt": "2027-01-01T14:35:31+00:00",
+        "ageHours": 6.67,
+        "position": 22,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 46.28,
+        "rank": 19,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
+        "url": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss",
+        "source": "Al Jazeera",
+        "publishedAt": "2027-01-01T14:16:47+00:00",
+        "ageHours": 6.98,
+        "position": 23,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 45.58,
+        "rank": 20,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Experience: I spent new year trapped overnight in a cable car",
+        "url": "https://www.theguardian.com/lifeandstyle/2027/jan/01/experience-new-year-trapped-overnight-cable-car-albuquerque",
+        "source": "The Guardian",
+        "publishedAt": "2027-01-01T05:00:12+00:00",
+        "ageHours": 16.26,
+        "position": 5,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 40.43,
+        "rank": 21,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "EV Charging Is Set To Improve In A Big Way In 2027. Here’s How",
+        "url": "https://insideevs.com/news/820589/ev-charging-improves-in-2027",
+        "source": "InsideEVs",
+        "publishedAt": "2026-12-31T19:24:47+00:00",
+        "ageHours": 25.85,
+        "position": 2,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 36.59,
+        "rank": 22,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "These were the coolest, wildest, and strangest non-car electric vehicles I tested this year",
+        "url": "https://electrek.co/2026/12/31/these-were-the-coolest-wildest-and-strangest-non-car-electric-vehicles-i-tested-this-year",
+        "source": "Electrek",
+        "publishedAt": "2026-12-31T13:55:47+00:00",
+        "ageHours": 31.33,
+        "position": 1,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 35.74,
+        "rank": 23,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Matt LeBlanc's Former Slantnose Porsche Just Sold For $1.665 Million",
+        "url": "https://www.carscoops.com/2357687/matt-leblanc-former-slantnose-porsche-sold-over-million",
+        "source": "Carscoops",
+        "publishedAt": "2026-12-31T23:00:00+00:00",
+        "ageHours": 22.26,
+        "position": 4,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 35.64,
+        "rank": 24,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "'Christmas ruined' after woman's car locked in car park",
+        "url": "https://www.bbc.co.uk/news/articles/c9144xpyk8rjo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "publishedAt": "2027-01-01T07:26:56+00:00",
+        "ageHours": 13.81,
+        "position": 22,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 35.57,
+        "rank": 25,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Cosworth Expects To Keep Building Bespoke Engines For 'Many Decades'",
+        "url": "https://www.carscoops.com/2359987/cosworth-expect-engines-decades",
+        "source": "Carscoops",
+        "publishedAt": "2026-12-31T21:00:00+00:00",
+        "ageHours": 24.26,
+        "position": 4,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 33.9,
+        "rank": 26,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "BMW Designers, Not Marketing, Were Behind The Return Of 'Neue Klasse'",
+        "url": "https://www.motor1.com/news/820590/bmw-designers-revived-neue-klasse-name",
+        "source": "Motor1",
+        "publishedAt": "2026-12-31T21:00:00+00:00",
+        "ageHours": 24.26,
+        "position": 4,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 33.9,
+        "rank": 27,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "MONEY TALKS: this electric truck fleet is saving $35 for every 100 miles driven",
+        "url": "https://electrek.co/2026/12/31/money-talks-this-electric-truck-fleet-is-saving-35-for-every-100-miles-driven",
+        "source": "Electrek",
+        "publishedAt": "2026-12-31T13:52:56+00:00",
+        "ageHours": 31.38,
+        "position": 2,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 32.73,
+        "rank": 28,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Tesla Is Now Building Over A Million Cars Per Year In China",
+        "url": "https://insideevs.com/news/820541/tesla-china-one-million-cars",
+        "source": "InsideEVs",
+        "publishedAt": "2026-12-31T15:46:38+00:00",
+        "ageHours": 29.49,
+        "position": 3,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 31.72,
+        "rank": 29,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
+        "url": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent",
+        "source": "NPR",
+        "publishedAt": "2026-12-31T22:50:49+00:00",
+        "ageHours": 22.42,
+        "position": 8,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 31.23,
+        "rank": 30,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      }
+    ]
+  }
+}
