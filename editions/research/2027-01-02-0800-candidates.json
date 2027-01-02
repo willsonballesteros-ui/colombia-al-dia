@@ -1,0 +1,1507 @@
+{
+  "generatedAt": "2027-01-02T11:19:22.116743+00:00",
+  "method": "Recency and feed position proxy; no measured views or country quota",
+  "publicationAuthorized": false,
+  "sourcesAttempted": 95,
+  "sourcesWithCurrentCandidates": 23,
+  "sourceResults": [
+    {
+      "source": "AP",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Reuters",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "AFP",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "EFE",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "DPA",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Bloomberg",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Xinhua",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "TASS",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "BBC",
+      "count": 26,
+      "errors": []
+    },
+    {
+      "source": "CNN",
+      "count": 0,
+      "errors": [
+        "ValueError",
+        "URLError"
+      ]
+    },
+    {
+      "source": "Al Jazeera",
+      "count": 25,
+      "errors": []
+    },
+    {
+      "source": "France 24",
+      "count": 24,
+      "errors": []
+    },
+    {
+      "source": "DW",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "The New York Times",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "The Guardian",
+      "count": 39,
+      "errors": []
+    },
+    {
+      "source": "Financial Times",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "The Wall Street Journal",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "El País",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "El Tiempo",
+      "count": 72,
+      "errors": [
+        "ParseError"
+      ]
+    },
+    {
+      "source": "El Espectador",
+      "count": 0,
+      "errors": [
+        "TimeoutError"
+      ]
+    },
+    {
+      "source": "La República",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Portafolio",
+      "count": 0,
+      "errors": [
+        "ParseError"
+      ]
+    },
+    {
+      "source": "Caracol Radio",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Noticias Caracol",
+      "count": 31,
+      "errors": [
+        "ParseError"
+      ]
+    },
+    {
+      "source": "Noticias RCN",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Semana",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "El Colombiano",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "El Heraldo",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Vanguardia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "El País Cali",
+      "count": 0,
+      "errors": [
+        "ValueError"
+      ]
+    },
+    {
+      "source": "El Universal Cartagena",
+      "count": 0,
+      "errors": [
+        "ValueError"
+      ]
+    },
+    {
+      "source": "Cambio Colombia",
+      "count": 18,
+      "errors": []
+    },
+    {
+      "source": "La Silla Vacía",
+      "count": 1,
+      "errors": []
+    },
+    {
+      "source": "Colombiacheck",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Vorágine",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Forbes Colombia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Valora Analitik",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Infobae Colombia",
+      "count": 40,
+      "errors": []
+    },
+    {
+      "source": "Radio Nacional de Colombia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "RTVC Noticias",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Canal Capital",
+      "count": 6,
+      "errors": []
+    },
+    {
+      "source": "DANE",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Banco de la República",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "MinCiencias",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Ministerio de Educación",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Ministerio de Salud",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Ministerio de Ambiente",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "ProColombia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Parques Nacionales",
+      "count": 1,
+      "errors": []
+    },
+    {
+      "source": "IDEAM",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Instituto Humboldt",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "UNGRD",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "NASA",
+      "count": 12,
+      "errors": []
+    },
+    {
+      "source": "Agencia Espacial Europea",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "NOAA",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Noticias ONU",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "OMS",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "UNESCO",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "UNICEF",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "PNUD",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Nature",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Science",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Scientific American",
+      "count": 6,
+      "errors": []
+    },
+    {
+      "source": "National Geographic",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "The Conversation",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "MIT News",
+      "count": 1,
+      "errors": []
+    },
+    {
+      "source": "CSIC",
+      "count": 0,
+      "errors": [
+        "URLError"
+      ]
+    },
+    {
+      "source": "World Resources Institute",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "FIFA",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Comité Olímpico Internacional",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Unión Ciclista Internacional",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "ESPN Deportes",
+      "count": 0,
+      "errors": [
+        "ValueError"
+      ]
+    },
+    {
+      "source": "Variety",
+      "count": 20,
+      "errors": []
+    },
+    {
+      "source": "Billboard",
+      "count": 20,
+      "errors": []
+    },
+    {
+      "source": "Euronews",
+      "count": 40,
+      "errors": []
+    },
+    {
+      "source": "NPR",
+      "count": 20,
+      "errors": []
+    },
+    {
+      "source": "PBS News",
+      "count": 20,
+      "errors": []
+    },
+    {
+      "source": "The Economist",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Nikkei Asia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "ABC News Australia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Motor1",
+      "count": 13,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "InsideEVs",
+      "count": 5,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Electrek",
+      "count": 4,
+      "errors": []
+    },
+    {
+      "source": "Autocar",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Car and Driver",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Carscoops",
+      "count": 18,
+      "errors": []
+    },
+    {
+      "source": "Auto Express",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "El Carro Colombiano",
+      "count": 0,
+      "errors": [
+        "HTTPError"
+      ]
+    },
+    {
+      "source": "Autocosmos México",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Autocosmos Colombia",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Stellantis Media",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Toyota Global",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Nissan Global",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "BMW PressClub",
+      "count": 0,
+      "errors": []
+    },
+    {
+      "source": "Hyundai News",
+      "count": 0,
+      "errors": []
+    }
+  ],
+  "orbiuno": {
+    "target": 6,
+    "candidates": [
+      {
+        "title": "‘Spider-Man,’ ‘The Odyssey’ and ‘Avengers: Doomsday’ Drive 2026 U.K., Ireland Box Office to $1.78 Billion, Fourth-Best Year on Record",
+        "url": "https://variety.com/2027/film/box-office/spiderman-odyssey-avengers-2026-uk-ireland-box-office-1236987599",
+        "source": "Variety",
+        "publishedAt": "2027-01-02T08:08:08+00:00",
+        "ageHours": 3.19,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 93.15,
+        "rank": 1,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Resultado Chontico Noche: números ganadores del último sorteo hoy, viernes 1 de enero de 2027",
+        "url": "https://www.infobae.com/colombia/2027/01/02/resultado-chontico-noche-numeros-ganadores-del-ultimo-sorteo-hoy-viernes-1-de-enero-de-2027",
+        "source": "Infobae Colombia",
+        "publishedAt": "2027-01-02T05:16:03+00:00",
+        "ageHours": 6.06,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 87.73,
+        "rank": 2,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "'Lanza del Norte': EE. UU. rastrea millonario contrabando de diésel colombiano con el que se habría ‘alimentando’ al régimen cubano",
+        "url": "https://www.eltiempo.com/unidad-investigativa/lanza-del-norte-ee-uu-rastrea-millonario-contrabando-de-diesel-colombiano-con-el-que-se-habria-alimentando-al-regimen-cubano-3613144",
+        "source": "El Tiempo",
+        "publishedAt": "2027-01-02T04:55:00+00:00",
+        "ageHours": 6.41,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 87.11,
+        "rank": 3,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Trump says ‘50-50’ chance Iran’s supreme leader killed as US and Israel launch wave of attacks – live",
+        "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+        "source": "The Guardian",
+        "publishedAt": "2027-01-02T11:09:38+00:00",
+        "ageHours": 0.16,
+        "position": 6,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 86.0,
+        "rank": 4,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Brighton vs Manchester United LIVE: Premier League",
+        "url": "https://www.aljazeera.com/sports/liveblog/2027/1/2/brighton-vs-manchester-united-live-premier-league?traffic_source=rss",
+        "source": "Al Jazeera",
+        "publishedAt": "2027-01-02T09:32:50+00:00",
+        "ageHours": 1.78,
+        "position": 4,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 84.96,
+        "rank": 5,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Lotería de Medellín resultados 26 de diciembre: números ganadores del premio mayor de $16.000 millones",
+        "url": "https://www.infobae.com/colombia/2027/01/02/loteria-de-medellin-resultados-26-de-diciembre-numeros-ganadores-del-premio-mayor-de-16000-millones",
+        "source": "Infobae Colombia",
+        "publishedAt": "2027-01-02T04:16:25+00:00",
+        "ageHours": 7.05,
+        "position": 1,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 81.83,
+        "rank": 6,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "EE.UU. e Israel lanzan una nueva gran ofensiva contra Irán: la guerra se extiende por toda la región",
+        "url": "https://es.euronews.com/2027/01/02/eeuu-e-israel-lanzan-una-nueva-gran-ofensiva-contra-iran",
+        "source": "Euronews",
+        "publishedAt": "2027-01-02T07:41:17+00:00",
+        "ageHours": 3.63,
+        "position": 4,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 81.17,
+        "rank": 7,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Fallece el cómico español Raúl Cimas a sus 50 años",
+        "url": "https://es.euronews.com/2027/01/02/fallece-el-comico-espanol-raul-cimas-a-sus-50-anos",
+        "source": "Euronews",
+        "publishedAt": "2027-01-02T11:18:50+00:00",
+        "ageHours": 0.01,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 79.98,
+        "rank": 8,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "How to build habits that actually last",
+        "url": "https://www.scientificamerican.com/article/how-to-build-habits-that-actually-last",
+        "source": "Scientific American",
+        "publishedAt": "2027-01-02T11:00:00+00:00",
+        "ageHours": 0.32,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 79.27,
+        "rank": 9,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Donald Trump confirma que Estados Unidos lanzó ataque contra Irán \"con misiles, aviones y drones\"",
+        "url": "https://www.noticiascaracol.com/mundo/donald-trump-confirma-que-estados-unidos-lanzo-ataque-contra-iran-con-misiles-aviones-y-drones-cb20",
+        "source": "Noticias Caracol",
+        "publishedAt": "2027-01-01T23:42:40+00:00",
+        "ageHours": 11.61,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 78.91,
+        "rank": 10,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Resultado Super Astro Luna HOY: número ganador del viernes 1 de enero",
+        "url": "https://www.infobae.com/colombia/2027/01/02/resultado-super-astro-luna-hoy-numero-ganador-del-viernes-1-de-enero",
+        "source": "Infobae Colombia",
+        "publishedAt": "2027-01-02T04:16:06+00:00",
+        "ageHours": 7.05,
+        "position": 2,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 78.86,
+        "rank": 11,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "New wave of US-Iran strikes disrupts air travel across Middle East",
+        "url": "https://www.aljazeera.com/news/2027/1/2/new-wave-of-us-iran-strikes-disrupts-air-travel-across-middle-east?traffic_source=rss",
+        "source": "Al Jazeera",
+        "publishedAt": "2027-01-02T10:43:57+00:00",
+        "ageHours": 0.59,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 78.66,
+        "rank": 12,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "¿Por qué Estados Unidos vuelve a actuar junto a Israel contra Irán?",
+        "url": "https://www.france24.com/es/video/20270102-por-qu%C3%A9-estados-unidos-vuelve-a-actuar-junto-a-israel-contra-ir%C3%A1n",
+        "source": "France 24",
+        "publishedAt": "2027-01-02T10:34:44+00:00",
+        "ageHours": 0.74,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 78.33,
+        "rank": 13,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "The Chinese Government Is Bringing Back Subsidies To Combat Slowing EV Sales",
+        "url": "https://www.carscoops.com/2360110/china-ev-hybrid-subsidies",
+        "source": "Carscoops",
+        "publishedAt": "2027-01-02T10:00:00+00:00",
+        "ageHours": 1.32,
+        "position": 0,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 77.06,
+        "rank": 14,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "The FDA says estrogen patches are available. Women hunting for them beg to differ",
+        "url": "https://www.npr.org/2027/01/02/nx-s1-6097375/estrogen-patch-estradiol-menopause-fda-shortage",
+        "source": "NPR",
+        "publishedAt": "2027-01-02T10:00:00+00:00",
+        "ageHours": 1.32,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 77.06,
+        "rank": 15,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Norway Registered Over 40,000 New Cars Last Month. Only 331 Weren't EVs",
+        "url": "https://insideevs.com/news/820615/norway-december-ev-sales-record",
+        "source": "InsideEVs",
+        "publishedAt": "2027-01-02T09:56:12+00:00",
+        "ageHours": 1.39,
+        "position": 0,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 76.91,
+        "rank": 16,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "¿Dónde está Robinio Vaz? Misteriosa desaparición del futbolista del Hull City genera desconcierto en la Premier League",
+        "url": "https://www.eltiempo.com/deportes/futbol-internacional/donde-esta-robinio-vaz-misteriosa-desaparicion-del-futbolista-del-hull-city-genera-desconcierto-en-la-premier-league-3613161",
+        "source": "El Tiempo",
+        "publishedAt": "2027-01-01T21:57:06+00:00",
+        "ageHours": 13.37,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 76.51,
+        "rank": 17,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "What we know about US and Israel's latest strikes on Iran",
+        "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "publishedAt": "2027-01-02T11:13:58+00:00",
+        "ageHours": 0.09,
+        "position": 1,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 75.63,
+        "rank": 18,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "January transfer window 2027: Targets, clubs, dates and more",
+        "url": "https://www.aljazeera.com/sports/2027/1/2/january-transfer-window-football-player-target-signing-dates?traffic_source=rss",
+        "source": "Al Jazeera",
+        "publishedAt": "2027-01-02T08:10:13+00:00",
+        "ageHours": 3.15,
+        "position": 12,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 75.59,
+        "rank": 19,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Live updates: U.S., Israel launch new strikes against Iran",
+        "url": "https://www.pbs.org/newshour/world/live-updates-u-s-israel-launch-new-strikes-against-iran",
+        "source": "PBS News",
+        "publishedAt": "2027-01-02T00:00:21+00:00",
+        "ageHours": 11.32,
+        "position": 1,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 75.15,
+        "rank": 20,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Presidente Donald Trump divulga informe de inteligencia que señala a Irán por ampliar sus operaciones contra Estados Unidos y sus aliados en el mundo",
+        "url": "https://www.eltiempo.com/mundo/eeuu-y-canada/presidente-donald-trump-divulga-informe-de-inteligencia-que-senala-a-iran-por-ampliar-sus-operaciones-contra-estados-unidos-y-sus-aliados-en-el-mundo-3613206",
+        "source": "El Tiempo",
+        "publishedAt": "2027-01-02T09:02:07+00:00",
+        "ageHours": 2.29,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 74.99,
+        "rank": 21,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Una bandada de cascanueces llegada desde Siberia protagoniza en Polonia la mayor migración en 40 años",
+        "url": "https://es.euronews.com/2027/01/02/una-bandada-de-cascanueces-llegada-desde-siberia-protagoniza-en-polonia-la-mayor-migracion",
+        "source": "Euronews",
+        "publishedAt": "2027-01-02T10:55:39+00:00",
+        "ageHours": 0.4,
+        "position": 1,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 74.92,
+        "rank": 22,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Shakira rompe un récord histórico: su gira supera los 565 millones de dólares en recaudo",
+        "url": "https://www.eltiempo.com/cultura/musica-y-libros/shakira-rompe-un-record-historico-su-gira-supera-los-565-millones-de-dolares-en-recaudo-3613154",
+        "source": "El Tiempo",
+        "publishedAt": "2027-01-01T20:37:15+00:00",
+        "ageHours": 14.7,
+        "position": 0,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 74.81,
+        "rank": 23,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Raducanu helps GB win on her return from injury",
+        "url": "https://www.bbc.co.uk/sport/tennis/articles/c9gkkd86ddmxo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "publishedAt": "2027-01-02T06:59:27+00:00",
+        "ageHours": 4.33,
+        "position": 10,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 74.25,
+        "rank": 24,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Israel confirma haber atacado al líder supremo iraní, Mojtaba Jamenei, y busca determinar si murió",
+        "url": "https://www.france24.com/es/video/20270102-israel-confirma-haber-atacado-al-l%C3%ADder-supremo-iran%C3%AD-mojtaba-jamenei-y-busca-determinar-si-muri%C3%B3",
+        "source": "France 24",
+        "publishedAt": "2027-01-02T10:29:35+00:00",
+        "ageHours": 0.83,
+        "position": 1,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 73.96,
+        "rank": 25,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "As US, Israel resume strikes on Iran, what happens next?",
+        "url": "https://www.aljazeera.com/features/2027/1/2/as-us-israel-resume-strikes-on-iran-what-happens-next?traffic_source=rss",
+        "source": "Al Jazeera",
+        "publishedAt": "2027-01-02T10:00:45+00:00",
+        "ageHours": 1.31,
+        "position": 1,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 72.91,
+        "rank": 26,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "What to do if you're having trouble getting your estrogen patch",
+        "url": "https://www.npr.org/2027/01/02/nx-s1-6097376/estrogen-patch-shortage-faq",
+        "source": "NPR",
+        "publishedAt": "2027-01-02T10:00:00+00:00",
+        "ageHours": 1.32,
+        "position": 1,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 72.89,
+        "rank": 27,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Ryanair lanza 180 nuevas rutas para 2027, su mayor programa de vuelos",
+        "url": "https://es.euronews.com/2027/01/02/ryanair-lanza-180-nuevas-rutas-para-2027-su-mayor-programa-de-vuelos",
+        "source": "Euronews",
+        "publishedAt": "2027-01-02T05:30:34+00:00",
+        "ageHours": 5.81,
+        "position": 9,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 72.1,
+        "rank": 28,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Wembanyama shines as Spurs win eight straight, LeBron makes NBA history",
+        "url": "https://www.aljazeera.com/sports/2027/1/2/victor-wembanyama-san-antonio-spurs-lebron-james-philadelphia-76ers-nba?traffic_source=rss",
+        "source": "Al Jazeera",
+        "publishedAt": "2027-01-02T07:13:47+00:00",
+        "ageHours": 4.09,
+        "position": 18,
+        "motor": false,
+        "positiveSignal": true,
+        "verification": "source_only",
+        "attentionProxy": 71.82,
+        "rank": 29,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Claves del primer día de la nueva ofensiva de Estados Unidos e Israel contra Irán",
+        "url": "https://www.france24.com/es/video/20270102-claves-del-primer-d%C3%ADa-de-la-nueva-ofensiva-de-estados-unidos-e-israel-contra-ir%C3%A1n",
+        "source": "France 24",
+        "publishedAt": "2027-01-02T10:26:26+00:00",
+        "ageHours": 0.88,
+        "position": 2,
+        "motor": false,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 70.88,
+        "rank": 30,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      }
+    ]
+  },
+  "mycar": {
+    "target": 5,
+    "candidates": [
+      {
+        "title": "The Chinese Government Is Bringing Back Subsidies To Combat Slowing EV Sales",
+        "url": "https://www.carscoops.com/2360110/china-ev-hybrid-subsidies",
+        "source": "Carscoops",
+        "publishedAt": "2027-01-02T10:00:00+00:00",
+        "ageHours": 1.32,
+        "position": 0,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 77.06,
+        "rank": 1,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Norway Registered Over 40,000 New Cars Last Month. Only 331 Weren't EVs",
+        "url": "https://insideevs.com/news/820615/norway-december-ev-sales-record",
+        "source": "InsideEVs",
+        "publishedAt": "2027-01-02T09:56:12+00:00",
+        "ageHours": 1.39,
+        "position": 0,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 76.91,
+        "rank": 2,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Toyota Tacoma Driver Swept Sideways By Raging Floodwater In California",
+        "url": "https://www.motor1.com/news/820608/toyota-tacoma-flood-road-crossing-video",
+        "source": "Motor1",
+        "publishedAt": "2027-01-02T02:56:51+00:00",
+        "ageHours": 8.38,
+        "position": 0,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 63.79,
+        "rank": 3,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Chinese Electric SUV Claims First 45-Degree Snow Slope Climb",
+        "url": "https://www.motor1.com/news/820604/voyah-taishan-x8-snow-climb",
+        "source": "Motor1",
+        "publishedAt": "2027-01-02T01:00:00+00:00",
+        "ageHours": 10.32,
+        "position": 1,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 56.61,
+        "rank": 4,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "A Small U.S. Shop Is Bringing Back The Wild 1990s Romulus Predator",
+        "url": "https://www.carscoops.com/2359431/romulus-predator-sema-return",
+        "source": "Carscoops",
+        "publishedAt": "2027-01-01T23:00:00+00:00",
+        "ageHours": 12.32,
+        "position": 1,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 53.75,
+        "rank": 5,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "GM Envisions A Steering Wheel With Interchangeable Controls",
+        "url": "https://www.motor1.com/news/820561/gm-steering-wheel-patent-wheelchair",
+        "source": "Motor1",
+        "publishedAt": "2027-01-01T23:00:00+00:00",
+        "ageHours": 12.32,
+        "position": 2,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 50.77,
+        "rank": 6,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "El nuevo FELIM reemplaza al IAMAS y cambia las reglas para incentivar la producción automotriz en Colombia",
+        "url": "https://www.eltiempo.com/economia/sectores/el-nuevo-felim-reemplaza-al-iamas-y-cambia-las-reglas-para-incentivar-la-produccion-automotriz-en-colombia-3613121",
+        "source": "El Tiempo",
+        "publishedAt": "2027-01-01T16:17:42+00:00",
+        "ageHours": 19.03,
+        "position": 0,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 49.89,
+        "rank": 7,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Audi Has Approval To Start Level 4 Testing In Germany",
+        "url": "https://www.carscoops.com/2359158/audi-level-4-autonomy-germany",
+        "source": "Carscoops",
+        "publishedAt": "2027-01-01T21:00:00+00:00",
+        "ageHours": 14.32,
+        "position": 2,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 48.14,
+        "rank": 8,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Mazda Hit By Cyberattack Affecting More Than 10,000 Accounts",
+        "url": "https://www.motor1.com/news/820594/mazda-cyberattack-dealership-systems",
+        "source": "Motor1",
+        "publishedAt": "2027-01-01T21:00:00+00:00",
+        "ageHours": 14.32,
+        "position": 3,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 45.91,
+        "rank": 9,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Ohio Now Allows Direct Sales Of More EV Brands, But There’s a Catch",
+        "url": "https://insideevs.com/news/820588/ohio-direct-sales-ease-2027",
+        "source": "InsideEVs",
+        "publishedAt": "2027-01-01T15:00:00+00:00",
+        "ageHours": 20.32,
+        "position": 1,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 44.42,
+        "rank": 10,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "This One-Off Bugatti W16 Mistral Remembers A 1920s Icon",
+        "url": "https://www.carscoops.com/2358846/bugatti-mistral-royale",
+        "source": "Carscoops",
+        "publishedAt": "2027-01-01T19:00:00+00:00",
+        "ageHours": 16.32,
+        "position": 3,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 43.49,
+        "rank": 11,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "China's Flying Car Dream Just Hit A Major Roadblock",
+        "url": "https://www.motor1.com/news/820595/xpeng-aridge-job-cuts-certification",
+        "source": "Motor1",
+        "publishedAt": "2027-01-01T19:00:00+00:00",
+        "ageHours": 16.32,
+        "position": 4,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 41.75,
+        "rank": 12,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "BMW's iX3 Won This EV Range Test. But The Mercedes GLC Came Surprisingly Close",
+        "url": "https://insideevs.com/news/820533/glc-epa-ix3-range-test",
+        "source": "InsideEVs",
+        "publishedAt": "2027-01-01T13:00:00+00:00",
+        "ageHours": 22.32,
+        "position": 2,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 39.56,
+        "rank": 13,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Stellantis Is Selling Its Entire Stake In An Indiana Battery Venture For $812 Million",
+        "url": "https://www.carscoops.com/2361617/stellantis-selling-joint-venture-stake-battery-factory",
+        "source": "Carscoops",
+        "publishedAt": "2027-01-01T15:24:42+00:00",
+        "ageHours": 19.91,
+        "position": 4,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 37.88,
+        "rank": 14,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "2026 Cadillac Lyriq-V review: The best Cadillac I’ve reviewed",
+        "url": "https://electrek.co/2026/12/31/cadillac-lyriq-v-2026-review",
+        "source": "Electrek",
+        "publishedAt": "2027-01-01T00:08:33+00:00",
+        "ageHours": 35.18,
+        "position": 0,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 37.7,
+        "rank": 15,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Nigel Farage marries long-term partner Laure Ferrari",
+        "url": "https://www.bbc.co.uk/news/articles/c6pww7dl7ldgo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC",
+        "publishedAt": "2027-01-01T19:33:30+00:00",
+        "ageHours": 15.76,
+        "position": 16,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 34.47,
+        "rank": 16,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Subaru Is Killing The Impreza In Japan After 35 Years",
+        "url": "https://www.motor1.com/news/820593/subaru-impreza-japan-production-end",
+        "source": "Motor1",
+        "publishedAt": "2027-01-01T13:00:00+00:00",
+        "ageHours": 22.32,
+        "position": 5,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 34.2,
+        "rank": 17,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Honey, I Shrunk The GT-R: Meet The Carbon Suzuki That Thinks It's A Skyline",
+        "url": "https://www.carscoops.com/2360104/rocket-bunny-suzuki-kit-tokyo-auto-salon",
+        "source": "Carscoops",
+        "publishedAt": "2027-01-01T10:00:00+00:00",
+        "ageHours": 25.32,
+        "position": 5,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 31.65,
+        "rank": 18,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "These were the coolest, wildest, and strangest non-car electric vehicles I tested this year",
+        "url": "https://electrek.co/2026/12/31/these-were-the-coolest-wildest-and-strangest-non-car-electric-vehicles-i-tested-this-year",
+        "source": "Electrek",
+        "publishedAt": "2026-12-31T13:55:47+00:00",
+        "ageHours": 45.39,
+        "position": 1,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 29.13,
+        "rank": 19,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Trump Signs 35 Percent Tariff On Canadian Cars As Trade War Escalates",
+        "url": "https://www.motor1.com/news/820592/trump-canada-auto-tariff",
+        "source": "Motor1",
+        "publishedAt": "2027-01-01T07:25:55+00:00",
+        "ageHours": 27.89,
+        "position": 6,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 28.57,
+        "rank": 20,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "MONEY TALKS: this electric truck fleet is saving $35 for every 100 miles driven",
+        "url": "https://electrek.co/2026/12/31/money-talks-this-electric-truck-fleet-is-saving-35-for-every-100-miles-driven",
+        "source": "Electrek",
+        "publishedAt": "2026-12-31T13:52:56+00:00",
+        "ageHours": 45.44,
+        "position": 2,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 26.14,
+        "rank": 21,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "EV Charging Is Set To Improve In A Big Way In 2027. Here’s How",
+        "url": "https://insideevs.com/news/820589/ev-charging-improves-in-2027",
+        "source": "InsideEVs",
+        "publishedAt": "2026-12-31T19:24:47+00:00",
+        "ageHours": 39.91,
+        "position": 3,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 26.05,
+        "rank": 22,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Stellantis wants to blame EVs, the truth is nobody wants ANYTHING they make",
+        "url": "https://electrek.co/2026/12/31/stellantis-wants-to-blame-evs-the-truth-is-nobody-wants-anything-they-make",
+        "source": "Electrek",
+        "publishedAt": "2026-12-31T12:47:08+00:00",
+        "ageHours": 46.54,
+        "position": 3,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 23.54,
+        "rank": 23,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Matt LeBlanc's Former Slantnose Porsche Just Sold For $1.665 Million",
+        "url": "https://www.carscoops.com/2357687/matt-leblanc-former-slantnose-porsche-sold-over-million",
+        "source": "Carscoops",
+        "publishedAt": "2026-12-31T23:00:00+00:00",
+        "ageHours": 36.32,
+        "position": 6,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 23.47,
+        "rank": 24,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Tesla Is Now Building Over A Million Cars Per Year In China",
+        "url": "https://insideevs.com/news/820541/tesla-china-one-million-cars",
+        "source": "InsideEVs",
+        "publishedAt": "2026-12-31T15:46:38+00:00",
+        "ageHours": 43.55,
+        "position": 4,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 22.85,
+        "rank": 25,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Cosworth Expects To Keep Building Bespoke Engines For 'Many Decades'",
+        "url": "https://www.carscoops.com/2359987/cosworth-expect-engines-decades",
+        "source": "Carscoops",
+        "publishedAt": "2026-12-31T21:00:00+00:00",
+        "ageHours": 38.32,
+        "position": 6,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 22.51,
+        "rank": 26,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "BMW Designers, Not Marketing, Were Behind The Return Of 'Neue Klasse'",
+        "url": "https://www.motor1.com/news/820590/bmw-designers-revived-neue-klasse-name",
+        "source": "Motor1",
+        "publishedAt": "2026-12-31T21:00:00+00:00",
+        "ageHours": 38.32,
+        "position": 7,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 21.56,
+        "rank": 27,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Chery's Audi Fastback Impersonator Goes On Sale In China For $10K",
+        "url": "https://www.carscoops.com/2360092/chery-arrizo-7-sale-china-10000",
+        "source": "Carscoops",
+        "publishedAt": "2026-12-31T19:00:00+00:00",
+        "ageHours": 40.32,
+        "position": 7,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 20.67,
+        "rank": 28,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "Hyundai Recalls Nearly 15,000 Vehicles Over Cracking Suspension Parts",
+        "url": "https://www.motor1.com/news/820571/hyundai-recall-26v825-models",
+        "source": "Motor1",
+        "publishedAt": "2026-12-31T18:00:00+00:00",
+        "ageHours": 41.32,
+        "position": 8,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 19.45,
+        "rank": 29,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      },
+      {
+        "title": "'Where's The Design?' McLaren's Former Design Boss Isn't Impressed By Slate",
+        "url": "https://www.motor1.com/news/820581/frank-stephenson-not-impressed-slate-truck-design",
+        "source": "Motor1",
+        "publishedAt": "2026-12-31T16:00:00+00:00",
+        "ageHours": 43.32,
+        "position": 9,
+        "motor": true,
+        "positiveSignal": false,
+        "verification": "source_only",
+        "attentionProxy": 17.97,
+        "rank": 30,
+        "views": null,
+        "requiresEditorialVerification": true,
+        "requiresPhotoRights": true
+      }
+    ]
+  }
+}
