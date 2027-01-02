@@ -2,9 +2,55 @@
   "brand": "ORBIUNO",
   "editionDate": "2027-01-02",
   "editionSlot": "08:00",
-  "nextCandidateIndex": 0,
-  "accessChecks": [],
+  "nextCandidateIndex": 5,
+  "accessChecks": [
+    {
+      "url": "https://variety.com/2027/film/box-office/spiderman-odyssey-avengers-2026-uk-ireland-box-office-1236987599",
+      "title": "‘Spider-Man,’ ‘The Odyssey’ and ‘Avengers: Doomsday’ Drive 2026 U.K., Ireland Box Office to $1.78 Billion, Fourth-Best Year on Record",
+      "source": "Variety",
+      "access": "tollbit.variety.com (https://tollbit.variety.com/2026/shopping/news)\n【turn257161777view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"turn310689000search0\",\"lineno\":null}); Total lines: 409\nL101:   * ### 【26†Best M",
+      "review": "and ‘Avengers: Doomsday’ Drive 2026 U.K., Ireland Box Office to $1.78 Billion, Fourth-Best Year on Record†variety.com】\nL136: \nL137:   * 【0†Film†variety.com】 13 hours\nL138: \nL139: ### 【23†20 Best Movies New to Streaming in January: ‘Primetime,’ ‘Fjord,’ ‘Hope,’ ‘Buddy,’ ‘Frankenstein: The Reborn Cut’ and More†variety.com】\nL140: \nL141:   * 【1†TV†variety.com】 16 hours\nL314:   * ### 【74†Dave Chappelle Makes Homophobic Joke About Andy Cohen’s Engagement During ‘New Year’s Eve Live’: ‘I Thought You Was a Wife…†variety.com】\nL315: \nL316:   * ### 【29†Alicia Keys Set to Return as Grammys Host for First Time Since 2020†variety.com】\nL317: ## Film\nL318: \nL319:   * ### 【27†‘Spider-Man,’ ‘The Odyssey’ and ‘Avengers: Doomsday’ Drive 2026 U.K., Ireland Box Office to $1.78 Billion, Fourth-Best Year on…†variety.com】\nL320: \nL321:   * ### 【20†Anne Hathaway on 'The Odyssey' Awards Buzz, What She Knows About 'Devil Wears Prada 3' and Adding Taylor Swift to Her Wish List of Directors†variety.com】\nL322: \nL323:   * ### 【43†Wyclef Jean, Madeline Nelson Board Haiti-Shot Tribeca Film ‘The Tropic Sun and His Eyes’ as Executive Producers (EXCLUSIVE)†variety.com】\n",
+      "approved": false,
+      "photoRightsVerified": false
+    },
+    {
+      "url": "https://www.infobae.com/colombia/2027/01/02/resultado-chontico-noche-numeros-ganadores-del-ultimo-sorteo-hoy-viernes-1-de-enero-de-2027",
+      "title": "Resultado Chontico Noche: números ganadores del último sorteo hoy, viernes 1 de enero de 2027",
+      "source": "Infobae Colombia",
+      "access": "Resultado Chontico Noche: números ganadores del último sorteo hoy, viernes 1 de enero de 2027 - Infobae (https://www.infobae.com/colombia/2027/01/02/resultado-chontico-noche-numeros-ganadores-del-ultimo-sorteo-hoy-viernes-1-de-enero-de-2027/)\n【turn48",
+      "review": "el Chontico Noche\nL56: \nL57: Número ganador: 5423\nL58: \nL59: Quinta balota: 3\nL60: ## Así puedes jugar a la lotería del Chontico\nL61: \nL62: Participar en la Lotería del Chontico Noche resulta muy fácil. Cada persona puede comprar su billete con un distribuidor autorizado y seleccionar una combinación de cuatro cifras, ya sea eligiéndolas personalmente o dejando que la máquina expendedora entregue una combinación al azar.\nL63: En cada sorteo se extraen cuatro dígitos de una tómbola con números del 0 al 9. El orden en que salen los números es fundamental, ya que solo así se determina el número ganador para este juego.\nL64: \nL65: Los sorteos se celebran diariamente: de lunes a viernes a las 19:00, los sábados a las 22:00 y los días festivos a las 20:00, con transmisión por el Canal Telepacífico.\nL66: El monto de los premios depende tanto del valor apostado como de la cantidad de cifras acertadas. Cuanto más se acerque el participante al orden exacto de los números ganadores, mayor será el premio recibido. Si logra acertar las cuatro cifras en el mismo orden, puede recibir hasta 4.500 veces su apuesta. Estos son los premios detallados:\n",
+      "approved": false,
+      "photoRightsVerified": false
+    },
+    {
+      "url": "https://www.eltiempo.com/unidad-investigativa/lanza-del-norte-ee-uu-rastrea-millonario-contrabando-de-diesel-colombiano-con-el-que-se-habria-alimentando-al-regimen-cubano-3613144",
+      "title": "'Lanza del Norte': EE. UU. rastrea millonario contrabando de diésel colombiano con el que se habría ‘alimentando’ al régimen cubano",
+      "source": "El Tiempo",
+      "access": "Internal Error ()\n【turn532530632view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://www.eltiempo.com/unidad-investigativa/lanza-del-norte-ee-uu-rastrea-millonario-contrabando-de-diesel-colombiano-con-el-que-se-habria-alimentando-al-regimen-cubano-3",
+      "review": "Internal Error ()\n【turn532530632view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://www.eltiempo.com/unidad-investigativa/lanza-del-norte-ee-uu-rastrea-millonario-contrabando-de-diesel-colombiano-con-el-que-se-habria-alimentando-al-regimen-cubano-3613144\",\"lineno\":null}); \nURL https://www.eltiempo.com/unidad-investigativa/lanza-del-norte-ee-uu-rastrea-millonario-contrabando-de-diesel-colombiano-con-el-que-se-habria-alimentando-al-regimen-cubano-3613144 is not accessible via this tool.",
+      "approved": false,
+      "photoRightsVerified": false
+    },
+    {
+      "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+      "title": "Trump says ‘50-50’ chance Iran’s supreme leader killed as US and Israel launch wave of attacks – live",
+      "source": "The Guardian",
+      "access": "At least 97 people killed and hundreds wounded in joint US-Israel strikes on Iran, health ministry says – live | US-Israel war on Iran | The Guardian (https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military",
+      "review": "ve/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations)\n【turn344936499view0】 [wordlim: 25] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations\",\"lineno\":null}); Total lines: 419\nL0: 【0†Image†sb.scorecardresearch.com】 【1†Skip to main content】【2†Skip to navigation】【3†Skip to key events】\nL1: \nL2: 【4†Print subscriptions†support.theguardian.com】\nL3: \nL4: 【5†Newsletters】\nL5: \nL6: US[Input]\nL7: \nL8:   * 【6†US edition】\nL9:   * 【7†UK edition】\nL10:   * 【8†Australia edition】\nL11:   * 【9†Europe edition】\nL12:   * 【10†International edition】\nL13: \nL14: 【11†The Guardian - Back to home The Guardian】\nL15: \nL16: [Input]\nL17: \nL18:   * 【11†News】\nL19:   * 【12†Opinion】\nL20:   * 【13†Sport】\nL21:   * 【14†Culture】\nL22:   * 【15†Lifestyle】\nL23: \nL24: Show more Hide expanded menu\nL25:   * 【16†US news】\nL26:   * 【17†US politics】\nL27:   * 【18†World】\nL28:   * 【19†Climate crisis】\nL29:   * 【20†Middle East】\nL30:   * 【21†Ukraine】\nL31:   * 【22†US immigration】\nL32:   * 【23†Soccer】\nL33:   * 【24†Business】\nL34:   * 【25†Environment】\n",
+      "approved": false,
+      "photoRightsVerified": false
+    },
+    {
+      "url": "https://www.aljazeera.com/sports/liveblog/2027/1/2/brighton-vs-manchester-united-live-premier-league?traffic_source=rss",
+      "title": "Brighton vs Manchester United LIVE: Premier League",
+      "source": "Al Jazeera",
+      "access": "Brighton vs Manchester United LIVE: Premier League | Football | Al Jazeera (https://www.aljazeera.com/sports/liveblog/2027/1/2/brighton-vs-manchester-united-live-premier-league)\n【turn343393634view0】 [wordlim: 25] Crawled: today; Content type: text/ht",
+      "review": "ter United†omo.akamai.opta.net】\nL72: \nL73: Manchester United\nL74: \nL75: MAN\nL76: \nL77: Live Match\nL78: # Brighton vs Manchester United LIVE: Premier League\nL79: \nL80: By 【28†Kevin Hand】\nL81: \nL82: 2 Jan 2027\nL83: \nL84: Share Brighton vs Manchester United LIVE: Premier League on social media\nL85: \nL86: Add Al Jazeera on Google\nL87: \nL88:   * Brighton and Hove Albion 【29†entertain Manchester United】 in Matchweek 19 of the English Premier League.\nL89:   * The match at Amex Stadium in Brighton, United Kingdom, kicks off at 12:30pm local time (12:30 GMT).\nL90: \nL91: [Button: Read more]\nL92: \nL93: * * *\nL94: \nL95: * * *\nL96: \nL97:   * ## About\nL98: \nL99: [Button: About]\nL100:     * 【30†About Us】\nL101:     * 【31†Code of Ethics】\nL102:     * 【32†Terms and Conditions】\nL103:     * 【33†EU/EEA Regulatory Notice】\nL104:     * 【34†Privacy Policy†privacy.aljazeera.net】\nL105:     * 【35†Cookie Policy†privacy.aljazeera.net】\nL106:     * 【36†Cookie Preferences】\nL107:     * 【37†Accessibility Statement†trust.aljazeera.net】\nL108:     * 【38†Sitemap】\nL109:     * 【39†Work for us†careers.aljazeera.net】\nL110: \nL111:   * ## Connect\nL112: \nL113: [Button: Connect]\n",
+      "approved": false,
+      "photoRightsVerified": false
+    }
+  ],
   "approved": [],
   "discoveryRequestCommit": "37fc5dfda7b83b891ca35a0379fde38c0d6983bf",
-  "nextAction": "Abrir candidatos de esta franja desde índice 0 cuando estén disponibles."
+  "nextAction": "Revisar el siguiente lote y completar el contraste y los derechos de los originales accesibles."
 }
